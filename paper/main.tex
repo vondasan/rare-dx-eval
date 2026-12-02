@@ -4,7 +4,8 @@
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{graphicx,booktabs,amsmath,microtype,xcolor}
-\usepackage[hidelinks]{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 \usepackage[font=small,labelfont=bf]{caption}
 \usepackage{enumitem}
 \usepackage{titlesec}
@@ -257,30 +258,9 @@ reflects reading the confirmatory test the report supplies, and this holds equal
 should be designed to test the diagnostic work-up, not only its final step.
 
 \small
-\begin{thebibliography}{99}\setlength{\itemsep}{0pt}
-\bibitem{singhal2023} K.~Singhal et al. Large language models encode clinical knowledge. \emph{Nature} 620:172--180, 2023.
-\bibitem{nori2023} H.~Nori et al. Can generalist foundation models outcompete special-purpose tuning? Case study in medicine. arXiv:2311.16452, 2023.
-\bibitem{mcduff2025} D.~McDuff et al. Towards accurate differential diagnosis with large language models. \emph{Nature} 642:451--457, 2025.
-\bibitem{chen2024} X.~Chen et al. RareBench: can LLMs serve as rare diseases specialists? \emph{KDD}, 2024.
-\bibitem{qiu2025} P.~Qiu et al. Quantifying the reasoning abilities of LLMs on clinical cases (MedR-Bench). \emph{Nat. Commun.} 16, 2025.
-\bibitem{duan2024} M.~Duan et al. Do membership inference attacks work on large language models? \emph{COLM}, 2024.
-\bibitem{yang2023} S.~Yang et al. Rethinking benchmark and contamination for language models with rephrased samples. arXiv:2311.04850, 2023.
-\bibitem{zhu2025} Y.~Zhu et al. DiagnosisArena: benchmarking diagnostic reasoning for large language models. arXiv:2505.14107, 2025.
-\bibitem{reese2026} J.~Reese et al. Systematic benchmarking demonstrates LLMs have not reached the diagnostic accuracy of traditional rare-disease decision support tools. \emph{Eur. J. Hum. Genet.}, 2026.
-\bibitem{white2025} C.~White et al. LiveBench: a challenging, contamination-limited LLM benchmark. \emph{ICLR}, 2025.
-\bibitem{wang2026} Wang et al. LiveClin: a live clinical benchmark without leakage. arXiv:2602.16747, 2026.
-\bibitem{deng2024} C.~Deng et al. Investigating data contamination in modern benchmarks for large language models. \emph{NAACL}, 2024.
-\bibitem{ness2024} R.~O.~Ness et al. MedFuzz: exploring the robustness of large language models in medical question answering. arXiv:2406.06573, 2024.
-\bibitem{vishwanath2025} K.~Vishwanath et al. Medical large language models are easily distracted. arXiv:2504.01201, 2025.
-\bibitem{yang2026} Yang et al. Compared to what? Baselines and metrics for counterfactual prompting. \emph{COLM}, 2026.
-\bibitem{nori2025} H.~Nori et al. Sequential diagnosis with language models. arXiv:2506.22405, 2025.
-\bibitem{schmidgall2024} S.~Schmidgall et al. AgentClinic: a multimodal agent benchmark to evaluate AI in simulated clinical environments. arXiv:2405.07960, 2024.
-\bibitem{li2024} S.~S.~Li et al. MediQ: question-asking LLMs and a benchmark for reliable interactive clinical reasoning. \emph{NeurIPS}, 2024.
-\bibitem{johri2025} S.~Johri et al. An evaluation framework for clinical use of large language models in patient interaction tasks. \emph{Nat. Med.} 31:77--86, 2025.
-\bibitem{savage2025} T.~Savage et al. Large language model uncertainty proxies: discrimination and calibration for medical diagnosis and treatment. \emph{JAMIA} 32:139--149, 2025.
-\bibitem{verga2024} P.~Verga et al. Replacing judges with juries: evaluating LLM generations with a panel of diverse models. arXiv:2404.18796, 2024.
-\bibitem{panickssery2024} A.~Panickssery, S.~R.~Bowman, S.~Feng. LLM evaluators recognize and favor their own generations. \emph{NeurIPS}, 2024.
-\end{thebibliography}
+\setlength{\bibsep}{1.5pt}
+\bibliographystyle{unsrtnat}
+\bibliography{references}
 \normalsize
 
 \onecolumn
