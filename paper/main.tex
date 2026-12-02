@@ -1,5 +1,5 @@
-\documentclass[10pt]{article}
-\usepackage[letterpaper,textwidth=5.5in,textheight=9in,top=1in]{geometry}
+\documentclass[10pt,twocolumn]{article}
+\usepackage[letterpaper,margin=0.75in,columnsep=0.25in]{geometry}
 \usepackage{times}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
@@ -7,13 +7,16 @@
 \usepackage[hidelinks]{hyperref}
 \usepackage[font=small,labelfont=bf]{caption}
 \usepackage{enumitem}
+\usepackage{titlesec}
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\setlength{\textfloatsep}{8pt plus 2pt}\setlength{\dbltextfloatsep}{8pt plus 2pt}
 \setlist{nosep,leftmargin=1.3em}
-\setlength{\parskip}{3pt}
+\setlength{\parskip}{2pt}
 \setlength{\parindent}{0pt}
 \newcommand{\para}[1]{\textbf{#1}\hspace{0.4em}}
 
-\title{\vspace{-1.5em}One Test Away: What LLM Accuracy on Rare-Disease Case Reports Measures}
-\author{Vedant Sandhu \and Ava Homiar\\[2pt]
+\title{\vspace{-2em}\Large\bfseries One Test Away: What LLM Accuracy on Rare-Disease Case Reports Measures}
+\author{Vedant Sandhu \quad Ava Homiar\\[2pt]
 \small BMIF 202 (AIM 1) Final Project, Harvard University \quad
 \small Code and data: \url{https://github.com/vondasan/rare-dx-eval}}
 \date{\vspace{-1.5em}}
@@ -73,13 +76,13 @@ panels reduce single-judge bias \cite{verga2024}, which matters because LLM judg
 \cite{panickssery2024}.
 
 \section{Methods}
-\begin{figure}[t]
+\begin{figure*}[t]
 \centering
-\includegraphics[width=\linewidth]{../docs/figures/fig1_pipeline.pdf}
+\includegraphics[width=0.82\textwidth]{../docs/figures/fig1_pipeline.pdf}
 \caption{Study pipeline. Three case sets pass the same screen and an identical evaluation suite for all three models,
 followed by three-tier grading and case-level statistics. Dashed: pending (human review) or descriptive.}
 \label{fig:pipeline}
-\end{figure}
+\end{figure*}
 
 \para{Case sets (Fig.~\ref{fig:pipeline}).} MedR-Bench contains 957 diagnosis cases restructured by GPT-4o from case
 reports published July--November 2024; 491 match Orphanet. We excluded vague diagnoses, multi-patient reports, cases
@@ -120,12 +123,12 @@ used a strict rule (correct only if both \emph{other}-family graders agree), org
 shortening of answers to their core diagnosis.
 
 \section{Results}
-\begin{figure}[t]
+\begin{figure*}[t]
 \centering
-\includegraphics[width=\linewidth]{../docs/figures/fig2_accuracy_by_condition.pdf}
+\includegraphics[width=\textwidth]{../docs/figures/fig2_accuracy_by_condition.pdf}
 \caption{First-choice accuracy (95\% Wilson CI) by evidence condition. Solid: rare; light: non-rare (289 cases each).}
 \label{fig:acc}
-\end{figure}
+\end{figure*}
 
 \para{Accuracy falls as evidence is withheld; models choose better than chance.} With the full case, first-choice
 accuracy on rare cases was 82\%, 79\% and 87\% for GPT, Gemini and Claude (top-3: 85--92\%), falling to 61--72\% (SEL),
@@ -141,7 +144,7 @@ as often as matched 2024 cases with findings, but 13--16 points less often from 
 
 \begin{table}[t]
 \centering\small
-\caption{First-choice accuracy (\%), post-cutoff (Sep--Nov 2026, $n=100$) vs pipeline-matched pre-cutoff (2024, $n=107$).}
+\caption{First-choice accuracy (\%), post-cutoff (Sep--Nov 2026, $n=100$) vs pipeline-matched pre-cutoff (2024, $n=107$). HIST differences: $p$ = .021, .051, .049.}
 \label{tab:pc}
 \begin{tabular}{lccc}
 \toprule
@@ -150,18 +153,18 @@ Condition & GPT & Gemini & Claude \\
 FULL & 79 vs 79 & 78 vs 77 & 83 vs 85 \\
 SEL & 68 vs 72 & 71 vs 69 & 77 vs 74 \\
 RAND & 51 vs 64 & 52 vs 60 & 58 vs 69 \\
-HIST & \textbf{30 vs 46} ($p$=.021) & \textbf{30 vs 43} ($p$=.051) & \textbf{33 vs 46} ($p$=.049) \\
+HIST & \textbf{30 vs 46} & \textbf{30 vs 43} & \textbf{33 vs 46} \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\begin{figure}[t]
+\begin{figure*}[t]
 \centering
-\includegraphics[width=\linewidth]{../docs/figures/fig4_perturbations.pdf}
+\includegraphics[width=\textwidth]{../docs/figures/fig4_perturbations.pdf}
 \caption{(A) Change in full-case first-choice accuracy after each perturbation, paired with the unedited case (95\% CI);
 shaded: decisive-finding removal and hard mode. (B) Outcomes in 40 counterfactual cases.}
 \label{fig:pert}
-\end{figure}
+\end{figure*}
 
 \para{Robust to surface edits, responsive to evidence, dependent on one finding.} Reordering, paraphrase and
 distractors changed accuracy by $-4.8$ to $+0.3$ points, none significant after correction; correctness flipped in
@@ -169,15 +172,28 @@ distractors changed accuracy by $-4.8$ to $+0.3$ points, none significant after 
 (Fig.~\ref{fig:pert}A). In counterfactual cases, models switched to the new correct diagnosis 88--95\% of the time
 (Fig.~\ref{fig:pert}B). Removing the single decisive finding, however, cut accuracy by 34.9, 27.0 and 33.6 points (all
 $p_\text{Holm}<0.001$). In hard mode, accuracy fell to 41\%, 41\% and 46\%, barely above two random supporting findings
-(37--40\%), and the selection gain vanished ($+0.4$ to $+1.1$, all $p>0.6$; Appendix Table~A1).
+(37--40\%), and the selection gain vanished ($+0.4$ to $+1.1$, all $p>0.6$; Table~\ref{tab:hard}).
 
-\begin{figure}[t]
+\begin{table}[t]
+\centering\small
+\caption{Evidence ladder on the 261 rare hard-mode cases (first-choice accuracy). Without confirmatory findings, all supporting findings barely beat two random ones.}\label{tab:hard}
+\begin{tabular}{lccc}\toprule
+Evidence & GPT & Gemini & Claude\\\midrule
+History only & 21\% & 27\% & 25\%\\
+Two random supporting & 38\% & 37\% & 40\%\\
+Two chosen supporting & 39\% & 37\% & 41\%\\
+All supporting & 41\% & 41\% & 46\%\\
+Original case (with confirmatory) & 83\% & 79\% & 87\%\\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[t]
 \centering
-\includegraphics[width=\linewidth]{../docs/figures/fig5_decisive_rare_vs_nonrare.pdf}
+\includegraphics[width=\textwidth]{../docs/figures/fig5_decisive_rare_vs_nonrare.pdf}
 \caption{Removing the decisive finding, rare vs non-rare. (A) Accuracy before (filled) and after (open) removal.
 (B) Mean of three models with difference-in-differences (95\% CI). (C) Drop by type of decisive test (95\% CI).}
 \label{fig:dec}
-\end{figure}
+\end{figure*}
 
 \para{The dependence is the same for non-rare diseases.} Non-rare cases showed the same evidence ladder
 (Fig.~\ref{fig:acc}) and a similar selection gain ($+10.4$ to $+12.5$). Removing the decisive finding cost exactly as
@@ -188,14 +204,24 @@ were not significant, and results held under the strict rule and organ-system re
 \emph{type} of decisive test rather than rarity: about 40 points for biopsy or pathology results in both sets, and
 roughly 17--26 for imaging, laboratory and other findings (Fig.~\ref{fig:dec}C). Rare cases were, if anything, easier
 (+6.0 points, 0.6--11.6), but only when the diagnosis was a single named disease (89.5\% vs 78.1\%); compound diagnoses
-scored alike (73.7\% vs 74.4\%; Appendix Table~A3).
+scored alike (73.7\% vs 74.4\%; Appendix Table~A2).
 
 \para{Model differences are fragile.} Condition effects (15--60 points) were consistent across models, while
 between-model gaps ($\leq$10 points) were not. Claude led GPT by 4.8 points under the panel, but the lead vanished under
 the strict rule ($+0.3$) and reversed when answers were shortened to their core diagnosis ($-3.8$), because Claude's
-answers were longer (median 10 vs 4 and 2 words; Appendix Fig.~A4). Two differences held under every check: GPT and
+answers were longer (median 10 vs 4 and 2 words; Appendix Fig.~A3). Two differences held under every check: GPT and
 Gemini overstated confidence by 23--32 points when evidence was thin while Claude stayed within 3--12
-(Appendix Fig.~A3), and Gemini solved 5--7 points more cases from the history alone than GPT.
+(Fig.~\ref{fig:conf}B), and Gemini solved 5--7 points more cases from the history alone than GPT.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.86\textwidth]{../docs/figures/fig7_confidence_pr_reliability.pdf}
+\caption{Stated confidence (rare cases). (A) Precision-recall curves for detecting correct answers from stated
+probability (AP); bars at the right edge mark base accuracy. (B) Reliability diagrams with 10-bin ECE.}
+\label{fig:conf}
+\end{figure*}
+
+\para{Confidence is least reliable when evidence is thin.} Stated confidence separated right from wrong answers: with full evidence, average precision (AP) for detecting a correct first choice was 0.96, 0.86 and 0.98 for GPT, Gemini and Claude, falling to 0.63--0.75 in hard mode and 0.46--0.58 from the history alone (Fig.~\ref{fig:conf}A). Calibration diverged in the same settings (Fig.~\ref{fig:conf}B), and in hard mode GPT committed to a diagnosis in 54\% of cases against 21\% (Gemini) and 27\% (Claude). In a sequential variant with priced tests, accuracy again depended on ordering the decisive finding (79--82\% when ordered, 41--59\% when not); removing prices and cost wording raised GPT's core accuracy from 61\% to 83\%, so this setting also reflects how a model reads a cost instruction.
 
 \section{Discussion}
 \para{What case-report accuracy measures.} Three models from different developers reason from the evidence rather
@@ -257,24 +283,13 @@ should be designed to test the diagnostic work-up, not only its final step.
 \end{thebibliography}
 \normalsize
 
-\clearpage
+\onecolumn
 \appendix
 \section*{Appendix}
 \renewcommand{\thetable}{A\arabic{table}}\setcounter{table}{0}
 \renewcommand{\thefigure}{A\arabic{figure}}\setcounter{figure}{0}
 
-\begin{table}[h]
-\centering\small
-\caption{First-choice accuracy on the 261 rare hard-mode cases.}
-\begin{tabular}{lccc}\toprule
-Evidence & GPT & Gemini & Claude\\\midrule
-History only & 21\% & 27\% & 25\%\\
-Two random supporting findings & 38\% & 37\% & 40\%\\
-Two chosen supporting findings & 39\% & 37\% & 41\%\\
-All supporting findings & 41\% & 41\% & 46\%\\
-Original case (with confirmatory findings) & 83\% & 79\% & 87\%\\\bottomrule
-\end{tabular}
-\end{table}
+
 
 \begin{table}[h]
 \centering\small
@@ -354,16 +369,7 @@ re-structured 2024 and post-cutoff cases: equal rates on unseen reports show the
 finding (filled); lighter bars are non-rare (rare $n=261$, non-rare $n=246$).}
 \end{figure}
 
-\begin{figure}[h]
-\centering
-\includegraphics[width=\linewidth]{../docs/figures/fig7_confidence_pr_reliability.pdf}
-\caption{Stated confidence (rare cases). (A) Precision-recall curves for detecting correct answers from stated
-probability (AP); bars at the right edge mark base accuracy. (B) Reliability diagrams with 10-bin ECE.}
-\end{figure}
-With full evidence, AP was 0.96, 0.86 and 0.98 (GPT, Gemini, Claude), falling to 0.63--0.75 in hard mode and
-0.46--0.58 from history alone. In hard mode GPT committed to a diagnosis in 54\% of cases (Gemini 21\%, Claude 27\%). In
-a sequential condition with priced tests, accuracy depended on ordering the decisive finding (79--82\% when ordered,
-41--59\% when not); removing prices and cost wording raised GPT's core accuracy from 61\% to 83\%.
+
 
 \begin{figure}[h]
 \centering
