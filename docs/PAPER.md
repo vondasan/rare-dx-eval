@@ -495,7 +495,7 @@ non-rare, 95% CI).
 | Ear, Nose and Throat | 4 | 9 |
 | Mouth and Teeth | 4 | 3 |
 
-*Code, data and cost.* All cases, prompts, raw responses, grader votes and analysis scripts are in the project
+*Code, data and cost.* All cases, prompts, grader votes and analysis scripts are in the project
 repository ([github.com/vondasan/rare-dx-eval](https://github.com/vondasan/rare-dx-eval); key scripts `03_run_api.py`, `05_score.py`, `09_perturb.py`, `10_robustness.py`,
-`11_postcutoff.py`, `12_extensions.py`, `15_bias_checks.py`, `16_rare_vs_nonrare.py`, `17_figures.py`). Changes to the
-original plan are logged in `docs/DEVIATIONS.md`.
+`11_postcutoff.py`, `12_extensions.py`, `15_bias_checks.py`, `16_rare_vs_nonrare.py`, `17_figures.py`). Raw model responses (about 100 MB) are not in the repository and are
+available from the authors. Changes to the original plan are logged in `docs/DEVIATIONS.md`.
