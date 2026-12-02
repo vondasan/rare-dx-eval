@@ -1,4 +1,4 @@
-# One Test Away: What LLM Accuracy on Rare-Disease Case Reports Measures
+# One Test Away: LLM Diagnosis of Rare Diseases Depends on a Single Confirmatory Test
 
 **Vedant Sandhu, Ava Homiar** · BMIF 202 (AIM 1) Final Project, Harvard University · December 2026
 **Code and data:** [github.com/vondasan/rare-dx-eval](https://github.com/vondasan/rare-dx-eval) · PDF: `paper/main.pdf`

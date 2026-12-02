@@ -1,6 +1,6 @@
 # rare-dx-eval
 
-**One Test Away: what LLM accuracy on rare-disease case reports measures.**
+**One Test Away: LLM Diagnosis of Rare Diseases Depends on a Single Confirmatory Test.**
 Vedant Sandhu, Ava Homiar · BMIF 202 (AIM 1) Final Project, Harvard, Fall 2026.
 
 Code, frozen case sets, analyses and figures for an evaluation of three general-purpose large language models
