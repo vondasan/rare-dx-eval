@@ -5,7 +5,9 @@ Vedant Sandhu, Ava Homiar · BMIF 202 (AIM 1) Final Project, Harvard, Fall 2026.
 
 Code, frozen case sets, analyses and figures for an evaluation of three general-purpose large language models
 (GPT-5.4-mini, Gemini 3.5 Flash, Claude Sonnet 5.5) on rare-disease diagnosis from published case reports
-(MedR-Bench). The paper is in **[docs/PAPER.md](docs/PAPER.md)**.
+(MedR-Bench). The paper (workshop format, 5 pages plus appendix) is **[paper/main.pdf](paper/main.pdf)**
+(LaTeX source `paper/main.tex`; markdown copy [docs/PAPER.md](docs/PAPER.md); longer earlier version
+[docs/PAPER_long.md](docs/PAPER_long.md)).
 
 ![Study pipeline](docs/figures/fig1_pipeline.png)
 
