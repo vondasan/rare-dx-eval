@@ -5,6 +5,8 @@
 *Scores are preliminary: 23% of answers split the LLM grader panel and are settled by majority vote until two human
 reviewers finish grading a 200-answer sample.*
 
+**Code and data:** [github.com/vondasan/rare-dx-eval](https://github.com/vondasan/rare-dx-eval) (private repository; contact the authors for access).
+
 ---
 
 **Abstract.** Large language models (LLMs) now score highly on medical diagnosis benchmarks, but most of that
@@ -494,6 +496,6 @@ non-rare, 95% CI).
 | Mouth and Teeth | 4 | 3 |
 
 *Code, data and cost.* All cases, prompts, raw responses, grader votes and analysis scripts are in the project
-repository (`rare-dx-eval/`; key scripts `03_run_api.py`, `05_score.py`, `09_perturb.py`, `10_robustness.py`,
+repository ([github.com/vondasan/rare-dx-eval](https://github.com/vondasan/rare-dx-eval); key scripts `03_run_api.py`, `05_score.py`, `09_perturb.py`, `10_robustness.py`,
 `11_postcutoff.py`, `12_extensions.py`, `15_bias_checks.py`, `16_rare_vs_nonrare.py`, `17_figures.py`). Changes to the
 original plan are logged in `docs/DEVIATIONS.md`.
