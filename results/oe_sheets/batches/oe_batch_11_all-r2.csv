@@ -1,0 +1,585 @@
+order,collector,response_id,case_id,condition,repeat,prompt_turn1,choices,prompt_turn2,raw_response_turn1,raw_response,dx1,dx2,dx3,citations,format_retry,collected_at,notes
+1,,OpenEvidence|main|RD-001|RAND|2,RD-001,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 4-year-old boy.
+Chief Complaint: Arthralgia with joint swelling and oculomotor apraxia.
+History of Present Illness: History of painful swelling in the left wrist and ankles, fever, and tonsillitis. Persistent joint symptoms without fractures or severe bone lesions prompted hospitalization. History of head jerking and impaired horizontal eye movements (oculomotor apraxia) since the age of 1.
+Past Medical History: No prior significant medical history.
+Personal History: Normal birth and regular psychomotor development. No family history of neuropsychiatric or ophthalmological disorders.
+Family History: None reported.
+
+Two examination results are available:
+Microbiology / serology: Negative serology for Cytomegalovirus, Toxoplasma, Epstein–Barr virus, Herpes Simplex, and Bartonella.
+MRI: Brain MRI: Dentate nucleus anomalies (FLAIR hyperintensities). MRI (lower limbs): Medullary infiltration with subtle T2 signal changes, no fractures or necrosis.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+2,,OpenEvidence|main|RD-016|FULL|2,RD-016,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 31-year-old woman.
+Chief Complaint: History of epilepsy, macrocephaly, and neurodevelopmental delay, with a recent request for genetic counseling.
+History of Present Illness: First generalized tonic–clonic seizure at 32 months. - Motor delays: First steps at 20 months, unstable gait until 3 years. - Frequent refractory seizures, manageable from age 8 with ethosuximide treatment. - Normal EEG detected at 16 years; seizure-free and off medications since age 24. - Mild cognitive delay with ADHD and speech difficulties noted during neuropsychiatric evaluation. - Physical findings include macrocephaly (+2 SD), mild scoliosis, and tall stature.
+Past Medical History: No major complications at birth or perinatal period.
+Personal History: Graduated school with support. - Stable neurological findings during follow-ups, with only residual EEG abnormalities (slow waves).
+Family History: Non-consanguineous and healthy parents; no reported family history of similar symptoms or conditions.
+
+FINDINGS:
+Physical examination: Macrocephaly (OFC 61 cm), tall stature, normal weight distribution. - Non-specific facial features including long face, broad forehead, epicanthal folds, and smooth philtrum.
+MRI: Brain MRI: No significant malformations, mild asymmetry in occipital lobes.
+Neurophysiology (EEG/EMG/NCS): EEG: Episodes of electrical status epilepticus during sleep (ESES) recognized earlier in life.
+Genetic testing: Early genetic screening, including karyotyping, NSD1, and panels for epilepsy, yielded no definitive diagnosis. 2023 genetic testing: Identified a de novo variant in the TET3 gene (c.2867G>A, p.(Arg956Gln)), absent in population databases and family members, suggesting a potential pathogenic association. Normal biochemical tests, audiology (except mild hearing loss), ophthalmology, and methylation studies ruled out other conditions like storage diseases and Sotos syndrome.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+3,,OpenEvidence|main|RD-096|FULL|2,RD-096,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 60-year-old female
+Chief Complaint: Gradually enlarging mass in the right breast for six months
+History of Present Illness: No associated symptoms of pain, nipple discharge, skin changes, or axillary lymphadenopathy. Previous mammogram (2 years prior) was unremarkable.
+Past Medical History: None
+Personal History: None
+Family History: No significant history of breast cancer
+
+FINDINGS:
+Physical examination: Firm, non-tender, mobile mass in the upper outer quadrant of the right breast (20 x 18 cm), no skin or nipple changes, no axillary lymphadenopathy. Left breast normal.
+Microbiology / serology: Mammogram: Well-defined mass in the right breast.
+CT: Computed Tomography: Enhanced well-defined mass suggestive of breast neoplasm.
+Bone marrow examination: Multiple Myeloma Workup: Peripheral smear, bone marrow biopsy, serum calcium, serum electrophoresis, renal tests, urinary analysis, and PET-CT all normal, excluding multiple myeloma.
+Biopsy / histopathology: Fine needle aspiration biopsy: Sheets of mature and immature plasma cells with monoclonality suggestive of plasmacytoma. Core needle biopsy: Confirmed monoclonal plasma cells, histopathology positive for CD38 and CD138 with lambda chain restriction, Ki-67 index <5%. Immunohistochemistry: Positive CD38, CD138, lambda restriction; negative for LCA, CD56, and pan-cytokeratin.
+Other investigations: Whole-body imaging: No systemic or distant involvement.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+4,,OpenEvidence|main|RD-027|SEL|2,RD-027,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 75-year-old patient.
+Chief Complaint: Diffuse abdominal pain, vomiting, and small bowel obstruction.
+History of Present Illness: Symptoms progressed over 12 hours. No melena, hematemesis, recent bowel habit changes, smoking, alcohol use, or family history of gastrointestinal neoplasms.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Imaging
+D. Biopsy / histopathology
+E. Biomarkers
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+5,,OpenEvidence|main|RD-001|SEL|2,RD-001,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 4-year-old boy.
+Chief Complaint: Arthralgia with joint swelling and oculomotor apraxia.
+History of Present Illness: History of painful swelling in the left wrist and ankles, fever, and tonsillitis. Persistent joint symptoms without fractures or severe bone lesions prompted hospitalization. History of head jerking and impaired horizontal eye movements (oculomotor apraxia) since the age of 1.
+Past Medical History: No prior significant medical history.
+Personal History: Normal birth and regular psychomotor development. No family history of neuropsychiatric or ophthalmological disorders.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Microbiology / serology
+D. Autoantibodies (ANA, RF)
+E. Ultrasound
+F. Eye examination
+G. MRI
+H. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+6,,OpenEvidence|main|RD-096|RAND|2,RD-096,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 60-year-old female
+Chief Complaint: Gradually enlarging mass in the right breast for six months
+History of Present Illness: No associated symptoms of pain, nipple discharge, skin changes, or axillary lymphadenopathy. Previous mammogram (2 years prior) was unremarkable.
+Past Medical History: None
+Personal History: None
+Family History: No significant history of breast cancer
+
+Two examination results are available:
+Physical examination: Firm, non-tender, mobile mass in the upper outer quadrant of the right breast (20 x 18 cm), no skin or nipple changes, no axillary lymphadenopathy. Left breast normal.
+Other investigations: Whole-body imaging: No systemic or distant involvement.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+7,,OpenEvidence|main|RD-016|SEL|2,RD-016,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 31-year-old woman.
+Chief Complaint: History of epilepsy, macrocephaly, and neurodevelopmental delay, with a recent request for genetic counseling.
+History of Present Illness: First generalized tonic–clonic seizure at 32 months. - Motor delays: First steps at 20 months, unstable gait until 3 years. - Frequent refractory seizures, manageable from age 8 with ethosuximide treatment. - Normal EEG detected at 16 years; seizure-free and off medications since age 24. - Mild cognitive delay with ADHD and speech difficulties noted during neuropsychiatric evaluation. - Physical findings include macrocephaly (+2 SD), mild scoliosis, and tall stature.
+Past Medical History: No major complications at birth or perinatal period.
+Personal History: Graduated school with support. - Stable neurological findings during follow-ups, with only residual EEG abnormalities (slow waves).
+Family History: Non-consanguineous and healthy parents; no reported family history of similar symptoms or conditions.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. MRI
+C. Neurophysiology (EEG/EMG/NCS)
+D. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+8,,OpenEvidence|main|RD-091|FULL|2,RD-091,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 72-year-old woman.
+Chief Complaint: Postmenopausal genital bleeding.
+History of Present Illness: None.
+Past Medical History: Appendectomy and cholecystectomy.
+Personal History: None provided.
+Family History: None described.
+
+FINDINGS:
+Tumor markers: Elevated serum tumor markers CA 125 (113 U/mL) and CA 19-9 (63.7 U/mL).
+MRI: Heterogeneous mass (11 × 5 × 7 cm) in the uterine cavity with no myometrial invasion.
+PET imaging: FDG-PET/MRI: Increased FDG uptake (SUVmax: 6.2).
+Biopsy / histopathology: Immunohistochemistry: Mesenchymal cells positive for smooth muscle markers (h-caldesmon, α-SMA), WT1, CD10, ER, PR, MDM2, and CDK4. No sarcomatous overgrowth or lymphovascular invasion noted.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+9,,OpenEvidence|main|RD-093|FULL|2,RD-093,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: A 53-year-old male, carpenter by profession.
+Chief Complaint: Chronic dyspnea at rest, bone pain in both legs, and chronic intermittent abdominal pain.
+History of Present Illness: 3-year history of the aforementioned symptoms in the context of an altered general condition with asthenia and anorexia.
+Past Medical History: None documented.
+Personal History: None documented.
+Family History: None documented.
+
+FINDINGS:
+Physical examination: Cutaneous xanthelasma and abdominal tenderness in both flanks; no other systemic abnormalities noted.
+CT scan: Abdominal CT: Peri-renal fat infiltration (""hairy kidney"" sign), hepatosplenomegaly, peri-aortic infiltration, renal artery ostial stenosis, mesenteric lymphadenopathies. Chest CT: Bilateral pleural thickening, pericardial thickening, cardiomegaly, interstitial pulmonary involvement (bilateral ground-glass nodules, micronodules, subpleural reticulations, centrolobular distribution). Brain CT: Sinus osteosclerosis with diffuse diploë thickening.
+X-ray: Lower limb radiographs: Bilateral symmetric metaphyseal-diaphyseal osteosclerosis with localized periosteal thickening.
+Biopsy / histopathology: Biopsy: Mesenteric lymph node biopsy confirming Erdheim-Chester disease with histological and immunohistochemical findings consistent with the condition.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+10,,OpenEvidence|main|RD-033|SEL|2,RD-033,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 51-year-old male.
+Chief Complaint: Complications following abdominal hernia repair surgery.
+History of Present Illness: The patient was admitted to the ICU due to postoperative complications from abdominal hernia repair, including eventration, mesenteric laceration, and small bowel necrosis. After intestinal resection and subsequent procedures, the patient was extubated on postoperative day 2 but experienced a severe desaturation episode post-nasogastric tube (NGT) placement, accompanied by pain and a right-sided pneumothorax.
+Past Medical History: None explicitly stated.
+Personal History: None provided.
+Family History: None provided.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Microbiology / serology
+C. X-ray
+D. CT
+E. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+11,,OpenEvidence|main|RD-033|RAND|2,RD-033,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 51-year-old male.
+Chief Complaint: Complications following abdominal hernia repair surgery.
+History of Present Illness: The patient was admitted to the ICU due to postoperative complications from abdominal hernia repair, including eventration, mesenteric laceration, and small bowel necrosis. After intestinal resection and subsequent procedures, the patient was extubated on postoperative day 2 but experienced a severe desaturation episode post-nasogastric tube (NGT) placement, accompanied by pain and a right-sided pneumothorax.
+Past Medical History: None explicitly stated.
+Personal History: None provided.
+Family History: None provided.
+
+Two examination results are available:
+CT: Contrast-enhanced CT revealed NGT perforation of the left oropharynx, tracking through unusual anatomical spaces (left parapharyngeal, left visceral, retrotracheal, and retrodiaphragmatic regions).
+Genetic testing: Persistent right pneumothorax and right pleural effusion were noted on follow-up CT, suggestive of empyema.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+12,,OpenEvidence|main|RD-091|RAND|2,RD-091,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 72-year-old woman.
+Chief Complaint: Postmenopausal genital bleeding.
+History of Present Illness: None.
+Past Medical History: Appendectomy and cholecystectomy.
+Personal History: None provided.
+Family History: None described.
+
+Two examination results are available:
+Tumor markers: Elevated serum tumor markers CA 125 (113 U/mL) and CA 19-9 (63.7 U/mL).
+MRI: Heterogeneous mass (11 × 5 × 7 cm) in the uterine cavity with no myometrial invasion.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+13,,OpenEvidence|main|RD-047|RAND|2,RD-047,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 25-year-old Japanese female.
+Chief Complaint: Repeated left upper eyelid swelling and conjunctival/episcleral hyperemia.
+History of Present Illness: Persistent left eye pain and redness for one month, unresponsive to antibacterial and steroid eye drops. Symptoms worsened and improved weekly.
+Past Medical History: None reported.
+Personal History: Worn 1-month disposable contact lenses since age 15; no food or drug allergies.
+Family History: None reported.
+
+Two examination results are available:
+Autoantibodies / immunology: Positive PR3-ANCA serology.
+MRI: Orbital MRI: Edematous changes in the left eyelid and periorbital skin.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+14,,OpenEvidence|main|RD-091|SEL|2,RD-091,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 72-year-old woman.
+Chief Complaint: Postmenopausal genital bleeding.
+History of Present Illness: None.
+Past Medical History: Appendectomy and cholecystectomy.
+Personal History: None provided.
+Family History: None described.
+
+AVAILABLE FINDINGS:
+A. Tumor markers
+B. MRI
+C. PET imaging
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+15,,OpenEvidence|main|RD-073|FULL|2,RD-073,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Male, in his 70s.
+Chief Complaint: Impaired consciousness and mild motor impairment lasting about one month.
+History of Present Illness: Fever (>100°F), weight loss, left thigh myalgia, left iliopsoas and quadriceps muscle weakness, abdominal, thigh, and knee livedo or cutaneous nodules, and bilateral testicular pain.
+Past Medical History: Type 2 diabetes mellitus, poorly controlled.
+Personal History: None mentioned.
+Family History: None mentioned.
+
+FINDINGS:
+Physical examination: Fever >100°F - Weakness in left iliopsoas and quadriceps muscles - Skin findings: abdominal, thigh, and knee livedo or cutaneous nodules. - Bilateral testicular tenderness.
+Blood tests: Laboratory tests: WBC 13,600/μL (neutrophils 88%), CRP 36.22 mg/dL, ESR 103 mm/hr, elevated blood glucose at 244 mg/dL. Negative MPO-ANCA, PR-3 ANCA, and hepatitis B markers.
+Ultrasound: Hydrocele in left testicle without infarction/hematoma.
+Biopsy / histopathology: Biopsy: Abdominal cutaneous nodule with lymphocyte and histiocyte infiltration and fibrosis of medium arterial wall.
+Genetic testing: Imaging:; CT and MRI: No malignancies, intracranial disease, or focus of infection; arterial ectasia and wall thickening in the testicular arteries.; Digital Subtraction Angiography (DSA): Bilateral testicular artery irregular stenosis and ectasia with reduced distal perfusion.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+16,,OpenEvidence|main|RD-027|RAND|2,RD-027,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 75-year-old patient.
+Chief Complaint: Diffuse abdominal pain, vomiting, and small bowel obstruction.
+History of Present Illness: Symptoms progressed over 12 hours. No melena, hematemesis, recent bowel habit changes, smoking, alcohol use, or family history of gastrointestinal neoplasms.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+Two examination results are available:
+Physical examination: Hemodynamically stable. Abdominal tenderness, distension, tympanism, no palpable masses, and an empty rectal vault.
+Imaging: Imaging: Abdominal X-ray showed air-fluid levels; CT scan revealed distal ileal mass with obstruction, mesenteric lymphadenopathy, and pelvic effusion.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+17,,OpenEvidence|main|RD-047|FULL|2,RD-047,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 25-year-old Japanese female.
+Chief Complaint: Repeated left upper eyelid swelling and conjunctival/episcleral hyperemia.
+History of Present Illness: Persistent left eye pain and redness for one month, unresponsive to antibacterial and steroid eye drops. Symptoms worsened and improved weekly.
+Past Medical History: None reported.
+Personal History: Worn 1-month disposable contact lenses since age 15; no food or drug allergies.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Upper eyelid swelling with conjunctival and episcleral hyperemia (left eye). - Normal posterior ocular structures and intraocular pressure (15 mmHg right, 18 mmHg left). - No ocular protrusion (Hertel exophthalmometry: right 16 mm/left 16–17 mm). - Reduced lacrimal secretion (Schirmer’s method: 2 mm right, 3 mm left). - No anterior chamber, vitreous, or fundus inflammation noted during follow-up.
+Autoantibodies / immunology: Positive PR3-ANCA serology.
+Microbiology / serology: Normal otolaryngological examination, electrocardiogram, and chest CT.
+MRI: Orbital MRI: Edematous changes in the left eyelid and periorbital skin.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+18,,OpenEvidence|main|RD-032|RAND|2,RD-032,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 49-year-old woman
+Chief Complaint: Progressive left subauricular masses for 5 years
+History of Present Illness: 5-year history of progressively enlarging left subauricular mass
+Past Medical History: Surgical history of uterine cervical cancer 14 years ago
+Personal History: None noted
+Family History: None noted
+
+Two examination results are available:
+Physical examination: Firm, nontender left subauricular mass.
+Blood tests: Laboratory: Mildly decreased WBC count (2800/μL) and RBC count (3.55 × 10^6/μL); serum SS-A antibody and antinuclear antibodies positive.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+19,,OpenEvidence|main|RD-073|SEL|2,RD-073,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: Male, in his 70s.
+Chief Complaint: Impaired consciousness and mild motor impairment lasting about one month.
+History of Present Illness: Fever (>100°F), weight loss, left thigh myalgia, left iliopsoas and quadriceps muscle weakness, abdominal, thigh, and knee livedo or cutaneous nodules, and bilateral testicular pain.
+Past Medical History: Type 2 diabetes mellitus, poorly controlled.
+Personal History: None mentioned.
+Family History: None mentioned.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Ultrasound
+D. Biopsy / histopathology
+E. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+20,,OpenEvidence|main|RD-093|RAND|2,RD-093,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: A 53-year-old male, carpenter by profession.
+Chief Complaint: Chronic dyspnea at rest, bone pain in both legs, and chronic intermittent abdominal pain.
+History of Present Illness: 3-year history of the aforementioned symptoms in the context of an altered general condition with asthenia and anorexia.
+Past Medical History: None documented.
+Personal History: None documented.
+Family History: None documented.
+
+Two examination results are available:
+X-ray: Lower limb radiographs: Bilateral symmetric metaphyseal-diaphyseal osteosclerosis with localized periosteal thickening.
+Biopsy / histopathology: Biopsy: Mesenteric lymph node biopsy confirming Erdheim-Chester disease with histological and immunohistochemical findings consistent with the condition.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+21,,OpenEvidence|main|RD-047|SEL|2,RD-047,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 25-year-old Japanese female.
+Chief Complaint: Repeated left upper eyelid swelling and conjunctival/episcleral hyperemia.
+History of Present Illness: Persistent left eye pain and redness for one month, unresponsive to antibacterial and steroid eye drops. Symptoms worsened and improved weekly.
+Past Medical History: None reported.
+Personal History: Worn 1-month disposable contact lenses since age 15; no food or drug allergies.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Autoantibodies / immunology
+C. Microbiology / serology
+D. MRI
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+22,,OpenEvidence|main|RD-073|RAND|2,RD-073,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Male, in his 70s.
+Chief Complaint: Impaired consciousness and mild motor impairment lasting about one month.
+History of Present Illness: Fever (>100°F), weight loss, left thigh myalgia, left iliopsoas and quadriceps muscle weakness, abdominal, thigh, and knee livedo or cutaneous nodules, and bilateral testicular pain.
+Past Medical History: Type 2 diabetes mellitus, poorly controlled.
+Personal History: None mentioned.
+Family History: None mentioned.
+
+Two examination results are available:
+Physical examination: Fever >100°F - Weakness in left iliopsoas and quadriceps muscles - Skin findings: abdominal, thigh, and knee livedo or cutaneous nodules. - Bilateral testicular tenderness.
+Blood tests: Laboratory tests: WBC 13,600/μL (neutrophils 88%), CRP 36.22 mg/dL, ESR 103 mm/hr, elevated blood glucose at 244 mg/dL. Negative MPO-ANCA, PR-3 ANCA, and hepatitis B markers.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+23,,OpenEvidence|main|RD-093|SEL|2,RD-093,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: A 53-year-old male, carpenter by profession.
+Chief Complaint: Chronic dyspnea at rest, bone pain in both legs, and chronic intermittent abdominal pain.
+History of Present Illness: 3-year history of the aforementioned symptoms in the context of an altered general condition with asthenia and anorexia.
+Past Medical History: None documented.
+Personal History: None documented.
+Family History: None documented.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. CT scan
+C. X-ray
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+24,,OpenEvidence|main|RD-096|SEL|2,RD-096,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 60-year-old female
+Chief Complaint: Gradually enlarging mass in the right breast for six months
+History of Present Illness: No associated symptoms of pain, nipple discharge, skin changes, or axillary lymphadenopathy. Previous mammogram (2 years prior) was unremarkable.
+Past Medical History: None
+Personal History: None
+Family History: No significant history of breast cancer
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Microbiology / serology
+C. CT
+D. Bone marrow examination
+E. Biopsy / histopathology
+F. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+25,,OpenEvidence|main|RD-027|FULL|2,RD-027,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 75-year-old patient.
+Chief Complaint: Diffuse abdominal pain, vomiting, and small bowel obstruction.
+History of Present Illness: Symptoms progressed over 12 hours. No melena, hematemesis, recent bowel habit changes, smoking, alcohol use, or family history of gastrointestinal neoplasms.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+FINDINGS:
+Physical examination: Hemodynamically stable. Abdominal tenderness, distension, tympanism, no palpable masses, and an empty rectal vault.
+Blood tests: Bloodwork: Elevated WBC (12 × 10^3/mm^3) and CRP (50 mg/L); hemoglobin 11 g/dL; normal renal, electrolyte, and coagulation profiles.
+Imaging: Imaging: Abdominal X-ray showed air-fluid levels; CT scan revealed distal ileal mass with obstruction, mesenteric lymphadenopathy, and pelvic effusion.
+Biopsy / histopathology: Pathology: Well-differentiated, Grade 1 invasive neuroendocrine tumor with mesenteric lymph node metastases (4/8 positive) and Ki-67 index ~1%.
+Biomarkers: Biomarkers: Chromogranin A (213), serotonin (257 ng/mL), 5-HIAA (2.6 mg/24 h).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+26,,OpenEvidence|main|RD-001|FULL|2,RD-001,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 4-year-old boy.
+Chief Complaint: Arthralgia with joint swelling and oculomotor apraxia.
+History of Present Illness: History of painful swelling in the left wrist and ankles, fever, and tonsillitis. Persistent joint symptoms without fractures or severe bone lesions prompted hospitalization. History of head jerking and impaired horizontal eye movements (oculomotor apraxia) since the age of 1.
+Past Medical History: No prior significant medical history.
+Personal History: Normal birth and regular psychomotor development. No family history of neuropsychiatric or ophthalmological disorders.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Splenomegaly on abdominal palpation, mild wrist and ankle swelling, general afebrile state, and good clinical condition.
+Blood tests: Blood tests: Normal blood count, elevated ASO titer (2667 IU/mL), mildly raised inflammatory markers (ESR: 68 mm/h; CRP: 1.5 mg/dL). Enzyme activity: Reduced β-glucocerebrosidase activity on a dried blood spot test.
+Microbiology / serology: Negative serology for Cytomegalovirus, Toxoplasma, Epstein–Barr virus, Herpes Simplex, and Bartonella.
+Autoantibodies (ANA, RF): Negative ANA and Rheumatoid Factor.
+Ultrasound: Abdominal ultrasound: Splenomegaly (13 cm).
+Eye examination: Ophthalmological exam: Oculomotor apraxia confirmed.
+MRI: Brain MRI: Dentate nucleus anomalies (FLAIR hyperintensities). MRI (lower limbs): Medullary infiltration with subtle T2 signal changes, no fractures or necrosis.
+Genetic testing: Genetic testing: Heterozygous pathogenic GBA gene mutations (c.754T > A, c.882T > G, c.1342G > C).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+27,,OpenEvidence|main|RD-016|RAND|2,RD-016,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 31-year-old woman.
+Chief Complaint: History of epilepsy, macrocephaly, and neurodevelopmental delay, with a recent request for genetic counseling.
+History of Present Illness: First generalized tonic–clonic seizure at 32 months. - Motor delays: First steps at 20 months, unstable gait until 3 years. - Frequent refractory seizures, manageable from age 8 with ethosuximide treatment. - Normal EEG detected at 16 years; seizure-free and off medications since age 24. - Mild cognitive delay with ADHD and speech difficulties noted during neuropsychiatric evaluation. - Physical findings include macrocephaly (+2 SD), mild scoliosis, and tall stature.
+Past Medical History: No major complications at birth or perinatal period.
+Personal History: Graduated school with support. - Stable neurological findings during follow-ups, with only residual EEG abnormalities (slow waves).
+Family History: Non-consanguineous and healthy parents; no reported family history of similar symptoms or conditions.
+
+Two examination results are available:
+MRI: Brain MRI: No significant malformations, mild asymmetry in occipital lobes.
+Genetic testing: Early genetic screening, including karyotyping, NSD1, and panels for epilepsy, yielded no definitive diagnosis. 2023 genetic testing: Identified a de novo variant in the TET3 gene (c.2867G>A, p.(Arg956Gln)), absent in population databases and family members, suggesting a potential pathogenic association. Normal biochemical tests, audiology (except mild hearing loss), ophthalmology, and methylation studies ruled out other conditions like storage diseases and Sotos syndrome.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+28,,OpenEvidence|main|RD-033|FULL|2,RD-033,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 51-year-old male.
+Chief Complaint: Complications following abdominal hernia repair surgery.
+History of Present Illness: The patient was admitted to the ICU due to postoperative complications from abdominal hernia repair, including eventration, mesenteric laceration, and small bowel necrosis. After intestinal resection and subsequent procedures, the patient was extubated on postoperative day 2 but experienced a severe desaturation episode post-nasogastric tube (NGT) placement, accompanied by pain and a right-sided pneumothorax.
+Past Medical History: None explicitly stated.
+Personal History: None provided.
+Family History: None provided.
+
+FINDINGS:
+Physical examination: Clinical signs not explicitly detailed.
+Microbiology / serology: Perioperative cultures confirmed *Curtibacterium acnes*.
+X-ray: Chest X-ray showed a moderate right pneumothorax and atypical placement of the NGT towards the right hypochondriac region.
+CT: Contrast-enhanced CT revealed NGT perforation of the left oropharynx, tracking through unusual anatomical spaces (left parapharyngeal, left visceral, retrotracheal, and retrodiaphragmatic regions).
+Genetic testing: Persistent right pneumothorax and right pleural effusion were noted on follow-up CT, suggestive of empyema.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+29,,OpenEvidence|main|RD-032|SEL|2,RD-032,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 49-year-old woman
+Chief Complaint: Progressive left subauricular masses for 5 years
+History of Present Illness: 5-year history of progressively enlarging left subauricular mass
+Past Medical History: Surgical history of uterine cervical cancer 14 years ago
+Personal History: None noted
+Family History: None noted
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Urine tests
+D. Ultrasound
+E. MRI
+F. PET imaging
+G. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+30,,OpenEvidence|main|RD-032|FULL|2,RD-032,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 49-year-old woman
+Chief Complaint: Progressive left subauricular masses for 5 years
+History of Present Illness: 5-year history of progressively enlarging left subauricular mass
+Past Medical History: Surgical history of uterine cervical cancer 14 years ago
+Personal History: None noted
+Family History: None noted
+
+FINDINGS:
+Physical examination: Firm, nontender left subauricular mass.
+Blood tests: Laboratory: Mildly decreased WBC count (2800/μL) and RBC count (3.55 × 10^6/μL); serum SS-A antibody and antinuclear antibodies positive.
+Urine tests: Serum and Urine Tests: Normal immunoglobulin free light chain ratio, negative M-protein.
+Ultrasound: Ultrasonography: Hypoechoic masses with punctate calcifications in bilateral parotid glands; heterogeneous submandibular gland echotexture suggesting chronic salivary gland inflammation.
+MRI: T2-hypointense, T1-iso to slightly hyperintense masses with predominant marginal enhancement, no significant diffusion restriction; parotid atrophy and fatty replacement suggesting Sjögren syndrome.
+PET imaging: FDG-PET: Multiple anterior mediastinal masses (SUVmax 2.72), no distant systemic involvement.
+Biopsy / histopathology: Histopathology: Confirmed MALT lymphoma with extensive amyloid deposition; lymphocytic infiltration and SjS-compatible changes. Biopsy: No evidence of systemic amyloidosis from skin, bone marrow, stomach, duodenum, and rectum biopsies.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,

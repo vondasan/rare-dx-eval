@@ -1,0 +1,4 @@
+system,n,switched_to_new,stuck_on_original,other,switched_rate,stuck_rate
+Claude,40,35,2,3,0.8750,0.0500
+GPT,40,38,0,2,0.9500,0.0000
+Gemini,40,35,1,4,0.8750,0.0250

@@ -1,0 +1,575 @@
+order,collector,response_id,case_id,condition,repeat,prompt_turn1,choices,prompt_turn2,raw_response_turn1,raw_response,dx1,dx2,dx3,citations,format_retry,collected_at,notes
+1,,OpenEvidence|main|RD-021|RAND|3,RD-021,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 3-year-old East African female.
+Chief Complaint: Developmental delay and recurrent seizures.
+History of Present Illness: Developmental delay noticed at 7 months, with lack of neck control; first seizure at 14 months characterized by right-sided focal seizures and loss of consciousness. Seizures later triggered by mild febrile illnesses.
+Past Medical History: Antenatal ultrasound suggested fetal hydrocephalus, but no hydrocephalus was observed after birth. No history of cytomegalovirus infection or perinatal complications.
+Personal History: Delivered by elective cesarean section due to prior surgeries (mother had two uterine scars). No complications at birth or postnatally. Physiotherapy initiated at 7 months.
+Family History: No reported sibling or family history of similar neurological presentations or consanguinity.
+
+Two examination results are available:
+MRI: MRI at 14 months: Ventricular dilation (Evans index 49%), shallow cortical sulci, and a continuous thick band of grey matter just beneath the cortex suggestive of lissencephaly with subcortical band heterotopia. MRI at 3 years: Mild ventriculomegaly with a continuous ribbon of grey matter deep to the cortex, confirming lissencephaly with subcortical band heterotopia.
+Genetic testing: Not performed due to cost constraints.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+2,,OpenEvidence|main|RD-011|RAND|3,RD-011,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 78-year-old retired male with a history of systemic arterial hypertension, prior misdiagnosis of rheumatoid arthritis, and prolonged corticosteroid use.
+Chief Complaint: Intense cervical pain, inability to support his head, gait disturbances, and a progressive ulcerative lesion of the tongue.
+History of Present Illness: A growing ulcerative lesion on the tongue, initially managed unsuccessfully as candidiasis, and persistent cervical spine pain with limited mobility, all amidst ongoing immunosuppressive therapy for misdiagnosed rheumatoid arthritis.
+Past Medical History: Systemic arterial hypertension (5 years, treated with bisoprolol); no chronic pulmonary diseases or smoking history; no recent tuberculosis exposure.
+Personal History: Complete vaccination history (including BCG); no history of smoking.
+Family History: None reported.
+
+Two examination results are available:
+Physical examination: Vital signs normal. No evidence of inflammatory arthropathy. Ulcer covering ~80% of the tongue, expanding bilaterally. Cervical pain with mobility limitations.
+Spine imaging and sputum tests: Cervical spine imaging showed vertebral body crush fractures (C5–C7), spondylitis, and granulomatous infectious changes. No evidence of pulmonary TB in imaging or sputum testing.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+3,,OpenEvidence|main|RD-031|FULL|3,RD-031,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 50-year-old female.
+Chief Complaint: Right upper quadrant abdominal pain lasting 2 months.
+History of Present Illness: Pain accompanied by 5 kg weight loss; no additional digestive or extra-digestive symptoms.
+Past Medical History: Controlled hypertension managed with Valsartan and amlodipine; no history of long-term oral contraceptive use.
+Personal History: None mentioned.
+Family History: None mentioned.
+
+FINDINGS:
+Physical examination: Good general condition, non-icteric.
+Blood tests: Laboratory findings: Elevated ALP (2× normal) and GGT (3× normal); normal bilirubin.
+Ultrasound: Hepatobiliary ultrasound: Gallbladder stones; 40 mm slightly hyperechoic and heterogeneous hepatic lesion in segment IV with slight Doppler signal uptake.
+MRI: Liver MRI: 41 mm lesion in segment IV, hypointense on T1 and T2, with slight diffusion restriction and moderate late enhancement post-gadolinium, suggesting intrahepatic cholangiocarcinoma.
+Biopsy / histopathology: CT-guided biopsy: Benign hepatocyte proliferation with preservation of the reticulin framework; immunohistochemical staining positive for β-catenin and glutamine synthetase, consistent with hepatocellular adenoma with β-catenin pathway activation.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+4,,OpenEvidence|main|RD-022|SEL|3,RD-022,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 20-year-old male
+Chief Complaint: Progressive hand tremors over the past five years
+History of Present Illness: Tremors affecting both hands with aggravation upon extension and nervousness, and improvement at rest. Mild distal finger muscle wasting noted. Incorrectly diagnosed as essential tremor at a clinic, with no improvement under arotinolol treatment.
+Past Medical History: None
+Personal History: High school graduate working as a baker, no history of smoking, alcohol abuse, or significant caffeine intake.
+Family History: Nonconsanguineous parents, no similar symptoms in family members.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. MRI
+D. Neurophysiology (EEG/EMG/NCS)
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+5,,OpenEvidence|main|RD-088|SEL|3,RD-088,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 77-year-old Canadian man of South Asian descent.
+Chief Complaint: Widespread retiform purpura on the limbs with localized ulcerations, erosions, and tissue necrosis.
+History of Present Illness: 1-week onset of symptoms including ulcerations and necrosis on the left hand and feet. Presence of ichthyosis on the torso, saddle nose deformity, digit shortening, and madarosis.
+Past Medical History: Hypothyroidism, hypertension, prior stroke, previous diagnosis of infected psoriasis one year prior.
+Personal History: Significant travel history to India for six months annually over many years; no preceding medications or viral illnesses noted.
+Family History: None noted.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Autoantibodies / immunology
+C. Microbiology / serology
+D. Biopsy / histopathology
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+6,,OpenEvidence|main|RD-082|FULL|3,RD-082,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Female neonate, 3 days old, firstborn child of non-consanguineous parents, term delivery after an unremarkable pregnancy.
+Chief Complaint: Gonadal formations detected in the labia maiora.
+History of Present Illness: None.
+Past Medical History: None.
+Personal History: None.
+Family History: Unremarkable.
+
+FINDINGS:
+Physical examination: Normal external genitalia with palpable bilateral testes in hypertrophic labia maiora; no uterus or ovaries were observed on transabdominal ultrasound.
+Hormone levels: Biochemical Studies: Normal levels of 17-OHP, cortisol, and mineralocorticoids. Elevated testosterone, dihydrotestosterone (DHT), and serum anti-Mullerian hormone (AMH). T/DHT ratio excluded 5α-reductase deficiency.
+Karyotype and genetic testing: Chromosome Analysis: 46, XY karyotype. Genetic Analysis: A novel missense variant c.2108C>A resulting in p.Ser703Tyr was identified in the androgen receptor (AR) gene.
+Imaging: Imaging: Absence of uterus and ovaries; bilateral testes present, one in the inguinal canal and the other in a labia maiora, with a blind-ended vagina.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+7,,OpenEvidence|main|RD-091|RAND|3,RD-091,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 72-year-old woman.
+Chief Complaint: Postmenopausal genital bleeding.
+History of Present Illness: None.
+Past Medical History: Appendectomy and cholecystectomy.
+Personal History: None provided.
+Family History: None described.
+
+Two examination results are available:
+Tumor markers: Elevated serum tumor markers CA 125 (113 U/mL) and CA 19-9 (63.7 U/mL).
+Biopsy / histopathology: Immunohistochemistry: Mesenchymal cells positive for smooth muscle markers (h-caldesmon, α-SMA), WT1, CD10, ER, PR, MDM2, and CDK4. No sarcomatous overgrowth or lymphovascular invasion noted.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+8,,OpenEvidence|main|RD-088|RAND|3,RD-088,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 77-year-old Canadian man of South Asian descent.
+Chief Complaint: Widespread retiform purpura on the limbs with localized ulcerations, erosions, and tissue necrosis.
+History of Present Illness: 1-week onset of symptoms including ulcerations and necrosis on the left hand and feet. Presence of ichthyosis on the torso, saddle nose deformity, digit shortening, and madarosis.
+Past Medical History: Hypothyroidism, hypertension, prior stroke, previous diagnosis of infected psoriasis one year prior.
+Personal History: Significant travel history to India for six months annually over many years; no preceding medications or viral illnesses noted.
+Family History: None noted.
+
+Two examination results are available:
+Microbiology / serology: PCR confirmed *Mycobacterium leprae*.
+Other investigations: Direct immunofluorescence: granular C3 (2+) and IgA (1+).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+9,,OpenEvidence|main|RD-021|SEL|3,RD-021,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 3-year-old East African female.
+Chief Complaint: Developmental delay and recurrent seizures.
+History of Present Illness: Developmental delay noticed at 7 months, with lack of neck control; first seizure at 14 months characterized by right-sided focal seizures and loss of consciousness. Seizures later triggered by mild febrile illnesses.
+Past Medical History: Antenatal ultrasound suggested fetal hydrocephalus, but no hydrocephalus was observed after birth. No history of cytomegalovirus infection or perinatal complications.
+Personal History: Delivered by elective cesarean section due to prior surgeries (mother had two uterine scars). No complications at birth or postnatally. Physiotherapy initiated at 7 months.
+Family History: No reported sibling or family history of similar neurological presentations or consanguinity.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. MRI
+D. Neurophysiology (EEG/EMG/NCS)
+E. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+10,,OpenEvidence|main|RD-031|RAND|3,RD-031,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 50-year-old female.
+Chief Complaint: Right upper quadrant abdominal pain lasting 2 months.
+History of Present Illness: Pain accompanied by 5 kg weight loss; no additional digestive or extra-digestive symptoms.
+Past Medical History: Controlled hypertension managed with Valsartan and amlodipine; no history of long-term oral contraceptive use.
+Personal History: None mentioned.
+Family History: None mentioned.
+
+Two examination results are available:
+Physical examination: Good general condition, non-icteric.
+Biopsy / histopathology: CT-guided biopsy: Benign hepatocyte proliferation with preservation of the reticulin framework; immunohistochemical staining positive for β-catenin and glutamine synthetase, consistent with hepatocellular adenoma with β-catenin pathway activation.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+11,,OpenEvidence|main|RD-031|SEL|3,RD-031,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 50-year-old female.
+Chief Complaint: Right upper quadrant abdominal pain lasting 2 months.
+History of Present Illness: Pain accompanied by 5 kg weight loss; no additional digestive or extra-digestive symptoms.
+Past Medical History: Controlled hypertension managed with Valsartan and amlodipine; no history of long-term oral contraceptive use.
+Personal History: None mentioned.
+Family History: None mentioned.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Ultrasound
+D. MRI
+E. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+12,,OpenEvidence|main|RD-022|RAND|3,RD-022,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 20-year-old male
+Chief Complaint: Progressive hand tremors over the past five years
+History of Present Illness: Tremors affecting both hands with aggravation upon extension and nervousness, and improvement at rest. Mild distal finger muscle wasting noted. Incorrectly diagnosed as essential tremor at a clinic, with no improvement under arotinolol treatment.
+Past Medical History: None
+Personal History: High school graduate working as a baker, no history of smoking, alcohol abuse, or significant caffeine intake.
+Family History: Nonconsanguineous parents, no similar symptoms in family members.
+
+Two examination results are available:
+Blood tests: Routine laboratory tests (CBC, renal/liver function, electrolytes, thyroid function, ceruloplasmin, etc.): Normal.
+MRI: Brain MRI: Unremarkable. Cervical spine MRI: Normal in neutral position. On neck flexion, anterior shift of cervical cord noted along with engorged epidural venous plexus (C6-T3 levels).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+13,,OpenEvidence|main|RD-021|FULL|3,RD-021,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 3-year-old East African female.
+Chief Complaint: Developmental delay and recurrent seizures.
+History of Present Illness: Developmental delay noticed at 7 months, with lack of neck control; first seizure at 14 months characterized by right-sided focal seizures and loss of consciousness. Seizures later triggered by mild febrile illnesses.
+Past Medical History: Antenatal ultrasound suggested fetal hydrocephalus, but no hydrocephalus was observed after birth. No history of cytomegalovirus infection or perinatal complications.
+Personal History: Delivered by elective cesarean section due to prior surgeries (mother had two uterine scars). No complications at birth or postnatally. Physiotherapy initiated at 7 months.
+Family History: No reported sibling or family history of similar neurological presentations or consanguinity.
+
+FINDINGS:
+Physical examination: Floppy tone with normal muscle bulk; no facial or skeletal dysmorphisms; cranial nerve examination unremarkable.
+Blood tests: Laboratory investigations: Unremarkable for seizure-related causes.
+MRI: MRI at 14 months: Ventricular dilation (Evans index 49%), shallow cortical sulci, and a continuous thick band of grey matter just beneath the cortex suggestive of lissencephaly with subcortical band heterotopia. MRI at 3 years: Mild ventriculomegaly with a continuous ribbon of grey matter deep to the cortex, confirming lissencephaly with subcortical band heterotopia.
+Neurophysiology (EEG/EMG/NCS): EEG: Left cerebral slowing.
+Genetic testing: Not performed due to cost constraints.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+14,,OpenEvidence|main|RD-095|FULL|3,RD-095,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 22-year-old female.
+Chief Complaint: Shortness of breath accompanied by vomiting, cough, and lower limb/facial edema.
+History of Present Illness: Symptoms reportedly experienced for several years, with recurrent episodes of shortness of breath and bilateral lower limb edema. Previous diagnosis of aortopulmonary septal defect (ASPD) and sinus of Valsalva aneurysm (SVA) in 2017, with refusal of surgery at that time.
+Past Medical History: None.
+Personal History: No history of hypertension, tuberculosis, or trauma.
+Family History: Not mentioned.
+
+FINDINGS:
+Physical examination: Palpable thrill in the precordial area. - Cardiac dullness boundary slightly enlarged. - Grade 3/6 systolic murmur in the precordial area and left 2nd–3rd intercostal spaces.
+Blood tests: Laboratory Results: Elevated leukocyte count (11.61 × 10⁹/L), C-reactive protein (54.17 mg/L), troponin T (491 μg/L), and NT-proBNP (2,741 ng/L); negative for hepatitis B/C, HIV, syphilis.
+Microbiology / serology: Electrocardiogram (ECG): Sinus rhythm without myocardial ischemia/infarction signs.
+Echocardiography: Transthoracic Echocardiography (TTE): Left atrial/ventricular enlargement, LVEF 64%, misdiagnosed as sinus of Valsalva aneurysm with abnormal flow communication between the aorta, ventricles, and pulmonary artery.
+Angiography: Computed Tomography Angiography (CTA): Misdiagnosed as SVA; noted cystic structure with communication between ventricles and pulmonary artery; slightly dilated pulmonary artery. Digital Subtraction Angiography (DSA): Diverticulum identified, no coronary artery stenosis.
+Biopsy / histopathology: Postoperative Pathology: Confirmed left ventricular outflow tract diverticulum (fibrous type) with myocardial atrophy and fibrosis; no epithelial lining, consistent with ventricular diverticulum.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+15,,OpenEvidence|main|RD-036|FULL|3,RD-036,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Female, early 50s
+Chief Complaint: Thyroid nodules identified 1 week prior to hospital admission.
+History of Present Illness: No symptoms such as hoarseness or coughing after drinking water. No medical history of neck radiation or family history of thyroid disease.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+FINDINGS:
+Physical examination: Findings from imaging and cytological tests: - Neck ultrasound revealed: - Left thyroid lobe: Hypoechoic nodule with features suspicious for malignancy (0.9 × 1.29 cm). - Right thyroid lobe: Clear and benign-appearing smaller nodule (0.75 × 0.47 cm). - Hypoechoic cervical lymph nodes in the right neck region (area IV, 1.34 × 1.0 cm) with poorly defined structure.
+CT: Chest CT: Detected lung lesions and enlarged mediastinal and right hilar lymph nodes, suspicious for sarcoidosis versus metastasis.
+PET imaging: PET/CT: Showed increased glucose metabolism in various lymph node regions, consistent with sarcoidosis.
+Biopsy / histopathology: Fine-needle aspiration cytology (FNAc): Indicated papillary thyroid carcinoma in the left thyroid lobe with a BRAF V600E mutation. Epithelioid cells and lymphocytes were identified in the right neck lymph nodes. Postoperative histopathology confirmed the coexistence of papillary thyroid carcinoma and sarcoidosis.
+Other investigations: Thyroid function: Normal.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+16,,OpenEvidence|main|RD-091|SEL|3,RD-091,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 72-year-old woman.
+Chief Complaint: Postmenopausal genital bleeding.
+History of Present Illness: None.
+Past Medical History: Appendectomy and cholecystectomy.
+Personal History: None provided.
+Family History: None described.
+
+AVAILABLE FINDINGS:
+A. Tumor markers
+B. MRI
+C. PET imaging
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+17,,OpenEvidence|main|RD-036|SEL|3,RD-036,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: Female, early 50s
+Chief Complaint: Thyroid nodules identified 1 week prior to hospital admission.
+History of Present Illness: No symptoms such as hoarseness or coughing after drinking water. No medical history of neck radiation or family history of thyroid disease.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. CT
+C. PET imaging
+D. Biopsy / histopathology
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+18,,OpenEvidence|main|RD-022|FULL|3,RD-022,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 20-year-old male
+Chief Complaint: Progressive hand tremors over the past five years
+History of Present Illness: Tremors affecting both hands with aggravation upon extension and nervousness, and improvement at rest. Mild distal finger muscle wasting noted. Incorrectly diagnosed as essential tremor at a clinic, with no improvement under arotinolol treatment.
+Past Medical History: None
+Personal History: High school graduate working as a baker, no history of smoking, alcohol abuse, or significant caffeine intake.
+Family History: Nonconsanguineous parents, no similar symptoms in family members.
+
+FINDINGS:
+Physical examination: Asymmetric postural tremors in both hands, mild distal finger muscle wasting, subtle kinetic tremors. Cranial nerve functions, muscle strength, tone, sensation, reflexes, and coordination normal. Absence of pathological reflexes.
+Blood tests: Routine laboratory tests (CBC, renal/liver function, electrolytes, thyroid function, ceruloplasmin, etc.): Normal.
+MRI: Brain MRI: Unremarkable. Cervical spine MRI: Normal in neutral position. On neck flexion, anterior shift of cervical cord noted along with engorged epidural venous plexus (C6-T3 levels).
+Neurophysiology (EEG/EMG/NCS): NCS/EMG: Neurogenic changes in C7-C8 myotome, synchronous discharges in forearm flexors/extensors (~8 Hz), normal nerve conduction velocity.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+19,,OpenEvidence|main|RD-088|FULL|3,RD-088,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 77-year-old Canadian man of South Asian descent.
+Chief Complaint: Widespread retiform purpura on the limbs with localized ulcerations, erosions, and tissue necrosis.
+History of Present Illness: 1-week onset of symptoms including ulcerations and necrosis on the left hand and feet. Presence of ichthyosis on the torso, saddle nose deformity, digit shortening, and madarosis.
+Past Medical History: Hypothyroidism, hypertension, prior stroke, previous diagnosis of infected psoriasis one year prior.
+Personal History: Significant travel history to India for six months annually over many years; no preceding medications or viral illnesses noted.
+Family History: None noted.
+
+FINDINGS:
+Physical examination: Sensory loss in feet, ""Papal Hand"" flexion contracture (Ulnar Claw hand) of the fourth and fifth fingers on the left hand.
+Autoantibodies / immunology: Positive antinuclear antibody, anti-Jo-1, and pANCA (MPO-positive). Elevated rheumatoid factor.
+Microbiology / serology: PCR confirmed *Mycobacterium leprae*.
+Biopsy / histopathology: Skin biopsy: granulomatous dermatitis, panniculitis, histiocytic infiltrates, acid-fast bacilli within endothelial cells and blood vessels.
+Other investigations: Direct immunofluorescence: granular C3 (2+) and IgA (1+).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+20,,OpenEvidence|main|RD-011|FULL|3,RD-011,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 78-year-old retired male with a history of systemic arterial hypertension, prior misdiagnosis of rheumatoid arthritis, and prolonged corticosteroid use.
+Chief Complaint: Intense cervical pain, inability to support his head, gait disturbances, and a progressive ulcerative lesion of the tongue.
+History of Present Illness: A growing ulcerative lesion on the tongue, initially managed unsuccessfully as candidiasis, and persistent cervical spine pain with limited mobility, all amidst ongoing immunosuppressive therapy for misdiagnosed rheumatoid arthritis.
+Past Medical History: Systemic arterial hypertension (5 years, treated with bisoprolol); no chronic pulmonary diseases or smoking history; no recent tuberculosis exposure.
+Personal History: Complete vaccination history (including BCG); no history of smoking.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Vital signs normal. No evidence of inflammatory arthropathy. Ulcer covering ~80% of the tongue, expanding bilaterally. Cervical pain with mobility limitations.
+Blood tests: Elevated inflammatory markers (CRP: 68.39 mg/L, ESR: 50 mm/hr).
+Spine imaging and sputum tests: Cervical spine imaging showed vertebral body crush fractures (C5–C7), spondylitis, and granulomatous infectious changes. No evidence of pulmonary TB in imaging or sputum testing.
+Biopsy / histopathology: Tongue biopsy revealed multinucleated Langerhans-type giant cells, caseating granulomas, and acid-fast bacilli. Confirmed Mycobacterium tuberculosis via GeneXpert testing. Histopathology of C6 and C7 bone samples confirmed Pott’s disease.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+21,,OpenEvidence|main|RD-095|SEL|3,RD-095,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 22-year-old female.
+Chief Complaint: Shortness of breath accompanied by vomiting, cough, and lower limb/facial edema.
+History of Present Illness: Symptoms reportedly experienced for several years, with recurrent episodes of shortness of breath and bilateral lower limb edema. Previous diagnosis of aortopulmonary septal defect (ASPD) and sinus of Valsalva aneurysm (SVA) in 2017, with refusal of surgery at that time.
+Past Medical History: None.
+Personal History: No history of hypertension, tuberculosis, or trauma.
+Family History: Not mentioned.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Microbiology / serology
+D. Echocardiography
+E. Angiography
+F. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+22,,OpenEvidence|main|RD-091|FULL|3,RD-091,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 72-year-old woman.
+Chief Complaint: Postmenopausal genital bleeding.
+History of Present Illness: None.
+Past Medical History: Appendectomy and cholecystectomy.
+Personal History: None provided.
+Family History: None described.
+
+FINDINGS:
+Tumor markers: Elevated serum tumor markers CA 125 (113 U/mL) and CA 19-9 (63.7 U/mL).
+MRI: Heterogeneous mass (11 × 5 × 7 cm) in the uterine cavity with no myometrial invasion.
+PET imaging: FDG-PET/MRI: Increased FDG uptake (SUVmax: 6.2).
+Biopsy / histopathology: Immunohistochemistry: Mesenchymal cells positive for smooth muscle markers (h-caldesmon, α-SMA), WT1, CD10, ER, PR, MDM2, and CDK4. No sarcomatous overgrowth or lymphovascular invasion noted.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+23,,OpenEvidence|main|RD-036|RAND|3,RD-036,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Female, early 50s
+Chief Complaint: Thyroid nodules identified 1 week prior to hospital admission.
+History of Present Illness: No symptoms such as hoarseness or coughing after drinking water. No medical history of neck radiation or family history of thyroid disease.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+Two examination results are available:
+Biopsy / histopathology: Fine-needle aspiration cytology (FNAc): Indicated papillary thyroid carcinoma in the left thyroid lobe with a BRAF V600E mutation. Epithelioid cells and lymphocytes were identified in the right neck lymph nodes. Postoperative histopathology confirmed the coexistence of papillary thyroid carcinoma and sarcoidosis.
+Other investigations: Thyroid function: Normal.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+24,,OpenEvidence|main|RD-027|FULL|3,RD-027,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 75-year-old patient.
+Chief Complaint: Diffuse abdominal pain, vomiting, and small bowel obstruction.
+History of Present Illness: Symptoms progressed over 12 hours. No melena, hematemesis, recent bowel habit changes, smoking, alcohol use, or family history of gastrointestinal neoplasms.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+FINDINGS:
+Physical examination: Hemodynamically stable. Abdominal tenderness, distension, tympanism, no palpable masses, and an empty rectal vault.
+Blood tests: Bloodwork: Elevated WBC (12 × 10^3/mm^3) and CRP (50 mg/L); hemoglobin 11 g/dL; normal renal, electrolyte, and coagulation profiles.
+Imaging: Imaging: Abdominal X-ray showed air-fluid levels; CT scan revealed distal ileal mass with obstruction, mesenteric lymphadenopathy, and pelvic effusion.
+Biopsy / histopathology: Pathology: Well-differentiated, Grade 1 invasive neuroendocrine tumor with mesenteric lymph node metastases (4/8 positive) and Ki-67 index ~1%.
+Biomarkers: Biomarkers: Chromogranin A (213), serotonin (257 ng/mL), 5-HIAA (2.6 mg/24 h).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+25,,OpenEvidence|main|RD-011|SEL|3,RD-011,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 78-year-old retired male with a history of systemic arterial hypertension, prior misdiagnosis of rheumatoid arthritis, and prolonged corticosteroid use.
+Chief Complaint: Intense cervical pain, inability to support his head, gait disturbances, and a progressive ulcerative lesion of the tongue.
+History of Present Illness: A growing ulcerative lesion on the tongue, initially managed unsuccessfully as candidiasis, and persistent cervical spine pain with limited mobility, all amidst ongoing immunosuppressive therapy for misdiagnosed rheumatoid arthritis.
+Past Medical History: Systemic arterial hypertension (5 years, treated with bisoprolol); no chronic pulmonary diseases or smoking history; no recent tuberculosis exposure.
+Personal History: Complete vaccination history (including BCG); no history of smoking.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Spine imaging and sputum tests
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+26,,OpenEvidence|main|RD-095|RAND|3,RD-095,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 22-year-old female.
+Chief Complaint: Shortness of breath accompanied by vomiting, cough, and lower limb/facial edema.
+History of Present Illness: Symptoms reportedly experienced for several years, with recurrent episodes of shortness of breath and bilateral lower limb edema. Previous diagnosis of aortopulmonary septal defect (ASPD) and sinus of Valsalva aneurysm (SVA) in 2017, with refusal of surgery at that time.
+Past Medical History: None.
+Personal History: No history of hypertension, tuberculosis, or trauma.
+Family History: Not mentioned.
+
+Two examination results are available:
+Physical examination: Palpable thrill in the precordial area. - Cardiac dullness boundary slightly enlarged. - Grade 3/6 systolic murmur in the precordial area and left 2nd–3rd intercostal spaces.
+Microbiology / serology: Electrocardiogram (ECG): Sinus rhythm without myocardial ischemia/infarction signs.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+27,,OpenEvidence|main|RD-082|RAND|3,RD-082,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Female neonate, 3 days old, firstborn child of non-consanguineous parents, term delivery after an unremarkable pregnancy.
+Chief Complaint: Gonadal formations detected in the labia maiora.
+History of Present Illness: None.
+Past Medical History: None.
+Personal History: None.
+Family History: Unremarkable.
+
+Two examination results are available:
+Physical examination: Normal external genitalia with palpable bilateral testes in hypertrophic labia maiora; no uterus or ovaries were observed on transabdominal ultrasound.
+Hormone levels: Biochemical Studies: Normal levels of 17-OHP, cortisol, and mineralocorticoids. Elevated testosterone, dihydrotestosterone (DHT), and serum anti-Mullerian hormone (AMH). T/DHT ratio excluded 5α-reductase deficiency.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+28,,OpenEvidence|main|RD-027|RAND|3,RD-027,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 75-year-old patient.
+Chief Complaint: Diffuse abdominal pain, vomiting, and small bowel obstruction.
+History of Present Illness: Symptoms progressed over 12 hours. No melena, hematemesis, recent bowel habit changes, smoking, alcohol use, or family history of gastrointestinal neoplasms.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+Two examination results are available:
+Physical examination: Hemodynamically stable. Abdominal tenderness, distension, tympanism, no palpable masses, and an empty rectal vault.
+Biomarkers: Biomarkers: Chromogranin A (213), serotonin (257 ng/mL), 5-HIAA (2.6 mg/24 h).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+29,,OpenEvidence|main|RD-027|SEL|3,RD-027,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 75-year-old patient.
+Chief Complaint: Diffuse abdominal pain, vomiting, and small bowel obstruction.
+History of Present Illness: Symptoms progressed over 12 hours. No melena, hematemesis, recent bowel habit changes, smoking, alcohol use, or family history of gastrointestinal neoplasms.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Imaging
+D. Biopsy / histopathology
+E. Biomarkers
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+30,,OpenEvidence|main|RD-082|SEL|3,RD-082,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: Female neonate, 3 days old, firstborn child of non-consanguineous parents, term delivery after an unremarkable pregnancy.
+Chief Complaint: Gonadal formations detected in the labia maiora.
+History of Present Illness: None.
+Past Medical History: None.
+Personal History: None.
+Family History: Unremarkable.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Hormone levels
+C. Karyotype and genetic testing
+D. Imaging
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,

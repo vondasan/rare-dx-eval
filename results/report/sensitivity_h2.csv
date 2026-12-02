@@ -1,0 +1,10 @@
+analysis,id,contrast,est,lo,hi,n,p,p_holm
+partial_as_match,H2:GPT,"Selection gain GPT (SEL-RAND, top-1)",0.1233,0.0467,0.2000,100,0.0014,0.0014
+partial_as_match,H2:Gemini,"Selection gain Gemini (SEL-RAND, top-1)",0.1633,0.1000,0.2300,100,0.0000,0.0000
+partial_as_match,H2:Claude,"Selection gain Claude (SEL-RAND, top-1)",0.1567,0.0867,0.2267,100,0.0000,0.0000
+repeat1_only,H2:GPT,"Selection gain GPT (SEL-RAND, top-1)",0.1400,0.0300,0.2500,100,0.0194,0.0194
+repeat1_only,H2:Gemini,"Selection gain Gemini (SEL-RAND, top-1)",0.1800,0.0800,0.2800,100,0.0002,0.0006
+repeat1_only,H2:Claude,"Selection gain Claude (SEL-RAND, top-1)",0.1700,0.0700,0.2700,100,0.0012,0.0024
+nonpilot_cases,H2:GPT,"Selection gain GPT (SEL-RAND, top-1)",0.1000,0.0000,0.2000,70,0.0514,0.0514
+nonpilot_cases,H2:Gemini,"Selection gain Gemini (SEL-RAND, top-1)",0.1476,0.0524,0.2429,70,0.0016,0.0048
+nonpilot_cases,H2:Claude,"Selection gain Claude (SEL-RAND, top-1)",0.1238,0.0286,0.2190,70,0.0108,0.0216

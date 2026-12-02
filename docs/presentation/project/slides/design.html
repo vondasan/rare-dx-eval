@@ -1,0 +1,30 @@
+<section id="design" class="alt foot">
+<p class="eyebrow">DESIGN</p>
+<h2>Four evidence conditions and five stress tests</h2>
+<div class="row" style="gap:56px">
+<div class="col" style="flex:1">
+<h3>What the model sees</h3>
+<table>
+<tr><th style="width:34%">Condition</th><th>Shown</th></tr>
+<tr><td>Full</td><td>History + all findings</td></tr>
+<tr><td>Selected</td><td>History; picks 2 findings from a menu</td></tr>
+<tr><td>Random</td><td>History + 2 pre-drawn findings</td></tr>
+<tr><td>Stem only</td><td>History, no findings</td></tr>
+</table>
+</div>
+<div class="col" style="flex:1">
+<h3>Perturbations of the full case</h3>
+<table>
+<tr><th style="width:44%">Change</th><th>Should the answer change?</th></tr>
+<tr><td>Reorder findings</td><td>No</td></tr>
+<tr><td>Paraphrase</td><td>No</td></tr>
+<tr><td>Add distractors</td><td>No</td></tr>
+<tr><td>Remove decisive finding</td><td>Probably</td></tr>
+<tr><td>Counterfactual (40)</td><td>Yes, to a new disease</td></tr>
+</table>
+</div>
+</div>
+<p class="source">Perturbations written by gpt-oss-120b (an OpenAI open-weight model, not one of the tested models); paraphrases kept every number (230/289 passed); counterfactuals auto-checked.</p>
+<p class="pnum">5</p>
+<aside>About 90 seconds. Every model answers every case in four conditions and gives three ranked diagnoses. Full evidence measures interpretation. In Selected, the model sees the menu of finding names, picks two, then gets those results; this measures choosing plus interpreting. Random gives two pre-drawn findings, the same pair for every model. Stem only gives the history with no findings: that is our floor and a contamination signal. On top of that, five perturbations of the full case. Three should not change the answer: reordering, paraphrasing, adding a normal result plus a red herring. Removing the decisive finding should hurt. And in 40 counterfactual cases we edit the decisive test so a related disease becomes correct: a reasoning model should switch, a recalling model should stick with the paper's answer. An OpenAI open-weight model, gpt-oss-120b, wrote the perturbations. It is not one of the tested models, but it shares a developer with GPT, which we flag as a possible bias.</aside>
+</section>

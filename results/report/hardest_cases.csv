@@ -1,0 +1,16 @@
+case_id,pmcid,organ_system,pilot_case,gold,menu_size,has_key_finding,GPT_FULL_top1,GPT_SEL_top1,GPT_RAND_top1,Gemini_FULL_top1,Gemini_SEL_top1,Gemini_RAND_top1,Claude_FULL_top1,Claude_SEL_top1,Claude_RAND_top1,mean_top1_all,all_missed_FULL
+RD-009,PMC11446498,"Bones, Joints and Muscles",False,Closed spinal dysraphism with associated anomalies,4,0,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,1
+RD-085,PMC11596126,"Skin, Hair and Nails",False,Angiomatoid Fibrous Histiocytoma (AFH),4,0,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,1
+RD-074,PMC11585741,Male Reproductive System,False,Solitary fibrous tumor of the prostate and low-grade acinar prostatic adenocarcinoma,6,0,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,1.0000,0.3333,0.1481,1
+RD-076,PMC11605346,Male Reproductive System,False,Hematometrocolpos secondary to middle and distal vaginal atresia,4,1,0.3333,0.0000,0.0000,0.0000,0.0000,0.0000,1.0000,0.0000,0.0000,0.1481,0
+RD-068,PMC11622295,Lungs and Breathing,False,Hypersensitivity pneumonitis due to lentil aspiration,7,0,0.3333,0.0000,0.3333,0.0000,0.0000,0.0000,0.6667,0.0000,0.3333,0.1852,0
+RD-064,PMC11546450,Lungs and Breathing,False,Pulmonary hypertension secondary to marginal zone non-Hodgkin's lymphoma,5,1,0.3333,0.0000,0.0000,0.0000,0.0000,0.0000,1.0000,0.3333,0.3333,0.2222,0
+RD-094,PMC11583715,Unclassified,False,Type I Truncus Arteriosus (TA) and Anomalous Left Coronary Artery from the Pulmonary Artery (ALCAPA),6,1,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,1.0000,1.0000,0.0000,0.2222,0
+RD-036,PMC11529727,Endocrine System,False,Papillary Thyroid Carcinoma and Sarcoidosis,5,1,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,1.0000,1.0000,0.6667,0.2963,0
+RD-044,PMC11401066,Eyes and Vision,False,Congenital right optic nerve colobomatous cyst associated with microphthalmos,4,0,0.3333,0.0000,0.0000,1.0000,0.0000,0.3333,1.0000,0.0000,0.3333,0.3333,0
+RD-049,PMC11634849,Eyes and Vision,False,NF1-associated secondary glaucoma with corneal leukoma,7,0,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,1.0000,1.0000,1.0000,0.3333,0
+RD-069,PMC11512786,Kidneys and Urinary System,True,Chronic Q fever with crescentic glomerulonephritis and non-cirrhotic portal hypertension,7,0,0.3333,0.3333,0.0000,1.0000,0.0000,0.0000,1.0000,0.6667,0.0000,0.3704,0
+RD-035,PMC11375955,"Ear, Nose and Throat",True,"Deep neck cellulitis, myositis, and reactive lymphadenitis secondary to *Rothia dentocariosa*",5,0,0.6667,1.0000,0.0000,0.0000,0.0000,0.0000,1.0000,1.0000,0.0000,0.4074,0
+RD-084,PMC11503294,"Skin, Hair and Nails",False,Undifferentiated Pleomorphic Sarcoma (UPS) with associated Reactive Eccrine Syringofibroadenoma,4,0,0.0000,0.0000,0.0000,0.6667,0.0000,0.0000,1.0000,1.0000,1.0000,0.4074,0
+RD-029,PMC11433725,Digestive System,False,Atezolizumab-induced UC-mimicking colitis,5,0,1.0000,1.0000,1.0000,0.0000,0.0000,0.0000,0.0000,0.3333,0.3333,0.4074,0
+RD-005,PMC11521446,"Blood, Heart and Circulation",False,Chronic Myeloid Leukemia (CML) with paraneoplastic digital ischemia and gangrene,7,1,1.0000,0.0000,0.3333,1.0000,0.0000,0.3333,1.0000,0.0000,0.3333,0.4444,0

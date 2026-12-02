@@ -1,0 +1,4 @@
+id,contrast,est,lo,hi,n,p,p_holm
+H2:GPT,"Selection gain GPT (SEL-RAND, top-1)",0.1400,0.0300,0.2500,100,0.0194,0.0194
+H2:Gemini,"Selection gain Gemini (SEL-RAND, top-1)",0.1800,0.0800,0.2800,100,0.0002,0.0006
+H2:Claude,"Selection gain Claude (SEL-RAND, top-1)",0.1700,0.0700,0.2700,100,0.0012,0.0024

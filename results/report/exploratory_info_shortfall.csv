@@ -1,0 +1,4 @@
+system,contrast,est,lo,hi,n,p
+GPT,FULL - SEL (top-1),0.1533,0.0933,0.2200,100,0.0000
+Gemini,FULL - SEL (top-1),0.1267,0.0700,0.1867,100,0.0000
+Claude,FULL - SEL (top-1),0.1167,0.0467,0.1933,100,0.0012

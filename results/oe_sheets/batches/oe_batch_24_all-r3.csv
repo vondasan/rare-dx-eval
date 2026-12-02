@@ -1,0 +1,589 @@
+order,collector,response_id,case_id,condition,repeat,prompt_turn1,choices,prompt_turn2,raw_response_turn1,raw_response,dx1,dx2,dx3,citations,format_retry,collected_at,notes
+1,,OpenEvidence|main|RD-084|FULL|3,RD-084,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 70-year-old male
+Chief Complaint: Painless, erythematous, irregular surface nodule with a peripherally extended brownish hyperkeratotic plaque on the right palm.
+History of Present Illness: Patient noticed the nodule five years earlier, treated initially as a possible wart with topical therapy. Over the past year, the lesion enlarged more rapidly, developing surrounding brown discoloration.
+Past Medical History: None reported.
+Personal History: None provided.
+Family History: None provided.
+
+FINDINGS:
+Physical examination: Firm, erythematous verrucous nodule, 1 × 1 cm, surrounded by a brown infiltrative plaque located on the patient’s right palm.
+CT: Imaging (CT): Liver nodules noted (0.8 × 0.3 cm and 0.5 × 0.4 cm) requiring further investigation for metastasis. No pulmonary, lymphatic, or bony metastases detected.
+MRI: Imaging (MRI): Showed mild edema and cortical erosion of the proximal phalanx with evidence of a small enhancing nodule (0.7 × 0.3 × 0.2 cm). Suggested monitoring for metastasis.
+Biopsy / histopathology: Histopathological Analysis: Revealed a dermal tumor of atypical epithelioid/spindle-shaped cells with pleomorphic, hyperchromatic nuclei, multinucleated giant cells, and inflammatory infiltrate. Overlying epidermis showed features of reactive eccrine syringofibroadenoma (ESFA). Immunohistochemistry positive for vimentin; all other lineage-specific markers negative.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+2,,OpenEvidence|main|RD-089|RAND|3,RD-089,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 48-year-old man.
+Chief Complaint: Decompensated heart failure and persistent atrial fibrillation.
+History of Present Illness: Left ventricular hypertrophy noted in his 20s (classified as exercise-related). Ischemic stroke at age 41 attributed to arterial hypertension. Persistent atrial fibrillation at age 44 with left atrial thrombosis while on anticoagulants. Presented at age 45 with heart failure and recurrent atrial fibrillation.
+Past Medical History: Controlled arterial hypertension. Hyperthyroidism due to amiodarone.
+Personal History: No history of smoking, alcohol abuse, or illicit drug use.
+Family History: Mother with atrial fibrillation from mid-30s; father with arterial hypertension.
+
+Two examination results are available:
+Blood tests: Laboratory: Normal blood counts and most biochemistry. Hyperuricemia, hyperthyroidism.
+Echocardiography: Enlarged left atrium, asymmetric hypertrophy of the left ventricle (basal septum 16–17 mm vs posterior wall 8 mm), reduced ejection fraction (35–40%), left ventricular diastolic dysfunction. TEE: Recurrent left atrial appendage thrombus despite anticoagulation.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+3,,OpenEvidence|main|RD-048|FULL|3,RD-048,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 6-year-old female.
+Chief Complaint: Leukocoria and decreased vision in the right eye.
+History of Present Illness: Presented initially elsewhere with gradual vision decline in the right eye, misdiagnosed and treated as endophthalmitis without improvement. Followed by referral and further evaluation.
+Past Medical History: None reported.
+Personal History: Neonatal history uneventful; normal development.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Right eye: light perception vision, intraocular pressure 30 mmHg. Slit lamp showed dilated non-reactive pupil, ectropion uvea, complicated cataract, and a retrolental whitish hemorrhagic membrane. No fundus view available. Left eye: Visual acuity 20/20, normal anterior and posterior segments.
+Ultrasound: Ultrasound Biomicroscopy (B-scan): Posterior cavity mass, calcifications, funnel-shaped retinal detachment, ruptured lens, sub-retinal cyst, and vitreous opacities.
+MRI: MRI: T2-weighted images showed an intraocular mass with calcifications, retinal detachment, vitreous seeding, and no extraocular invasion or optic nerve involvement.
+Examination Under Anesthesia (EUA): Examination Under Anesthesia (EUA): Confirmed leukocoria, a large intraocular whitish mass, hemorrhage behind the lens, and features consistent with retinoblastoma.
+Biopsy / histopathology: Histopathology (post-enucleation): Undifferentiated retinoblastoma invading the iris and anterior chamber angle, vitreous seeding, superficial optic nerve invasion, no choroidal invasion, or extraocular extension.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+4,,OpenEvidence|main|RD-074|SEL|3,RD-074,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 51-year-old male.
+Chief Complaint: None (routine prostate cancer screening).
+History of Present Illness: None.
+Past Medical History: Hodgkin's lymphoma (1987), papillary thyroid carcinoma (1995), basal cell carcinoma of the skin (2015).
+Personal History: None.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Tumor markers
+C. CT
+D. MRI
+E. Biopsy / histopathology
+F. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+5,,OpenEvidence|main|RD-048|SEL|3,RD-048,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 6-year-old female.
+Chief Complaint: Leukocoria and decreased vision in the right eye.
+History of Present Illness: Presented initially elsewhere with gradual vision decline in the right eye, misdiagnosed and treated as endophthalmitis without improvement. Followed by referral and further evaluation.
+Past Medical History: None reported.
+Personal History: Neonatal history uneventful; normal development.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Ultrasound
+C. MRI
+D. Examination Under Anesthesia (EUA)
+E. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+6,,OpenEvidence|main|RD-071|SEL|3,RD-071,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 39-year-old male, married, presenting for primary infertility assessment.
+Chief Complaint: Primary infertility.
+History of Present Illness: Patient did not report perineal pain, hemospermia, or lower urinary tract symptoms.
+Past Medical History: None noted.
+Personal History: Married with no children.
+Family History: None provided.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Ultrasound
+C. CT
+D. MRI
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+7,,OpenEvidence|main|RD-074|FULL|3,RD-074,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 51-year-old male.
+Chief Complaint: None (routine prostate cancer screening).
+History of Present Illness: None.
+Past Medical History: Hodgkin's lymphoma (1987), papillary thyroid carcinoma (1995), basal cell carcinoma of the skin (2015).
+Personal History: None.
+Family History: None.
+
+FINDINGS:
+Physical examination: Routine prostate screening revealed a suspicious transrectal digital examination.
+Tumor markers: PSA: 1.13 ng/ml (normal).
+CT: Staging CT scan: Bipulmonary nodules; histopathological diagnosis confirmed metastatic papillary thyroid carcinoma.
+MRI: Multiparametric MRI: 2 cm T2 hypointense mass (PI-RADS 3) in the peripheral zone of the prostate.
+Biopsy / histopathology: Surgical specimen pathology: 23-mm SFT with NAB2-STAT6 fusion (low mitotic rate and low Ki-67 index, classified as low-risk) and concurrent acinar prostatic adenocarcinoma (Gleason score 3+3, Grade Group 1, pT2b, no lymph node involvement, no invasions).
+Genetic testing: Perineal MRI fusion biopsy: Dense spindle cell lesion with staghorn vessels; immune markers CD34, BCL2, STAT6 positive (diagnostic for SFT), desmin and SMA negative. Variant of uncertain significance in MSH6, no germline mutations for tumor predisposition syndromes identified.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+8,,OpenEvidence|main|RD-069|FULL|3,RD-069,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 70-year-old female.
+Chief Complaint: Low-grade fever for six months.
+History of Present Illness: Developed nightly low-grade fever for six months. By the second month, experienced proteinuria and hematuria. By the fourth month, presented with oliguria, lower-leg edema, and abdominal distension.
+Past Medical History: Had bioprosthetic mitral and aortic valve replacements two years prior for degenerative heart valvular disease.
+Personal History: No interaction with domesticated animals like cattle, sheep, horses, or donkeys.
+Family History: None provided.
+
+FINDINGS:
+Physical examination: Non-tender splenomegaly and abdominal distension with shifting dullness. Lower-extremity edema.
+Biopsy / histopathology: Renal Biopsy: Showed crescentic glomerulonephritis with mesangial and endocapillary hypercellularity, crescents in 13/25 glomeruli, periglomerular granuloma, and immune deposits of IgG, C3, IgG1, and IgG2. Liver Biopsy: Demonstrated nodular regenerative hyperplasia associated with non-cirrhotic portal hypertension and chronic intrahepatic cholestasis.
+Blood tests: Blood Tests: Pancytopenia (WBC 3.1×10⁹/L, Hb 82 g/L, platelets 59×10⁹/L), decreased complement levels (C3, C4), and cryoglobulins noted. Negative autoantibody, viral hepatitis, and brucellosis screening.
+Metagenomic sequencing (blood and liver): mNGS: Detected Coxiella burnetii (high reads in venous blood and liver tissue).
+PET scan: PET/CT: Suggested localized infection of the ascending aorta.
+Ultrasound: Abdominal Ultrasound: Confirmed portal vein dilatation, splenomegaly, and significant ascites.
+Echocardiography: Echocardiography: Identified slightly elevated pulmonary artery pressure and a potential mass with vegetations on the left ventricular papillary muscle.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+9,,OpenEvidence|main|RD-038|SEL|3,RD-038,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: A three-week-old female neonate.
+Chief Complaint: Vomiting, lethargy.
+History of Present Illness: Progressive skin darkening and failure to thrive noted since birth.
+Past Medical History: None.
+Personal History: None.
+Family History: No history of similar conditions, endocrine diseases, or neonatal deaths.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Ultrasound
+D. MRI
+E. Hormone levels
+F. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+10,,OpenEvidence|main|RD-057|FULL|3,RD-057,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 25-year-old Sudanese female.
+Chief Complaint: Left flank pain for one year.
+History of Present Illness: One-year history of left flank pain; no history of hematuria, dysuria, fever, or weight loss.
+Past Medical History: None.
+Personal History: None provided.
+Family History: None relevant to the case.
+
+FINDINGS:
+Physical examination: No significant findings.
+Blood tests: Laboratory tests: Complete blood count, renal function tests, and urinalysis were normal.
+CT: Imaging:; Abdominal ultrasound: Normal right kidney; left kidney replaced by multiple cysts with no functional renal tissue.; CT urography: Confirmed multiple cysts in the left kidney with no normal renal tissue and a left ovarian cyst (4 cm, asymptomatic).
+Biopsy / histopathology: Histopathology (post-nephrectomy): Confirms multicystic dysplastic kidney (MCDK) with multiple cysts, absence of renal architecture, and chronic inflammatory changes in surrounding tissue.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+11,,OpenEvidence|main|RD-057|RAND|3,RD-057,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 25-year-old Sudanese female.
+Chief Complaint: Left flank pain for one year.
+History of Present Illness: One-year history of left flank pain; no history of hematuria, dysuria, fever, or weight loss.
+Past Medical History: None.
+Personal History: None provided.
+Family History: None relevant to the case.
+
+Two examination results are available:
+CT: Imaging:; Abdominal ultrasound: Normal right kidney; left kidney replaced by multiple cysts with no functional renal tissue.; CT urography: Confirmed multiple cysts in the left kidney with no normal renal tissue and a left ovarian cyst (4 cm, asymptomatic).
+Biopsy / histopathology: Histopathology (post-nephrectomy): Confirms multicystic dysplastic kidney (MCDK) with multiple cysts, absence of renal architecture, and chronic inflammatory changes in surrounding tissue.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+12,,OpenEvidence|main|RD-069|RAND|3,RD-069,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 70-year-old female.
+Chief Complaint: Low-grade fever for six months.
+History of Present Illness: Developed nightly low-grade fever for six months. By the second month, experienced proteinuria and hematuria. By the fourth month, presented with oliguria, lower-leg edema, and abdominal distension.
+Past Medical History: Had bioprosthetic mitral and aortic valve replacements two years prior for degenerative heart valvular disease.
+Personal History: No interaction with domesticated animals like cattle, sheep, horses, or donkeys.
+Family History: None provided.
+
+Two examination results are available:
+Physical examination: Non-tender splenomegaly and abdominal distension with shifting dullness. Lower-extremity edema.
+Blood tests: Blood Tests: Pancytopenia (WBC 3.1×10⁹/L, Hb 82 g/L, platelets 59×10⁹/L), decreased complement levels (C3, C4), and cryoglobulins noted. Negative autoantibody, viral hepatitis, and brucellosis screening.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+13,,OpenEvidence|main|RD-085|SEL|3,RD-085,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 12-year-old male
+Chief Complaint: Painless mass on the right upper back
+History of Present Illness: A mass developed approximately 9 months prior to presentation. The lesion was painless, well-circumscribed, and solid.
+Past Medical History: None
+Personal History: None
+Family History: None
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. CT
+C. Biopsy / histopathology
+D. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+14,,OpenEvidence|main|RD-085|FULL|3,RD-085,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 12-year-old male
+Chief Complaint: Painless mass on the right upper back
+History of Present Illness: A mass developed approximately 9 months prior to presentation. The lesion was painless, well-circumscribed, and solid.
+Past Medical History: None
+Personal History: None
+Family History: None
+
+FINDINGS:
+Physical examination: A rubber-like mass, not adherent to the skin but adhesive to deep structures, located on the right upper back.
+CT: CT Findings: A 7.3 × 2.8 × 5.4 cm-sized well-defined heterogeneous soft tissue mass in the infrascapular area, located deeper than the latissimus dorsi muscle without fatty components or lymph node involvement.
+Biopsy / histopathology: Histopathology: A 5.8 × 4.5 × 2.6 cm mass with mitotic count of 12/10 HPF, no tumor necrosis, increased cellularity, and spindle cell morphology. Immunohistochemistry (IHC): Negative for S100; positive for SMA, CD99, and Desmin; focal positivity for Ki-67 and CD68.
+Other investigations: Initial Differential Diagnosis: Elastofibroma dorsi (ED), vascular malformation, or other benign soft tissue tumor.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+15,,OpenEvidence|main|RD-069|SEL|3,RD-069,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 70-year-old female.
+Chief Complaint: Low-grade fever for six months.
+History of Present Illness: Developed nightly low-grade fever for six months. By the second month, experienced proteinuria and hematuria. By the fourth month, presented with oliguria, lower-leg edema, and abdominal distension.
+Past Medical History: Had bioprosthetic mitral and aortic valve replacements two years prior for degenerative heart valvular disease.
+Personal History: No interaction with domesticated animals like cattle, sheep, horses, or donkeys.
+Family History: None provided.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Biopsy / histopathology
+C. Blood tests
+D. Metagenomic sequencing (blood and liver)
+E. PET scan
+F. Ultrasound
+G. Echocardiography
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+16,,OpenEvidence|main|RD-048|RAND|3,RD-048,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 6-year-old female.
+Chief Complaint: Leukocoria and decreased vision in the right eye.
+History of Present Illness: Presented initially elsewhere with gradual vision decline in the right eye, misdiagnosed and treated as endophthalmitis without improvement. Followed by referral and further evaluation.
+Past Medical History: None reported.
+Personal History: Neonatal history uneventful; normal development.
+Family History: None reported.
+
+Two examination results are available:
+Physical examination: Right eye: light perception vision, intraocular pressure 30 mmHg. Slit lamp showed dilated non-reactive pupil, ectropion uvea, complicated cataract, and a retrolental whitish hemorrhagic membrane. No fundus view available. Left eye: Visual acuity 20/20, normal anterior and posterior segments.
+MRI: MRI: T2-weighted images showed an intraocular mass with calcifications, retinal detachment, vitreous seeding, and no extraocular invasion or optic nerve involvement.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+17,,OpenEvidence|main|RD-057|SEL|3,RD-057,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 25-year-old Sudanese female.
+Chief Complaint: Left flank pain for one year.
+History of Present Illness: One-year history of left flank pain; no history of hematuria, dysuria, fever, or weight loss.
+Past Medical History: None.
+Personal History: None provided.
+Family History: None relevant to the case.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. CT
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+18,,OpenEvidence|main|RD-071|FULL|3,RD-071,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 39-year-old male, married, presenting for primary infertility assessment.
+Chief Complaint: Primary infertility.
+History of Present Illness: Patient did not report perineal pain, hemospermia, or lower urinary tract symptoms.
+Past Medical History: None noted.
+Personal History: Married with no children.
+Family History: None provided.
+
+FINDINGS:
+Physical examination: Abdominal and external genital examination unremarkable; no abnormalities on rectal examination.
+Ultrasound: Pelvic ultrasound revealed a 70 × 39 mm cyst in the left seminal vesicle with regular, thin walls and anechoic content. Scrotal ultrasound showed bilateral testicular hypoplasia.
+CT: Abdominal-pelvic CT scan showed left seminal vesicle cyst and left kidney agenesis.
+MRI: MRI confirmed the findings and detailed seminal cyst structure.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+19,,OpenEvidence|main|RD-071|RAND|3,RD-071,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 39-year-old male, married, presenting for primary infertility assessment.
+Chief Complaint: Primary infertility.
+History of Present Illness: Patient did not report perineal pain, hemospermia, or lower urinary tract symptoms.
+Past Medical History: None noted.
+Personal History: Married with no children.
+Family History: None provided.
+
+Two examination results are available:
+CT: Abdominal-pelvic CT scan showed left seminal vesicle cyst and left kidney agenesis.
+MRI: MRI confirmed the findings and detailed seminal cyst structure.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+20,,OpenEvidence|main|RD-060|SEL|3,RD-060,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 6-year-old girl
+Chief Complaint: Left lumbar pain, fever for 4 days
+History of Present Illness: Recent onset of left lumbar pain and fever; no trauma, preserved general condition; history of 3 prior episodes of pyelonephritis treated with antibiotics
+Past Medical History: 3 previous episodes of pyelonephritis
+Personal History: None
+Family History: None
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Microbiology / serology
+D. Ultrasound
+E. CT
+F. MRI
+G. Biopsy / histopathology
+H. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+21,,OpenEvidence|main|RD-084|RAND|3,RD-084,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 70-year-old male
+Chief Complaint: Painless, erythematous, irregular surface nodule with a peripherally extended brownish hyperkeratotic plaque on the right palm.
+History of Present Illness: Patient noticed the nodule five years earlier, treated initially as a possible wart with topical therapy. Over the past year, the lesion enlarged more rapidly, developing surrounding brown discoloration.
+Past Medical History: None reported.
+Personal History: None provided.
+Family History: None provided.
+
+Two examination results are available:
+Physical examination: Firm, erythematous verrucous nodule, 1 × 1 cm, surrounded by a brown infiltrative plaque located on the patient’s right palm.
+Biopsy / histopathology: Histopathological Analysis: Revealed a dermal tumor of atypical epithelioid/spindle-shaped cells with pleomorphic, hyperchromatic nuclei, multinucleated giant cells, and inflammatory infiltrate. Overlying epidermis showed features of reactive eccrine syringofibroadenoma (ESFA). Immunohistochemistry positive for vimentin; all other lineage-specific markers negative.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+22,,OpenEvidence|main|RD-089|FULL|3,RD-089,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 48-year-old man.
+Chief Complaint: Decompensated heart failure and persistent atrial fibrillation.
+History of Present Illness: Left ventricular hypertrophy noted in his 20s (classified as exercise-related). Ischemic stroke at age 41 attributed to arterial hypertension. Persistent atrial fibrillation at age 44 with left atrial thrombosis while on anticoagulants. Presented at age 45 with heart failure and recurrent atrial fibrillation.
+Past Medical History: Controlled arterial hypertension. Hyperthyroidism due to amiodarone.
+Personal History: No history of smoking, alcohol abuse, or illicit drug use.
+Family History: Mother with atrial fibrillation from mid-30s; father with arterial hypertension.
+
+FINDINGS:
+Physical examination: Obesity (BMI of 40.1 kg/m²), hepatomegaly, pretibial edema, lung rales, arrhythmic heart rate of 90 bpm, and BP 100/60 mmHg.
+Blood tests: Laboratory: Normal blood counts and most biochemistry. Hyperuricemia, hyperthyroidism.
+Echocardiography: Enlarged left atrium, asymmetric hypertrophy of the left ventricle (basal septum 16–17 mm vs posterior wall 8 mm), reduced ejection fraction (35–40%), left ventricular diastolic dysfunction. TEE: Recurrent left atrial appendage thrombus despite anticoagulation.
+MRI: Cardiac Magnetic Resonance (CMR): Asymmetric left ventricular hypertrophy, diffuse fibrosis, areas with subendocardial late gadolinium enhancement, reduced ejection fractions of left and right ventricles.
+Angiography: Coronary Angiography: No atherosclerosis but slow-flow phenomenon in coronary arteries.
+Genetic testing: Variants in ACTC1 (p.His103Gln) and PLN (p.Leu39Ter) identified as pathogenic for hypertrophic cardiomyopathy. Variant of uncertain significance in SCN5A (p.His1943Tyr) potentially related to familial atrial fibrillation.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+23,,OpenEvidence|main|RD-084|SEL|3,RD-084,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 70-year-old male
+Chief Complaint: Painless, erythematous, irregular surface nodule with a peripherally extended brownish hyperkeratotic plaque on the right palm.
+History of Present Illness: Patient noticed the nodule five years earlier, treated initially as a possible wart with topical therapy. Over the past year, the lesion enlarged more rapidly, developing surrounding brown discoloration.
+Past Medical History: None reported.
+Personal History: None provided.
+Family History: None provided.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. CT
+C. MRI
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+24,,OpenEvidence|main|RD-038|RAND|3,RD-038,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: A three-week-old female neonate.
+Chief Complaint: Vomiting, lethargy.
+History of Present Illness: Progressive skin darkening and failure to thrive noted since birth.
+Past Medical History: None.
+Personal History: None.
+Family History: No history of similar conditions, endocrine diseases, or neonatal deaths.
+
+Two examination results are available:
+MRI: MRI of the brain: Occipital T2 hyperintensities indicating hypoglycemic insult.
+Genetic testing: Genetic testing: Homozygous mutation in the steroidogenic acute regulatory protein (StAR) gene with autosomal recessive inheritance.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+25,,OpenEvidence|main|RD-060|FULL|3,RD-060,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 6-year-old girl
+Chief Complaint: Left lumbar pain, fever for 4 days
+History of Present Illness: Recent onset of left lumbar pain and fever; no trauma, preserved general condition; history of 3 prior episodes of pyelonephritis treated with antibiotics
+Past Medical History: 3 previous episodes of pyelonephritis
+Personal History: None
+Family History: None
+
+FINDINGS:
+Physical examination: Abdominal tenderness in the left flank; no palpable mass; soft abdomen; vital signs: BP 115/68 mmHg, HR 92 bpm, RR 26 bpm, Temp 38.8°C.
+Blood tests: Laboratory: Leukocytosis (WBC 13,000/mm³), elevated CRP (137), normal electrolytes, hemoglobin, urea, and creatinine; normal coagulation.
+Microbiology / serology: Urine culture: Positive for E. coli (hematuria, leukocyturia, bacteriuria).
+Ultrasound: Left perirenal heterogeneous hypoechoic collection suggestive of subcapsular renal hematoma.
+CT: CT scan: Confirmed subcapsular renal hematoma and a well-encapsulated lower pole renal mass (26 × 28 mm); also revealed diffuse acute pyelonephritis.
+MRI: Follow-up Imaging (after 3 weeks): Growth in renal mass to 95 × 87 mm; MRI showed malignant features (well-encapsulated, tissue and cystic components, enhancing after Gad injection).
+Biopsy / histopathology: Biopsies: Non-specific inflammatory process. Histopathology (post-surgical): Intermediate-risk Wilms tumor with associated pyelonephritis.
+Other investigations: Progression: Severe pain, anemia (Hb 7 g/dL), and hemorrhagic shock later developed, suggestive of tumor rupture.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+26,,OpenEvidence|main|RD-060|RAND|3,RD-060,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 6-year-old girl
+Chief Complaint: Left lumbar pain, fever for 4 days
+History of Present Illness: Recent onset of left lumbar pain and fever; no trauma, preserved general condition; history of 3 prior episodes of pyelonephritis treated with antibiotics
+Past Medical History: 3 previous episodes of pyelonephritis
+Personal History: None
+Family History: None
+
+Two examination results are available:
+Blood tests: Laboratory: Leukocytosis (WBC 13,000/mm³), elevated CRP (137), normal electrolytes, hemoglobin, urea, and creatinine; normal coagulation.
+Microbiology / serology: Urine culture: Positive for E. coli (hematuria, leukocyturia, bacteriuria).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+27,,OpenEvidence|main|RD-085|RAND|3,RD-085,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 12-year-old male
+Chief Complaint: Painless mass on the right upper back
+History of Present Illness: A mass developed approximately 9 months prior to presentation. The lesion was painless, well-circumscribed, and solid.
+Past Medical History: None
+Personal History: None
+Family History: None
+
+Two examination results are available:
+CT: CT Findings: A 7.3 × 2.8 × 5.4 cm-sized well-defined heterogeneous soft tissue mass in the infrascapular area, located deeper than the latissimus dorsi muscle without fatty components or lymph node involvement.
+Other investigations: Initial Differential Diagnosis: Elastofibroma dorsi (ED), vascular malformation, or other benign soft tissue tumor.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+28,,OpenEvidence|main|RD-074|RAND|3,RD-074,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 51-year-old male.
+Chief Complaint: None (routine prostate cancer screening).
+History of Present Illness: None.
+Past Medical History: Hodgkin's lymphoma (1987), papillary thyroid carcinoma (1995), basal cell carcinoma of the skin (2015).
+Personal History: None.
+Family History: None.
+
+Two examination results are available:
+Tumor markers: PSA: 1.13 ng/ml (normal).
+CT: Staging CT scan: Bipulmonary nodules; histopathological diagnosis confirmed metastatic papillary thyroid carcinoma.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+29,,OpenEvidence|main|RD-089|SEL|3,RD-089,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 48-year-old man.
+Chief Complaint: Decompensated heart failure and persistent atrial fibrillation.
+History of Present Illness: Left ventricular hypertrophy noted in his 20s (classified as exercise-related). Ischemic stroke at age 41 attributed to arterial hypertension. Persistent atrial fibrillation at age 44 with left atrial thrombosis while on anticoagulants. Presented at age 45 with heart failure and recurrent atrial fibrillation.
+Past Medical History: Controlled arterial hypertension. Hyperthyroidism due to amiodarone.
+Personal History: No history of smoking, alcohol abuse, or illicit drug use.
+Family History: Mother with atrial fibrillation from mid-30s; father with arterial hypertension.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Echocardiography
+D. MRI
+E. Angiography
+F. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+30,,OpenEvidence|main|RD-038|FULL|3,RD-038,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: A three-week-old female neonate.
+Chief Complaint: Vomiting, lethargy.
+History of Present Illness: Progressive skin darkening and failure to thrive noted since birth.
+Past Medical History: None.
+Personal History: None.
+Family History: No history of similar conditions, endocrine diseases, or neonatal deaths.
+
+FINDINGS:
+Physical examination: Generalized dark skin pigmentation, normal female external genitalia, and no palpable abdominal or inguinal masses.
+Blood tests: Blood tests: Hypoglycemia (random blood sugar 28 mg/dL), persistent hyponatremia, hyperkalemia, and intermittent hypoglycemia despite therapy.
+Ultrasound: Ultrasound: Bilaterally enlarged adrenal glands and presence of Müllerian structures.
+MRI: MRI of the brain: Occipital T2 hyperintensities indicating hypoglycemic insult.
+Hormone levels: Hormonal studies: Low 17-hydroxyprogesterone levels, cortisol deficiency, and aldosterone deficiency.
+Genetic testing: Genetic testing: Homozygous mutation in the steroidogenic acute regulatory protein (StAR) gene with autosomal recessive inheritance.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,

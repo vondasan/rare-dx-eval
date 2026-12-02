@@ -1,0 +1,48 @@
+finding_category,GPT_share_of_SEL,Gemini_share_of_SEL,Claude_share_of_SEL
+Biopsy / histopathology,0.3533,0.3667,0.3600
+Physical examination,0.1767,0.2033,0.2067
+Blood tests,0.2000,0.1767,0.1533
+MRI,0.1867,0.1733,0.1467
+Genetic testing,0.1733,0.1233,0.1700
+CT,0.1233,0.1100,0.1300
+Ultrasound,0.1133,0.1000,0.0800
+Other investigations,0.0533,0.0967,0.0700
+X-ray,0.0733,0.0767,0.0633
+CT scan,0.0567,0.0700,0.0667
+Imaging,0.0400,0.0567,0.0433
+Microbiology / serology,0.0400,0.0333,0.0600
+Echocardiography,0.0333,0.0333,0.0433
+Eye examination,0.0333,0.0333,0.0367
+Angiography,0.0233,0.0300,0.0367
+Autoantibodies / immunology,0.0367,0.0200,0.0300
+Body fluid analysis,0.0267,0.0233,0.0333
+Endocrine tests,0.0267,0.0267,0.0233
+Endoscopy,0.0200,0.0267,0.0300
+Hormone levels,0.0267,0.0200,0.0200
+Neurophysiology (EEG/EMG/NCS),0.0200,0.0200,0.0200
+Bone marrow examination,0.0033,0.0300,0.0100
+Karyotype and genetic testing,0.0100,0.0100,0.0100
+Flow Cytometry,0.0100,0.0100,0.0100
+Needle biopsy with genetic analysis,0.0100,0.0100,0.0100
+Spine imaging and sputum tests,0.0100,0.0100,0.0100
+BAL metagenomic sequencing,0.0100,0.0100,0.0100
+HIV and hepatitis tests,0.0100,0.0100,0.0100
+Mass spectrometry of biopsy tissue,0.0100,0.0100,0.0100
+Optical coherence tomography,0.0100,0.0100,0.0100
+Microbiology and pathology,0.0100,0.0100,0.0100
+Panoramic X-ray,0.0100,0.0100,0.0067
+Blood cultures,0.0100,0.0033,0.0100
+CSF analysis,0.0067,0.0100,0.0067
+Fine-needle aspiration,0.0100,0.0033,0.0067
+Flow cytometry,0.0000,0.0000,0.0167
+Metagenomic sequencing (blood and liver),0.0033,0.0033,0.0100
+Tumor markers,0.0033,0.0100,0.0033
+Brain and adrenal imaging,0.0067,0.0100,0.0000
+Cone beam CT,0.0100,0.0000,0.0033
+Surgical / operative findings,0.0000,0.0000,0.0100
+Blood and hormone tests,0.0033,0.0033,0.0000
+Examination Under Anesthesia (EUA),0.0000,0.0033,0.0000
+Echocardiography and pituitary MRI,0.0033,0.0000,0.0000
+Pulmonary function tests,0.0000,0.0033,0.0000
+HIV and coccidioidomycosis tests,0.0033,0.0000,0.0000
+Macular OCT and electroretinography,0.0000,0.0000,0.0033

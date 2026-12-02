@@ -1,0 +1,492 @@
+pmcid,system,gold,eligible,reasons,stem_leak_phrases,menu_size
+PMC11321471,Digestive System,Gastrointestinal Stromal Tumor (GIST),1,,,5
+PMC11331560,"Blood, Heart and Circulation",Takotsubo cardiomyopathy (TCM) secondary to ischemic stroke affecting the insular cortex,1,,,6
+PMC11333776,Brain and Nerves,Delayed recovery of consciousness due to hydrocephalus from VP shunt malfunction,0,answer_in_stem;diagnosis_statement_in_stem;menu_lt_4,hydrocephalus,3
+PMC11342857,Digestive System,Gastric schwannoma,1,,,5
+PMC11347276,Digestive System,Inflammatory Myofibroblastic Tumor (IMT) in sigmoid colon,1,,,4
+PMC11348727,Lungs and Breathing,Pulmonary Alveolar Proteinosis (PAP) secondary to Bacillus megaterium infection,1,,,6
+PMC11351560,Male Reproductive System,"Complete Androgen Insensitivity Syndrome (CAIS) due to a novel AR gene variant (c.2108C>A, p.Ser703Tyr)",1,,,4
+PMC11352849,"Blood, Heart and Circulation",Gaucher Disease Type 3,1,,,9
+PMC11352915,"Bones, Joints and Muscles",Post-COVID Polymyositis,1,,,6
+PMC11353823,"Blood, Heart and Circulation",Miliary tuberculosis with secondary hemophagocytic lymphohistiocytosis (HLH),1,,,6
+PMC11353973,Digestive System,Seronegative Autoimmune Hepatitis with Cirrhotic Evolution associated with Celiac Disease (CeD) and Obesity,1,,,7
+PMC11355980,"Bones, Joints and Muscles",Lingual Tuberculosis secondary to Pott’s Disease in the absence of pulmonary tuberculosis,0,answer_in_stem,tuberculosis,4
+PMC11356772,"Blood, Heart and Circulation",Atypical plasma cell leukemia,1,,,7
+PMC11358852,Digestive System,Hepatic and peritoneal hydatid cysts (hydatid cyst disease),0,menu_lt_4,,3
+PMC11359919,Eyes and Vision,Bartonella neuroretinitis (cat-scratch disease),1,,,10
+PMC11361325,Brain and Nerves,Iatrogenic botulism,0,menu_lt_4,,3
+PMC11363995,Digestive System,Small bowel neuroendocrine tumor (NET) causing ileal obstruction,1,,,6
+PMC11365461,Immune System,Melioidosis complicated by hemophagocytic lymphohistiocytosis (HLH),0,unparseable;menu_lt_4,,0
+PMC11366209,Digestive System,Superior mesenteric artery syndrome and nutcracker syndrome,0,menu_lt_4,,3
+PMC11366418,Brain and Nerves,Cryptococcal meningitis and tubercular meningitis co-infection in the setting of AIDS,0,diagnosis_statement_in_stem,,7
+PMC11367131,"Bones, Joints and Muscles",Stiff Person Syndrome (SPS),1,,,6
+PMC11367528,Immune System,Lymphadenopathic sporotrichosis,1,,,5
+PMC11368574,Digestive System,Benign appendiceal mucocele,1,,,6
+PMC11368709,Endocrine System,Congenital Lipoid Adrenal Hyperplasia (CLAH),1,,,6
+PMC11372572,Digestive System,Duodenal pseudo-tumoral tuberculosis,0,answer_in_stem,tuberculosis,6
+PMC11372579,Kidneys and Urinary System,Tubulocystic renal cell carcinoma (RCC),1,,,4
+PMC11372783,Endocrine System,Insulin Autoimmune Syndrome (IAS),0,diagnosis_statement_in_stem,,4
+PMC11373470,Unclassified,Inflammatory pseudotumor (IPT),0,menu_lt_4,,3
+PMC11374134,Brain and Nerves,Language-Predominant Frontotemporal Dementia,1,,,4
+PMC11375620,Digestive System,"Mesenteric panniculitis (MP) with chylous ascites, bilateral chylous pleural effusion, and protein-losing enteropathy (PLE)",0,answer_in_stem;diagnosis_statement_in_stem,chylous ascites;ple,4
+PMC11375912,Kidneys and Urinary System,"Primary adenocarcinoma of the bladder (moderately differentiated, enteric type)",0,menu_lt_4,,2
+PMC11375955,"Ear, Nose and Throat","Deep neck cellulitis, myositis, and reactive lymphadenitis secondary to *Rothia dentocariosa*",1,,,5
+PMC11378089,Digestive System,Primary hepatic leiomyosarcoma with hepatic and adrenal metastases,1,,,4
+PMC11378093,Digestive System,Mesenteric inflammatory pseudotumor,1,,,5
+PMC11378097,Brain and Nerves,Progressive Paraneoplastic Encephalomyelitis (PEM) due to Hodgkin's lymphoma,1,,,6
+PMC11379423,Brain and Nerves,Medulloblastoma,0,menu_lt_4,,3
+PMC11384651,Endocrine System,Isochromosome Mosaic Turner Syndrome (IMTS) with Hypogonadotropic Hypogonadism and Multiple Meningiomas,1,,,7
+PMC11386941,Digestive System,H-type Tracheoesophageal Fistula (TEF),1,,,5
+PMC11388709,"Blood, Heart and Circulation",Paget-Schroetter Syndrome (Effort Thrombosis),1,,,7
+PMC11392029,Lungs and Breathing,Typical carcinoid tumor of the lung (Grade 1 neuroendocrine tumor),1,,,4
+PMC11392504,Immune System,Kikuchi-Fujimoto Disease (Histiocytic Necrotizing Lymphadenitis),0,diagnosis_statement_in_stem,,5
+PMC11392844,"Skin, Hair and Nails",Acute Generalized Exanthematous Pustulosis (AGEP),0,menu_lt_4,,3
+PMC11393567,Lungs and Breathing,Diffuse Pulmonary Lymphangiomatosis (DLP),0,menu_lt_4,,3
+PMC11393571,Digestive System,Splenic artery pseudoaneurysm secondary to chronic pancreatitis,0,menu_lt_4,,3
+PMC11394467,"Bones, Joints and Muscles",Massive polyostotic intrathoracic fibrous dysplasia originating from the ribs,1,,,5
+PMC11395317,Brain and Nerves,Atypical neurocutaneous melanocytosis with malignant melanoma transformation,1,,,6
+PMC11395475,Unclassified,Hypertrophic Cardiomyopathy (HCM),1,,,6
+PMC11395583,Brain and Nerves,TET3-related Beck–Fahrner Syndrome (TET3-BEFAHRS),1,,,4
+PMC11396144,"Skin, Hair and Nails",Cutaneous myiasis caused by Dermatobia hominis,0,menu_lt_4,,3
+PMC11396201,Brain and Nerves,Juvenile Parkinsonism (JP) associated with a novel homozygous mutation (rs2254562) in the SYNJ1 gene,0,diagnosis_statement_in_stem,,9
+PMC11398731,"Bones, Joints and Muscles",Kienbock's disease (avascular necrosis of the lunate),1,,,4
+PMC11401066,Eyes and Vision,Congenital right optic nerve colobomatous cyst associated with microphthalmos,1,,,4
+PMC11402914,Endocrine System,Primary bilateral adrenal tuberculosis with Addison's disease,0,answer_in_stem,tuberculosis,4
+PMC11403415,Brain and Nerves,Sporadic schwannomatosis with multiple cauda equina schwannomas,1,,,5
+PMC11403891,Male Reproductive System,Testicular seminoma (stage pT2),1,,,5
+PMC11403897,Digestive System,Superior Mesenteric Artery (SMA) Syndrome,0,menu_lt_4,,3
+PMC11403908,Digestive System,Recurrent intramural gastric pseudocysts,1,,,4
+PMC11405080,Brain and Nerves,Vanishing White Matter Disease (VWMD),1,,,5
+PMC11406332,Male Reproductive System,Zinner Syndrome,1,,,4
+PMC11406356,"Skin, Hair and Nails",Erdheim-Chester Disease (ECD),1,,,4
+PMC11406358,Digestive System,Primary small cell carcinoma of the pancreas (SCCP),1,,,4
+PMC11406475,Brain and Nerves,Meningeal sporotrichosis,0,answer_in_stem;diagnosis_statement_in_stem;menu_lt_4,sporotrichosis,3
+PMC11407790,Unclassified,Vulval Leiomyoma,1,,,4
+PMC11410420,Brain and Nerves,Anti-NMDAR encephalitis secondary to an ovarian dermoid cyst,1,,,5
+PMC11410430,"Bones, Joints and Muscles",Intramuscular cysticercosis,1,,,4
+PMC11411574,Kidneys and Urinary System,Classic Bartter Syndrome Type III,1,,,6
+PMC11412278,Digestive System,"Fructose-1,6-Bisphosphatase Deficiency (FBP1 deficiency)",1,,,5
+PMC11412893,"Blood, Heart and Circulation",Barth Syndrome (BTHS) caused by a novel TAFAZZIN (c.778-30_778del) mutation,1,,,5
+PMC11413548,Brain and Nerves,COL4A1-related disorder,1,,,8
+PMC11414548,"Bones, Joints and Muscles",Chronic recurrent multifocal osteomyelitis (CRMO),1,,,5
+PMC11414554,"Bones, Joints and Muscles",FDG-avid synovial herniation pits,0,menu_lt_4,,2
+PMC11414668,Kidneys and Urinary System,Unilateral Multicystic Dysplastic Kidney (MCDK),1,,,4
+PMC11415024,"Bones, Joints and Muscles",Basilar invagination and atlanto-occipital assimilation,0,menu_lt_4,,2
+PMC11415135,Immune System,Kikuchi-Fujimoto Disease (KFD),1,,,6
+PMC11415225,"Blood, Heart and Circulation",Intrahepatic cholestasis of pregnancy (ICP) with postoperative atypical eclampsia,1,,icp,7
+PMC11415612,Mouth and Teeth,Idiopathic Gingival Fibromatosis (IGF),1,,,4
+PMC11415877,Digestive System,Acute gangrenous appendicitis with schistosomiasis (Schistosoma japonicum),0,answer_in_stem,schistosomiasis,6
+PMC11416190,Male Reproductive System,"47,XXY Klinefelter Syndrome",1,,,4
+PMC11416197,Kidneys and Urinary System,Collecting duct renal cell carcinoma (cdRCC),1,,,5
+PMC11416202,"Blood, Heart and Circulation","Co-infections of dengue, leptospirosis, and Salmonella paratyphi A",1,,,5
+PMC11416352,Digestive System,Hepatoblastoma with metastatic pulmonary involvement,1,,,4
+PMC11416458,Lungs and Breathing,Ichthyosis Prematurity Syndrome (IPS),1,,,5
+PMC11416630,Digestive System,Concomitant colonic atresia and long-segment Hirschsprung's disease,0,menu_lt_4,,3
+PMC11416805,Brain and Nerves,Isolated Partial Absence of the Septum Pellucidum,0,menu_lt_4,,3
+PMC11417591,Unclassified,Uterine lymphangioleiomyomatosis,0,answer_in_stem;diagnosis_statement_in_stem;menu_lt_4,lymphangioleiomyomatosis,3
+PMC11417919,"Skin, Hair and Nails",Yellow Nail Syndrome (YNS) complicated by Nocardia cyriacigeorgica pulmonary infection,1,,,6
+PMC11418106,"Bones, Joints and Muscles",Jeune Syndrome,1,,,7
+PMC11418237,"Blood, Heart and Circulation",Behçet's disease with pulmonary artery aneurysm,1,,,4
+PMC11419586,Immune System,Wiskott-Aldrich Syndrome (WAS),1,,,6
+PMC11419775,Digestive System,Primary yolk sac tumor (YST) of the liver,1,,,5
+PMC11420636,Lungs and Breathing,Intralobar pulmonary sequestration (ILS) of the left lower lobe with an associated aberrant systemic artery aneurysm,0,menu_lt_4,,2
+PMC11421273,Endocrine System,Unicentric hyaline vascular type Castleman disease,1,,,4
+PMC11421276,Brain and Nerves,Extra-neural grade III ependymoma of the right thigh,1,,,4
+PMC11421287,"Bones, Joints and Muscles",Reversible sertraline-associated mitochondrial dysfunction mimicking Multiple Acyl-CoA Dehydrogenase Deficiency (MADD),0,menu_lt_4,madd,3
+PMC11421474,Brain and Nerves,Giant cerebral tuberculoma,0,menu_lt_4,,3
+PMC11421877,Kidneys and Urinary System,Advanced anti-glomerular basement membrane (anti-GBM) nephritis with chronic kidney disease stage 5 (CKD5) and associated hypertension-induced posterior reversible encephalopathy syndrome (PRES),1,,,6
+PMC11422092,Brain and Nerves,Listeria monocytogenes meningitis,1,,,4
+PMC11424757,Digestive System,Moderately differentiated adenocarcinoma of the appendix,1,,,4
+PMC11424762,"Bones, Joints and Muscles",Isolated intermuscular hydatid cyst in the posterior left thigh,0,menu_lt_4,,3
+PMC11424893,Unclassified,Primary cardiac angiosarcoma with pulmonary metastasis,0,menu_lt_4,,2
+PMC11424908,Kidneys and Urinary System,Infected urachal cyst (type C),1,,,4
+PMC11424909,Brain and Nerves,Nonsecreting suprasellar ectopic pituitary adenoma,1,,,4
+PMC11424937,Eyes and Vision,Retinoblastoma,1,,,5
+PMC11425150,Lungs and Breathing,Cystic Fibrosis (CF) due to c.1029del (p.Cys343Ter) mutation on Exon 8 of the CFTR gene,1,,,4
+PMC11425151,Digestive System,Enterolithiasis causing small bowel obstruction,1,,,4
+PMC11426170,Kidneys and Urinary System,PR3-ANCA-positive renal-limited granulomatosis with polyangiitis (GPA),0,diagnosis_statement_in_stem,,4
+PMC11426307,"Bones, Joints and Muscles",Hydatid cyst in the right thigh,1,,,5
+PMC11426923,Brain and Nerves,Paraneoplastic motor neuron disease,1,,,6
+PMC11428674,Brain and Nerves,"High-Grade Glioma, Not Elsewhere Classified (HGG NEC)",1,,,4
+PMC11431129,Immune System,Thymoma associated with myasthenia gravis and Good's syndrome,1,,,6
+PMC11431636,"Bones, Joints and Muscles",1. Locally advanced intrahepatic cholangiocarcinoma. 2. Solitary bone plasmacytoma of T11 vertebra,1,,,4
+PMC11433704,Digestive System,Follicular Cholangitis,1,,,5
+PMC11433725,Digestive System,Atezolizumab-induced UC-mimicking colitis,1,,,5
+PMC11433750,Eyes and Vision,Parinaud Oculoglandular Syndrome secondary to Cat-Scratch Disease,1,,,5
+PMC11434546,Eyes and Vision,Granulomatosis with polyangiitis (GPA) with isolated ocular involvement,1,,,4
+PMC11437612,"Blood, Heart and Circulation",Antiphospholipid syndrome,1,,,5
+PMC11437698,"Bones, Joints and Muscles",Benign abdominal cavity leiomyomas,0,menu_lt_4,,3
+PMC11438519,Brain and Nerves,Psychotic disorder due to a frontal lobe meningioma,0,menu_lt_4,,2
+PMC11439192,"Blood, Heart and Circulation",Nintedanib-induced nonimmune-mediated thrombocytopenia,0,diagnosis_statement_in_stem,,6
+PMC11439479,Unclassified,Complete molar pregnancy,1,,,4
+PMC11441845,Brain and Nerves,Glioblastoma NOS,1,,,4
+PMC11444798,"Blood, Heart and Circulation",Chronic lymphocytic leukemia (CLL) and concurrent extramedullary plasmacytoma,0,diagnosis_statement_in_stem,,4
+PMC11444809,Endocrine System,Acute quadriparesis due to severe hypokalemia caused by primary hyperaldosteronism (left adrenal tumor),1,,,4
+PMC11446496,"Bones, Joints and Muscles",High-grade dedifferentiated chondrosarcoma (DDCS),0,menu_lt_4,,3
+PMC11446498,"Bones, Joints and Muscles",Closed spinal dysraphism with associated anomalies,1,,,4
+PMC11446622,Lungs and Breathing,Dasatinib-induced bilateral chylothorax,0,menu_lt_4,,3
+PMC11447345,Brain and Nerves,Choroid plexus carcinoma of the third ventricle (WHO grade III) causing obstructive hydrocephalus,1,,,6
+PMC11447576,"Bones, Joints and Muscles",Intramuscular hydatid cyst,1,,,5
+PMC11448466,Digestive System,Wilson's Disease (WD),1,,,5
+PMC11450233,"Skin, Hair and Nails",Benign giant phyllodes tumors,0,menu_lt_4,,2
+PMC11450494,Kidneys and Urinary System,Tubulocystic renal cell carcinoma (TRCC),0,answer_in_stem,renal cell carcinoma,5
+PMC11452076,"Blood, Heart and Circulation",AL-lambda (light-chain) amyloidosis,1,,,5
+PMC11453173,Kidneys and Urinary System,Peritoneal dialysis catheter-associated infection due to Mycobacterium abscessus,1,,,5
+PMC11453286,Endocrine System,Thyroid tuberculosis,0,multi_case_report;answer_in_stem,tuberculosis,7
+PMC11455270,"Blood, Heart and Circulation",Atypical Hemolytic Uremic Syndrome (aHUS),0,diagnosis_statement_in_stem,,6
+PMC11456260,Brain and Nerves,Pituitary macroadenoma,1,,,4
+PMC11456410,Digestive System,Duodenal Atresia,0,answer_in_stem,duodenal atresia,5
+PMC11456782,"Blood, Heart and Circulation",Abernethy malformation (Type 1b),1,,,5
+PMC11456814,"Ear, Nose and Throat",Parotid gland MALT lymphoma with extensive amyloid deposition,1,,,7
+PMC11456914,"Blood, Heart and Circulation",Intravascular large B-cell lymphoma (IVLBCL) with pulmonary involvement,1,,,10
+PMC11456956,Brain and Nerves,Corpus callosal agenesis with subependymal gray matter heterotopia and bilateral eye coloboma,0,menu_lt_4,,3
+PMC11457914,"Bones, Joints and Muscles",Poorly differentiated sarcoma,0,diagnosis_statement_in_stem,,4
+PMC11458212,"Bones, Joints and Muscles",Benign osteochondroma,1,,,6
+PMC11458929,Lungs and Breathing,Autoimmune Pulmonary Alveolar Proteinosis (PAP),1,,,4
+PMC11458935,Brain and Nerves,D6-D7 intradural extramedullary spinal schwannoma,1,,,6
+PMC11459333,"Skin, Hair and Nails",Fever of unknown origin (FUO) secondary to panniculitis,0,vague_or_uncertain_label,,5
+PMC11459453,Lungs and Breathing,Right pulmonary venous occlusion,0,menu_lt_4,,3
+PMC11460248,Brain and Nerves,Miliary tuberculosis with central nervous system involvement (tuberculous meningitis and tuberculomas),1,,,6
+PMC11460368,Male Reproductive System,Intrauterine fallopian tube incarceration with Asherman syndrome and bilateral tubal pathology secondary to uterine perforation after vacuum aspiration,1,,,4
+PMC11460622,Endocrine System,Pediatric Adrenocortical Carcinoma (ACC),1,,,5
+PMC11460629,"Bones, Joints and Muscles",Advanced hepatocellular carcinoma with appendicular bone metastases,0,diagnosis_statement_in_stem,,5
+PMC11461031,Mouth and Teeth,Unicystic ameloblastoma,0,menu_lt_4,,3
+PMC11461041,"Skin, Hair and Nails",Erythroderma secondary to Pfizer-BioNTech COVID-19 vaccination,0,menu_lt_4,,2
+PMC11461934,"Bones, Joints and Muscles",Malignant perivascular epithelioid cell tumor (PEComa),1,,,7
+PMC11461944,Digestive System,Pfannenstiel incisional hernia,0,menu_lt_4,,3
+PMC11461951,Lungs and Breathing,Primary Extraskeletal Ewing Sarcoma of the lung,1,,,5
+PMC11461952,Immune System,"Unicentric Castleman Disease (UCD), vascular hyaline type",1,,,5
+PMC11461971,Brain and Nerves,"Diprosopus tetrophthalmus with acrania, spinal bifida, and bilateral club foot",1,,,5
+PMC11461972,"Bones, Joints and Muscles",Chlamydia trachomatis-associated reactive arthritis (ReA),1,,,4
+PMC11461979,Digestive System,Rectovaginal fistula due to rectal tuberculosis,0,answer_in_stem,rectovaginal fistula,6
+PMC11462035,Brain and Nerves,Cryptococcal meningitis with cryptococcal pneumonia,1,,,5
+PMC11462055,Lungs and Breathing,Inflammatory Myofibroblastic Tumor (IMT),1,,,5
+PMC11462620,Unclassified,Cardiac diffuse large B-cell lymphoma (DLBCL) with congestive heart failure,0,menu_lt_4,,3
+PMC11462689,"Blood, Heart and Circulation",Pseudohyperkalemia due to pneumatic tube transport in AML with extreme leukocytosis,0,diagnosis_statement_in_stem;menu_lt_4,,3
+PMC11465045,Brain and Nerves,Presacral ganglioneuroma,1,,,5
+PMC11465054,"Bones, Joints and Muscles",Inflammatory Myofibroblastic Tumor (IMT) of the left thigh,1,,,6
+PMC11465060,Brain and Nerves,Chronic phase of Hemiconvulsion-Hemiplegia-Epilepsy syndrome,0,menu_lt_4,,3
+PMC11465097,Lungs and Breathing,Pulmonary hydatid cyst,0,menu_lt_4,,2
+PMC11465499,Eyes and Vision,Isolated ocular relapse of leukemia with progression to leukemic infiltrative optic neuropathy,1,,,4
+PMC11465958,"Bones, Joints and Muscles",Burkholderia pseudomallei-induced shoulder septic arthritis (melioidosis),1,,,4
+PMC11467558,"Blood, Heart and Circulation",Multisystem Langerhans Cell Histiocytosis (MS-LCH) with risk organ involvement,1,,,5
+PMC11467586,Male Reproductive System,Noncommunicating right-sided rudimentary uterine horn pregnancy,0,menu_lt_4,,3
+PMC11470822,"Blood, Heart and Circulation",Multibacillary borderline lepromatous leprosy with bone marrow involvement,1,,,4
+PMC11471037,Brain and Nerves,Post-Dengue Parsonage-Turner Syndrome (PTS),1,,,4
+PMC11471186,"Bones, Joints and Muscles",Acute Docetaxel-Induced Myositis,1,,,4
+PMC11471654,Digestive System,Gastrointestinal tuberculosis with ileocecal perforation and HIV infection,1,,,6
+PMC11471678,"Skin, Hair and Nails",Septic arthritis due to azole-resistant Fusarium solani species complex (FSSC),0,answer_in_stem;diagnosis_statement_in_stem;menu_lt_4,fssc;septic arthritis,3
+PMC11472030,Brain and Nerves,Mature ganglioneuroma,0,menu_lt_4,,3
+PMC11472140,Brain and Nerves,Dengue encephalitis with mixed movement disorders,1,,,5
+PMC11472352,Brain and Nerves,Gestational choriocarcinoma with multiple lung metastases and cerebral venous thrombosis,1,,,4
+PMC11475890,Digestive System,Achalasia,1,,,6
+PMC11476505,Brain and Nerves,SYNE1-associated autosomal recessive spinocerebellar ataxia (SCAR8),1,,,5
+PMC11477508,Eyes and Vision,Axenfeld-Rieger Syndrome (ARS) caused by a novel FOXC1 gene mutation,0,diagnosis_statement_in_stem;menu_lt_4,,3
+PMC11477548,"Skin, Hair and Nails",Kabuki syndrome,1,,,5
+PMC11479426,"Skin, Hair and Nails",Hailey-Hailey Disease,0,menu_lt_4,,3
+PMC11480700,"Blood, Heart and Circulation","Pentalogy of Cantrell with ectopia cordis, gastroschisis, and cystic hygroma",0,diagnosis_statement_in_stem,,4
+PMC11480928,"Blood, Heart and Circulation",Niemann-Pick disease type C2,1,,,5
+PMC11482487,Digestive System,Metachronous pancreatic metastasis of esophageal squamous cell carcinoma,1,,,4
+PMC11483140,Immune System,Systemic Epstein-Barr virus-positive diffuse large B-cell lymphoma (EBV+ DLBCL) with secondary hemophagocytic lymphohistiocytosis (HLH),1,,,6
+PMC11483141,Male Reproductive System,BCG-induced granulomatous epididymo-orchitis,0,diagnosis_statement_in_stem,,7
+PMC11483161,"Bones, Joints and Muscles",Dyggve-Melchior-Clausen Syndrome (DMC Syndrome),1,,,6
+PMC11483682,Unclassified,Pericardial effusion causing dysphagia and subsequent cardiac tamponade,1,,,6
+PMC11484529,"Bones, Joints and Muscles",Weill-Marchesani Syndrome Type 2 (WMS Type 2),1,,,4
+PMC11487618,"Ear, Nose and Throat",Non-keratinizing undifferentiated nasopharyngeal carcinoma (Case 1: T3N2M0; Case 2: T4N2M0),0,multi_case_report,,7
+PMC11488397,Male Reproductive System,Herlyn-Werner-Wunderlich syndrome with diffuse bilateral adenomyosis,0,menu_lt_4,,3
+PMC11488398,Lungs and Breathing,Primary pleural hydatidosis,1,,,7
+PMC11488400,Kidneys and Urinary System,Malignant Sacrococcygeal Yolk Sac Tumor (Stage 3),1,,,6
+PMC11488402,Brain and Nerves,Congenital hypoplasia of the left internal carotid artery with ischemic stroke,0,menu_lt_4,,3
+PMC11488404,Endocrine System,Primary adrenal hydatid cyst,1,,,5
+PMC11488405,"Bones, Joints and Muscles",Sternal tuberculosis,1,,,6
+PMC11489070,Brain and Nerves,Atypical Dravet Syndrome (DS),1,,,4
+PMC11489327,"Skin, Hair and Nails",Disseminated Coccidioidomycosis caused by *Coccidioides posadasii*,0,answer_in_stem,coccidioidomycosis,7
+PMC11489862,"Blood, Heart and Circulation",Primary Hemophagocytic Lymphohistiocytosis (HLH) associated with NBAS gene variants,1,,,5
+PMC11490280,Digestive System,Acute mesenteric ischemia due to mesenteric venous thrombosis compounded by a hypercoagulable state from metastatic neuroendocrine tumor and Salmonella-associated inflammation,1,,,5
+PMC11490726,Digestive System,Acute cholecystitis with liver hydatid cysts,1,,,4
+PMC11490736,"Bones, Joints and Muscles",Sacral spinal ganglioglioma (WHO grade I),0,menu_lt_4,,3
+PMC11491145,"Blood, Heart and Circulation",Chronic Lymphocytic Leukemia (CLL) with Monoclonal Gammopathy and Autoimmune Hemolysis,1,,,5
+PMC11491658,"Ear, Nose and Throat",Well-differentiated G1 neuroendocrine tumor (NET) of the middle ear with indeterminate pulmonary nodules,1,,,5
+PMC11492432,Male Reproductive System,Diffuse large B-cell lymphoma of the testis,1,,,6
+PMC11492433,Kidneys and Urinary System,Adult nephroblastoma (Wilms' tumor),1,,,4
+PMC11493534,Brain and Nerves,Benign thoracic schwannoma,0,menu_lt_4,,3
+PMC11496127,Unclassified,Bronchogenic cyst in the interatrial septum,1,,,6
+PMC11496205,Digestive System,Secondary Budd-Chiari Syndrome (BCS) caused by a hepatic hydatid cyst,1,,,6
+PMC11496249,"Skin, Hair and Nails",Cryptococcoid Sweet syndrome (cSS),1,,,5
+PMC11497123,"Blood, Heart and Circulation",Double aortic arch with symptomatic vascular ring,0,multi_case_report;menu_lt_4,,2
+PMC11497857,Unclassified,Streptococcus intermedius infective endocarditis (IE) with brain and lung abscesses,1,,,6
+PMC11498970,"Bones, Joints and Muscles",Cervical spinal epidural hematoma (C3-T1),1,,,4
+PMC11499305,"Skin, Hair and Nails",Idiopathic Trachyonychia (Twenty-Nail Dystrophy),0,menu_lt_4,,3
+PMC11501102,Lungs and Breathing,Pulmonary nocardiosis,0,diagnosis_statement_in_stem;menu_lt_4,,3
+PMC11503294,"Skin, Hair and Nails",Undifferentiated Pleomorphic Sarcoma (UPS) with associated Reactive Eccrine Syringofibroadenoma,1,,,4
+PMC11503393,"Blood, Heart and Circulation",Splenic Angiosarcoma with Bone Marrow Metastases,1,,,5
+PMC11503845,"Bones, Joints and Muscles",Alkaptonuria presenting with bilateral spontaneous Achilles tendon ruptures,1,,,6
+PMC11505447,Endocrine System,Benign insulinoma,1,,,5
+PMC11505654,"Blood, Heart and Circulation",Generalized Arterial Calcification of Infancy (GACI),1,,gaci,6
+PMC11506189,Unclassified,Myocarditis with cardiogenic shock secondary to HHV-6 and Chlamydia pneumoniae,1,,,6
+PMC11506799,Digestive System,Very early onset Crohn’s disease (CD),1,,,8
+PMC11507581,Digestive System,Metabolic dysfunction-associated steatotic liver disease (MASLD) with cirrhosis,1,,,4
+PMC11508138,Brain and Nerves,Schwannoma of the neck,1,,,7
+PMC11509173,Eyes and Vision,"Optic nerve glioblastoma, IDH-wildtype, WHO Grade 4",1,,,5
+PMC11509490,Unclassified,"Low-grade uterine adenosarcoma (UA), stage IA (pT1aNxM0)",1,,,4
+PMC11509802,Brain and Nerves,"Schimmelpenning syndrome with IDH-mutant astrocytoma, WHO grade 3",0,answer_in_stem;diagnosis_statement_in_stem,schimmelpenning syndrome,4
+PMC11509815,Endocrine System,Giant ectopic parathyroid adenoma,1,,,5
+PMC11509835,"Blood, Heart and Circulation",Capnocytophaga canimorsus tricuspid valve infective endocarditis,1,,,7
+PMC11510225,Brain and Nerves,Pontocerebellar hypoplasia with bilateral claustrum absence (congenital anomaly),0,menu_lt_4,,3
+PMC11512452,Brain and Nerves,Metastatic brain tumors and carcinomatous meningitis secondary to lung large cell carcinoma,1,,,6
+PMC11512595,Brain and Nerves,Granulomatosis with polyangiitis (GPA) presenting as pachymeningitis,1,,,5
+PMC11512651,"Blood, Heart and Circulation",Q fever fatigue syndrome,1,,,4
+PMC11512677,Brain and Nerves,Meningomyelocele with hydrocephalus in dizygotic twins,0,menu_lt_4,,3
+PMC11512705,Mouth and Teeth,Florid Cemento-Osseous Dysplasia with secondary osteomyelitis,1,,,4
+PMC11512739,"Blood, Heart and Circulation",Hereditary Spherocytosis (HS) complicated by cholecystolithiasis and splenomegaly,1,,,5
+PMC11512786,Kidneys and Urinary System,Chronic Q fever with crescentic glomerulonephritis and non-cirrhotic portal hypertension,1,,,6
+PMC11513307,Brain and Nerves,EBV-positive CNS lymphoid proliferations (B cell) + EBV-positive NK/T cell lymphoma arising in post-transplantation,0,answer_in_stem;diagnosis_statement_in_stem;menu_lt_4,lymphoma,3
+PMC11513611,"Skin, Hair and Nails",Verrucous carcinoma of the vulva,0,menu_lt_4,,2
+PMC11514048,"Blood, Heart and Circulation",Infective Endocarditis caused by *Elizabethkingia anophelis.*,1,,,7
+PMC11518685,"Bones, Joints and Muscles",Metastatic low-grade endometrial stromal sarcoma (LG-ESS) to the left breast,0,answer_in_stem;diagnosis_statement_in_stem,endometrial stromal sarcoma;lg ess,4
+PMC11520005,Immune System,Paradoxical tuberculosis immune reconstitution inflammatory syndrome (TB-IRIS) with bilateral psoas abscess,0,answer_in_stem;diagnosis_statement_in_stem,tuberculosis,4
+PMC11521446,"Blood, Heart and Circulation",Chronic Myeloid Leukemia (CML) with paraneoplastic digital ischemia and gangrene,1,,,7
+PMC11521537,"Blood, Heart and Circulation",Calciphylaxis,1,,,5
+PMC11521797,Male Reproductive System,"Mixed gonadal dysgenesis with 45,X[2]/46,X,der(Y).ish psu idic(Y)(q11.2)(SRY++,DYZ3++)[38] karyotype",0,answer_in_stem,mixed gonadal dysgenesis,4
+PMC11521799,Kidneys and Urinary System,"Chronic graft-versus-host disease (GVHD) with nephrotic syndrome (membranous nephropathy), renal thrombotic microangiopathy, and non-cirrhotic portal hypertensive ascites",1,,gvhd,5
+PMC11522842,"Blood, Heart and Circulation",Systemic Lupus Erythematosus (SLE),1,,,8
+PMC11523868,Lungs and Breathing,"Coinfection of pulmonary lophomoniasis, tuberculosis, and hydatid cyst",0,answer_in_stem,tuberculosis,6
+PMC11524643,Brain and Nerves,Very-late-onset myasthenia gravis induced by post-COVID-19 condition,1,,,4
+PMC11525124,"Bones, Joints and Muscles",Lipoblastoma,1,,,4
+PMC11526055,Lungs and Breathing,Pulmonary artery aneurysms secondary to Behçet's disease,0,menu_lt_4,,3
+PMC11526311,Digestive System,"Cystic echinococcosis of mesentery due to *Echinococcus granulosus*, complicated by rupture and secondary peritonitis",0,diagnosis_statement_in_stem,,4
+PMC11527655,"Skin, Hair and Nails",Disseminated borrelial lymphocytoma,0,diagnosis_statement_in_stem,,5
+PMC11528231,Brain and Nerves,Grade I temporo-occipital ganglioglioma,1,,,4
+PMC11529157,Male Reproductive System,Prostatic malakoplakia with multidrug-resistant Escherichia coli sepsis,1,,,9
+PMC11529727,Endocrine System,Papillary Thyroid Carcinoma and Sarcoidosis,1,,,5
+PMC11531318,"Blood, Heart and Circulation",Seronegative Catastrophic Antiphospholipid Syndrome (SN-CAPS),0,menu_lt_4,,3
+PMC11532085,"Bones, Joints and Muscles",Sprengel's deformity,0,menu_lt_4,,2
+PMC11532302,Male Reproductive System,Isolated Testicular Tuberculosis,0,answer_in_stem,tuberculosis,8
+PMC11532450,Eyes and Vision,Orbital leiomyoma originating from the Muller muscle,0,menu_lt_4,,3
+PMC11532648,"Bones, Joints and Muscles",Reactive hypoglycemia associated with hypermobile Ehlers-Danlos Syndrome (hEDS),0,answer_in_stem;diagnosis_statement_in_stem,ehlers danlos syndrome;heds;hypermobile ehlers danlos syndrome;reactive hypoglycemia,5
+PMC11532730,Brain and Nerves,Fowler Syndrome,0,menu_lt_4,,2
+PMC11532891,Digestive System,Inflammatory myofibroblastic tumor (IMT),1,,,9
+PMC11533465,Endocrine System,Pelvic-peritoneal pseudotumoral tuberculosis,0,answer_in_stem,tuberculosis,5
+PMC11534438,"Bones, Joints and Muscles",Recurrent post-viral rhabdomyolysis likely associated with variants in the SYNE2 gene,1,,,6
+PMC11534593,"Blood, Heart and Circulation",Hereditary Elliptocytosis due to SPTA1 mutation,1,,,4
+PMC11534721,Lungs and Breathing,Legionella pneumophila and Bordetella bronchiseptica coinfection,0,diagnosis_statement_in_stem,,6
+PMC11535410,Immune System,Stage IV MALT lymphoma,0,answer_in_stem,lymphoma;malt lymphoma,4
+PMC11535851,Brain and Nerves,Possible PML-IRIS,0,answer_in_stem;vague_or_uncertain_label,possible pml iris,4
+PMC11535886,Immune System,Disseminated histoplasmosis with secondary hemophagocytic lymphohistiocytosis (HLH),1,,,7
+PMC11539054,Digestive System,Malignant peritoneal mesothelioma (epithelioid subtype),1,,,5
+PMC11539092,Brain and Nerves,Acute necrotizing encephalopathy (ANE),1,,,5
+PMC11539093,"Bones, Joints and Muscles","Retroperitoneal synovial sarcoma, grade II",1,,,5
+PMC11539358,Brain and Nerves,Acute and severe Marchiafava-Bignami Disease (Type A),1,,,5
+PMC11539902,Kidneys and Urinary System,Stage II Wilms’ tumor (adult nephroblastoma),0,menu_lt_4,,2
+PMC11540108,Lungs and Breathing,Primary Pulmonary Diffuse Large B-Cell Lymphoma (PP-DLBCL),1,,,5
+PMC11540929,Digestive System,HIV infection (category C3) with lichenoid esophagitis,1,,,6
+PMC11542731,"Ear, Nose and Throat",Rhinitis caseosa secondary to rhinolith obstruction,1,,,4
+PMC11543139,Digestive System,Jejunal Atresia,1,,,5
+PMC11543216,Digestive System,Gastrointestinal Langerhans cell histiocytosis (GI LCH),0,menu_lt_4,,3
+PMC11543367,Brain and Nerves,Atypical Guillain-Barré Syndrome (descending variant with bulbar involvement),0,menu_lt_4,,3
+PMC11543969,Brain and Nerves,Cerebral vasoconstriction secondary to galcanezumab administration,0,menu_lt_4,,3
+PMC11544071,Lungs and Breathing,Massive rectal bleeding secondary to intestinal tuberculosis with DIC,0,answer_in_stem,tuberculosis,4
+PMC11544749,Immune System,Late-Onset Systemic Lupus Erythematosus (SLE) with Lupus Nephritis,0,answer_in_stem;diagnosis_statement_in_stem,sle;systemic lupus erythematosus,5
+PMC11545912,Brain and Nerves,Adult-Onset Neuronal Ceroid Lipofuscinosis (NCL) due to a homozygous CLN5 variant,1,,,5
+PMC11546151,"Bones, Joints and Muscles",Fibrodysplasia ossificans progressiva (FOP),0,menu_lt_4,,2
+PMC11546350,"Blood, Heart and Circulation","Sudden cardiac arrest secondary to ruptured, well-calcified giant aneurysm of the LAD coronary artery, likely from undiagnosed Kawasaki disease",0,answer_in_stem,sudden cardiac arrest,4
+PMC11546440,Endocrine System,Postpartum pituitary apoplexy,1,,,5
+PMC11546444,Brain and Nerves,Hypertrophic Inferior Olivary Degeneration (HOD) secondary to infratentorial cavernomas & right orbital cavernous hemangioma,0,menu_lt_4,,2
+PMC11546450,Lungs and Breathing,Pulmonary hypertension secondary to marginal zone non-Hodgkin's lymphoma,1,,,5
+PMC11546455,Lungs and Breathing,Hepatocellular carcinoma (BCLC stage C) with mediastinal lymph node metastases,1,,,4
+PMC11549103,"Skin, Hair and Nails",Acute liver failure secondary to metastatic melanoma,1,,,5
+PMC11549870,Brain and Nerves,Infective endocarditis due to mitral valve prolapse leading to acute ischemic stroke,1,,,6
+PMC11550105,Endocrine System,Isolated secondary adrenal insufficiency (SAI),1,,,5
+PMC11550494,Digestive System,Gastric tuberculosis,1,,,7
+PMC11550622,"Blood, Heart and Circulation",Pseudotumoral portal cavernoma secondary to portal vein thrombosis,1,,,6
+PMC11550625,Immune System,Focal necrotizing Histoplasma capsulatum cervical lymphadenitis without evidence of disseminated disease,1,,,4
+PMC11550647,Brain and Nerves,Cerebral Adrenoleukodystrophy (X-linked),1,,,6
+PMC11550655,Lungs and Breathing,Kartagener's syndrome,0,menu_lt_4,,3
+PMC11550676,Digestive System,Complicated sigmoid diverticulitis with perforation and postoperative anastomotic leakage,1,,,4
+PMC11551071,Unclassified,Anomalous origin of the left anterior descending and left circumflex arteries from the proximal right coronary artery with an absent left main coronary artery,0,menu_lt_4,,3
+PMC11551923,Unclassified,Acute rheumatic fever with cardiac complications,1,,,5
+PMC11552360,Brain and Nerves,"High-grade neuroepithelial tumor with TCF3::BEND2 fusion, NEC",0,diagnosis_statement_in_stem;menu_lt_4,,3
+PMC11552470,"Blood, Heart and Circulation",Acute Superior Mesenteric Artery Embolism (SMAE),1,,,6
+PMC11555239,"Blood, Heart and Circulation",Venous Malformation (VM),0,menu_lt_4,,3
+PMC11555245,"Blood, Heart and Circulation",Metastatic subcutaneous plasmacytoma at the TIVAP site,0,menu_lt_4,,3
+PMC11555302,Digestive System,Eclampsia-induced acute pancreatitis,1,,,4
+PMC11556835,Digestive System,Paracoccidioidomycosis (PCM),0,answer_in_stem,paracoccidioidomycosis,5
+PMC11558033,Digestive System,1. Retained cocaine-filled packets causing bowel obstruction. 2. Appendiceal mucinous adenocarcinoma with peritoneal carcinomatosis,0,menu_lt_4,,3
+PMC11558034,Eyes and Vision,Persistent Fetal Vasculature (PFV)/Persistent Hyperplastic Primary Vitreous (PHPV),0,multi_case_report;menu_lt_4,,2
+PMC11558630,Digestive System,Pancreaticobiliary maljunction with Type 1A choledochal cyst and extrahepatic cholangiocarcinoma,1,,,5
+PMC11558725,"Bones, Joints and Muscles",Dermatomyositis,1,,,9
+PMC11559602,Brain and Nerves,Case 1: Right FNP due to Arachnoid Cyst Case 2: Right FNP due to Neurovascular Compression Case 3: Bilateral FNP due to Lyme Disease,0,multi_case_report;menu_lt_4,,3
+PMC11560283,"Blood, Heart and Circulation","Advanced Hodgkin's lymphoma with hypercalcemia (paraneoplastic syndrome), spinal involvement, and systemic dissemination",1,,,5
+PMC11560885,"Blood, Heart and Circulation",Sorafenib-induced Transient Perivascular Inflammation of the Carotid Artery (TIPIC) syndrome,0,diagnosis_statement_in_stem,,4
+PMC11561697,Lungs and Breathing,Cough-Variant Asthma (CVA),0,diagnosis_statement_in_stem,,7
+PMC11563708,Immune System,Secondary Hemophagocytic Lymphohistiocytosis (HLH),1,,,4
+PMC11564014,Brain and Nerves,Lissencephaly with subcortical band heterotopia (LIS/SBH spectrum),1,,,5
+PMC11564058,"Bones, Joints and Muscles",Mixed connective tissue disease (MCTD),1,,,7
+PMC11565493,Digestive System,Eosinophilic Duodenitis (EOD) causing Iron Deficiency Anemia (IDA),1,,,4
+PMC11568273,Brain and Nerves,Isolated Abducens Nerve Palsy secondary to Chikungunya Infection,1,,,6
+PMC11568805,Brain and Nerves,Pediatric Opioid-Use-Associated Neurotoxicity with Cerebellar Edema (POUNCE Syndrome),0,menu_lt_4,,3
+PMC11569424,Lungs and Breathing,Pulmonary Sarcoidosis,1,,,7
+PMC11570408,Digestive System,Hepatocellular adenoma with β-catenin mutation pathway activation,1,,,5
+PMC11570410,"Bones, Joints and Muscles",Right-sided Poland Syndrome (PS),0,menu_lt_4,,3
+PMC11570475,Brain and Nerves,Neuro-meningeal tuberculosis (tuberculous meningitis with complications of hydrocephalus and vasculitis),0,answer_in_stem,tuberculosis,4
+PMC11570777,"Blood, Heart and Circulation",Primary cardiac myxofibrosarcoma,0,menu_lt_4,,2
+PMC11570888,Eyes and Vision,Adult-Onset Foveomacular Vitelliform Dystrophy (AOFVD) with Exudative Perifoveal Vascular Anomalous Complex (ePVAC),1,,,5
+PMC11570889,Brain and Nerves,Right-sided trigone intraventricular meningioma,1,,,4
+PMC11570897,Unclassified,ALCAPA (Anomalous Left Coronary Artery from the Pulmonary Artery),1,,,4
+PMC11570898,Kidneys and Urinary System,Intermediate-risk Wilms tumor,1,,,8
+PMC11570900,Digestive System,Type IVA Choledochal Cyst,1,,,4
+PMC11570904,Digestive System,Adult-onset pancreatic neuroblastoma,1,,,5
+PMC11570905,Male Reproductive System,Polyarteritis Nodosa (PAN),1,,,5
+PMC11570962,Kidneys and Urinary System,Isolated renal tuberculosis,0,answer_in_stem,tuberculosis,5
+PMC11571753,Mouth and Teeth,Dentinogenesis Imperfecta Type II (DGI-II),1,,,4
+PMC11572469,Digestive System,Desmoid-type fibromatosis (DF),0,menu_lt_4,,3
+PMC11573236,Male Reproductive System,Malignant melanoma of the glans penis (stage I),0,menu_lt_4,,3
+PMC11580061,Unclassified,Papillary muscle rupture with acute severe mitral regurgitation secondary to *Streptococcus lutetiensis* infective endocarditis,1,,,4
+PMC11580657,Brain and Nerves,Idiopathic intracranial hypertension (IIH),1,,,6
+PMC11581448,Endocrine System,Pheochromocytoma with metastatic recurrence,0,answer_in_stem,pheochromocytoma,5
+PMC11582310,"Blood, Heart and Circulation",T-cell acute lymphoblastic leukemia (T-ALL) with KMT2A::AFDN fusion,1,,,5
+PMC11583687,Brain and Nerves,Reversible cerebral vasoconstriction syndrome (RCVS) secondary to chronic cocaine use,1,,,4
+PMC11583689,"Bones, Joints and Muscles",Treacher Collins Syndrome,0,menu_lt_4,,3
+PMC11583715,Unclassified,Type I Truncus Arteriosus (TA) and Anomalous Left Coronary Artery from the Pulmonary Artery (ALCAPA),1,,,6
+PMC11584938,Kidneys and Urinary System,Disseminated Ureaplasma urealyticum pyelonephritis with abscesses,1,,,6
+PMC11585286,Mouth and Teeth,Moderately Advanced Local Oral Squamous Cell Carcinoma (T4aN0M0),1,,,4
+PMC11585463,Brain and Nerves,Herpes Simplex Encephalitis,1,,,4
+PMC11585464,Immune System,Cystic hygroma with nonimmune hydrops fetalis,0,menu_lt_4,,2
+PMC11585469,Brain and Nerves,Parenchymal neuro-Behçet's disease (definite form),1,,,6
+PMC11585532,Digestive System,Partial agenesis of the dorsal pancreas with features of chronic pancreatitis,1,,,4
+PMC11585741,Male Reproductive System,Solitary fibrous tumor of the prostate and low-grade acinar prostatic adenocarcinoma,1,,,6
+PMC11586779,Digestive System,Synchronous hepatocellular carcinoma (HCC) and hepatic epithelioid hemangioendothelioma (HEHE),1,,,5
+PMC11587022,Brain and Nerves,DNAJC12 Deficiency,1,,,6
+PMC11587067,Lungs and Breathing,Pulmonary coinfection: Legionella pneumophila (probable Legionnaire’s disease) and Klebsiella pneumoniae (ventilator-associated pneumonia) in severe COVID-19,0,vague_or_uncertain_label,,4
+PMC11587177,Lungs and Breathing,Abemaciclib-induced interstitial lung disease (ILD),0,answer_in_stem,interstitial lung disease,7
+PMC11587182,"Blood, Heart and Circulation",Pulmonary Aspergillosis (probable diagnosis),0,diagnosis_statement_in_stem;vague_or_uncertain_label,,6
+PMC11588351,Lungs and Breathing,Primary pulmonary follicular lymphoma,0,menu_lt_4,,3
+PMC11590343,Endocrine System,Thyroid hydatid cyst,0,menu_lt_4,,3
+PMC11590757,Brain and Nerves,"WAGR syndrome (Wilms tumor, Aniridia, Genitourinary anomalies, and Retardation syndrome)",1,,,6
+PMC11592753,Lungs and Breathing,"Sarcoidosis-like Reaction, Mesenteric Panniculitis, Metastatic Lung Adenocarcinoma",0,answer_in_stem;diagnosis_statement_in_stem,sarcoidosis;sarcoidosis like reaction,5
+PMC11593246,"Blood, Heart and Circulation",Severe Neonatal Hemophilia A (FVIII <1%),0,menu_lt_4,,3
+PMC11593385,"Blood, Heart and Circulation",Homozygous familial hypercholesterolemia (HoFH),1,,,6
+PMC11593470,"Bones, Joints and Muscles","Bethlem Myopathy (COL6A2 splice site variant c.1817-3C>G, autosomal recessive)",1,,,4
+PMC11593528,"Bones, Joints and Muscles","Multiple Epiphyseal Dysplasia (MED) caused by a novel COMP mutation (c.1586C>A, p.(Thr529Asn))",0,answer_in_stem;menu_lt_4,med;multiple epiphyseal dysplasia,3
+PMC11595307,Brain and Nerves,Invasive Rhino-Orbital-Cerebral Aspergillosis with Cavernous Sinus Thrombosis (CST),1,,,5
+PMC11595504,Immune System,Disseminated Histoplasmosis (DH) in an immunocompetent patient,1,,,5
+PMC11595616,"Blood, Heart and Circulation","Plasmodium falciparum malaria, severe",0,answer_in_stem;menu_lt_4,malaria,3
+PMC11595676,Immune System,Breast Implant-Associated Anaplastic Large Cell Lymphoma (BIA-ALCL),1,,,5
+PMC11595896,Brain and Nerves,Adult-onset sporadic Neuronal Intranuclear Inclusion Disease (NIID) with neurotrophic keratitis and bilateral nocturnal lagophthalmos,0,diagnosis_statement_in_stem,niid,7
+PMC11596126,"Skin, Hair and Nails",Angiomatoid Fibrous Histiocytoma (AFH),1,,,4
+PMC11596152,Lungs and Breathing,Eosinophilic pneumonia caused by Toxocara canis (Löffler’s syndrome) in a patient with Kartagener syndrome,1,,,4
+PMC11596470,"Blood, Heart and Circulation",Leuconostoc pseudomesenteroides bacteremia,0,diagnosis_statement_in_stem,,4
+PMC11602201,Eyes and Vision,Chronic central serous chorioretinopathy (CSCR),1,,cscr,5
+PMC11602264,Lungs and Breathing,Infected intralobar pulmonary sequestration,1,,,4
+PMC11602322,"Blood, Heart and Circulation",Intravascular large B-cell lymphoma (IVLBCL),0,menu_lt_4,,3
+PMC11602441,"Bones, Joints and Muscles",Extraosseous Ewing's Sarcoma/Primitive Neuroectodermal Tumor (EES/PNET),1,,,5
+PMC11602968,"Ear, Nose and Throat",Juvenile nasopharyngeal angiofibroma (JNA),1,,,5
+PMC11603356,Immune System,T-B+NK- Severe Combined Immunodeficiency (SCID) caused by a novel JAK3 homozygous missense variant (c.1202T>C; p.Leu401Pro),1,,,4
+PMC11603565,Male Reproductive System,Complete androgen insensitivity syndrome (CAIS),0,diagnosis_statement_in_stem,cais,6
+PMC11604252,"Ear, Nose and Throat",Cochlear nerve deficiency (CND) on the right side with bilateral sensorineural hearing loss (SNHL),0,menu_lt_4,,3
+PMC11605179,Lungs and Breathing,Rasmussen aneurysm,0,menu_lt_4,,3
+PMC11605346,Male Reproductive System,Hematometrocolpos secondary to middle and distal vaginal atresia,1,,,4
+PMC11606182,Endocrine System,Type A insulin resistance syndrome (TAIRS),0,diagnosis_statement_in_stem,,5
+PMC11607744,Male Reproductive System,"Pure yolk sac ovarian tumor (YST), stage Ia",1,,,4
+PMC11608958,Lungs and Breathing,"Severe pneumonia caused by Aeromonas dhakensis infection with complications of septic shock, ARDS, pre-existing severe atrial septal defect, and pulmonary hypertension",1,,,6
+PMC11609106,Brain and Nerves,Terminal 7q Deletion Syndrome,1,,,4
+PMC11609108,Brain and Nerves,Tethered cord syndrome induced by sacral spinal canal lipoma,1,,,4
+PMC11609109,Brain and Nerves,Leukoencephalopathy with Vanishing White Matter (VWM),1,,,5
+PMC11609111,Brain and Nerves,Adamantinomatous craniopharyngioma with intratumoral hemorrhage,0,menu_lt_4,,3
+PMC11609113,Lungs and Breathing,Scimitar syndrome,0,menu_lt_4,,3
+PMC11609380,Brain and Nerves,Tetanus,0,answer_in_stem,tetanus,4
+PMC11609516,"Bones, Joints and Muscles",Metastatic patellar lesion secondary to esophageal squamous cell carcinoma (ESCC),1,,,4
+PMC11609534,"Bones, Joints and Muscles",Brown Tumors secondary to hyperparathyroidism due to parathyroid adenoma,1,,,8
+PMC11609535,Brain and Nerves,Cognard type 1 dural arteriovenous fistula (DAVF),0,menu_lt_4,,3
+PMC11609537,Unclassified,Congenital pulmonary sinus aneurysm,1,,,4
+PMC11609539,Brain and Nerves,Reactivation of chronic Chagas disease with meningoencephalitis and untreated HIV/AIDS,1,,,4
+PMC11609549,"Blood, Heart and Circulation",Takayasu's arteritis (Type IIb),1,,,6
+PMC11609615,Brain and Nerves,Acute Q fever caused by *Coxiella burnetii*,1,,,5
+PMC11611394,Brain and Nerves,Recurrent Ischaemic Stroke Secondary to Cerebral Small Vessel Vasculopathy From Neoplastic Meningitis Due to CBL-MZ,0,diagnosis_statement_in_stem,,7
+PMC11611546,Lungs and Breathing,"Pulmonary sarcoidosis involving liver, spleen, and peripheral lymph nodes",1,,,4
+PMC11614507,Brain and Nerves,Heidenhain variant of Creutzfeldt–Jakob Disease (HvCJD),0,menu_lt_4,,3
+PMC11614780,Unclassified,Left Ventricular Diverticulum (LVD),1,,,6
+PMC11614787,"Bones, Joints and Muscles",Presumed tuberculosis spondylitis with sternal involvement,1,,,5
+PMC11615159,Lungs and Breathing,Probable pulmonary Langerhans cell histiocytosis (PLCH) with fibrotic NSIP overlap,0,vague_or_uncertain_label,,5
+PMC11615972,"Skin, Hair and Nails",Myeloid leukemia cutis (aleukemic cutis),1,,,5
+PMC11615976,"Blood, Heart and Circulation",Intrathoracic extramedullary hematopoiesis-associated pleural effusion in beta-thalassemia intermedia,0,answer_in_stem,beta thalassemia;beta thalassemia intermedia,4
+PMC11616425,"Blood, Heart and Circulation",Hemorrhagic Fever with Renal Syndrome (HFRS) with complications of acute pancreatitis and leukemoid reaction,1,,,5
+PMC11617075,Kidneys and Urinary System,Recurrent bladder malakoplakia,0,answer_in_stem,malakoplakia,6
+PMC11617361,Digestive System,Primary hepatic leiomyosarcoma (PHLS),1,,,4
+PMC11618910,Lungs and Breathing,Solitary endobronchial plasmacytoma,1,,,7
+PMC11620073,Digestive System,Intestinal tuberculosis complicated by perforation,1,,,4
+PMC11620890,Eyes and Vision,Atypical Acute Retinal Necrosis (ARN) caused by varicella-zoster virus (VZV),0,menu_lt_4,,3
+PMC11621056,Brain and Nerves,Mosaic Down Syndrome and Spinal Muscular Atrophy Type 2,0,diagnosis_statement_in_stem;menu_lt_4,down syndrome,2
+PMC11621059,Unclassified,Fabry disease,0,diagnosis_statement_in_stem,,6
+PMC11621592,"Bones, Joints and Muscles",Dedifferentiated parosteal osteosarcoma,1,,,4
+PMC11621671,Brain and Nerves,Lyme neuroborreliosis,1,,,6
+PMC11621942,Lungs and Breathing,Pleural epithelioid hemangioendothelioma (pEHE) with SIADH,1,,,5
+PMC11622249,"Blood, Heart and Circulation",Disseminated invasive aspergillosis (IA) involving lungs and right eye,1,,,5
+PMC11622295,Lungs and Breathing,Hypersensitivity pneumonitis due to lentil aspiration,1,,,7
+PMC11623819,"Bones, Joints and Muscles",Distal femur osteosarcoma,1,,,5
+PMC11623831,Brain and Nerves,Spinocerebellar Ataxia (SCA),0,menu_lt_4,,2
+PMC11623865,"Skin, Hair and Nails",Nodular-stage Kaposi sarcoma,1,,,5
+PMC11623879,Kidneys and Urinary System,Female urethral duplication with prepubic accessory urethra,1,,,6
+PMC11624527,Immune System,Neonatal Chronic Granulomatous Disease (CGD),1,,,4
+PMC11624669,Brain and Nerves,Tuberous Sclerosis Complex (TSC),1,,,4
+PMC11624895,Endocrine System,Thyrotoxic Periodic Paralysis (TPP) associated with Graves' disease,0,menu_lt_4,,3
+PMC11625086,"Bones, Joints and Muscles",SAPHO syndrome,1,,,4
+PMC11625097,"Bones, Joints and Muscles",Venolymphatic malformation (VLM) of the right knee,1,,,4
+PMC11625102,Brain and Nerves,Antiphospholipid Syndrome (APS) in the context of severe preeclampsia,0,answer_in_stem;diagnosis_statement_in_stem,preeclampsia,4
+PMC11625103,"Bones, Joints and Muscles",Solitary intraosseous neurofibroma of the mandible,1,,,6
+PMC11625104,Digestive System,Congenital jejunal atresia with umbilical cord ulcer (UCU) leading to intrauterine fetal death (IUFD),0,answer_in_stem,small bowel atresia;ucu,4
+PMC11625106,"Bones, Joints and Muscles",Ewing’s Sarcoma of the coracoid process with metastases,1,,,4
+PMC11625107,"Bones, Joints and Muscles",Congenital syphilis with metaphysitis,0,menu_lt_4,,3
+PMC11625110,"Bones, Joints and Muscles",Type I sacrococcygeal teratoma (SCT),0,answer_in_stem;diagnosis_statement_in_stem;menu_lt_4,sacrococcygeal teratoma;sct;type i sacrococcygeal teratoma,3
+PMC11625112,"Bones, Joints and Muscles",Primary intraperitoneal pelvic fibro-leiomyoma,1,,,5
+PMC11625114,"Blood, Heart and Circulation",Polycythemia Vera (PV),1,,,6
+PMC11625115,"Bones, Joints and Muscles",Chondrosarcoma grade I,1,,,5
+PMC11625236,Male Reproductive System,Transverse Testicular Ectopia (Type 1),1,,,4
+PMC11625237,"Bones, Joints and Muscles",TMJ effusion secondary to anterior disc displacement without reduction (DDWoR) and osteoarthrosis,1,,,4
+PMC11625238,Digestive System,Desmoid tumors (deep fibromatosis) with cystic and keloidal patterns,1,,,4
+PMC11625412,Kidneys and Urinary System,Non-islet cell tumor hypoglycaemia (NICTH) secondary to renal cell carcinoma (RCC),1,,,6
+PMC11625590,Brain and Nerves,Diffuse cerebral lymphomatosis with superimposed primary CNS lymphoma,1,,,5
+PMC11626487,Unclassified,Effusive constrictive pericarditis due to *Nocardia beijingensis*,1,,,8
+PMC11626533,Unclassified,Solitary plasmacytoma of the breast,1,,,6
+PMC11626641,"Ear, Nose and Throat","Misplacement of nasogastric tube with oropharyngeal perforation, recurrent pneumothorax, and empyema",1,,,5
+PMC11626642,Unclassified,Cardiac metastasis from squamous cell carcinoma of the oral cavity,0,answer_in_stem,squamous cell carcinoma of the oral cavity,4
+PMC11626643,Kidneys and Urinary System,Localized ureteral amyloidosis,1,,,6
+PMC11626718,Lungs and Breathing,Classic biphasic pulmonary blastoma (CBPB),1,,,6
+PMC11626813,Lungs and Breathing,ILD associated with anti-eIF2B antibodies-positive systemic sclerosis,1,,,5
+PMC11628383,Kidneys and Urinary System,Undifferentiated connective tissue disease (UCTD) with secondary type I RTA induced by camrelizumab,1,,,5
+PMC11629253,"Ear, Nose and Throat",G2 neuroendocrine tumor (G2 NET) of the larynx,1,,,5
+PMC11629262,Kidneys and Urinary System,Metastatic atypical carcinoid tumor,1,,,4
+PMC11629271,"Blood, Heart and Circulation",Hepatic peliosis in a newborn,1,,,6
+PMC11629479,Unclassified,Giant right coronary artery aneurysm,1,,,4
+PMC11630748,Endocrine System,Hyperinsulinemic hypoglycemia secondary to heterozygous INSR nonsense mutation,1,,,5
+PMC11630786,"Bones, Joints and Muscles",Primary Pachydermoperiostosis (PDP) due to HPGD mutation,1,,,5
+PMC11630794,"Bones, Joints and Muscles",Statin-Induced Necrotizing Autoimmune Myopathy (SINAM),1,,,7
+PMC11631160,Lungs and Breathing,Enterobacter aerogenes empyema,0,menu_lt_4,,3
+PMC11631573,Endocrine System,Congenital isolated adrenocorticotropic hormone deficiency (CIAD),1,,,5
+PMC11631938,Brain and Nerves,Drug-induced parkinsonism due to lamotrigine in the context of 22q11.2 deletion syndrome,0,diagnosis_statement_in_stem,,7
+PMC11632602,Unclassified,Peripartum Cardiomyopathy (PPCM),1,,,6
+PMC11632862,"Skin, Hair and Nails",ANCA-negative Granulomatosis with Polyangiitis (GPA) with Pyoderma Gangrenosum (PG)-like presentations,0,menu_lt_4,,2
+PMC11632864,Unclassified,Haemophilus parainfluenzae aortic valve infective endocarditis,1,,,5
+PMC11632873,"Skin, Hair and Nails",Lepromatous Leprosy with Lucio’s Phenomenon,1,,,5
+PMC11633083,Unclassified,"Bicornuate uterus, Bicornuate unicollis uterus, Unicornuate uterus, Complete septate uterus, Partial septate uterus",0,multi_case_report;menu_lt_4,,2
+PMC11633847,Lungs and Breathing,Pleural marginal zone lymphoma (PMZL) and poorly differentiated primary lung adenocarcinoma,1,,,6
+PMC11634791,Lungs and Breathing,Pulmonary mucormycosis,0,diagnosis_statement_in_stem,,5
+PMC11634849,Eyes and Vision,NF1-associated secondary glaucoma with corneal leukoma,1,,,7
+PMC11635708,Male Reproductive System,Zinner syndrome,0,menu_lt_4,,2
+PMC11636667,Digestive System,Pseudoachalasia secondary to metastatic osteosarcoma,0,answer_in_stem;diagnosis_statement_in_stem,osteosarcoma,6
+PMC11638744,Brain and Nerves,Ataxia-Telangiectasia (A-T),1,,,4
+PMC11639689,Brain and Nerves,Hirayama disease presenting as postural tremor,1,,,4
+PMC11640520,"Blood, Heart and Circulation",Coronary vasospasm and microvascular dysfunction secondary to p-ANCA-associated vasculitis,0,answer_in_stem,vasculitis,6
+PMC11640908,"Bones, Joints and Muscles",Pycnodysostosis (PD),0,unparseable;menu_lt_4,,0
+PMC11642278,Brain and Nerves,Physiologic uptake by stellate ganglion on 68Ga-DOTATOC PET/CT,0,menu_lt_4,,3
+PMC11643412,Kidneys and Urinary System,Stage IV renal cell carcinoma (clear cell type),1,,,7
+PMC11645174,"Bones, Joints and Muscles",Metastatic renal cell carcinoma (acrometastasis),0,answer_in_stem,renal cell carcinoma,4
+PMC11646740,Kidneys and Urinary System,Malignant Renal PEComa,1,,,4
+PMC11646979,"Blood, Heart and Circulation",Left main congenital coronary artery aneurysm,1,,,7
+PMC11647062,"Blood, Heart and Circulation",Infective endocarditis caused by *Abiotrophia defectiva* with embolic neurological complications,1,,,5
+PMC11647122,Brain and Nerves,Acrania with exencephaly and spinal myeloschisis,1,,,4
+PMC11647125,Brain and Nerves,Joubert Syndrome (pure form),1,,,4
+PMC11647126,Brain and Nerves,Sporadic Creutzfeldt–Jakob Disease (sCJD),1,,,6
+PMC11647459,Lungs and Breathing,Disseminated histoplasmosis with oral involvement and Pneumocystis jirovecii pneumonia,1,,,4
+PMC11648018,"Blood, Heart and Circulation",Blastic plasmacytoid dendritic cell neoplasm (BPDCN),1,,,6
+PMC11648041,Digestive System,Encapsulating Peritoneal Sclerosis (EPS),1,,,4

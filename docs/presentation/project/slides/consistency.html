@@ -1,0 +1,17 @@
+<section id="consistency" class="alt foot">
+<p class="eyebrow">RQ4 · CONSISTENCY</p>
+<h2>Correctness is stable; the exact wording is not</h2>
+<table style="font-size:30px">
+<tr><th style="width:28%">Core 100 cases, 3 runs</th><th>Claude</th><th>GPT</th><th>Gemini</th></tr>
+<tr><td>Agreement on correctness, full (κ)</td><td>0.88</td><td>0.66</td><td>0.87</td></tr>
+<tr><td>Agreement on correctness, random (κ)</td><td>0.39</td><td>0.46</td><td>0.45</td></tr>
+<tr><td>Same top-1 answer text, full</td><td>52%</td><td>43%</td><td>75%</td></tr>
+</table>
+<div class="row" style="margin-top:48px; gap:48px">
+<div class="col" style="flex:1"><h3>Stable when evidence is strong</h3><p>With full evidence, Claude and Gemini are right or wrong on the same cases run after run.</p></div>
+<div class="col" style="flex:1"><h3>GPT varies most</h3><p>Its correctness flips more between runs, so one run of GPT-5.4-mini is a noisier estimate.</p></div>
+</div>
+<p class="source">Fleiss κ on top-1 correctness across 3 repeats. Answer text compared after normalisation; synonyms count as different text.</p>
+<p class="pnum">13</p>
+<aside>About 60 seconds. On the 100 core cases we ran every condition three times. With full evidence, Claude and Gemini are highly consistent about which cases they get right: kappa around 0.87. GPT is lower, 0.66. With random evidence, consistency drops for everyone, as expected: the pair is the same, but weak evidence leaves more room for chance. The exact answer text varies more, because models phrase the same disease differently. So a single run is a reasonable estimate for Claude and Gemini, and noisier for GPT.</aside>
+</section>

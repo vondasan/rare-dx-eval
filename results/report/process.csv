@@ -1,0 +1,4 @@
+system,arm,n_responses,format_retry_rate,unparseable_rate,refusal_rate,sel_valid_choice_rate,source_retrieved_rate
+Claude,main,900,0.0000,0.0000,0.0000,1.0000,0.0000
+GPT,main,900,0.0000,0.0000,0.0000,1.0000,0.0000
+Gemini,main,900,0.0000,0.0000,0.0000,1.0000,0.0000

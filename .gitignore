@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Secrets
+.env
+*.key
+
+# Raw third-party data (download per data/README.md; check MedR-Bench licence before committing)
+data/raw/*.json
+
+# Run outputs: raw model responses may be large; commit only curated outputs (results/out, scoring/pairs.json)
+results/raw/
+results/live_test/
+results/mock/
+results/contamination/*.jsonl
+results/**/*.errors.jsonl
+*.tmp
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+~$*
+
+# Europe PMC article full texts (licences vary by article; rebuild with scripts/11_postcutoff.py fetch)
+data/postcutoff/fulltext.jsonl

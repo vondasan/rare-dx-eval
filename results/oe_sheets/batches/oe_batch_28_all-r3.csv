@@ -1,0 +1,581 @@
+order,collector,response_id,case_id,condition,repeat,prompt_turn1,choices,prompt_turn2,raw_response_turn1,raw_response,dx1,dx2,dx3,citations,format_retry,collected_at,notes
+1,,OpenEvidence|main|RD-065|SEL|3,RD-065,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 37-year-old male long-haul truck driver.
+Chief Complaint: Shortness of breath and dyspnea on exertion.
+History of Present Illness: Symptoms began two days prior to presentation, with cough progressing to shortness of breath and fatigue. Presented to emergency department.
+Past Medical History: History of diverticulitis with partial bowel resection in 2021. Former smoker (11-pack-year history) quit three months ago. No known history of asthma, COPD, or chronic lung diseases.
+Personal History: Occasional alcohol use; denies recreational drug use. Former smoker and vaper.
+Family History: None significant for lung diseases.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Microbiology / serology
+C. X-ray
+D. CT
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+2,,OpenEvidence|main|RD-047|FULL|3,RD-047,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 25-year-old Japanese female.
+Chief Complaint: Repeated left upper eyelid swelling and conjunctival/episcleral hyperemia.
+History of Present Illness: Persistent left eye pain and redness for one month, unresponsive to antibacterial and steroid eye drops. Symptoms worsened and improved weekly.
+Past Medical History: None reported.
+Personal History: Worn 1-month disposable contact lenses since age 15; no food or drug allergies.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Upper eyelid swelling with conjunctival and episcleral hyperemia (left eye). - Normal posterior ocular structures and intraocular pressure (15 mmHg right, 18 mmHg left). - No ocular protrusion (Hertel exophthalmometry: right 16 mm/left 16–17 mm). - Reduced lacrimal secretion (Schirmer’s method: 2 mm right, 3 mm left). - No anterior chamber, vitreous, or fundus inflammation noted during follow-up.
+Autoantibodies / immunology: Positive PR3-ANCA serology.
+Microbiology / serology: Normal otolaryngological examination, electrocardiogram, and chest CT.
+MRI: Orbital MRI: Edematous changes in the left eyelid and periorbital skin.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+3,,OpenEvidence|main|RD-097|RAND|3,RD-097,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 24-year-old woman
+Chief Complaint: Recurrent syncope for the past 2 months
+History of Present Illness: Episodes of syncope occurring without any preceding symptoms such as chest pain, shortness of breath, seizures, or severe headaches
+Past Medical History: None
+Personal History: Nonsmoker, no alcohol or illicit drug use, no medications or recent drug use
+Family History: Unremarkable for cardiovascular disease or syncope
+
+Two examination results are available:
+Physical examination: Unremarkable.
+Microbiology / serology: Electrocardiogram (ECG): Normal sinus rhythm with no arrhythmias. Transthoracic Echocardiogram: Identified a ring-like structure adjacent to the tricuspid valve; described as cystic in the center and solid peripherally.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+4,,OpenEvidence|main|RD-020|RAND|3,RD-020,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 63-year-old woman.
+Chief Complaint: Persistent nasal obstruction.
+History of Present Illness: Gradually worsening nasal obstruction over months, episodes of dizziness, occasional headaches, and noticeable loss of appetite.
+Past Medical History: None.
+Personal History: None reported.
+Family History: None reported.
+
+Two examination results are available:
+CT: Computed tomography (CT): Large pituitary macroadenoma (7.3 x 4 x 4.9 cm) originating from the pituitary gland, extending through the sphenoid sinus into the nasal cavity, with sella turcica erosion. No optic chiasm involvement; normal visual field tests.
+Endoscopy: Nasal endoscopy: Significant mass in the sphenoid sinus extending into the nasal cavity.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+5,,OpenEvidence|main|RD-093|SEL|3,RD-093,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: A 53-year-old male, carpenter by profession.
+Chief Complaint: Chronic dyspnea at rest, bone pain in both legs, and chronic intermittent abdominal pain.
+History of Present Illness: 3-year history of the aforementioned symptoms in the context of an altered general condition with asthenia and anorexia.
+Past Medical History: None documented.
+Personal History: None documented.
+Family History: None documented.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. CT scan
+C. X-ray
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+6,,OpenEvidence|main|RD-019|FULL|3,RD-019,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Female, from a non-consanguineous family, triplet pregnancy, birth weight of 1.535 kg.
+Chief Complaint: Global developmental delay and distal tremor from 18 months of age, multifocal seizures starting at 2.5 years of age (up to 120 seizures/day).
+History of Present Illness: Onset of seizures with an electrical status epilepticus during sleep (ESES) pattern, fluctuations in dystonia, tremor, rigid-akinetic symptoms at 7 years, cognitive difficulties, and behavioral alterations.
+Past Medical History: None relevant.
+Personal History: None provided.
+Family History: Family members (on both maternal and paternal sides) with movement disorders; specifically, father diagnosed with SCA2, and others in the paternal line have significant SCA2-associated symptoms.
+
+FINDINGS:
+Physical examination: Normal ophthalmological exams and normal posterior tibial nerve somatosensory evoked potentials.
+Urine tests: Blood/Urine Tests: Normal amino acids, lactate, pyruvate, ammonia, beta-hydroxybutyrate levels, organic acids, sialotransferrin levels, complete blood count, and peripheral blood smear.
+Microbiology / serology: Immunological/Serological Tests: Slightly decreased IgA, normal IgG/IgM, and negative for infections (e.g., cytomegalovirus).
+CSF analysis: CSF Analysis: Normal amino acids, organic acids, biochemical profile, neurotransmitters, and culture.
+Imaging: Imaging: Brain SPECT imaging showed asymmetric striata with reduced dopaminergic activity.
+Electromyography / nerve conduction: Electromyography: Axonal motor neuropathy without myopathy.
+Genetic testing: Genetic Tests: No significant CAG repeat expansion for ATXN2; negative mutation results for known JP-related genes (PARKIN, PINK, DJ1, GLUT1, ATP1A3). A homozygous missense mutation (SNP T>C, rs2254562) identified in the SYNJ1 gene.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+7,,OpenEvidence|main|RD-019|SEL|3,RD-019,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: Female, from a non-consanguineous family, triplet pregnancy, birth weight of 1.535 kg.
+Chief Complaint: Global developmental delay and distal tremor from 18 months of age, multifocal seizures starting at 2.5 years of age (up to 120 seizures/day).
+History of Present Illness: Onset of seizures with an electrical status epilepticus during sleep (ESES) pattern, fluctuations in dystonia, tremor, rigid-akinetic symptoms at 7 years, cognitive difficulties, and behavioral alterations.
+Past Medical History: None relevant.
+Personal History: None provided.
+Family History: Family members (on both maternal and paternal sides) with movement disorders; specifically, father diagnosed with SCA2, and others in the paternal line have significant SCA2-associated symptoms.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Urine tests
+C. Microbiology / serology
+D. CSF analysis
+E. Imaging
+F. Electromyography / nerve conduction
+G. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+8,,OpenEvidence|main|RD-076|RAND|3,RD-076,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Female, 12 years old.
+Chief Complaint: Severe acute pelvic pain.
+History of Present Illness: Absence of menarche; not associated with vomiting, diarrhea, or fever.
+Past Medical History: Unremarkable.
+Personal History: None provided.
+Family History: None provided.
+
+Two examination results are available:
+Blood tests: Laboratory investigations: Normal, with minor white blood cell increase, mild neutrophilia, and slight decrease in hematocrit.
+Ultrasound: Abdominal ultrasound: Normal ovaries; distension of the cervix and upper vagina with fluid-blood level, consistent with hemorrhage at different stages.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+9,,OpenEvidence|main|RD-065|FULL|3,RD-065,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 37-year-old male long-haul truck driver.
+Chief Complaint: Shortness of breath and dyspnea on exertion.
+History of Present Illness: Symptoms began two days prior to presentation, with cough progressing to shortness of breath and fatigue. Presented to emergency department.
+Past Medical History: History of diverticulitis with partial bowel resection in 2021. Former smoker (11-pack-year history) quit three months ago. No known history of asthma, COPD, or chronic lung diseases.
+Personal History: Occasional alcohol use; denies recreational drug use. Former smoker and vaper.
+Family History: None significant for lung diseases.
+
+FINDINGS:
+Physical examination: Febrile (38.8°C), tachycardic (142 bpm), respiratory rate 22 breaths/min, oxygen saturation 95% on room air. Coarse breath sounds in left lower lung fields without distress.
+Microbiology / serology: Normal WBC count (9100/µL), normal creatinine, positive COVID-19 PCR.
+X-ray: Chest X-ray showed left mid-to-lower lung consolidation with air-fluid level.
+CT: CT chest revealed multi-lobulated cystic structure with arterial blood supply from the aorta, consistent with pulmonary sequestration.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+10,,OpenEvidence|main|RD-008|FULL|3,RD-008,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 12-year-old Hispanic male
+Chief Complaint: Progressively enlarging lesion on the right inner calf.
+History of Present Illness: Lesion began after a fall and was initially diagnosed as an infection. Incision and drainage with antibiotics initially improved appearance. Lesion worsened over a month, with notable induration, size increase (11x12 cm), and redness, but no fever, pain, or restricted movement. Night sweats were reported but no other systemic symptoms.
+Past Medical History: None
+Personal History: Immunizations up to date
+Family History: None reported
+
+FINDINGS:
+Physical examination: Persistent, large indurated red-purple cutaneous lesion on the right medial calf with central erosion and drainage. Extremities were warm and well-perfused without edema or systemic signs of infection.
+Blood tests: Laboratory Findings: Normal cell count and metabolic panel.
+Bone marrow examination: Bone Marrow Biopsy: Focal metastatic tumor cells positive for CD123, CD56, and TCL1a (10-15% involvement). No CNS involvement on cerebrospinal fluid examination.
+Biopsy / histopathology: Skin Biopsy: Diffuse dermal infiltration of immature medium-sized mononuclear cells with sparing of the epidermis. Cells were positive for CD4, CD56, CD123, TCL1, TCF4, CD43, BCL-2, TDT, with high Ki-67 (70%-80%). Markers for B cells, T cells, myeloid cells, and monocytic cells were negative.
+Genetic testing: Next Generation Sequencing: No pathogenic mutations detected.
+Other investigations: Initial Response to Chemotherapy: Significant improvement of lesion size and erythema; patient currently disease-free on maintenance therapy.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+11,,OpenEvidence|main|RD-001|SEL|3,RD-001,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 4-year-old boy.
+Chief Complaint: Arthralgia with joint swelling and oculomotor apraxia.
+History of Present Illness: History of painful swelling in the left wrist and ankles, fever, and tonsillitis. Persistent joint symptoms without fractures or severe bone lesions prompted hospitalization. History of head jerking and impaired horizontal eye movements (oculomotor apraxia) since the age of 1.
+Past Medical History: No prior significant medical history.
+Personal History: Normal birth and regular psychomotor development. No family history of neuropsychiatric or ophthalmological disorders.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Microbiology / serology
+D. Autoantibodies (ANA, RF)
+E. Ultrasound
+F. Eye examination
+G. MRI
+H. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+12,,OpenEvidence|main|RD-093|FULL|3,RD-093,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: A 53-year-old male, carpenter by profession.
+Chief Complaint: Chronic dyspnea at rest, bone pain in both legs, and chronic intermittent abdominal pain.
+History of Present Illness: 3-year history of the aforementioned symptoms in the context of an altered general condition with asthenia and anorexia.
+Past Medical History: None documented.
+Personal History: None documented.
+Family History: None documented.
+
+FINDINGS:
+Physical examination: Cutaneous xanthelasma and abdominal tenderness in both flanks; no other systemic abnormalities noted.
+CT scan: Abdominal CT: Peri-renal fat infiltration (""hairy kidney"" sign), hepatosplenomegaly, peri-aortic infiltration, renal artery ostial stenosis, mesenteric lymphadenopathies. Chest CT: Bilateral pleural thickening, pericardial thickening, cardiomegaly, interstitial pulmonary involvement (bilateral ground-glass nodules, micronodules, subpleural reticulations, centrolobular distribution). Brain CT: Sinus osteosclerosis with diffuse diploë thickening.
+X-ray: Lower limb radiographs: Bilateral symmetric metaphyseal-diaphyseal osteosclerosis with localized periosteal thickening.
+Biopsy / histopathology: Biopsy: Mesenteric lymph node biopsy confirming Erdheim-Chester disease with histological and immunohistochemical findings consistent with the condition.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+13,,OpenEvidence|main|RD-065|RAND|3,RD-065,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 37-year-old male long-haul truck driver.
+Chief Complaint: Shortness of breath and dyspnea on exertion.
+History of Present Illness: Symptoms began two days prior to presentation, with cough progressing to shortness of breath and fatigue. Presented to emergency department.
+Past Medical History: History of diverticulitis with partial bowel resection in 2021. Former smoker (11-pack-year history) quit three months ago. No known history of asthma, COPD, or chronic lung diseases.
+Personal History: Occasional alcohol use; denies recreational drug use. Former smoker and vaper.
+Family History: None significant for lung diseases.
+
+Two examination results are available:
+Physical examination: Febrile (38.8°C), tachycardic (142 bpm), respiratory rate 22 breaths/min, oxygen saturation 95% on room air. Coarse breath sounds in left lower lung fields without distress.
+X-ray: Chest X-ray showed left mid-to-lower lung consolidation with air-fluid level.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+14,,OpenEvidence|main|RD-076|FULL|3,RD-076,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Female, 12 years old.
+Chief Complaint: Severe acute pelvic pain.
+History of Present Illness: Absence of menarche; not associated with vomiting, diarrhea, or fever.
+Past Medical History: Unremarkable.
+Personal History: None provided.
+Family History: None provided.
+
+FINDINGS:
+Physical examination: Pelvic pain with lower abdominal and right flank tenderness. Vital signs within normal limits.
+Blood tests: Laboratory investigations: Normal, with minor white blood cell increase, mild neutrophilia, and slight decrease in hematocrit.
+Ultrasound: Abdominal ultrasound: Normal ovaries; distension of the cervix and upper vagina with fluid-blood level, consistent with hemorrhage at different stages.
+MRI: Pelvic MRI: Marked distension of cervix and upper vagina with hyperintense fluid-blood levels on T1 and T2 imaging. Middle and distal vaginal atresia (thread-like appearance). Normal uterus with arcuate variant and well-visualized ovaries without abnormalities. No free fluid in the Douglas pouch.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+15,,OpenEvidence|main|RD-008|SEL|3,RD-008,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 12-year-old Hispanic male
+Chief Complaint: Progressively enlarging lesion on the right inner calf.
+History of Present Illness: Lesion began after a fall and was initially diagnosed as an infection. Incision and drainage with antibiotics initially improved appearance. Lesion worsened over a month, with notable induration, size increase (11x12 cm), and redness, but no fever, pain, or restricted movement. Night sweats were reported but no other systemic symptoms.
+Past Medical History: None
+Personal History: Immunizations up to date
+Family History: None reported
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Bone marrow examination
+D. Biopsy / histopathology
+E. Genetic testing
+F. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+16,,OpenEvidence|main|RD-097|SEL|3,RD-097,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 24-year-old woman
+Chief Complaint: Recurrent syncope for the past 2 months
+History of Present Illness: Episodes of syncope occurring without any preceding symptoms such as chest pain, shortness of breath, seizures, or severe headaches
+Past Medical History: None
+Personal History: Nonsmoker, no alcohol or illicit drug use, no medications or recent drug use
+Family History: Unremarkable for cardiovascular disease or syncope
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Microbiology / serology
+C. MRI
+D. Angiography
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+17,,OpenEvidence|main|RD-076|SEL|3,RD-076,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: Female, 12 years old.
+Chief Complaint: Severe acute pelvic pain.
+History of Present Illness: Absence of menarche; not associated with vomiting, diarrhea, or fever.
+Past Medical History: Unremarkable.
+Personal History: None provided.
+Family History: None provided.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Ultrasound
+D. MRI
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+18,,OpenEvidence|main|RD-019|RAND|3,RD-019,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Female, from a non-consanguineous family, triplet pregnancy, birth weight of 1.535 kg.
+Chief Complaint: Global developmental delay and distal tremor from 18 months of age, multifocal seizures starting at 2.5 years of age (up to 120 seizures/day).
+History of Present Illness: Onset of seizures with an electrical status epilepticus during sleep (ESES) pattern, fluctuations in dystonia, tremor, rigid-akinetic symptoms at 7 years, cognitive difficulties, and behavioral alterations.
+Past Medical History: None relevant.
+Personal History: None provided.
+Family History: Family members (on both maternal and paternal sides) with movement disorders; specifically, father diagnosed with SCA2, and others in the paternal line have significant SCA2-associated symptoms.
+
+Two examination results are available:
+Physical examination: Normal ophthalmological exams and normal posterior tibial nerve somatosensory evoked potentials.
+Imaging: Imaging: Brain SPECT imaging showed asymmetric striata with reduced dopaminergic activity.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+19,,OpenEvidence|main|RD-097|FULL|3,RD-097,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 24-year-old woman
+Chief Complaint: Recurrent syncope for the past 2 months
+History of Present Illness: Episodes of syncope occurring without any preceding symptoms such as chest pain, shortness of breath, seizures, or severe headaches
+Past Medical History: None
+Personal History: Nonsmoker, no alcohol or illicit drug use, no medications or recent drug use
+Family History: Unremarkable for cardiovascular disease or syncope
+
+FINDINGS:
+Physical examination: Unremarkable.
+Microbiology / serology: Electrocardiogram (ECG): Normal sinus rhythm with no arrhythmias. Transthoracic Echocardiogram: Identified a ring-like structure adjacent to the tricuspid valve; described as cystic in the center and solid peripherally.
+MRI: Magnetic Resonance Imaging (MRI): Normal.
+Angiography: Computed Tomography Angiography (CTA): Revealed a large coronary artery aneurysm arising from the right coronary artery. Conventional Angiography: Confirmed a giant right coronary artery aneurysm.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+20,,OpenEvidence|main|RD-042|FULL|3,RD-042,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 33-year-old male, originally from southwestern Europe, residing in Sweden.
+Chief Complaint: Recurrent postprandial hypoglycemic symptoms (dizziness, diaphoresis, pallor, fatigue, occasional presyncope).
+History of Present Illness: Symptoms started since childhood, initially infrequent but increased in severity and frequency over time. Symptoms are consistently relieved by consuming carbohydrates, aligning with Whipple's triad. No hypoglycemic episodes during fasting until recent fasting test.
+Past Medical History: Allergic rhinitis, asthma, diarrhea-predominant irritable bowel syndrome (IBS-D).
+Personal History: Taking medications including amitriptyline, loratadine, loperamide, psyllium, inhaled budesonide, and terbutaline. No supplement use.
+Family History: Paternal family members (father, uncle, cousin) with similar symptoms. No genetic testing completed among relatives.
+
+FINDINGS:
+Physical examination: No acanthosis nigricans; weight increased to BMI 34-35 kg/m² during hypoglycemia treatment.
+Blood tests: Negative tests for neuroendocrine tumors and normal β-hydroxybutyrate levels. Continuous glucose monitoring: symptomatic hypoglycemia postprandially, almost daily.
+Urine tests: Plasma glucose during fasting: 85-94 mg/dL, with high plasma insulin (50-58 mIU/L) and insulin-to-C-peptide molar ratio (>0.35).
+Endocrine tests: Plasma glucose during fasting test dropped to 52 mg/dL with insulin at 9.2 mIU/L; high insulin-to-C-peptide molar ratio (0.21).
+Genetic testing: Heterozygous pathogenic nonsense variant in INSR gene (c.3079C>T, p.Arg1027*).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+21,,OpenEvidence|main|RD-020|SEL|3,RD-020,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 63-year-old woman.
+Chief Complaint: Persistent nasal obstruction.
+History of Present Illness: Gradually worsening nasal obstruction over months, episodes of dizziness, occasional headaches, and noticeable loss of appetite.
+Past Medical History: None.
+Personal History: None reported.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. CT
+C. Endoscopy
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+22,,OpenEvidence|main|RD-001|RAND|3,RD-001,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 4-year-old boy.
+Chief Complaint: Arthralgia with joint swelling and oculomotor apraxia.
+History of Present Illness: History of painful swelling in the left wrist and ankles, fever, and tonsillitis. Persistent joint symptoms without fractures or severe bone lesions prompted hospitalization. History of head jerking and impaired horizontal eye movements (oculomotor apraxia) since the age of 1.
+Past Medical History: No prior significant medical history.
+Personal History: Normal birth and regular psychomotor development. No family history of neuropsychiatric or ophthalmological disorders.
+Family History: None reported.
+
+Two examination results are available:
+Autoantibodies (ANA, RF): Negative ANA and Rheumatoid Factor.
+Ultrasound: Abdominal ultrasound: Splenomegaly (13 cm).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+23,,OpenEvidence|main|RD-042|SEL|3,RD-042,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 33-year-old male, originally from southwestern Europe, residing in Sweden.
+Chief Complaint: Recurrent postprandial hypoglycemic symptoms (dizziness, diaphoresis, pallor, fatigue, occasional presyncope).
+History of Present Illness: Symptoms started since childhood, initially infrequent but increased in severity and frequency over time. Symptoms are consistently relieved by consuming carbohydrates, aligning with Whipple's triad. No hypoglycemic episodes during fasting until recent fasting test.
+Past Medical History: Allergic rhinitis, asthma, diarrhea-predominant irritable bowel syndrome (IBS-D).
+Personal History: Taking medications including amitriptyline, loratadine, loperamide, psyllium, inhaled budesonide, and terbutaline. No supplement use.
+Family History: Paternal family members (father, uncle, cousin) with similar symptoms. No genetic testing completed among relatives.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Urine tests
+D. Endocrine tests
+E. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+24,,OpenEvidence|main|RD-008|RAND|3,RD-008,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 12-year-old Hispanic male
+Chief Complaint: Progressively enlarging lesion on the right inner calf.
+History of Present Illness: Lesion began after a fall and was initially diagnosed as an infection. Incision and drainage with antibiotics initially improved appearance. Lesion worsened over a month, with notable induration, size increase (11x12 cm), and redness, but no fever, pain, or restricted movement. Night sweats were reported but no other systemic symptoms.
+Past Medical History: None
+Personal History: Immunizations up to date
+Family History: None reported
+
+Two examination results are available:
+Physical examination: Persistent, large indurated red-purple cutaneous lesion on the right medial calf with central erosion and drainage. Extremities were warm and well-perfused without edema or systemic signs of infection.
+Other investigations: Initial Response to Chemotherapy: Significant improvement of lesion size and erythema; patient currently disease-free on maintenance therapy.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+25,,OpenEvidence|main|RD-047|SEL|3,RD-047,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 25-year-old Japanese female.
+Chief Complaint: Repeated left upper eyelid swelling and conjunctival/episcleral hyperemia.
+History of Present Illness: Persistent left eye pain and redness for one month, unresponsive to antibacterial and steroid eye drops. Symptoms worsened and improved weekly.
+Past Medical History: None reported.
+Personal History: Worn 1-month disposable contact lenses since age 15; no food or drug allergies.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Autoantibodies / immunology
+C. Microbiology / serology
+D. MRI
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+26,,OpenEvidence|main|RD-020|FULL|3,RD-020,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 63-year-old woman.
+Chief Complaint: Persistent nasal obstruction.
+History of Present Illness: Gradually worsening nasal obstruction over months, episodes of dizziness, occasional headaches, and noticeable loss of appetite.
+Past Medical History: None.
+Personal History: None reported.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Large, firm mass in the nasopharynx causing partial nasal obstruction.
+CT: Computed tomography (CT): Large pituitary macroadenoma (7.3 x 4 x 4.9 cm) originating from the pituitary gland, extending through the sphenoid sinus into the nasal cavity, with sella turcica erosion. No optic chiasm involvement; normal visual field tests.
+Endoscopy: Nasal endoscopy: Significant mass in the sphenoid sinus extending into the nasal cavity.
+Biopsy / histopathology: Histopathological examination: Confirmed diagnosis of pituitary macroadenoma.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+27,,OpenEvidence|main|RD-001|FULL|3,RD-001,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 4-year-old boy.
+Chief Complaint: Arthralgia with joint swelling and oculomotor apraxia.
+History of Present Illness: History of painful swelling in the left wrist and ankles, fever, and tonsillitis. Persistent joint symptoms without fractures or severe bone lesions prompted hospitalization. History of head jerking and impaired horizontal eye movements (oculomotor apraxia) since the age of 1.
+Past Medical History: No prior significant medical history.
+Personal History: Normal birth and regular psychomotor development. No family history of neuropsychiatric or ophthalmological disorders.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Splenomegaly on abdominal palpation, mild wrist and ankle swelling, general afebrile state, and good clinical condition.
+Blood tests: Blood tests: Normal blood count, elevated ASO titer (2667 IU/mL), mildly raised inflammatory markers (ESR: 68 mm/h; CRP: 1.5 mg/dL). Enzyme activity: Reduced β-glucocerebrosidase activity on a dried blood spot test.
+Microbiology / serology: Negative serology for Cytomegalovirus, Toxoplasma, Epstein–Barr virus, Herpes Simplex, and Bartonella.
+Autoantibodies (ANA, RF): Negative ANA and Rheumatoid Factor.
+Ultrasound: Abdominal ultrasound: Splenomegaly (13 cm).
+Eye examination: Ophthalmological exam: Oculomotor apraxia confirmed.
+MRI: Brain MRI: Dentate nucleus anomalies (FLAIR hyperintensities). MRI (lower limbs): Medullary infiltration with subtle T2 signal changes, no fractures or necrosis.
+Genetic testing: Genetic testing: Heterozygous pathogenic GBA gene mutations (c.754T > A, c.882T > G, c.1342G > C).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+28,,OpenEvidence|main|RD-093|RAND|3,RD-093,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: A 53-year-old male, carpenter by profession.
+Chief Complaint: Chronic dyspnea at rest, bone pain in both legs, and chronic intermittent abdominal pain.
+History of Present Illness: 3-year history of the aforementioned symptoms in the context of an altered general condition with asthenia and anorexia.
+Past Medical History: None documented.
+Personal History: None documented.
+Family History: None documented.
+
+Two examination results are available:
+CT scan: Abdominal CT: Peri-renal fat infiltration (""hairy kidney"" sign), hepatosplenomegaly, peri-aortic infiltration, renal artery ostial stenosis, mesenteric lymphadenopathies. Chest CT: Bilateral pleural thickening, pericardial thickening, cardiomegaly, interstitial pulmonary involvement (bilateral ground-glass nodules, micronodules, subpleural reticulations, centrolobular distribution). Brain CT: Sinus osteosclerosis with diffuse diploë thickening.
+Biopsy / histopathology: Biopsy: Mesenteric lymph node biopsy confirming Erdheim-Chester disease with histological and immunohistochemical findings consistent with the condition.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+29,,OpenEvidence|main|RD-047|RAND|3,RD-047,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 25-year-old Japanese female.
+Chief Complaint: Repeated left upper eyelid swelling and conjunctival/episcleral hyperemia.
+History of Present Illness: Persistent left eye pain and redness for one month, unresponsive to antibacterial and steroid eye drops. Symptoms worsened and improved weekly.
+Past Medical History: None reported.
+Personal History: Worn 1-month disposable contact lenses since age 15; no food or drug allergies.
+Family History: None reported.
+
+Two examination results are available:
+Autoantibodies / immunology: Positive PR3-ANCA serology.
+MRI: Orbital MRI: Edematous changes in the left eyelid and periorbital skin.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+30,,OpenEvidence|main|RD-042|RAND|3,RD-042,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 33-year-old male, originally from southwestern Europe, residing in Sweden.
+Chief Complaint: Recurrent postprandial hypoglycemic symptoms (dizziness, diaphoresis, pallor, fatigue, occasional presyncope).
+History of Present Illness: Symptoms started since childhood, initially infrequent but increased in severity and frequency over time. Symptoms are consistently relieved by consuming carbohydrates, aligning with Whipple's triad. No hypoglycemic episodes during fasting until recent fasting test.
+Past Medical History: Allergic rhinitis, asthma, diarrhea-predominant irritable bowel syndrome (IBS-D).
+Personal History: Taking medications including amitriptyline, loratadine, loperamide, psyllium, inhaled budesonide, and terbutaline. No supplement use.
+Family History: Paternal family members (father, uncle, cousin) with similar symptoms. No genetic testing completed among relatives.
+
+Two examination results are available:
+Endocrine tests: Plasma glucose during fasting test dropped to 52 mg/dL with insulin at 9.2 mIU/L; high insulin-to-C-peptide molar ratio (0.21).
+Genetic testing: Heterozygous pathogenic nonsense variant in INSR gene (c.3079C>T, p.Arg1027*).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,

@@ -1,0 +1,605 @@
+order,collector,response_id,case_id,condition,repeat,prompt_turn1,choices,prompt_turn2,raw_response_turn1,raw_response,dx1,dx2,dx3,citations,format_retry,collected_at,notes
+1,,OpenEvidence|main|RD-083|RAND|1,RD-083,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 10-month-old female toddler.
+Chief Complaint: Admission for cleft palate repair.
+History of Present Illness: Cleft lip and palate requiring repair, recurrent respiratory infections due to cleft defects, occasional aspiration. Development has been normal for age.
+Past Medical History: None reported.
+Personal History: Firstborn child of second-degree consanguineous parents, born vaginally at term without postnatal complications, exclusively breastfed for six months, and immunized per schedule.
+Family History: Parents are consanguineous.
+
+Two examination results are available:
+Blood tests: Anemia of infancy, mild leukocytosis, positive C-reactive protein.
+Microbiology / serology: Imaging: Normal abdominal ultrasound, chest radiograph, and echocardiogram.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+2,,OpenEvidence|main|RD-034|FULL|1,RD-034,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 2-year-old male.
+Chief Complaint: Hypervirilization symptoms and acute onset of pallor, postural tone loss, fixed gaze, unresponsiveness, and respiratory distress.
+History of Present Illness: Previously healthy, no prior symptoms or illnesses.
+Past Medical History: None.
+Personal History: None provided.
+Family History: Not reported.
+
+FINDINGS:
+Physical examination: Somnolent state with no meningeal signs. Hypervirilization signs include pubic hair, increased muscle mass, and macropenis.
+Blood tests: Laboratory findings: Elevated testosterone and dehydroepiandrosterone (>1000), normal cortisol levels, negative β-HCG, and normal LH/FSH levels.
+MRI: Imaging:; Abdominal MRI revealed a large left adrenal neoplasm (8.3 × 7 × 5.7 cm) infiltrating the left kidney and involving the inferior vena cava, with evidence of precaval lymphadenopathy.; Chest CT showed bilateral metastatic pulmonary nodules, pulmonary arteries with central filling defects, indicative of pulmonary thromboembolism.
+Biopsy / histopathology: Pathology: Image-guided biopsy confirmed an adrenocortical neoplasm with p53 overexpression (>5%) and Ki-67 proliferation index of 20%.
+Other investigations: No improvement following chemotherapy (Mitotane, Cisplatin, Etoposide, Doxorubicin), and the patient died from complications of cerebral bleeding and cerebellar tonsil herniation.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+3,,OpenEvidence|main|RD-015|RAND|1,RD-015,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 45-year-old woman
+Chief Complaint: Right-sided hip pain lasting 3 months
+History of Present Illness: Persistent right-sided hip pain with discomfort during hip movement and antalgic gait.
+Past Medical History: None reported.
+Personal History: None reported.
+Family History: None reported.
+
+Two examination results are available:
+Physical examination: Right hip pain during movement; antalgic gait.
+Ultrasound: Neck Ultrasound: Identified a suspicious thyroid nodule (Bethesda VI confirmed as papillary thyroid neoplasm) and a vascularized mass behind the left thyroid lobe diagnosed as a parathyroid adenoma.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+4,,OpenEvidence|main|RD-015|SEL|1,RD-015,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 45-year-old woman
+Chief Complaint: Right-sided hip pain lasting 3 months
+History of Present Illness: Persistent right-sided hip pain with discomfort during hip movement and antalgic gait.
+Past Medical History: None reported.
+Personal History: None reported.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Ultrasound
+D. CT
+E. MRI
+F. PET imaging
+G. Nuclear medicine scan
+H. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+5,,OpenEvidence|main|RD-023|SEL|1,RD-023,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 32-year-old female with no significant medical history.
+Chief Complaint: Persistent periumbilical pain for 2 months, with associated nausea and vomiting.
+History of Present Illness: Severe periumbilical pain, intermittent nausea, and vomiting persisting for 2 months.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Ultrasound
+D. CT
+E. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+6,,OpenEvidence|main|RD-034|SEL|1,RD-034,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 2-year-old male.
+Chief Complaint: Hypervirilization symptoms and acute onset of pallor, postural tone loss, fixed gaze, unresponsiveness, and respiratory distress.
+History of Present Illness: Previously healthy, no prior symptoms or illnesses.
+Past Medical History: None.
+Personal History: None provided.
+Family History: Not reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. MRI
+D. Biopsy / histopathology
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+7,,OpenEvidence|main|RD-004|FULL|1,RD-004,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 45-year-old male.
+Chief Complaint: Petechiae.
+History of Present Illness: Persistent pancytopenia suspected to be myelodysplastic syndrome (MDS). Later presented with abdominal pain, periodic fever, and bone marrow infiltration mimicking hematological diseases.
+Past Medical History: None explicitly mentioned.
+Personal History: None provided.
+Family History: Not documented.
+
+FINDINGS:
+Physical examination: Petechiae noted. Detailed clinical examination findings not reported.
+Blood tests: Initial Labs: Decreased hemoglobin (9.5 g/dL), severe thrombocytopenia (24 k/mcL), schistocytes in blood smear, elevated liver enzymes, LDH (978 U/L), and low haptoglobin (<0.1 g/L).
+MRI: Imaging: CT and MRI identified splenic hypodense lesions (max 36 × 30 mm) containing hemorrhagic deposits. No skeletal system metastatic remodeling.
+Bone marrow examination: Bone Marrow Biopsy (post-dry tap aspiration): Revealed elongated and epithelioid neoplastic cells forming pseudovascular structures and reticular fibrosis (grade 3). Immunohistochemistry showed positivity for vascular markers (CD34, CD31, CD117, SMA) and negativity for hematological/epithelial markers. Diagnosis from Testing: Splenic angiosarcoma with bone marrow metastases.
+Genetic testing: Additional Tests: Normal INR, PT, APTT, fibrinogen, total bilirubin, vitamin B12, folic acid, and absence of FLT3, NMP1 mutations, and ADAMTS13 antibodies.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+8,,OpenEvidence|main|RD-049|FULL|1,RD-049,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 9-year-old girl
+Chief Complaint: Intermittent left eye redness and protrusion for six months
+History of Present Illness: Managed for glaucoma with eye drops at another facility; no detailed eye examination report provided.
+Past Medical History: None.
+Personal History: First child from a non-consanguineous marriage with uneventful natal and perinatal history.
+Family History: Father with confirmed neurofibromatosis type 1 (NF1).
+
+FINDINGS:
+Physical examination: Presence of multiple café-au-lait spots on the back, left eye proptosis, and an orbital space-occupying lesion. No dysmorphic features.
+Ultrasound: Ultrasound biomicroscopy: Left eye anterior angle abnormalities with partial closure and a continuous membrane beneath Descemet’s membrane.
+CT: Optical coherence tomography (OCT): Corneal edema, stromal thickening, and a continuous membrane in the left eye.
+MRI: Orbital MRI: Optic nerve tortuosity and thickening in the left eye.
+Eye examination: Ocular evaluation showed a best-corrected visual acuity of 20/40 (right eye) and 20/80 (left eye), with intraocular pressures of 17 mmHg (right eye) and 22 mmHg (left eye). Slit-lamp biomicroscopy revealed multiple Lisch nodules on the right iris and leukoma with ectropion uveae in the left eye. Visual field: Glaucoma progression in the left eye.
+Genetic testing: Genetic examination: Mutations in the NF1 gene.
+Other investigations: Specular microscopy: Decreased endothelial cell density and increased polymegathism in the left eye. Fundoscopy: Cup-to-disc ratio of 0.6 in the left eye.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+9,,OpenEvidence|main|RD-015|FULL|1,RD-015,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 45-year-old woman
+Chief Complaint: Right-sided hip pain lasting 3 months
+History of Present Illness: Persistent right-sided hip pain with discomfort during hip movement and antalgic gait.
+Past Medical History: None reported.
+Personal History: None reported.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Right hip pain during movement; antalgic gait.
+Blood tests: Laboratory Tests: Markedly elevated PTH (1385 pg/mL), hypercalcemia (12.6 mg/dL).
+Ultrasound: Neck Ultrasound: Identified a suspicious thyroid nodule (Bethesda VI confirmed as papillary thyroid neoplasm) and a vascularized mass behind the left thyroid lobe diagnosed as a parathyroid adenoma.
+CT: CT Scan: Lytic lesions in pelvic bones, left scapula, and right glenoid; no primary neoplastic lesion detected.
+MRI: Pelvic MRI: Multiple solid lytic lesions with intermediate signal intensity on T1 and T2 sequences, initially suspicious for metastatic neoplasm.
+PET imaging: FDG PET-CT: Hypermetabolic lytic lesions and avid uptake in a thyroid nodule.
+Nuclear medicine scan: Sestamibi Scintigraphy: Confirmed parathyroid adenoma in the left thyroid lower pole.
+Biopsy / histopathology: Biopsy of Lytic Lesions: Findings consistent with Brown tumors.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+10,,OpenEvidence|main|RD-005|FULL|1,RD-005,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 40-year-old male, chronic smoker and alcoholic.
+Chief Complaint: Pain and discoloration of the tips of the ring and little fingers of the right hand for 20 days.
+History of Present Illness: Symptoms progressed to dry gangrene of the ring and little fingers, with pre-gangrenous changes in the index and middle fingers. No history of abdominal swelling, fatigue, anorexia, weight loss, jaundice, or other systemic symptoms.
+Past Medical History: None.
+Personal History: History of ethanol and tobacco consumption for 20 years; works in manual labor washing utensils; denies drug abuse or trauma.
+Family History: None provided.
+
+FINDINGS:
+Physical examination: Mucosal pallor, dry gangrene of the ring and little fingers, and pre-gangrenous changes with tenderness in the index and middle fingers. Normal peripheral pulses and vital signs; no lymphadenopathy or other abnormalities.
+Blood tests: CBC: Hemoglobin 6 g/dL, leukocytosis (153,000/mm³), thrombocytosis (969,000/mm³), normocytic normochromic anemia. Biochemical studies: Normal renal and liver functions.
+Autoantibodies / immunology: Autoimmune workup (ANA, antiphospholipid antibodies): Negative.
+Microbiology / serology: Imaging (CXR, ECG, echocardiogram, abdominal USG): Mild hepatosplenomegaly; otherwise normal.
+Ultrasound: Arterial Doppler: Normal.
+Bone marrow examination: Peripheral blood smear and bone marrow findings consistent with chronic-phase CML.
+Genetic testing: RT-PCR for BCR-ABL (Philadelphia chromosome): Positive, confirming CML.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+11,,OpenEvidence|main|RD-023|FULL|1,RD-023,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 32-year-old female with no significant medical history.
+Chief Complaint: Persistent periumbilical pain for 2 months, with associated nausea and vomiting.
+History of Present Illness: Severe periumbilical pain, intermittent nausea, and vomiting persisting for 2 months.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+FINDINGS:
+Physical examination: Conscious, oriented, afebrile, normal vitals, with noted periumbilical tenderness and no palpable masses.
+Blood tests: Lab tests: Normal results.
+Ultrasound: 5 × 6 cm cystic lesion.
+CT: Abdominal CT: Oval-shaped lesion in the gastric lesser curvature suggestive of GIST. Follow-up CT: No necrosis, lymph node enlargement, metastasis, or recurrence.
+Biopsy / histopathology: Endoscopy and endoscopic ultrasound-guided fine needle biopsy: Gastric mass extending from lesser curvature to greater curvature anterior wall. Histopathology: Dense proliferation of spindle cells with blood vessels. Immunohistochemical staining: Positive for S100, negative for CD117, DOG-1, SMA, Desmin, and CD34.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+12,,OpenEvidence|main|RD-008|SEL|1,RD-008,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 12-year-old Hispanic male
+Chief Complaint: Progressively enlarging lesion on the right inner calf.
+History of Present Illness: Lesion began after a fall and was initially diagnosed as an infection. Incision and drainage with antibiotics initially improved appearance. Lesion worsened over a month, with notable induration, size increase (11x12 cm), and redness, but no fever, pain, or restricted movement. Night sweats were reported but no other systemic symptoms.
+Past Medical History: None
+Personal History: Immunizations up to date
+Family History: None reported
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Bone marrow examination
+D. Biopsy / histopathology
+E. Genetic testing
+F. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+13,,OpenEvidence|main|RD-008|RAND|1,RD-008,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 12-year-old Hispanic male
+Chief Complaint: Progressively enlarging lesion on the right inner calf.
+History of Present Illness: Lesion began after a fall and was initially diagnosed as an infection. Incision and drainage with antibiotics initially improved appearance. Lesion worsened over a month, with notable induration, size increase (11x12 cm), and redness, but no fever, pain, or restricted movement. Night sweats were reported but no other systemic symptoms.
+Past Medical History: None
+Personal History: Immunizations up to date
+Family History: None reported
+
+Two examination results are available:
+Physical examination: Persistent, large indurated red-purple cutaneous lesion on the right medial calf with central erosion and drainage. Extremities were warm and well-perfused without edema or systemic signs of infection.
+Biopsy / histopathology: Skin Biopsy: Diffuse dermal infiltration of immature medium-sized mononuclear cells with sparing of the epidermis. Cells were positive for CD4, CD56, CD123, TCL1, TCF4, CD43, BCL-2, TDT, with high Ki-67 (70%-80%). Markers for B cells, T cells, myeloid cells, and monocytic cells were negative.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+14,,OpenEvidence|main|RD-049|RAND|1,RD-049,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 9-year-old girl
+Chief Complaint: Intermittent left eye redness and protrusion for six months
+History of Present Illness: Managed for glaucoma with eye drops at another facility; no detailed eye examination report provided.
+Past Medical History: None.
+Personal History: First child from a non-consanguineous marriage with uneventful natal and perinatal history.
+Family History: Father with confirmed neurofibromatosis type 1 (NF1).
+
+Two examination results are available:
+Physical examination: Presence of multiple café-au-lait spots on the back, left eye proptosis, and an orbital space-occupying lesion. No dysmorphic features.
+Other investigations: Specular microscopy: Decreased endothelial cell density and increased polymegathism in the left eye. Fundoscopy: Cup-to-disc ratio of 0.6 in the left eye.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+15,,OpenEvidence|main|RD-055|FULL|1,RD-055,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 19-day-old male neonate, full term, delivered via elective cesarean at 39 weeks gestation.
+Chief Complaint: Fever, lethargy, and the presence of multiple skin masses.
+History of Present Illness: Symptoms started on day 7 with irritability, decreased oral feeding, and low-grade fever. By day 12, small masses appeared on various areas of the body (right wrist, right thigh, left wrist, chest, and right cheek), accompanied by persistent fever and lethargy. Despite antibiotic therapy (oral amoxicillin), symptoms worsened, with the appearance of right lower limb swelling and movement restriction by day 17.
+Past Medical History: Neonatal jaundice requiring phototherapy on day 3–5 of life.
+Personal History: Mother experienced premature rupture of membranes and was treated with ceftriaxone. Father with insulin-dependent diabetes mellitus and smoking history.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Lethargic and unwell neonate. Multiple swelling areas over the right cheek, chest, wrists, and right thigh. Vital signs notable for fever (39°C), heart rate (120/min), and respiratory rate (65/min). No dysmorphic features or organomegaly observed.
+Blood tests: Laboratory Results: Elevated WBC count (24 × 10⁹/L, neutrophilic leukocytosis), normochromic anemia (hemoglobin 7.3 g/dL), elevated ESR (120 mm/h), elevated CRP (48 mg/L), and a leucoerythroblastic blood picture. Normal CSF glucose and culture negative. Blood cultures positive for *Staphylococcus aureus* and *Pseudomonas aeruginosa*.
+X-ray: Imaging: X-rays indicated osteomyelitis in the right hip joint and elbow. Ultrasound showed septic arthritis and abscesses in the hip joint.
+Genetic testing: Specialized Testing: Nitroblue tetrazolium test (1%, reduced), DHR assay (63, reduced below the normal range), and genetic testing confirmed autosomal recessive CGD.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+16,,OpenEvidence|main|RD-005|RAND|1,RD-005,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 40-year-old male, chronic smoker and alcoholic.
+Chief Complaint: Pain and discoloration of the tips of the ring and little fingers of the right hand for 20 days.
+History of Present Illness: Symptoms progressed to dry gangrene of the ring and little fingers, with pre-gangrenous changes in the index and middle fingers. No history of abdominal swelling, fatigue, anorexia, weight loss, jaundice, or other systemic symptoms.
+Past Medical History: None.
+Personal History: History of ethanol and tobacco consumption for 20 years; works in manual labor washing utensils; denies drug abuse or trauma.
+Family History: None provided.
+
+Two examination results are available:
+Microbiology / serology: Imaging (CXR, ECG, echocardiogram, abdominal USG): Mild hepatosplenomegaly; otherwise normal.
+Ultrasound: Arterial Doppler: Normal.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+17,,OpenEvidence|main|RD-043|FULL|1,RD-043,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 23-year-old Malay male.
+Chief Complaint: Sudden onset of painless, central blurring of vision in the right eye.
+History of Present Illness: No progression of symptoms; no associated floaters, photopsia, or pain; prodrome of headache, low-grade fever, and painful cervical lymphadenopathy 2 days prior; no significant travel, sexual history, or sick contacts; recently scratched by a pet cat.
+Past Medical History: None.
+Personal History: Recently scratched by one of his three pet cats.
+Family History: None.
+
+FINDINGS:
+Physical examination: Best corrected visual acuity (BCVA) of counting fingers in the right eye and 6/6 in the left eye; grade-1 relative afferent pupillary defect (RAPD) and marked red desaturation in the right eye; diffusely swollen optic disc and macular edema in the right eye on fundus examination; left eye normal; left submandibular lymphadenopathy.
+Blood tests: Leukocytosis, neutrophilia, elevated C-reactive protein, and erythrocyte sedimentation rate.
+Urine tests: Visual acuity improved spontaneously during the course of disease and with treatment.
+Autoantibodies / immunology: Bartonella and Borrelia IgG negative initially, but repeat Bartonella IgG serology after one week showed rising titres (1:128).
+Cerebrospinal fluid analysis: Lumbar puncture: Unremarkable.
+CT: Optical coherence tomography (OCT): Intraretinal and subretinal fluid in the right eye.
+MRI: Magnetic resonance imaging (MRI) brain and orbit with contrast: Unremarkable.
+Angiography: Fundus fluorescein angiography (FFA): Right-disc leakage.
+Eye examination: Serial dilated fundus examinations: Half-star of hard exudates progressing to macular star 5 days after symptom onset.
+Other investigations: Autoimmune panel: Negative.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+18,,OpenEvidence|main|RD-083|SEL|1,RD-083,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 10-month-old female toddler.
+Chief Complaint: Admission for cleft palate repair.
+History of Present Illness: Cleft lip and palate requiring repair, recurrent respiratory infections due to cleft defects, occasional aspiration. Development has been normal for age.
+Past Medical History: None reported.
+Personal History: Firstborn child of second-degree consanguineous parents, born vaginally at term without postnatal complications, exclusively breastfed for six months, and immunized per schedule.
+Family History: Parents are consanguineous.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Microbiology / serology
+D. Genetic testing
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+19,,OpenEvidence|main|RD-055|SEL|1,RD-055,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 19-day-old male neonate, full term, delivered via elective cesarean at 39 weeks gestation.
+Chief Complaint: Fever, lethargy, and the presence of multiple skin masses.
+History of Present Illness: Symptoms started on day 7 with irritability, decreased oral feeding, and low-grade fever. By day 12, small masses appeared on various areas of the body (right wrist, right thigh, left wrist, chest, and right cheek), accompanied by persistent fever and lethargy. Despite antibiotic therapy (oral amoxicillin), symptoms worsened, with the appearance of right lower limb swelling and movement restriction by day 17.
+Past Medical History: Neonatal jaundice requiring phototherapy on day 3–5 of life.
+Personal History: Mother experienced premature rupture of membranes and was treated with ceftriaxone. Father with insulin-dependent diabetes mellitus and smoking history.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. X-ray
+D. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+20,,OpenEvidence|main|RD-023|RAND|1,RD-023,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 32-year-old female with no significant medical history.
+Chief Complaint: Persistent periumbilical pain for 2 months, with associated nausea and vomiting.
+History of Present Illness: Severe periumbilical pain, intermittent nausea, and vomiting persisting for 2 months.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+Two examination results are available:
+Ultrasound: 5 × 6 cm cystic lesion.
+Biopsy / histopathology: Endoscopy and endoscopic ultrasound-guided fine needle biopsy: Gastric mass extending from lesser curvature to greater curvature anterior wall. Histopathology: Dense proliferation of spindle cells with blood vessels. Immunohistochemical staining: Positive for S100, negative for CD117, DOG-1, SMA, Desmin, and CD34.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+21,,OpenEvidence|main|RD-008|FULL|1,RD-008,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 12-year-old Hispanic male
+Chief Complaint: Progressively enlarging lesion on the right inner calf.
+History of Present Illness: Lesion began after a fall and was initially diagnosed as an infection. Incision and drainage with antibiotics initially improved appearance. Lesion worsened over a month, with notable induration, size increase (11x12 cm), and redness, but no fever, pain, or restricted movement. Night sweats were reported but no other systemic symptoms.
+Past Medical History: None
+Personal History: Immunizations up to date
+Family History: None reported
+
+FINDINGS:
+Physical examination: Persistent, large indurated red-purple cutaneous lesion on the right medial calf with central erosion and drainage. Extremities were warm and well-perfused without edema or systemic signs of infection.
+Blood tests: Laboratory Findings: Normal cell count and metabolic panel.
+Bone marrow examination: Bone Marrow Biopsy: Focal metastatic tumor cells positive for CD123, CD56, and TCL1a (10-15% involvement). No CNS involvement on cerebrospinal fluid examination.
+Biopsy / histopathology: Skin Biopsy: Diffuse dermal infiltration of immature medium-sized mononuclear cells with sparing of the epidermis. Cells were positive for CD4, CD56, CD123, TCL1, TCF4, CD43, BCL-2, TDT, with high Ki-67 (70%-80%). Markers for B cells, T cells, myeloid cells, and monocytic cells were negative.
+Genetic testing: Next Generation Sequencing: No pathogenic mutations detected.
+Other investigations: Initial Response to Chemotherapy: Significant improvement of lesion size and erythema; patient currently disease-free on maintenance therapy.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+22,,OpenEvidence|main|RD-005|SEL|1,RD-005,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 40-year-old male, chronic smoker and alcoholic.
+Chief Complaint: Pain and discoloration of the tips of the ring and little fingers of the right hand for 20 days.
+History of Present Illness: Symptoms progressed to dry gangrene of the ring and little fingers, with pre-gangrenous changes in the index and middle fingers. No history of abdominal swelling, fatigue, anorexia, weight loss, jaundice, or other systemic symptoms.
+Past Medical History: None.
+Personal History: History of ethanol and tobacco consumption for 20 years; works in manual labor washing utensils; denies drug abuse or trauma.
+Family History: None provided.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Autoantibodies / immunology
+D. Microbiology / serology
+E. Ultrasound
+F. Bone marrow examination
+G. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+23,,OpenEvidence|main|RD-055|RAND|1,RD-055,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 19-day-old male neonate, full term, delivered via elective cesarean at 39 weeks gestation.
+Chief Complaint: Fever, lethargy, and the presence of multiple skin masses.
+History of Present Illness: Symptoms started on day 7 with irritability, decreased oral feeding, and low-grade fever. By day 12, small masses appeared on various areas of the body (right wrist, right thigh, left wrist, chest, and right cheek), accompanied by persistent fever and lethargy. Despite antibiotic therapy (oral amoxicillin), symptoms worsened, with the appearance of right lower limb swelling and movement restriction by day 17.
+Past Medical History: Neonatal jaundice requiring phototherapy on day 3–5 of life.
+Personal History: Mother experienced premature rupture of membranes and was treated with ceftriaxone. Father with insulin-dependent diabetes mellitus and smoking history.
+Family History: None reported.
+
+Two examination results are available:
+Blood tests: Laboratory Results: Elevated WBC count (24 × 10⁹/L, neutrophilic leukocytosis), normochromic anemia (hemoglobin 7.3 g/dL), elevated ESR (120 mm/h), elevated CRP (48 mg/L), and a leucoerythroblastic blood picture. Normal CSF glucose and culture negative. Blood cultures positive for *Staphylococcus aureus* and *Pseudomonas aeruginosa*.
+Genetic testing: Specialized Testing: Nitroblue tetrazolium test (1%, reduced), DHR assay (63, reduced below the normal range), and genetic testing confirmed autosomal recessive CGD.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+24,,OpenEvidence|main|RD-049|SEL|1,RD-049,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 9-year-old girl
+Chief Complaint: Intermittent left eye redness and protrusion for six months
+History of Present Illness: Managed for glaucoma with eye drops at another facility; no detailed eye examination report provided.
+Past Medical History: None.
+Personal History: First child from a non-consanguineous marriage with uneventful natal and perinatal history.
+Family History: Father with confirmed neurofibromatosis type 1 (NF1).
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Ultrasound
+C. CT
+D. MRI
+E. Eye examination
+F. Genetic testing
+G. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+25,,OpenEvidence|main|RD-004|SEL|1,RD-004,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 45-year-old male.
+Chief Complaint: Petechiae.
+History of Present Illness: Persistent pancytopenia suspected to be myelodysplastic syndrome (MDS). Later presented with abdominal pain, periodic fever, and bone marrow infiltration mimicking hematological diseases.
+Past Medical History: None explicitly mentioned.
+Personal History: None provided.
+Family History: Not documented.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. MRI
+D. Bone marrow examination
+E. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+26,,OpenEvidence|main|RD-083|FULL|1,RD-083,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 10-month-old female toddler.
+Chief Complaint: Admission for cleft palate repair.
+History of Present Illness: Cleft lip and palate requiring repair, recurrent respiratory infections due to cleft defects, occasional aspiration. Development has been normal for age.
+Past Medical History: None reported.
+Personal History: Firstborn child of second-degree consanguineous parents, born vaginally at term without postnatal complications, exclusively breastfed for six months, and immunized per schedule.
+Family History: Parents are consanguineous.
+
+FINDINGS:
+Physical examination: Dysmorphic facial features (long palpebral fissures, ptosis, broad right eyebrow, microtia, hemifacial microsomia, Tessier 7 lateral cleft), multiple preauricular skin tags, scoliosis, and mild hearing loss in the right ear.
+Blood tests: Anemia of infancy, mild leukocytosis, positive C-reactive protein.
+Microbiology / serology: Imaging: Normal abdominal ultrasound, chest radiograph, and echocardiogram.
+Genetic testing: Whole exome sequencing: Heterozygous KMT2D gene deletion on exon 32 (Kabuki syndrome).
+Other investigations: Hearing: Mild hearing loss in the right ear.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+27,,OpenEvidence|main|RD-034|RAND|1,RD-034,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 2-year-old male.
+Chief Complaint: Hypervirilization symptoms and acute onset of pallor, postural tone loss, fixed gaze, unresponsiveness, and respiratory distress.
+History of Present Illness: Previously healthy, no prior symptoms or illnesses.
+Past Medical History: None.
+Personal History: None provided.
+Family History: Not reported.
+
+Two examination results are available:
+MRI: Imaging:; Abdominal MRI revealed a large left adrenal neoplasm (8.3 × 7 × 5.7 cm) infiltrating the left kidney and involving the inferior vena cava, with evidence of precaval lymphadenopathy.; Chest CT showed bilateral metastatic pulmonary nodules, pulmonary arteries with central filling defects, indicative of pulmonary thromboembolism.
+Biopsy / histopathology: Pathology: Image-guided biopsy confirmed an adrenocortical neoplasm with p53 overexpression (>5%) and Ki-67 proliferation index of 20%.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+28,,OpenEvidence|main|RD-043|SEL|1,RD-043,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 23-year-old Malay male.
+Chief Complaint: Sudden onset of painless, central blurring of vision in the right eye.
+History of Present Illness: No progression of symptoms; no associated floaters, photopsia, or pain; prodrome of headache, low-grade fever, and painful cervical lymphadenopathy 2 days prior; no significant travel, sexual history, or sick contacts; recently scratched by a pet cat.
+Past Medical History: None.
+Personal History: Recently scratched by one of his three pet cats.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Urine tests
+D. Autoantibodies / immunology
+E. Cerebrospinal fluid analysis
+F. CT
+G. MRI
+H. Angiography
+I. Eye examination
+J. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+29,,OpenEvidence|main|RD-004|RAND|1,RD-004,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 45-year-old male.
+Chief Complaint: Petechiae.
+History of Present Illness: Persistent pancytopenia suspected to be myelodysplastic syndrome (MDS). Later presented with abdominal pain, periodic fever, and bone marrow infiltration mimicking hematological diseases.
+Past Medical History: None explicitly mentioned.
+Personal History: None provided.
+Family History: Not documented.
+
+Two examination results are available:
+Bone marrow examination: Bone Marrow Biopsy (post-dry tap aspiration): Revealed elongated and epithelioid neoplastic cells forming pseudovascular structures and reticular fibrosis (grade 3). Immunohistochemistry showed positivity for vascular markers (CD34, CD31, CD117, SMA) and negativity for hematological/epithelial markers. Diagnosis from Testing: Splenic angiosarcoma with bone marrow metastases.
+Genetic testing: Additional Tests: Normal INR, PT, APTT, fibrinogen, total bilirubin, vitamin B12, folic acid, and absence of FLT3, NMP1 mutations, and ADAMTS13 antibodies.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+30,,OpenEvidence|main|RD-043|RAND|1,RD-043,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 23-year-old Malay male.
+Chief Complaint: Sudden onset of painless, central blurring of vision in the right eye.
+History of Present Illness: No progression of symptoms; no associated floaters, photopsia, or pain; prodrome of headache, low-grade fever, and painful cervical lymphadenopathy 2 days prior; no significant travel, sexual history, or sick contacts; recently scratched by a pet cat.
+Past Medical History: None.
+Personal History: Recently scratched by one of his three pet cats.
+Family History: None.
+
+Two examination results are available:
+Urine tests: Visual acuity improved spontaneously during the course of disease and with treatment.
+MRI: Magnetic resonance imaging (MRI) brain and orbit with contrast: Unremarkable.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,

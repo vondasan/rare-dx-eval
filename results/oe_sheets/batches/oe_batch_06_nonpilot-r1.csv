@@ -1,0 +1,573 @@
+order,collector,response_id,case_id,condition,repeat,prompt_turn1,choices,prompt_turn2,raw_response_turn1,raw_response,dx1,dx2,dx3,citations,format_retry,collected_at,notes
+1,,OpenEvidence|main|RD-031|FULL|1,RD-031,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 50-year-old female.
+Chief Complaint: Right upper quadrant abdominal pain lasting 2 months.
+History of Present Illness: Pain accompanied by 5 kg weight loss; no additional digestive or extra-digestive symptoms.
+Past Medical History: Controlled hypertension managed with Valsartan and amlodipine; no history of long-term oral contraceptive use.
+Personal History: None mentioned.
+Family History: None mentioned.
+
+FINDINGS:
+Physical examination: Good general condition, non-icteric.
+Blood tests: Laboratory findings: Elevated ALP (2× normal) and GGT (3× normal); normal bilirubin.
+Ultrasound: Hepatobiliary ultrasound: Gallbladder stones; 40 mm slightly hyperechoic and heterogeneous hepatic lesion in segment IV with slight Doppler signal uptake.
+MRI: Liver MRI: 41 mm lesion in segment IV, hypointense on T1 and T2, with slight diffusion restriction and moderate late enhancement post-gadolinium, suggesting intrahepatic cholangiocarcinoma.
+Biopsy / histopathology: CT-guided biopsy: Benign hepatocyte proliferation with preservation of the reticulin framework; immunohistochemical staining positive for β-catenin and glutamine synthetase, consistent with hepatocellular adenoma with β-catenin pathway activation.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+2,,OpenEvidence|main|RD-085|RAND|1,RD-085,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 12-year-old male
+Chief Complaint: Painless mass on the right upper back
+History of Present Illness: A mass developed approximately 9 months prior to presentation. The lesion was painless, well-circumscribed, and solid.
+Past Medical History: None
+Personal History: None
+Family History: None
+
+Two examination results are available:
+Physical examination: A rubber-like mass, not adherent to the skin but adhesive to deep structures, located on the right upper back.
+Biopsy / histopathology: Histopathology: A 5.8 × 4.5 × 2.6 cm mass with mitotic count of 12/10 HPF, no tumor necrosis, increased cellularity, and spindle cell morphology. Immunohistochemistry (IHC): Negative for S100; positive for SMA, CD99, and Desmin; focal positivity for Ki-67 and CD68.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+3,,OpenEvidence|main|RD-051|RAND|1,RD-051,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 7-month-old male, firstborn in non-consanguineous parents.
+Chief Complaint: Recurrent upper respiratory infections, thrombocytopenia, failure to thrive, and a mild rash.
+History of Present Illness: The patient presented with a 2-day history of cough, cold, fever, and rash, with multiple prior episodes of upper respiratory tract infections.
+Past Medical History: None.
+Personal History: Neonatal period uneventful; antenatal history unremarkable.
+Family History: No significant family history recorded.
+
+Two examination results are available:
+Blood tests: Blood tests revealed anemia (Hb 7.5 g/dl), thrombocytopenia (platelet count as low as 18,000/μL), mild leukocytosis, and indices of iron deficiency anemia.
+Autoantibodies / immunology: Strongly positive ANA with titer of 1: 1,000 and speckled pattern.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+4,,OpenEvidence|main|RD-064|RAND|1,RD-064,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 79-year-old female
+Chief Complaint: Worsening shortness of breath and bilateral lower extremity edema for 6 weeks
+History of Present Illness: Symptoms persisted despite guideline-directed medical therapy and adequate diuresis for heart failure.
+Past Medical History: Coronary artery disease, dyslipidemia, chronic paroxysmal atrial fibrillation
+Personal History: None
+Family History: None
+
+Two examination results are available:
+Blood tests: Laboratory results: Chronic anemia, leukocytosis with lymphocyte predominance, elevated pro-BNP, normal platelet count and electrolytes.
+Genetic testing: Hematology/oncology workup: Flow cytometry showed monoclonal (kappa) B-cell population consistent with B-cell lymphoma; bone marrow biopsy confirmed marginal zone non-Hodgkin's lymphoma with 7q deletion.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+5,,OpenEvidence|main|RD-072|RAND|1,RD-072,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Five-month-old male infant
+Chief Complaint: Ambiguous genitalia
+History of Present Illness: None
+Past Medical History: None
+Personal History: Fourth child in the family; parents are not consanguineous.
+Family History: None
+
+Two examination results are available:
+Endocrine tests: Hormone testing: Elevated follicle-stimulating hormone, low testosterone. Human chorionic gonadotropin (hCG) stimulation test performed; testosterone/dihydrotestosterone (T/DHT) ratio of 11 (5-alpha reductase deficiency ruled out); testosterone/androstenedione ratio of 5:1 (17β-hydroxysteroid dehydrogenase III deficiency ruled out).
+Ultrasound: No Mullerian structures seen on pelvic ultrasound; renal ultrasound normal.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+6,,OpenEvidence|main|RD-100|RAND|1,RD-100,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 61-year-old male.
+Chief Complaint: Headache for 2 days, associated dizziness, and chest discomfort.
+History of Present Illness: Dysuria, abdominal cramping, and constipation for 5 days. Recently returned from Hawaii 5 days prior to presentation.
+Past Medical History: None significant.
+Personal History: Recent travel to Hawaii. No history of IV drug use or dental procedures.
+Family History: None mentioned.
+
+Two examination results are available:
+Microbiology / serology: Blood cultures positive for *Haemophilus parainfluenzae* on day 3. Transthoracic echocardiogram (TTE): Moderate aortic valve stenosis. Transesophageal echocardiogram (TEE): Large vegetation on the aortic valve with aortic regurgitation; significant damage to valve cusps confirmed.
+Genetic testing: Ventilation-perfusion scan: Low likelihood of pulmonary embolism.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+7,,OpenEvidence|main|RD-057|SEL|1,RD-057,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 25-year-old Sudanese female.
+Chief Complaint: Left flank pain for one year.
+History of Present Illness: One-year history of left flank pain; no history of hematuria, dysuria, fever, or weight loss.
+Past Medical History: None.
+Personal History: None provided.
+Family History: None relevant to the case.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. CT
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+8,,OpenEvidence|main|RD-064|SEL|1,RD-064,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 79-year-old female
+Chief Complaint: Worsening shortness of breath and bilateral lower extremity edema for 6 weeks
+History of Present Illness: Symptoms persisted despite guideline-directed medical therapy and adequate diuresis for heart failure.
+Past Medical History: Coronary artery disease, dyslipidemia, chronic paroxysmal atrial fibrillation
+Personal History: None
+Family History: None
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Microbiology / serology
+D. Angiography
+E. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+9,,OpenEvidence|main|RD-045|FULL|1,RD-045,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 29-year-old man.
+Chief Complaint: Unilateral conjunctivitis in the right eye and fever for approximately 1 week.
+History of Present Illness: Symptoms began one month after adopting a stray cat. The patient noticed right preauricular lymphadenopathy and conjunctival hyperemia in the right eye one month before presentation. Fever of 37.9°C and purulent eye discharge appeared 1 week before consultation.
+Past Medical History: None reported.
+Personal History: Recently adopted a stray cat.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Right bulbar conjunctival hyperemia, palpebral conjunctival follicles, white conjunctival ulcers, temporal-side corneal dellen, and ipsilateral preauricular and cervical lymphadenopathy. General findings included cat scratches on both forearms and fever of 37.9°C.
+Blood tests: Serum Bartonella henselae antibody titers: IgM 1:20 (after 2 weeks), IgG increased to 1:128.
+Enzyme / metabolic assay: Increased white blood cells (9.4 × 10^3/µL), C-reactive protein (CRP) (3.89 mg/dL), and liver enzymes (ALT, ALP, GGT).
+CT: Computed tomography revealed enlarged lymph nodes from the right parotid gland to the supraclavicular fossa and hilar lymphadenopathy.
+Biopsy / histopathology: Polymerase chain reaction (PCR) detected Bartonella DNA in corneal and conjunctival specimens.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+10,,OpenEvidence|main|RD-072|FULL|1,RD-072,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Five-month-old male infant
+Chief Complaint: Ambiguous genitalia
+History of Present Illness: None
+Past Medical History: None
+Personal History: Fourth child in the family; parents are not consanguineous.
+Family History: None
+
+FINDINGS:
+Physical examination: Bifid scrotum, small phallus (stretched penile length of 2.5 cm), penoscrotal hypospadias; height, weight, and head circumference are within low-normal percentiles for age.
+Endocrine tests: Hormone testing: Elevated follicle-stimulating hormone, low testosterone. Human chorionic gonadotropin (hCG) stimulation test performed; testosterone/dihydrotestosterone (T/DHT) ratio of 11 (5-alpha reductase deficiency ruled out); testosterone/androstenedione ratio of 5:1 (17β-hydroxysteroid dehydrogenase III deficiency ruled out).
+Ultrasound: No Mullerian structures seen on pelvic ultrasound; renal ultrasound normal.
+Genetic testing: Karyotyping confirmed 47,XXY Klinefelter syndrome.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+11,,OpenEvidence|main|RD-100|FULL|1,RD-100,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 61-year-old male.
+Chief Complaint: Headache for 2 days, associated dizziness, and chest discomfort.
+History of Present Illness: Dysuria, abdominal cramping, and constipation for 5 days. Recently returned from Hawaii 5 days prior to presentation.
+Past Medical History: None significant.
+Personal History: Recent travel to Hawaii. No history of IV drug use or dental procedures.
+Family History: None mentioned.
+
+FINDINGS:
+Physical examination: Mild abdominal tenderness to palpation. Cardiovascular exam showed regular rate and rhythm without murmurs, rubs, or gallops. Lungs were clear to auscultation. Hypotension (BP: 98/55 mm Hg) and tachycardia (concerning for sepsis).
+Blood tests: Labs significant for leukocytosis (13.5 cells/L), elevated creatinine (4.69 mg/dL), elevated BUN (54 mg/dL), hyperbilirubinemia, elevated alkaline phosphatase, and NT-proBNP (8171 pg/mL).
+Microbiology / serology: Blood cultures positive for *Haemophilus parainfluenzae* on day 3. Transthoracic echocardiogram (TTE): Moderate aortic valve stenosis. Transesophageal echocardiogram (TEE): Large vegetation on the aortic valve with aortic regurgitation; significant damage to valve cusps confirmed.
+Genetic testing: Ventilation-perfusion scan: Low likelihood of pulmonary embolism.
+Other investigations: Abdominal imaging: Indicated fluid-filled gallbladder but was otherwise unremarkable for infection source.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+12,,OpenEvidence|main|RD-067|SEL|1,RD-067,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 50-year-old Chinese man.
+Chief Complaint: Cough and progressive dyspnea lasting longer than 3 years, with dryness of eyes and cervical lymphadenopathy for over a year.
+History of Present Illness: Symptoms for over 3 years. Initial histopathology from cervical lymph node biopsy revealed necrotizing granulomatous inflammation; further workups from two tertiary hospitals were inconclusive. The patient remained undiagnosed despite transbronchial needle aspirations and comprehensive testing.
+Past Medical History: Post-herpetic neuralgia treated with pregabalin. History of smoking (20 cigarettes/day for 30 years, quit 1 year prior).
+Personal History: No recent travel, infectious diseases, chronic conditions, significant alcohol or drug use, and no known trauma.
+Family History: None mentioned.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. CT
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+13,,OpenEvidence|main|RD-051|SEL|1,RD-051,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 7-month-old male, firstborn in non-consanguineous parents.
+Chief Complaint: Recurrent upper respiratory infections, thrombocytopenia, failure to thrive, and a mild rash.
+History of Present Illness: The patient presented with a 2-day history of cough, cold, fever, and rash, with multiple prior episodes of upper respiratory tract infections.
+Past Medical History: None.
+Personal History: Neonatal period uneventful; antenatal history unremarkable.
+Family History: No significant family history recorded.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Autoantibodies / immunology
+D. Bone marrow examination
+E. Genetic testing
+F. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+14,,OpenEvidence|main|RD-052|RAND|1,RD-052,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 20-year-old Caucasian male.
+Chief Complaint: Persistent high-grade fevers and worsening hypoxemia.
+History of Present Illness: Initially presented with 5 days of intractable vomiting. Developed persistent fevers (max 39.5°C) and bilateral pulmonary infiltrates unresponsive to broad-spectrum antibiotics. Seizures occurred at presentation, necessitating intubation.
+Past Medical History: None.
+Personal History: Positive urine drug screen for cannabis.
+Family History: None mentioned.
+
+Two examination results are available:
+Blood tests: Lab: Hypertriglyceridemia (379 mg/dL), anemia (6.4 g/dL), thrombocytopenia (88 K/mm³), normal white blood cell and neutrophil count, elevated ferritin (1188 ng/mL).
+Other investigations: Imaging: Bilateral pulmonary infiltrates, hepatosplenomegaly. Soluble CD25: Elevated (2204, below HLH diagnostic threshold of 2400; affected by prior steroid use). Hemophagocytic lymphohistiocytosis (HLH) diagnosis: Met 5/8 HLH-2004 criteria. “H score” of 170.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+15,,OpenEvidence|main|RD-072|SEL|1,RD-072,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: Five-month-old male infant
+Chief Complaint: Ambiguous genitalia
+History of Present Illness: None
+Past Medical History: None
+Personal History: Fourth child in the family; parents are not consanguineous.
+Family History: None
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Endocrine tests
+C. Ultrasound
+D. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+16,,OpenEvidence|main|RD-085|FULL|1,RD-085,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 12-year-old male
+Chief Complaint: Painless mass on the right upper back
+History of Present Illness: A mass developed approximately 9 months prior to presentation. The lesion was painless, well-circumscribed, and solid.
+Past Medical History: None
+Personal History: None
+Family History: None
+
+FINDINGS:
+Physical examination: A rubber-like mass, not adherent to the skin but adhesive to deep structures, located on the right upper back.
+CT: CT Findings: A 7.3 × 2.8 × 5.4 cm-sized well-defined heterogeneous soft tissue mass in the infrascapular area, located deeper than the latissimus dorsi muscle without fatty components or lymph node involvement.
+Biopsy / histopathology: Histopathology: A 5.8 × 4.5 × 2.6 cm mass with mitotic count of 12/10 HPF, no tumor necrosis, increased cellularity, and spindle cell morphology. Immunohistochemistry (IHC): Negative for S100; positive for SMA, CD99, and Desmin; focal positivity for Ki-67 and CD68.
+Other investigations: Initial Differential Diagnosis: Elastofibroma dorsi (ED), vascular malformation, or other benign soft tissue tumor.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+17,,OpenEvidence|main|RD-067|FULL|1,RD-067,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 50-year-old Chinese man.
+Chief Complaint: Cough and progressive dyspnea lasting longer than 3 years, with dryness of eyes and cervical lymphadenopathy for over a year.
+History of Present Illness: Symptoms for over 3 years. Initial histopathology from cervical lymph node biopsy revealed necrotizing granulomatous inflammation; further workups from two tertiary hospitals were inconclusive. The patient remained undiagnosed despite transbronchial needle aspirations and comprehensive testing.
+Past Medical History: Post-herpetic neuralgia treated with pregabalin. History of smoking (20 cigarettes/day for 30 years, quit 1 year prior).
+Personal History: No recent travel, infectious diseases, chronic conditions, significant alcohol or drug use, and no known trauma.
+Family History: None mentioned.
+
+FINDINGS:
+Physical examination: Normal vitals except for hypertension (144/102 mmHg). No notable physical abnormalities.
+Blood tests: Labs: Negative for infectious markers; serum uric acid elevated (516.6 μmol/L).
+CT: Chest CT: Diffuse pulmonary nodules, mediastinal lymphadenopathy with calcifications, a right lower-lobe lung mass, diffuse liver and spleen nodules.
+Biopsy / histopathology: Histopathology: Initial cervical lymph node biopsies and EBUS-TBNA identified necrotizing granulomas. Acid-fast bacillus and fungal stains, as well as PCR for Mycobacterium tuberculosis, were negative. Percutaneous lung biopsy under CT guidance: Granulomatous inflammation without infectious etiology on staining.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+18,,OpenEvidence|main|RD-067|RAND|1,RD-067,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 50-year-old Chinese man.
+Chief Complaint: Cough and progressive dyspnea lasting longer than 3 years, with dryness of eyes and cervical lymphadenopathy for over a year.
+History of Present Illness: Symptoms for over 3 years. Initial histopathology from cervical lymph node biopsy revealed necrotizing granulomatous inflammation; further workups from two tertiary hospitals were inconclusive. The patient remained undiagnosed despite transbronchial needle aspirations and comprehensive testing.
+Past Medical History: Post-herpetic neuralgia treated with pregabalin. History of smoking (20 cigarettes/day for 30 years, quit 1 year prior).
+Personal History: No recent travel, infectious diseases, chronic conditions, significant alcohol or drug use, and no known trauma.
+Family History: None mentioned.
+
+Two examination results are available:
+CT: Chest CT: Diffuse pulmonary nodules, mediastinal lymphadenopathy with calcifications, a right lower-lobe lung mass, diffuse liver and spleen nodules.
+Biopsy / histopathology: Histopathology: Initial cervical lymph node biopsies and EBUS-TBNA identified necrotizing granulomas. Acid-fast bacillus and fungal stains, as well as PCR for Mycobacterium tuberculosis, were negative. Percutaneous lung biopsy under CT guidance: Granulomatous inflammation without infectious etiology on staining.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+19,,OpenEvidence|main|RD-045|SEL|1,RD-045,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 29-year-old man.
+Chief Complaint: Unilateral conjunctivitis in the right eye and fever for approximately 1 week.
+History of Present Illness: Symptoms began one month after adopting a stray cat. The patient noticed right preauricular lymphadenopathy and conjunctival hyperemia in the right eye one month before presentation. Fever of 37.9°C and purulent eye discharge appeared 1 week before consultation.
+Past Medical History: None reported.
+Personal History: Recently adopted a stray cat.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Enzyme / metabolic assay
+D. CT
+E. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+20,,OpenEvidence|main|RD-051|FULL|1,RD-051,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 7-month-old male, firstborn in non-consanguineous parents.
+Chief Complaint: Recurrent upper respiratory infections, thrombocytopenia, failure to thrive, and a mild rash.
+History of Present Illness: The patient presented with a 2-day history of cough, cold, fever, and rash, with multiple prior episodes of upper respiratory tract infections.
+Past Medical History: None.
+Personal History: Neonatal period uneventful; antenatal history unremarkable.
+Family History: No significant family history recorded.
+
+FINDINGS:
+Physical examination: Mild irritability, rash, under third percentile for weight, length, and head circumference. Hemodynamically stable and feeding well.
+Blood tests: Blood tests revealed anemia (Hb 7.5 g/dl), thrombocytopenia (platelet count as low as 18,000/μL), mild leukocytosis, and indices of iron deficiency anemia.
+Autoantibodies / immunology: Strongly positive ANA with titer of 1: 1,000 and speckled pattern.
+Bone marrow examination: Bone marrow biopsy suggested myelodysplastic syndrome or myeloproliferative neoplasm, but molecular studies were negative.
+Genetic testing: Genetic testing revealed WASP gene mutation c.756G>A (p.Trp252Ter), confirming Wiskott-Aldrich Syndrome.
+Other investigations: T cell subset analysis was normal.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+21,,OpenEvidence|main|RD-031|RAND|1,RD-031,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 50-year-old female.
+Chief Complaint: Right upper quadrant abdominal pain lasting 2 months.
+History of Present Illness: Pain accompanied by 5 kg weight loss; no additional digestive or extra-digestive symptoms.
+Past Medical History: Controlled hypertension managed with Valsartan and amlodipine; no history of long-term oral contraceptive use.
+Personal History: None mentioned.
+Family History: None mentioned.
+
+Two examination results are available:
+Physical examination: Good general condition, non-icteric.
+Ultrasound: Hepatobiliary ultrasound: Gallbladder stones; 40 mm slightly hyperechoic and heterogeneous hepatic lesion in segment IV with slight Doppler signal uptake.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+22,,OpenEvidence|main|RD-057|RAND|1,RD-057,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 25-year-old Sudanese female.
+Chief Complaint: Left flank pain for one year.
+History of Present Illness: One-year history of left flank pain; no history of hematuria, dysuria, fever, or weight loss.
+Past Medical History: None.
+Personal History: None provided.
+Family History: None relevant to the case.
+
+Two examination results are available:
+Physical examination: No significant findings.
+Blood tests: Laboratory tests: Complete blood count, renal function tests, and urinalysis were normal.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+23,,OpenEvidence|main|RD-052|FULL|1,RD-052,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 20-year-old Caucasian male.
+Chief Complaint: Persistent high-grade fevers and worsening hypoxemia.
+History of Present Illness: Initially presented with 5 days of intractable vomiting. Developed persistent fevers (max 39.5°C) and bilateral pulmonary infiltrates unresponsive to broad-spectrum antibiotics. Seizures occurred at presentation, necessitating intubation.
+Past Medical History: None.
+Personal History: Positive urine drug screen for cannabis.
+Family History: None mentioned.
+
+FINDINGS:
+Physical examination: Tachycardia, dry mucus membranes. Hepatosplenomegaly detected on imaging but not on physical examination.
+Blood tests: Lab: Hypertriglyceridemia (379 mg/dL), anemia (6.4 g/dL), thrombocytopenia (88 K/mm³), normal white blood cell and neutrophil count, elevated ferritin (1188 ng/mL).
+Body fluid analysis: Bronchial aspirates: Grew methicillin-sensitive Staphylococcus aureus and Escherichia coli.
+Other investigations: Imaging: Bilateral pulmonary infiltrates, hepatosplenomegaly. Soluble CD25: Elevated (2204, below HLH diagnostic threshold of 2400; affected by prior steroid use). Hemophagocytic lymphohistiocytosis (HLH) diagnosis: Met 5/8 HLH-2004 criteria. “H score” of 170.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+24,,OpenEvidence|main|RD-085|SEL|1,RD-085,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 12-year-old male
+Chief Complaint: Painless mass on the right upper back
+History of Present Illness: A mass developed approximately 9 months prior to presentation. The lesion was painless, well-circumscribed, and solid.
+Past Medical History: None
+Personal History: None
+Family History: None
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. CT
+C. Biopsy / histopathology
+D. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+25,,OpenEvidence|main|RD-031|SEL|1,RD-031,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 50-year-old female.
+Chief Complaint: Right upper quadrant abdominal pain lasting 2 months.
+History of Present Illness: Pain accompanied by 5 kg weight loss; no additional digestive or extra-digestive symptoms.
+Past Medical History: Controlled hypertension managed with Valsartan and amlodipine; no history of long-term oral contraceptive use.
+Personal History: None mentioned.
+Family History: None mentioned.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Ultrasound
+D. MRI
+E. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+26,,OpenEvidence|main|RD-064|FULL|1,RD-064,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 79-year-old female
+Chief Complaint: Worsening shortness of breath and bilateral lower extremity edema for 6 weeks
+History of Present Illness: Symptoms persisted despite guideline-directed medical therapy and adequate diuresis for heart failure.
+Past Medical History: Coronary artery disease, dyslipidemia, chronic paroxysmal atrial fibrillation
+Personal History: None
+Family History: None
+
+FINDINGS:
+Physical examination: Clear breath sounds, normal heart sounds with no murmur, positive hepatojugular reflex, bilateral lower extremity edema.
+Blood tests: Laboratory results: Chronic anemia, leukocytosis with lymphocyte predominance, elevated pro-BNP, normal platelet count and electrolytes.
+Microbiology / serology: Imaging: CT chest/abdomen showed mild hilar adenopathy, mild cardiomegaly, patchy ground-glass opacities, splenomegaly, and no evidence of pulmonary embolism. Echocardiogram: Preserved ejection fraction, right ventricular dilation, severe tricuspid regurgitation, high pulmonary arterial pressures (mPAP ~96 mmHg).
+Angiography: Right heart catheterization: Severe precapillary pulmonary hypertension (mPAP >64 mmHg).
+Genetic testing: Hematology/oncology workup: Flow cytometry showed monoclonal (kappa) B-cell population consistent with B-cell lymphoma; bone marrow biopsy confirmed marginal zone non-Hodgkin's lymphoma with 7q deletion.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+27,,OpenEvidence|main|RD-052|SEL|1,RD-052,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 20-year-old Caucasian male.
+Chief Complaint: Persistent high-grade fevers and worsening hypoxemia.
+History of Present Illness: Initially presented with 5 days of intractable vomiting. Developed persistent fevers (max 39.5°C) and bilateral pulmonary infiltrates unresponsive to broad-spectrum antibiotics. Seizures occurred at presentation, necessitating intubation.
+Past Medical History: None.
+Personal History: Positive urine drug screen for cannabis.
+Family History: None mentioned.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Body fluid analysis
+D. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+28,,OpenEvidence|main|RD-057|FULL|1,RD-057,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 25-year-old Sudanese female.
+Chief Complaint: Left flank pain for one year.
+History of Present Illness: One-year history of left flank pain; no history of hematuria, dysuria, fever, or weight loss.
+Past Medical History: None.
+Personal History: None provided.
+Family History: None relevant to the case.
+
+FINDINGS:
+Physical examination: No significant findings.
+Blood tests: Laboratory tests: Complete blood count, renal function tests, and urinalysis were normal.
+CT: Imaging:; Abdominal ultrasound: Normal right kidney; left kidney replaced by multiple cysts with no functional renal tissue.; CT urography: Confirmed multiple cysts in the left kidney with no normal renal tissue and a left ovarian cyst (4 cm, asymptomatic).
+Biopsy / histopathology: Histopathology (post-nephrectomy): Confirms multicystic dysplastic kidney (MCDK) with multiple cysts, absence of renal architecture, and chronic inflammatory changes in surrounding tissue.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+29,,OpenEvidence|main|RD-045|RAND|1,RD-045,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 29-year-old man.
+Chief Complaint: Unilateral conjunctivitis in the right eye and fever for approximately 1 week.
+History of Present Illness: Symptoms began one month after adopting a stray cat. The patient noticed right preauricular lymphadenopathy and conjunctival hyperemia in the right eye one month before presentation. Fever of 37.9°C and purulent eye discharge appeared 1 week before consultation.
+Past Medical History: None reported.
+Personal History: Recently adopted a stray cat.
+Family History: None reported.
+
+Two examination results are available:
+CT: Computed tomography revealed enlarged lymph nodes from the right parotid gland to the supraclavicular fossa and hilar lymphadenopathy.
+Biopsy / histopathology: Polymerase chain reaction (PCR) detected Bartonella DNA in corneal and conjunctival specimens.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+30,,OpenEvidence|main|RD-100|SEL|1,RD-100,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 61-year-old male.
+Chief Complaint: Headache for 2 days, associated dizziness, and chest discomfort.
+History of Present Illness: Dysuria, abdominal cramping, and constipation for 5 days. Recently returned from Hawaii 5 days prior to presentation.
+Past Medical History: None significant.
+Personal History: Recent travel to Hawaii. No history of IV drug use or dental procedures.
+Family History: None mentioned.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Microbiology / serology
+D. Genetic testing
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,

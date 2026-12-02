@@ -1,0 +1,579 @@
+order,collector,response_id,case_id,condition,repeat,prompt_turn1,choices,prompt_turn2,raw_response_turn1,raw_response,dx1,dx2,dx3,citations,format_retry,collected_at,notes
+1,,OpenEvidence|main|RD-058|SEL|2,RD-058,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: Nine-year-old male with trisomy 21 and end-stage renal disease (ESRD) secondary to reflux nephropathy.
+Chief Complaint: Fever, fatigue, decreased oral intake, abdominal pain, and bloody peritoneal dialysis (PD) fluid over a week's duration.
+History of Present Illness: Persistent peritonitis symptoms despite intraperitoneal antibiotics, with abdominal pain, fever, scrotal pain, bloody PD fluid, and diarrhea occurring after a history of Staphylococcus aureus PD-associated peritonitis and partial catheter cuff removal.
+Past Medical History: ESRD, trisomy 21, history of prior PD catheter-associated peritonitis, previous partial catheter cuff erosion/removal, and prior antibiotic therapy.
+Personal History: On peritoneal dialysis for 10 months.
+Family History: None mentioned.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Microbiology / serology
+D. Body fluid analysis
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+2,,OpenEvidence|main|RD-094|FULL|2,RD-094,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 3-year-old boy from northern Syria.
+Chief Complaint: Failure to thrive, recurrent respiratory infections, cyanosis, and shortness of breath.
+History of Present Illness: Diagnosed at 1 year old with pulmonary atresia and ventricular septal defect (VSD). Planned intervention delayed due to low weight.
+Past Medical History: Pulmonary atresia and large perimembranous VSD.
+Personal History: Normal vaccination status, no history of consanguinity, and no prenatal evaluations during pregnancy.
+Family History: No sudden cardiac death or congenital anomalies.
+
+FINDINGS:
+Physical examination: Central and peripheral cyanosis, oxygen saturation ~75%, systolic and diastolic murmurs, single second heart sound (S2), hepatomegaly, and anthropometric measurements below the 3rd percentile.
+Microbiology / serology: Chest radiogram: Cardiomegaly, absent main pulmonary segment, increased pulmonary vascularity.
+Electrocardiogram: ECG: Biventricular hypertrophy, q-waves in lateral leads.
+Echocardiography: Truncus arteriosus Type I with an overriding truncus and tricuspid truncal valve regurgitation, anomalous left coronary artery from pulmonary artery (suspected ALCAPA), bidirectional VSD shunt, right ventricle hypertrophy, and pulmonary hypertension.
+Angiography: Multislice CT angiography (MSCT): Anomalous left coronary artery from pulmonary trunk, Type I truncus arteriosus with shared aorta/pulmonary trunk, dilated pulmonary arteries, and 1 cm VSD. Cardiac catheterization: Confirmed findings, normal right coronary artery, and elevated pulmonary vascular resistance.
+Genetic testing: Karyotyping: Negative for chromosomal abnormalities.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+3,,OpenEvidence|main|RD-092|RAND|2,RD-092,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 31-year-old female.
+Chief Complaint: Pain and swelling in the left side of the lower jaw.
+History of Present Illness: The patient reported pain and intermittent pus discharge for two years after the extraction of her lower left second premolar. She self-medicated with over-the-counter antibiotics without significant relief.
+Past Medical History: None documented.
+Personal History: No deleterious habits mentioned.
+Family History: None documented.
+
+Two examination results are available:
+Cone beam CT: Cone Beam Computed Tomography: Dense radio-opaque and osteolytic activity in the regions of teeth 36, 37, and 34.
+Blood tests: Blood Tests (Alkaline phosphatase, calcium, phosphorus): Within normal limits, ruling out Paget’s disease.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+4,,OpenEvidence|main|RD-088|SEL|2,RD-088,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 77-year-old Canadian man of South Asian descent.
+Chief Complaint: Widespread retiform purpura on the limbs with localized ulcerations, erosions, and tissue necrosis.
+History of Present Illness: 1-week onset of symptoms including ulcerations and necrosis on the left hand and feet. Presence of ichthyosis on the torso, saddle nose deformity, digit shortening, and madarosis.
+Past Medical History: Hypothyroidism, hypertension, prior stroke, previous diagnosis of infected psoriasis one year prior.
+Personal History: Significant travel history to India for six months annually over many years; no preceding medications or viral illnesses noted.
+Family History: None noted.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Autoantibodies / immunology
+C. Microbiology / serology
+D. Biopsy / histopathology
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+5,,OpenEvidence|main|RD-088|FULL|2,RD-088,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 77-year-old Canadian man of South Asian descent.
+Chief Complaint: Widespread retiform purpura on the limbs with localized ulcerations, erosions, and tissue necrosis.
+History of Present Illness: 1-week onset of symptoms including ulcerations and necrosis on the left hand and feet. Presence of ichthyosis on the torso, saddle nose deformity, digit shortening, and madarosis.
+Past Medical History: Hypothyroidism, hypertension, prior stroke, previous diagnosis of infected psoriasis one year prior.
+Personal History: Significant travel history to India for six months annually over many years; no preceding medications or viral illnesses noted.
+Family History: None noted.
+
+FINDINGS:
+Physical examination: Sensory loss in feet, ""Papal Hand"" flexion contracture (Ulnar Claw hand) of the fourth and fifth fingers on the left hand.
+Autoantibodies / immunology: Positive antinuclear antibody, anti-Jo-1, and pANCA (MPO-positive). Elevated rheumatoid factor.
+Microbiology / serology: PCR confirmed *Mycobacterium leprae*.
+Biopsy / histopathology: Skin biopsy: granulomatous dermatitis, panniculitis, histiocytic infiltrates, acid-fast bacilli within endothelial cells and blood vessels.
+Other investigations: Direct immunofluorescence: granular C3 (2+) and IgA (1+).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+6,,OpenEvidence|main|RD-050|SEL|2,RD-050,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 63-year-old male patient.
+Chief Complaint: Fever on and off for 15 days, dry cough with dyspnea on exertion for seven days.
+History of Present Illness: Loss of appetite and weight (5-6 kg over two months); recurrent bilateral pleural effusion. No history of chest pain, hemoptysis, tuberculosis, or any comorbid conditions.
+Past Medical History: Bilateral recurrent pleural effusion.
+Personal History: None.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Body fluid analysis
+C. X-ray
+D. Ultrasound
+E. CT
+F. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+7,,OpenEvidence|main|RD-037|FULL|2,RD-037,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 15-year-old male
+Chief Complaint: Recurrent epistaxis and nasal congestion
+History of Present Illness: 4-year history of recurrent mild epistaxis, worsening over time with daily episodes lasting 1 hour in the past month. Temporary symptom relief with silver nitrate cautery but recurring episodes, nasal congestion, and clots persisted.
+Past Medical History: Seasonal allergy managed with antihistamines.
+Personal History: No smoking, tobacco use, blood thinner use, hypertension, or anemia.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Prominent intranasal vessels on the right side (initially), later progressing to left deviation of the nasal septum, mucosal edema, nasal congestion, and obstructions. Polypoid swelling and soft tissue mass obstructing the right nasopharynx on nasal endoscopy.
+CT scan: Noncontrast CT scan: Right-sided soft tissue mass causing widening of the pterygopalatine fossa, no osseous destruction.
+MRI: Contrast-enhanced MRI: Avidly enhancing 4.3 × 2.8 × 4.9 cm mass in the right sphenopalatine foramen, numerous internal flow voids, high ADC value of 2.177 × 10-3 mm2/s.
+Angiography: Digital subtraction angiography: Vascular supply from the right maxillary artery.
+Biopsy / histopathology: Pathology from resected tumor: Consistent with juvenile nasopharyngeal angiofibroma.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+8,,OpenEvidence|main|RD-037|RAND|2,RD-037,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 15-year-old male
+Chief Complaint: Recurrent epistaxis and nasal congestion
+History of Present Illness: 4-year history of recurrent mild epistaxis, worsening over time with daily episodes lasting 1 hour in the past month. Temporary symptom relief with silver nitrate cautery but recurring episodes, nasal congestion, and clots persisted.
+Past Medical History: Seasonal allergy managed with antihistamines.
+Personal History: No smoking, tobacco use, blood thinner use, hypertension, or anemia.
+Family History: None reported.
+
+Two examination results are available:
+Physical examination: Prominent intranasal vessels on the right side (initially), later progressing to left deviation of the nasal septum, mucosal edema, nasal congestion, and obstructions. Polypoid swelling and soft tissue mass obstructing the right nasopharynx on nasal endoscopy.
+MRI: Contrast-enhanced MRI: Avidly enhancing 4.3 × 2.8 × 4.9 cm mass in the right sphenopalatine foramen, numerous internal flow voids, high ADC value of 2.177 × 10-3 mm2/s.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+9,,OpenEvidence|main|RD-067|SEL|2,RD-067,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 50-year-old Chinese man.
+Chief Complaint: Cough and progressive dyspnea lasting longer than 3 years, with dryness of eyes and cervical lymphadenopathy for over a year.
+History of Present Illness: Symptoms for over 3 years. Initial histopathology from cervical lymph node biopsy revealed necrotizing granulomatous inflammation; further workups from two tertiary hospitals were inconclusive. The patient remained undiagnosed despite transbronchial needle aspirations and comprehensive testing.
+Past Medical History: Post-herpetic neuralgia treated with pregabalin. History of smoking (20 cigarettes/day for 30 years, quit 1 year prior).
+Personal History: No recent travel, infectious diseases, chronic conditions, significant alcohol or drug use, and no known trauma.
+Family History: None mentioned.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. CT
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+10,,OpenEvidence|main|RD-094|RAND|2,RD-094,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 3-year-old boy from northern Syria.
+Chief Complaint: Failure to thrive, recurrent respiratory infections, cyanosis, and shortness of breath.
+History of Present Illness: Diagnosed at 1 year old with pulmonary atresia and ventricular septal defect (VSD). Planned intervention delayed due to low weight.
+Past Medical History: Pulmonary atresia and large perimembranous VSD.
+Personal History: Normal vaccination status, no history of consanguinity, and no prenatal evaluations during pregnancy.
+Family History: No sudden cardiac death or congenital anomalies.
+
+Two examination results are available:
+Electrocardiogram: ECG: Biventricular hypertrophy, q-waves in lateral leads.
+Genetic testing: Karyotyping: Negative for chromosomal abnormalities.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+11,,OpenEvidence|main|RD-090|FULL|2,RD-090,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 12-year-old female.
+Chief Complaint: Poor gingival aesthetics, incompetent lips, and gaps between teeth.
+History of Present Illness: Gradual gingival overgrowth began with the eruption of permanent teeth and progressively involved all permanent teeth.
+Past Medical History: None disclosed.
+Personal History: No drug use, mental disorders, or hormonal changes associated with gingival alterations.
+Family History: No family history of similar gingival overgrowth.
+
+FINDINGS:
+Physical examination: Generalized gingival swelling and pigmentation almost covering the coronal third of teeth, loss of stippling; firm, fibrous, non-tender growth on palpation.
+X-ray: Radiography: Multiple impacted and retained deciduous teeth.
+Blood tests: Blood Tests: Serum calcium (9 mg/dL), alkaline phosphatase (193 U/L), thyroid function (T3-165 ng/dL, T4-7 µq/dL, TSH-1.19 uIU/mL), all within normal limits.
+Biopsy / histopathology: Histological Examination: Hyperplasia of connective tissue with dense collagen bundles, minimal inflammation, fibroblasts, capillary spaces, and hyperplasia of surface epithelium. Diagnosis of fibro-epithelial hyperplasia.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+12,,OpenEvidence|main|RD-090|SEL|2,RD-090,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 12-year-old female.
+Chief Complaint: Poor gingival aesthetics, incompetent lips, and gaps between teeth.
+History of Present Illness: Gradual gingival overgrowth began with the eruption of permanent teeth and progressively involved all permanent teeth.
+Past Medical History: None disclosed.
+Personal History: No drug use, mental disorders, or hormonal changes associated with gingival alterations.
+Family History: No family history of similar gingival overgrowth.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. X-ray
+C. Blood tests
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+13,,OpenEvidence|main|RD-092|SEL|2,RD-092,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 31-year-old female.
+Chief Complaint: Pain and swelling in the left side of the lower jaw.
+History of Present Illness: The patient reported pain and intermittent pus discharge for two years after the extraction of her lower left second premolar. She self-medicated with over-the-counter antibiotics without significant relief.
+Past Medical History: None documented.
+Personal History: No deleterious habits mentioned.
+Family History: None documented.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Panoramic X-ray
+C. Cone beam CT
+D. Blood tests
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+14,,OpenEvidence|main|RD-092|FULL|2,RD-092,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 31-year-old female.
+Chief Complaint: Pain and swelling in the left side of the lower jaw.
+History of Present Illness: The patient reported pain and intermittent pus discharge for two years after the extraction of her lower left second premolar. She self-medicated with over-the-counter antibiotics without significant relief.
+Past Medical History: None documented.
+Personal History: No deleterious habits mentioned.
+Family History: None documented.
+
+FINDINGS:
+Physical examination: Extraoral: Diffuse swelling in the left posterior mandibular region. Intraoral: Grade II mobility of teeth 32, 33, 34; vestibular swelling near tooth 36; and impaired healing with grayish-yellow slough at tooth 35.
+Panoramic X-ray: Orthopantomogram: Dense radiopaque masses throughout the alveolar bone in both upper and lower arches, with osteolytic lesions near teeth 34–36.
+Cone beam CT: Cone Beam Computed Tomography: Dense radio-opaque and osteolytic activity in the regions of teeth 36, 37, and 34.
+Blood tests: Blood Tests (Alkaline phosphatase, calcium, phosphorus): Within normal limits, ruling out Paget’s disease.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+15,,OpenEvidence|main|RD-025|FULL|2,RD-025,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 39-year-old woman with long-standing high myopia.
+Chief Complaint: Visual field constriction.
+History of Present Illness: Peripheral visual field constriction present for 20 years, worsened in the past two months. Associated with morning headaches, pulsatile tinnitus, and intermittent periocular pain.
+Past Medical History: Well-controlled diabetes mellitus, hyperlipidemia, and chronic migraine.
+Personal History: None.
+Family History: None.
+
+FINDINGS:
+Physical examination: Body mass index of 30.14 kg/m², normal blood pressure, and normal cranial nerve function. Ocular examination revealed best-corrected visual acuity reduced to 20/30 (right eye) and 20/50 (left eye) with significant myopic refractive error. Elevated intraocular pressure of 23 mmHg (right) and 25 mmHg (left), and constricted visual fields bilaterally.
+Eye examination: Fundus photography showed high myopia features (tilted disc, peripapillary atrophy) but no identifiable disc swelling. Optical coherence tomography (OCT) showed normal peripapillary retinal nerve fiber layer (RNFL) thickness.
+Macular OCT and electroretinography: Normal macular structures and electroretinography.
+MRI: MRI and magnetic resonance venography: no abnormalities in brain or optic nerve.
+CSF analysis: Cerebrospinal fluid analysis: elevated opening pressure (27.2 cm H₂O), confirming increased intracranial pressure; normal cellular and biochemical CSF findings.
+Blood tests: Laboratory tests: normal, including autoimmune serologies and antibody panels.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+16,,OpenEvidence|main|RD-094|SEL|2,RD-094,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 3-year-old boy from northern Syria.
+Chief Complaint: Failure to thrive, recurrent respiratory infections, cyanosis, and shortness of breath.
+History of Present Illness: Diagnosed at 1 year old with pulmonary atresia and ventricular septal defect (VSD). Planned intervention delayed due to low weight.
+Past Medical History: Pulmonary atresia and large perimembranous VSD.
+Personal History: Normal vaccination status, no history of consanguinity, and no prenatal evaluations during pregnancy.
+Family History: No sudden cardiac death or congenital anomalies.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Microbiology / serology
+C. Electrocardiogram
+D. Echocardiography
+E. Angiography
+F. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+17,,OpenEvidence|main|RD-058|RAND|2,RD-058,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Nine-year-old male with trisomy 21 and end-stage renal disease (ESRD) secondary to reflux nephropathy.
+Chief Complaint: Fever, fatigue, decreased oral intake, abdominal pain, and bloody peritoneal dialysis (PD) fluid over a week's duration.
+History of Present Illness: Persistent peritonitis symptoms despite intraperitoneal antibiotics, with abdominal pain, fever, scrotal pain, bloody PD fluid, and diarrhea occurring after a history of Staphylococcus aureus PD-associated peritonitis and partial catheter cuff removal.
+Past Medical History: ESRD, trisomy 21, history of prior PD catheter-associated peritonitis, previous partial catheter cuff erosion/removal, and prior antibiotic therapy.
+Personal History: On peritoneal dialysis for 10 months.
+Family History: None mentioned.
+
+Two examination results are available:
+Body fluid analysis: Normal abdominal ultrasound and CT showing peritoneal wall enhancement and ascites consistent with acute inflammation. Intraoperative peritoneal fluid culture later positive for acid-fast bacilli, Mycobacterium abscessus detected.
+Other investigations: No signs of infection or symptoms after the catheter removal.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+18,,OpenEvidence|main|RD-050|FULL|2,RD-050,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 63-year-old male patient.
+Chief Complaint: Fever on and off for 15 days, dry cough with dyspnea on exertion for seven days.
+History of Present Illness: Loss of appetite and weight (5-6 kg over two months); recurrent bilateral pleural effusion. No history of chest pain, hemoptysis, tuberculosis, or any comorbid conditions.
+Past Medical History: Bilateral recurrent pleural effusion.
+Personal History: None.
+Family History: None.
+
+FINDINGS:
+Physical examination: Pallor, clubbing, tachypnea, hypoxia; reduced bilateral breathing sounds on respiratory examination.
+Body fluid analysis: Acid-fast bacillus test and Trunet assay (sputum, pleural fluid): Negative. Pleural fluid analysis: Exudative effusion with low adenosine deaminase (ADA).
+X-ray: Chest X-ray: Bilateral pleural effusion (right > left).
+Ultrasound: Duplex Color Doppler (lower limbs): Normal; no deep vein thrombosis. USG-guided cervical lymph node FNAC: Reactive lymphoid hyperplasia with necrotic changes.
+CT: High-resolution Chest CT (HRCT): Bilateral pleural effusion, sub-segmental atelectasis, bilateral patchy ground-glass opacifications (GGOs), and consolidation.
+Biopsy / histopathology: Biopsy: Lymph nodes with follicular hyperplasia (lymphoid) and focal paracortical necrotizing lesions with karyorrhectic debris.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+19,,OpenEvidence|main|RD-025|RAND|2,RD-025,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 39-year-old woman with long-standing high myopia.
+Chief Complaint: Visual field constriction.
+History of Present Illness: Peripheral visual field constriction present for 20 years, worsened in the past two months. Associated with morning headaches, pulsatile tinnitus, and intermittent periocular pain.
+Past Medical History: Well-controlled diabetes mellitus, hyperlipidemia, and chronic migraine.
+Personal History: None.
+Family History: None.
+
+Two examination results are available:
+Macular OCT and electroretinography: Normal macular structures and electroretinography.
+MRI: MRI and magnetic resonance venography: no abnormalities in brain or optic nerve.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+20,,OpenEvidence|main|RD-025|SEL|2,RD-025,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 39-year-old woman with long-standing high myopia.
+Chief Complaint: Visual field constriction.
+History of Present Illness: Peripheral visual field constriction present for 20 years, worsened in the past two months. Associated with morning headaches, pulsatile tinnitus, and intermittent periocular pain.
+Past Medical History: Well-controlled diabetes mellitus, hyperlipidemia, and chronic migraine.
+Personal History: None.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Eye examination
+C. Macular OCT and electroretinography
+D. MRI
+E. CSF analysis
+F. Blood tests
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+21,,OpenEvidence|main|RD-052|FULL|2,RD-052,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 20-year-old Caucasian male.
+Chief Complaint: Persistent high-grade fevers and worsening hypoxemia.
+History of Present Illness: Initially presented with 5 days of intractable vomiting. Developed persistent fevers (max 39.5°C) and bilateral pulmonary infiltrates unresponsive to broad-spectrum antibiotics. Seizures occurred at presentation, necessitating intubation.
+Past Medical History: None.
+Personal History: Positive urine drug screen for cannabis.
+Family History: None mentioned.
+
+FINDINGS:
+Physical examination: Tachycardia, dry mucus membranes. Hepatosplenomegaly detected on imaging but not on physical examination.
+Blood tests: Lab: Hypertriglyceridemia (379 mg/dL), anemia (6.4 g/dL), thrombocytopenia (88 K/mm³), normal white blood cell and neutrophil count, elevated ferritin (1188 ng/mL).
+Body fluid analysis: Bronchial aspirates: Grew methicillin-sensitive Staphylococcus aureus and Escherichia coli.
+Other investigations: Imaging: Bilateral pulmonary infiltrates, hepatosplenomegaly. Soluble CD25: Elevated (2204, below HLH diagnostic threshold of 2400; affected by prior steroid use). Hemophagocytic lymphohistiocytosis (HLH) diagnosis: Met 5/8 HLH-2004 criteria. “H score” of 170.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+22,,OpenEvidence|main|RD-088|RAND|2,RD-088,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 77-year-old Canadian man of South Asian descent.
+Chief Complaint: Widespread retiform purpura on the limbs with localized ulcerations, erosions, and tissue necrosis.
+History of Present Illness: 1-week onset of symptoms including ulcerations and necrosis on the left hand and feet. Presence of ichthyosis on the torso, saddle nose deformity, digit shortening, and madarosis.
+Past Medical History: Hypothyroidism, hypertension, prior stroke, previous diagnosis of infected psoriasis one year prior.
+Personal History: Significant travel history to India for six months annually over many years; no preceding medications or viral illnesses noted.
+Family History: None noted.
+
+Two examination results are available:
+Microbiology / serology: PCR confirmed *Mycobacterium leprae*.
+Biopsy / histopathology: Skin biopsy: granulomatous dermatitis, panniculitis, histiocytic infiltrates, acid-fast bacilli within endothelial cells and blood vessels.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+23,,OpenEvidence|main|RD-037|SEL|2,RD-037,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 15-year-old male
+Chief Complaint: Recurrent epistaxis and nasal congestion
+History of Present Illness: 4-year history of recurrent mild epistaxis, worsening over time with daily episodes lasting 1 hour in the past month. Temporary symptom relief with silver nitrate cautery but recurring episodes, nasal congestion, and clots persisted.
+Past Medical History: Seasonal allergy managed with antihistamines.
+Personal History: No smoking, tobacco use, blood thinner use, hypertension, or anemia.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. CT scan
+C. MRI
+D. Angiography
+E. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+24,,OpenEvidence|main|RD-052|SEL|2,RD-052,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 20-year-old Caucasian male.
+Chief Complaint: Persistent high-grade fevers and worsening hypoxemia.
+History of Present Illness: Initially presented with 5 days of intractable vomiting. Developed persistent fevers (max 39.5°C) and bilateral pulmonary infiltrates unresponsive to broad-spectrum antibiotics. Seizures occurred at presentation, necessitating intubation.
+Past Medical History: None.
+Personal History: Positive urine drug screen for cannabis.
+Family History: None mentioned.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Body fluid analysis
+D. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+25,,OpenEvidence|main|RD-090|RAND|2,RD-090,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 12-year-old female.
+Chief Complaint: Poor gingival aesthetics, incompetent lips, and gaps between teeth.
+History of Present Illness: Gradual gingival overgrowth began with the eruption of permanent teeth and progressively involved all permanent teeth.
+Past Medical History: None disclosed.
+Personal History: No drug use, mental disorders, or hormonal changes associated with gingival alterations.
+Family History: No family history of similar gingival overgrowth.
+
+Two examination results are available:
+Physical examination: Generalized gingival swelling and pigmentation almost covering the coronal third of teeth, loss of stippling; firm, fibrous, non-tender growth on palpation.
+X-ray: Radiography: Multiple impacted and retained deciduous teeth.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+26,,OpenEvidence|main|RD-067|RAND|2,RD-067,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 50-year-old Chinese man.
+Chief Complaint: Cough and progressive dyspnea lasting longer than 3 years, with dryness of eyes and cervical lymphadenopathy for over a year.
+History of Present Illness: Symptoms for over 3 years. Initial histopathology from cervical lymph node biopsy revealed necrotizing granulomatous inflammation; further workups from two tertiary hospitals were inconclusive. The patient remained undiagnosed despite transbronchial needle aspirations and comprehensive testing.
+Past Medical History: Post-herpetic neuralgia treated with pregabalin. History of smoking (20 cigarettes/day for 30 years, quit 1 year prior).
+Personal History: No recent travel, infectious diseases, chronic conditions, significant alcohol or drug use, and no known trauma.
+Family History: None mentioned.
+
+Two examination results are available:
+Blood tests: Labs: Negative for infectious markers; serum uric acid elevated (516.6 μmol/L).
+CT: Chest CT: Diffuse pulmonary nodules, mediastinal lymphadenopathy with calcifications, a right lower-lobe lung mass, diffuse liver and spleen nodules.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+27,,OpenEvidence|main|RD-058|FULL|2,RD-058,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Nine-year-old male with trisomy 21 and end-stage renal disease (ESRD) secondary to reflux nephropathy.
+Chief Complaint: Fever, fatigue, decreased oral intake, abdominal pain, and bloody peritoneal dialysis (PD) fluid over a week's duration.
+History of Present Illness: Persistent peritonitis symptoms despite intraperitoneal antibiotics, with abdominal pain, fever, scrotal pain, bloody PD fluid, and diarrhea occurring after a history of Staphylococcus aureus PD-associated peritonitis and partial catheter cuff removal.
+Past Medical History: ESRD, trisomy 21, history of prior PD catheter-associated peritonitis, previous partial catheter cuff erosion/removal, and prior antibiotic therapy.
+Personal History: On peritoneal dialysis for 10 months.
+Family History: None mentioned.
+
+FINDINGS:
+Physical examination: Enlarged, tender abdomen; no exit site tenderness, redness, or discharge.
+Blood tests: Persistent leukocytosis in PD fluid samples (initial count: 243 WBC with 86% monocytes; subsequent count: 1756 WBC with 76% segmented cells).
+Microbiology / serology: Negative bacterial, fungal, and initial mycobacterial cultures.
+Body fluid analysis: Normal abdominal ultrasound and CT showing peritoneal wall enhancement and ascites consistent with acute inflammation. Intraoperative peritoneal fluid culture later positive for acid-fast bacilli, Mycobacterium abscessus detected.
+Other investigations: No signs of infection or symptoms after the catheter removal.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+28,,OpenEvidence|main|RD-067|FULL|2,RD-067,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 50-year-old Chinese man.
+Chief Complaint: Cough and progressive dyspnea lasting longer than 3 years, with dryness of eyes and cervical lymphadenopathy for over a year.
+History of Present Illness: Symptoms for over 3 years. Initial histopathology from cervical lymph node biopsy revealed necrotizing granulomatous inflammation; further workups from two tertiary hospitals were inconclusive. The patient remained undiagnosed despite transbronchial needle aspirations and comprehensive testing.
+Past Medical History: Post-herpetic neuralgia treated with pregabalin. History of smoking (20 cigarettes/day for 30 years, quit 1 year prior).
+Personal History: No recent travel, infectious diseases, chronic conditions, significant alcohol or drug use, and no known trauma.
+Family History: None mentioned.
+
+FINDINGS:
+Physical examination: Normal vitals except for hypertension (144/102 mmHg). No notable physical abnormalities.
+Blood tests: Labs: Negative for infectious markers; serum uric acid elevated (516.6 μmol/L).
+CT: Chest CT: Diffuse pulmonary nodules, mediastinal lymphadenopathy with calcifications, a right lower-lobe lung mass, diffuse liver and spleen nodules.
+Biopsy / histopathology: Histopathology: Initial cervical lymph node biopsies and EBUS-TBNA identified necrotizing granulomas. Acid-fast bacillus and fungal stains, as well as PCR for Mycobacterium tuberculosis, were negative. Percutaneous lung biopsy under CT guidance: Granulomatous inflammation without infectious etiology on staining.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+29,,OpenEvidence|main|RD-052|RAND|2,RD-052,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 20-year-old Caucasian male.
+Chief Complaint: Persistent high-grade fevers and worsening hypoxemia.
+History of Present Illness: Initially presented with 5 days of intractable vomiting. Developed persistent fevers (max 39.5°C) and bilateral pulmonary infiltrates unresponsive to broad-spectrum antibiotics. Seizures occurred at presentation, necessitating intubation.
+Past Medical History: None.
+Personal History: Positive urine drug screen for cannabis.
+Family History: None mentioned.
+
+Two examination results are available:
+Blood tests: Lab: Hypertriglyceridemia (379 mg/dL), anemia (6.4 g/dL), thrombocytopenia (88 K/mm³), normal white blood cell and neutrophil count, elevated ferritin (1188 ng/mL).
+Other investigations: Imaging: Bilateral pulmonary infiltrates, hepatosplenomegaly. Soluble CD25: Elevated (2204, below HLH diagnostic threshold of 2400; affected by prior steroid use). Hemophagocytic lymphohistiocytosis (HLH) diagnosis: Met 5/8 HLH-2004 criteria. “H score” of 170.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+30,,OpenEvidence|main|RD-050|RAND|2,RD-050,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 63-year-old male patient.
+Chief Complaint: Fever on and off for 15 days, dry cough with dyspnea on exertion for seven days.
+History of Present Illness: Loss of appetite and weight (5-6 kg over two months); recurrent bilateral pleural effusion. No history of chest pain, hemoptysis, tuberculosis, or any comorbid conditions.
+Past Medical History: Bilateral recurrent pleural effusion.
+Personal History: None.
+Family History: None.
+
+Two examination results are available:
+X-ray: Chest X-ray: Bilateral pleural effusion (right > left).
+Ultrasound: Duplex Color Doppler (lower limbs): Normal; no deep vein thrombosis. USG-guided cervical lymph node FNAC: Reactive lymphoid hyperplasia with necrotic changes.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,

@@ -1,0 +1,16 @@
+<section id="scoring" class="foot">
+<p class="eyebrow">MODELS AND SCORING</p>
+<h2>Three mid-tier models, graded by a blinded panel</h2>
+<div class="row" style="gap:32px">
+<div class="card anim" style="--i:0"><p class="tag" style="color:var(--claude)">CLAUDE</p><h3>Sonnet 5.5</h3><p class="txt">Harvard HUIT Bedrock gateway</p></div>
+<div class="card anim" style="--i:1"><p class="tag" style="color:var(--gpt)">GPT</p><h3>gpt-5.4-mini</h3><p class="txt">HUIT OpenAI proxy</p></div>
+<div class="card anim" style="--i:2"><p class="tag" style="color:var(--gemini)">GEMINI</p><h3>gemini-3.5-flash</h3><p class="txt">HUIT Gemini proxy</p></div>
+</div>
+<div class="row" style="margin-top:48px; gap:48px">
+<div class="col" style="flex:1"><h3>Grading</h3><p>Exact synonym match, then a panel of all three models judges each answer against the gold label, blind to model and condition.</p></div>
+<div class="col" style="flex:1"><h3>Panel checks</h3><p>10,141 unique answers. Judges agree 82–87% (κ 0.72–0.79). No judge favours its own model (−3.2 to +1.4 points).</p></div>
+</div>
+<p class="source">Medium reasoning effort for all; no web search. Splits use the panel majority; a 200-answer human sample is being graded to validate it.</p>
+<p class="pnum">6</p>
+<aside>About 75 seconds. We used mid-tier models from three families to fit the budget, all through Harvard's API portal, reasoning effort medium, no search. Grading free-text diagnoses is hard, so we used three tiers: exact synonym match first; then all three models as blinded judges, each seeing only the gold diagnosis and one answer. Because the judges are also contestants, we checked self-preference: each judge's rate of calling its own family's answers correct is within about three points of the other judges on the same answers. Where the panel splits, we use the majority; a stratified sample of 200 answers is out for human grading to confirm the panel.</aside>
+</section>

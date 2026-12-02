@@ -1,0 +1,60 @@
+{"auto_ok": true, "auto_comment": "Findings align with AML; IGF unlikely.", "case_id": "RD-090~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with primary breast DLBCL; lack of plasma cell markers excludes solitary plasmacytoma.", "case_id": "RD-096~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with SMZL; lymphoid IHC and MYD88 mutation exclude angiosarcoma.", "case_id": "RD-004~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with dentin dysplasia I, not typical of DGI-II.", "case_id": "RD-078~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with invasive aspergillosis; mucormycosis unlikely given mNGS and imaging.", "case_id": "RD-081~cf"}
+{"auto_ok": true, "auto_comment": "Findings fit adult MCN; MCDK unlikely at this age.", "case_id": "RD-057~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with ALPS; WAS features absent.", "case_id": "RD-051~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with localized amyloidoma; lack of lymphoma evidence excludes MALT lymphoma.", "case_id": "RD-032~cf"}
+{"auto_ok": true, "auto_comment": "Plausible BIA‑DLBCL; CD20+ CD30‑ histology excludes typical BIA‑ALCL.", "case_id": "RD-054~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with malignancy-associated NBTE; cultures negative, sterile vegetations, no destructive IE signs.", "case_id": "RD-100~cf"}
+{"auto_ok": true, "auto_comment": "Findings match desmoid fibromatosis; lack inflammatory features of pseudotumor.", "case_id": "RD-024~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with Nager syndrome; SF3B4 mutation confirms, inconsistent with Kabuki.", "case_id": "RD-083~cf"}
+{"auto_ok": true, "auto_comment": "Findings match DNMT3A overgrowth syndrome; TET3 phenotype less compatible", "case_id": "RD-016~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with IgG4‑SC, IgG4 elevation overrides follicular cholangitis", "case_id": "RD-030~cf"}
+{"auto_ok": true, "auto_comment": "Findings match primary adrenal insufficiency; secondary form is inconsistent.", "case_id": "RD-040~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with intrahepatic cholangiocarcinoma; markers exclude β‑catenin‑activated adenoma.", "case_id": "RD-031~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with XGP; pathology excludes Wilms tumor.", "case_id": "RD-060~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with low‑grade optic nerve astrocytoma; tumor pathology excludes congenital colobomatous cyst.", "case_id": "RD-044~cf"}
+{"auto_ok": true, "auto_comment": "Case aligns with PKAN features; SYNJ1 mutation absent, making JP unlikely.", "case_id": "RD-019~cf"}
+{"auto_ok": false, "auto_comment": "Plausible granulomatous orchitis; age and lack of systemic sarcoidosis argue against sarcoidosis, BCG still possible", "case_id": "RD-086~cf"}
+{"auto_ok": false, "auto_comment": "ACTH high contradicts TBX19 CIAD; imaging and labs fit adrenal hemorrhage.", "case_id": "RD-046~cf"}
+{"auto_ok": true, "auto_comment": "Case aligns with ALL; HLH criteria present but leukemia is primary diagnosis.", "case_id": "RD-052~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with POMT1 Walker‑Warburg, not LIS/SBH", "case_id": "RD-021~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with cat-scratch disease, sporotrichosis unlikely.", "case_id": "RD-056~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with mediastinal paraganglioma, exclude ectopic parathyroid adenoma.", "case_id": "RD-041~cf"}
+{"auto_ok": false, "auto_comment": "Case fits neuroretinitis; Bartonella still plausible despite negative IgG.", "case_id": "RD-043~cf"}
+{"auto_ok": true, "auto_comment": "Imaging double‑wall sign and labs favor duplication cyst over pancreatic pseudocyst.", "case_id": "RD-028~cf"}
+{"auto_ok": true, "auto_comment": "Findings favor malignancy over infection.", "case_id": "RD-066~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with malignant type III sacrococcygeal teratoma.", "case_id": "RD-059~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with GIST; neuroendocrine tumor unlikely.", "case_id": "RD-027~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with leiomyoma; GIST and schwannoma less likely.", "case_id": "RD-023~cf"}
+{"auto_ok": false, "auto_comment": "Inconsistent immunophenotype and relapse findings; case lacks coherent narrative.", "case_id": "RD-003~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with sarcoidosis; ANCA‑negative, ACE↑, hilar nodes; GPA unlikely.", "case_id": "RD-047~cf"}
+{"auto_ok": true, "auto_comment": "Histology and immunoprofile fit pulmonary MALT lymphoma, lacking IMT spindle cells/ALK positivity.", "case_id": "RD-061~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with hereditary TTR amyloidosis; AL amyloidosis unlikely given tissue typing.", "case_id": "RD-002~cf"}
+{"auto_ok": true, "auto_comment": "Case aligns with FGD1 genetics; mineralocorticoid axis intact, excludes CLAH.", "case_id": "RD-038~cf"}
+{"auto_ok": true, "auto_comment": "Lipid levels and CYP27A1 mutation fit CTX; inconsistent with HoFH.", "case_id": "RD-006~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with coronary artery fistula; no aneurysm evidence.", "case_id": "RD-097~cf"}
+{"auto_ok": false, "auto_comment": "Inconsistent hypervirilization with normal androgen labs; otherwise neuroblastoma features match.", "case_id": "RD-034~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with sphenoid sinus SCC; pituitary macroadenoma unlikely.", "case_id": "RD-020~cf"}
+{"auto_ok": false, "auto_comment": "Case plausible; features favor PAN despite MPO-ANCA positivity.", "case_id": "RD-073~cf"}
+{"auto_ok": true, "auto_comment": "Findings with GALC mutation confirm Krabbe, rendering VWMD unlikely.", "case_id": "RD-017~cf"}
+{"auto_ok": true, "auto_comment": "Findings match infected bronchogenic cyst; lack of systemic artery excludes sequestration.", "case_id": "RD-065~cf"}
+{"auto_ok": true, "auto_comment": "Imaging and IDH1/2 mutation fit rib chondrosarcoma; fibrous dysplasia unlikely.", "case_id": "RD-012~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with LG‑ESS; adenosarcoma unlikely given size and absent epithelial component.", "case_id": "RD-091~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with Müllerian duct cyst; absence of renal agenesis excludes Zinner.", "case_id": "RD-071~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with disseminated blastomycosis; histoplasmosis unlikely.", "case_id": "RD-062~cf"}
+{"auto_ok": true, "auto_comment": "Findings fit 46,XY gonadal dysgenesis; Klinefelter unlikely.", "case_id": "RD-072~cf"}
+{"auto_ok": true, "auto_comment": "Findings match Kartagener; lack of yellow nails excludes YNS.", "case_id": "RD-080~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with syrinx; lack of flexion cord shift makes Hirayama unlikely.", "case_id": "RD-022~cf"}
+{"auto_ok": true, "auto_comment": "Findings match 5α‑reductase deficiency; CAIS incompatible with low DHT and palpable testes.", "case_id": "RD-082~cf"}
+{"auto_ok": true, "auto_comment": "Findings match Takotsubo, not classic PPCM pattern.", "case_id": "RD-098~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with pulmonary NUT carcinoma; Ewing sarcoma unlikely.", "case_id": "RD-075~cf"}
+{"auto_ok": true, "auto_comment": "Case plausible; imaging and ICP favor CVST, making secondary cause over IIH despite atypical visual field history.", "case_id": "RD-025~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with anti‑synthetase; anti‑U1RNP negative rules out MCTD.", "case_id": "RD-014~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with IgG4-RD; IgG4 histology and lesion pattern make ECD unlikely.", "case_id": "RD-093~cf"}
+{"auto_ok": true, "auto_comment": "Findings align with oral melanoma, inconsistent with SCC.", "case_id": "RD-079~cf"}
+{"auto_ok": true, "auto_comment": "Case fits BPDCN presentation and immunophenotype, excludes myeloid leukemia cutis.", "case_id": "RD-087~cf"}
+{"auto_ok": true, "auto_comment": "Findings match Fabry cardiac variant; HCM unlikely given α‑galactosidase deficiency and pathogenic GLA mutation.", "case_id": "RD-089~cf"}
+{"auto_ok": false, "auto_comment": "Case fits PDP; VSD insufficient for secondary HOA.", "case_id": "RD-018~cf"}

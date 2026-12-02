@@ -1,0 +1,589 @@
+order,collector,response_id,case_id,condition,repeat,prompt_turn1,choices,prompt_turn2,raw_response_turn1,raw_response,dx1,dx2,dx3,citations,format_retry,collected_at,notes
+1,,OpenEvidence|main|RD-004|FULL|3,RD-004,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 45-year-old male.
+Chief Complaint: Petechiae.
+History of Present Illness: Persistent pancytopenia suspected to be myelodysplastic syndrome (MDS). Later presented with abdominal pain, periodic fever, and bone marrow infiltration mimicking hematological diseases.
+Past Medical History: None explicitly mentioned.
+Personal History: None provided.
+Family History: Not documented.
+
+FINDINGS:
+Physical examination: Petechiae noted. Detailed clinical examination findings not reported.
+Blood tests: Initial Labs: Decreased hemoglobin (9.5 g/dL), severe thrombocytopenia (24 k/mcL), schistocytes in blood smear, elevated liver enzymes, LDH (978 U/L), and low haptoglobin (<0.1 g/L).
+MRI: Imaging: CT and MRI identified splenic hypodense lesions (max 36 × 30 mm) containing hemorrhagic deposits. No skeletal system metastatic remodeling.
+Bone marrow examination: Bone Marrow Biopsy (post-dry tap aspiration): Revealed elongated and epithelioid neoplastic cells forming pseudovascular structures and reticular fibrosis (grade 3). Immunohistochemistry showed positivity for vascular markers (CD34, CD31, CD117, SMA) and negativity for hematological/epithelial markers. Diagnosis from Testing: Splenic angiosarcoma with bone marrow metastases.
+Genetic testing: Additional Tests: Normal INR, PT, APTT, fibrinogen, total bilirubin, vitamin B12, folic acid, and absence of FLT3, NMP1 mutations, and ADAMTS13 antibodies.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+2,,OpenEvidence|main|RD-049|RAND|3,RD-049,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 9-year-old girl
+Chief Complaint: Intermittent left eye redness and protrusion for six months
+History of Present Illness: Managed for glaucoma with eye drops at another facility; no detailed eye examination report provided.
+Past Medical History: None.
+Personal History: First child from a non-consanguineous marriage with uneventful natal and perinatal history.
+Family History: Father with confirmed neurofibromatosis type 1 (NF1).
+
+Two examination results are available:
+CT: Optical coherence tomography (OCT): Corneal edema, stromal thickening, and a continuous membrane in the left eye.
+Other investigations: Specular microscopy: Decreased endothelial cell density and increased polymegathism in the left eye. Fundoscopy: Cup-to-disc ratio of 0.6 in the left eye.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+3,,OpenEvidence|main|RD-063|SEL|3,RD-063,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 55-year-old male, non-smoker with no comorbidities.
+Chief Complaint: Darkening and thickening of skin for two months.
+History of Present Illness: Shortness of breath and dry cough for three days, one episode of evening fever, weight loss, and no prior history of tuberculosis exposure or anti-tuberculosis treatment.
+Past Medical History: None.
+Personal History: Non-smoker, no significant addictions.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Body fluid analysis
+C. X-ray
+D. CT
+E. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+4,,OpenEvidence|main|RD-026|SEL|3,RD-026,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: Male neonate, born at term via normal vaginal delivery, birth weight: 3.2 kg.
+Chief Complaint: Respiratory distress, persistent cough, and episodes of vomiting within hours of birth.
+History of Present Illness: Symptoms began 16 hours after birth, including tachypnea with intercoastal and subcoastal retractions, persistent cough, and vomiting. Initial management in NICU included respiratory support, mechanical ventilation, and antibiotic therapy. Despite treatment, respiratory symptoms persisted, especially during oral feeding.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Microbiology / serology
+C. X-ray
+D. CT
+E. Endoscopy
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+5,,OpenEvidence|main|RD-064|SEL|3,RD-064,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 79-year-old female
+Chief Complaint: Worsening shortness of breath and bilateral lower extremity edema for 6 weeks
+History of Present Illness: Symptoms persisted despite guideline-directed medical therapy and adequate diuresis for heart failure.
+Past Medical History: Coronary artery disease, dyslipidemia, chronic paroxysmal atrial fibrillation
+Personal History: None
+Family History: None
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Microbiology / serology
+D. Angiography
+E. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+6,,OpenEvidence|main|RD-032|FULL|3,RD-032,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 49-year-old woman
+Chief Complaint: Progressive left subauricular masses for 5 years
+History of Present Illness: 5-year history of progressively enlarging left subauricular mass
+Past Medical History: Surgical history of uterine cervical cancer 14 years ago
+Personal History: None noted
+Family History: None noted
+
+FINDINGS:
+Physical examination: Firm, nontender left subauricular mass.
+Blood tests: Laboratory: Mildly decreased WBC count (2800/μL) and RBC count (3.55 × 10^6/μL); serum SS-A antibody and antinuclear antibodies positive.
+Urine tests: Serum and Urine Tests: Normal immunoglobulin free light chain ratio, negative M-protein.
+Ultrasound: Ultrasonography: Hypoechoic masses with punctate calcifications in bilateral parotid glands; heterogeneous submandibular gland echotexture suggesting chronic salivary gland inflammation.
+MRI: T2-hypointense, T1-iso to slightly hyperintense masses with predominant marginal enhancement, no significant diffusion restriction; parotid atrophy and fatty replacement suggesting Sjögren syndrome.
+PET imaging: FDG-PET: Multiple anterior mediastinal masses (SUVmax 2.72), no distant systemic involvement.
+Biopsy / histopathology: Histopathology: Confirmed MALT lymphoma with extensive amyloid deposition; lymphocytic infiltration and SjS-compatible changes. Biopsy: No evidence of systemic amyloidosis from skin, bone marrow, stomach, duodenum, and rectum biopsies.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+7,,OpenEvidence|main|RD-026|RAND|3,RD-026,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Male neonate, born at term via normal vaginal delivery, birth weight: 3.2 kg.
+Chief Complaint: Respiratory distress, persistent cough, and episodes of vomiting within hours of birth.
+History of Present Illness: Symptoms began 16 hours after birth, including tachypnea with intercoastal and subcoastal retractions, persistent cough, and vomiting. Initial management in NICU included respiratory support, mechanical ventilation, and antibiotic therapy. Despite treatment, respiratory symptoms persisted, especially during oral feeding.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+Two examination results are available:
+Physical examination: Tachypnea with copious secretions, persistent cough, and bilateral coarse crepitations in the respiratory system. Other system exams were normal.
+CT: High-Resolution Computed Tomography (HRCT): Ground-glass opacity and interlobular septal thickening in the right lower lobe, suggestive of infection.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+8,,OpenEvidence|main|RD-077|FULL|3,RD-077,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 1-year-old male child
+Chief Complaint: Persistent swelling in the left inguinal region and an empty right hemiscrotum since birth.
+History of Present Illness: Nontender, firm, mobile swelling in the left inguinal region; the left testis was palpable in the left hemiscrotum, while the right hemiscrotum was empty.
+Past Medical History: None
+Personal History: Born at term via vaginal delivery with a satisfactory Apgar score; no prior illnesses, feeding issues, or failure to thrive.
+Family History: None
+
+FINDINGS:
+Physical examination: Left testis palpable in the left hemiscrotum with a left inguinal swelling; empty right hemiscrotum; otherwise unremarkable examination.
+Echocardiography: Surgical exploration:; Empty right scrotal sac.; Right testis located in the left inguinal canal, confirming transverse testicular ectopia (TTE).; Common origin of the cords for 3–4 cm.; Laparoscopy: Clear visualization of the right testis and shared cord structures.
+Ultrasound: Ultrasonography: Normal left testis in the left hemiscrotum; swelling and an ectopic right testis with normal vascularity in the left inguinal area.
+Other investigations: Haematological and biochemical tests: Normal.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+9,,OpenEvidence|main|RD-033|SEL|3,RD-033,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 51-year-old male.
+Chief Complaint: Complications following abdominal hernia repair surgery.
+History of Present Illness: The patient was admitted to the ICU due to postoperative complications from abdominal hernia repair, including eventration, mesenteric laceration, and small bowel necrosis. After intestinal resection and subsequent procedures, the patient was extubated on postoperative day 2 but experienced a severe desaturation episode post-nasogastric tube (NGT) placement, accompanied by pain and a right-sided pneumothorax.
+Past Medical History: None explicitly stated.
+Personal History: None provided.
+Family History: None provided.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Microbiology / serology
+C. X-ray
+D. CT
+E. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+10,,OpenEvidence|main|RD-063|FULL|3,RD-063,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 55-year-old male, non-smoker with no comorbidities.
+Chief Complaint: Darkening and thickening of skin for two months.
+History of Present Illness: Shortness of breath and dry cough for three days, one episode of evening fever, weight loss, and no prior history of tuberculosis exposure or anti-tuberculosis treatment.
+Past Medical History: None.
+Personal History: Non-smoker, no significant addictions.
+Family History: None.
+
+FINDINGS:
+Physical examination: Pulse: 108 bpm, Respiratory rate: 22 breaths/min, BP: 136/88 mm Hg, Temperature: 98.7°F. - Chest: Diminished breath sounds in the lower zones (right infra-scapular, infra-axillary areas). - Abdomen: No hepatosplenomegaly. - No palpable lymph nodes; other systems normal.
+Body fluid analysis: Pleural Fluid Analysis: Exudative type, lymphocytic predominant (95%), ADA 53 U/L, no malignant cells, negative for AFB and tuberculosis gene-expert.
+X-ray: Chest X-Ray: Right homogeneous opacity.
+CT: CT Chest: Right hilar mass (71 x 39 mm), mild displacement of major vessels, right pleural effusion.
+Biopsy / histopathology: Histopathology (biopsy): Diffuse large B-cell lymphoma (DLBCL). Immunohistochemistry markers positive for CD20, CD3, CD15, CD45, Ki-67 (65-70%).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+11,,OpenEvidence|main|RD-077|RAND|3,RD-077,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 1-year-old male child
+Chief Complaint: Persistent swelling in the left inguinal region and an empty right hemiscrotum since birth.
+History of Present Illness: Nontender, firm, mobile swelling in the left inguinal region; the left testis was palpable in the left hemiscrotum, while the right hemiscrotum was empty.
+Past Medical History: None
+Personal History: Born at term via vaginal delivery with a satisfactory Apgar score; no prior illnesses, feeding issues, or failure to thrive.
+Family History: None
+
+Two examination results are available:
+Ultrasound: Ultrasonography: Normal left testis in the left hemiscrotum; swelling and an ectopic right testis with normal vascularity in the left inguinal area.
+Other investigations: Haematological and biochemical tests: Normal.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+12,,OpenEvidence|main|RD-034|FULL|3,RD-034,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 2-year-old male.
+Chief Complaint: Hypervirilization symptoms and acute onset of pallor, postural tone loss, fixed gaze, unresponsiveness, and respiratory distress.
+History of Present Illness: Previously healthy, no prior symptoms or illnesses.
+Past Medical History: None.
+Personal History: None provided.
+Family History: Not reported.
+
+FINDINGS:
+Physical examination: Somnolent state with no meningeal signs. Hypervirilization signs include pubic hair, increased muscle mass, and macropenis.
+Blood tests: Laboratory findings: Elevated testosterone and dehydroepiandrosterone (>1000), normal cortisol levels, negative β-HCG, and normal LH/FSH levels.
+MRI: Imaging:; Abdominal MRI revealed a large left adrenal neoplasm (8.3 × 7 × 5.7 cm) infiltrating the left kidney and involving the inferior vena cava, with evidence of precaval lymphadenopathy.; Chest CT showed bilateral metastatic pulmonary nodules, pulmonary arteries with central filling defects, indicative of pulmonary thromboembolism.
+Biopsy / histopathology: Pathology: Image-guided biopsy confirmed an adrenocortical neoplasm with p53 overexpression (>5%) and Ki-67 proliferation index of 20%.
+Other investigations: No improvement following chemotherapy (Mitotane, Cisplatin, Etoposide, Doxorubicin), and the patient died from complications of cerebral bleeding and cerebellar tonsil herniation.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+13,,OpenEvidence|main|RD-049|SEL|3,RD-049,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 9-year-old girl
+Chief Complaint: Intermittent left eye redness and protrusion for six months
+History of Present Illness: Managed for glaucoma with eye drops at another facility; no detailed eye examination report provided.
+Past Medical History: None.
+Personal History: First child from a non-consanguineous marriage with uneventful natal and perinatal history.
+Family History: Father with confirmed neurofibromatosis type 1 (NF1).
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Ultrasound
+C. CT
+D. MRI
+E. Eye examination
+F. Genetic testing
+G. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+14,,OpenEvidence|main|RD-033|RAND|3,RD-033,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 51-year-old male.
+Chief Complaint: Complications following abdominal hernia repair surgery.
+History of Present Illness: The patient was admitted to the ICU due to postoperative complications from abdominal hernia repair, including eventration, mesenteric laceration, and small bowel necrosis. After intestinal resection and subsequent procedures, the patient was extubated on postoperative day 2 but experienced a severe desaturation episode post-nasogastric tube (NGT) placement, accompanied by pain and a right-sided pneumothorax.
+Past Medical History: None explicitly stated.
+Personal History: None provided.
+Family History: None provided.
+
+Two examination results are available:
+Microbiology / serology: Perioperative cultures confirmed *Curtibacterium acnes*.
+X-ray: Chest X-ray showed a moderate right pneumothorax and atypical placement of the NGT towards the right hypochondriac region.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+15,,OpenEvidence|main|RD-026|FULL|3,RD-026,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Male neonate, born at term via normal vaginal delivery, birth weight: 3.2 kg.
+Chief Complaint: Respiratory distress, persistent cough, and episodes of vomiting within hours of birth.
+History of Present Illness: Symptoms began 16 hours after birth, including tachypnea with intercoastal and subcoastal retractions, persistent cough, and vomiting. Initial management in NICU included respiratory support, mechanical ventilation, and antibiotic therapy. Despite treatment, respiratory symptoms persisted, especially during oral feeding.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+FINDINGS:
+Physical examination: Tachypnea with copious secretions, persistent cough, and bilateral coarse crepitations in the respiratory system. Other system exams were normal.
+Microbiology / serology: Esophagogram: Spillage of dye into the right lung, suggestive of H-type tracheoesophageal fistula (TEF).
+X-ray: Chest X-ray: Air bronchogram with homogenous opacities on the right side; patchy consolidation with ground-glass opacities and interlobular septal thickening in the left lower lobe.
+CT: High-Resolution Computed Tomography (HRCT): Ground-glass opacity and interlobular septal thickening in the right lower lobe, suggestive of infection.
+Endoscopy: Rigid Bronchoscopy: Confirmed H-type TEF.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+16,,OpenEvidence|main|RD-062|RAND|3,RD-062,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 58-year-old male.
+Chief Complaint: Progressive weakness, fatigue, decreased appetite, and unintentional weight loss of >100 lbs over 1.5 months.
+History of Present Illness: Adrenal mass detected during evaluation for abdominal pain. Bilateral tongue nodular lesions noted. Episodes of confusion reported.
+Past Medical History: History of tobacco use.
+Personal History: Resides near cattle auction farms in southern Arizona with exposure to significant bat guano; previously lived in the Pacific Northwest, worked as a smokejumper near Yellowstone, and took a motorcycle tour to Florida. No travel to endemic Midwest regions or other known endemic areas in the past 30 years.
+Family History: None reported.
+
+Two examination results are available:
+Biopsy / histopathology: Biopsy: Histopathology of lingual and adrenal tissue revealed Histoplasma yeast forms with necrotizing granulomas.
+HIV and coccidioidomycosis tests: Additional tests: Negative for HIV and *Coccidioidomycosis*.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+17,,OpenEvidence|main|RD-062|FULL|3,RD-062,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 58-year-old male.
+Chief Complaint: Progressive weakness, fatigue, decreased appetite, and unintentional weight loss of >100 lbs over 1.5 months.
+History of Present Illness: Adrenal mass detected during evaluation for abdominal pain. Bilateral tongue nodular lesions noted. Episodes of confusion reported.
+Past Medical History: History of tobacco use.
+Personal History: Resides near cattle auction farms in southern Arizona with exposure to significant bat guano; previously lived in the Pacific Northwest, worked as a smokejumper near Yellowstone, and took a motorcycle tour to Florida. No travel to endemic Midwest regions or other known endemic areas in the past 30 years.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Frail male with bilateral tongue nodular lesions and splenomegaly noted on imaging. Vital signs included hypotension (BP 97/75) and tachycardia (HR 100 beats/min).
+Blood tests: Laboratory: Pancytopenia, elevated free normetanephrine, mildly elevated CSF protein.
+Imaging: Imaging: Left adrenal mass, pulmonary nodules, diffuse thickening of right adrenal gland, splenomegaly, and sub-centimeter brain lesion.
+Biopsy / histopathology: Biopsy: Histopathology of lingual and adrenal tissue revealed Histoplasma yeast forms with necrotizing granulomas.
+Microbiology / serology: Microbiological tests: Positive 28s ribosomal DNA PCR for *Histoplasma capsulatum*; fungal antigen/antibody assays confirmed Histoplasma.
+HIV and coccidioidomycosis tests: Additional tests: Negative for HIV and *Coccidioidomycosis*.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+18,,OpenEvidence|main|RD-062|SEL|3,RD-062,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 58-year-old male.
+Chief Complaint: Progressive weakness, fatigue, decreased appetite, and unintentional weight loss of >100 lbs over 1.5 months.
+History of Present Illness: Adrenal mass detected during evaluation for abdominal pain. Bilateral tongue nodular lesions noted. Episodes of confusion reported.
+Past Medical History: History of tobacco use.
+Personal History: Resides near cattle auction farms in southern Arizona with exposure to significant bat guano; previously lived in the Pacific Northwest, worked as a smokejumper near Yellowstone, and took a motorcycle tour to Florida. No travel to endemic Midwest regions or other known endemic areas in the past 30 years.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Imaging
+D. Biopsy / histopathology
+E. Microbiology / serology
+F. HIV and coccidioidomycosis tests
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+19,,OpenEvidence|main|RD-032|SEL|3,RD-032,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 49-year-old woman
+Chief Complaint: Progressive left subauricular masses for 5 years
+History of Present Illness: 5-year history of progressively enlarging left subauricular mass
+Past Medical History: Surgical history of uterine cervical cancer 14 years ago
+Personal History: None noted
+Family History: None noted
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Urine tests
+D. Ultrasound
+E. MRI
+F. PET imaging
+G. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+20,,OpenEvidence|main|RD-063|RAND|3,RD-063,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 55-year-old male, non-smoker with no comorbidities.
+Chief Complaint: Darkening and thickening of skin for two months.
+History of Present Illness: Shortness of breath and dry cough for three days, one episode of evening fever, weight loss, and no prior history of tuberculosis exposure or anti-tuberculosis treatment.
+Past Medical History: None.
+Personal History: Non-smoker, no significant addictions.
+Family History: None.
+
+Two examination results are available:
+X-ray: Chest X-Ray: Right homogeneous opacity.
+CT: CT Chest: Right hilar mass (71 x 39 mm), mild displacement of major vessels, right pleural effusion.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+21,,OpenEvidence|main|RD-034|SEL|3,RD-034,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 2-year-old male.
+Chief Complaint: Hypervirilization symptoms and acute onset of pallor, postural tone loss, fixed gaze, unresponsiveness, and respiratory distress.
+History of Present Illness: Previously healthy, no prior symptoms or illnesses.
+Past Medical History: None.
+Personal History: None provided.
+Family History: Not reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. MRI
+D. Biopsy / histopathology
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+22,,OpenEvidence|main|RD-034|RAND|3,RD-034,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 2-year-old male.
+Chief Complaint: Hypervirilization symptoms and acute onset of pallor, postural tone loss, fixed gaze, unresponsiveness, and respiratory distress.
+History of Present Illness: Previously healthy, no prior symptoms or illnesses.
+Past Medical History: None.
+Personal History: None provided.
+Family History: Not reported.
+
+Two examination results are available:
+MRI: Imaging:; Abdominal MRI revealed a large left adrenal neoplasm (8.3 × 7 × 5.7 cm) infiltrating the left kidney and involving the inferior vena cava, with evidence of precaval lymphadenopathy.; Chest CT showed bilateral metastatic pulmonary nodules, pulmonary arteries with central filling defects, indicative of pulmonary thromboembolism.
+Biopsy / histopathology: Pathology: Image-guided biopsy confirmed an adrenocortical neoplasm with p53 overexpression (>5%) and Ki-67 proliferation index of 20%.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+23,,OpenEvidence|main|RD-032|RAND|3,RD-032,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 49-year-old woman
+Chief Complaint: Progressive left subauricular masses for 5 years
+History of Present Illness: 5-year history of progressively enlarging left subauricular mass
+Past Medical History: Surgical history of uterine cervical cancer 14 years ago
+Personal History: None noted
+Family History: None noted
+
+Two examination results are available:
+Physical examination: Firm, nontender left subauricular mass.
+Ultrasound: Ultrasonography: Hypoechoic masses with punctate calcifications in bilateral parotid glands; heterogeneous submandibular gland echotexture suggesting chronic salivary gland inflammation.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+24,,OpenEvidence|main|RD-077|SEL|3,RD-077,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 1-year-old male child
+Chief Complaint: Persistent swelling in the left inguinal region and an empty right hemiscrotum since birth.
+History of Present Illness: Nontender, firm, mobile swelling in the left inguinal region; the left testis was palpable in the left hemiscrotum, while the right hemiscrotum was empty.
+Past Medical History: None
+Personal History: Born at term via vaginal delivery with a satisfactory Apgar score; no prior illnesses, feeding issues, or failure to thrive.
+Family History: None
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Echocardiography
+C. Ultrasound
+D. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+25,,OpenEvidence|main|RD-064|RAND|3,RD-064,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 79-year-old female
+Chief Complaint: Worsening shortness of breath and bilateral lower extremity edema for 6 weeks
+History of Present Illness: Symptoms persisted despite guideline-directed medical therapy and adequate diuresis for heart failure.
+Past Medical History: Coronary artery disease, dyslipidemia, chronic paroxysmal atrial fibrillation
+Personal History: None
+Family History: None
+
+Two examination results are available:
+Microbiology / serology: Imaging: CT chest/abdomen showed mild hilar adenopathy, mild cardiomegaly, patchy ground-glass opacities, splenomegaly, and no evidence of pulmonary embolism. Echocardiogram: Preserved ejection fraction, right ventricular dilation, severe tricuspid regurgitation, high pulmonary arterial pressures (mPAP ~96 mmHg).
+Genetic testing: Hematology/oncology workup: Flow cytometry showed monoclonal (kappa) B-cell population consistent with B-cell lymphoma; bone marrow biopsy confirmed marginal zone non-Hodgkin's lymphoma with 7q deletion.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+26,,OpenEvidence|main|RD-004|RAND|3,RD-004,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 45-year-old male.
+Chief Complaint: Petechiae.
+History of Present Illness: Persistent pancytopenia suspected to be myelodysplastic syndrome (MDS). Later presented with abdominal pain, periodic fever, and bone marrow infiltration mimicking hematological diseases.
+Past Medical History: None explicitly mentioned.
+Personal History: None provided.
+Family History: Not documented.
+
+Two examination results are available:
+Physical examination: Petechiae noted. Detailed clinical examination findings not reported.
+Bone marrow examination: Bone Marrow Biopsy (post-dry tap aspiration): Revealed elongated and epithelioid neoplastic cells forming pseudovascular structures and reticular fibrosis (grade 3). Immunohistochemistry showed positivity for vascular markers (CD34, CD31, CD117, SMA) and negativity for hematological/epithelial markers. Diagnosis from Testing: Splenic angiosarcoma with bone marrow metastases.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+27,,OpenEvidence|main|RD-064|FULL|3,RD-064,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 79-year-old female
+Chief Complaint: Worsening shortness of breath and bilateral lower extremity edema for 6 weeks
+History of Present Illness: Symptoms persisted despite guideline-directed medical therapy and adequate diuresis for heart failure.
+Past Medical History: Coronary artery disease, dyslipidemia, chronic paroxysmal atrial fibrillation
+Personal History: None
+Family History: None
+
+FINDINGS:
+Physical examination: Clear breath sounds, normal heart sounds with no murmur, positive hepatojugular reflex, bilateral lower extremity edema.
+Blood tests: Laboratory results: Chronic anemia, leukocytosis with lymphocyte predominance, elevated pro-BNP, normal platelet count and electrolytes.
+Microbiology / serology: Imaging: CT chest/abdomen showed mild hilar adenopathy, mild cardiomegaly, patchy ground-glass opacities, splenomegaly, and no evidence of pulmonary embolism. Echocardiogram: Preserved ejection fraction, right ventricular dilation, severe tricuspid regurgitation, high pulmonary arterial pressures (mPAP ~96 mmHg).
+Angiography: Right heart catheterization: Severe precapillary pulmonary hypertension (mPAP >64 mmHg).
+Genetic testing: Hematology/oncology workup: Flow cytometry showed monoclonal (kappa) B-cell population consistent with B-cell lymphoma; bone marrow biopsy confirmed marginal zone non-Hodgkin's lymphoma with 7q deletion.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+28,,OpenEvidence|main|RD-033|FULL|3,RD-033,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 51-year-old male.
+Chief Complaint: Complications following abdominal hernia repair surgery.
+History of Present Illness: The patient was admitted to the ICU due to postoperative complications from abdominal hernia repair, including eventration, mesenteric laceration, and small bowel necrosis. After intestinal resection and subsequent procedures, the patient was extubated on postoperative day 2 but experienced a severe desaturation episode post-nasogastric tube (NGT) placement, accompanied by pain and a right-sided pneumothorax.
+Past Medical History: None explicitly stated.
+Personal History: None provided.
+Family History: None provided.
+
+FINDINGS:
+Physical examination: Clinical signs not explicitly detailed.
+Microbiology / serology: Perioperative cultures confirmed *Curtibacterium acnes*.
+X-ray: Chest X-ray showed a moderate right pneumothorax and atypical placement of the NGT towards the right hypochondriac region.
+CT: Contrast-enhanced CT revealed NGT perforation of the left oropharynx, tracking through unusual anatomical spaces (left parapharyngeal, left visceral, retrotracheal, and retrodiaphragmatic regions).
+Genetic testing: Persistent right pneumothorax and right pleural effusion were noted on follow-up CT, suggestive of empyema.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+29,,OpenEvidence|main|RD-049|FULL|3,RD-049,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 9-year-old girl
+Chief Complaint: Intermittent left eye redness and protrusion for six months
+History of Present Illness: Managed for glaucoma with eye drops at another facility; no detailed eye examination report provided.
+Past Medical History: None.
+Personal History: First child from a non-consanguineous marriage with uneventful natal and perinatal history.
+Family History: Father with confirmed neurofibromatosis type 1 (NF1).
+
+FINDINGS:
+Physical examination: Presence of multiple café-au-lait spots on the back, left eye proptosis, and an orbital space-occupying lesion. No dysmorphic features.
+Ultrasound: Ultrasound biomicroscopy: Left eye anterior angle abnormalities with partial closure and a continuous membrane beneath Descemet’s membrane.
+CT: Optical coherence tomography (OCT): Corneal edema, stromal thickening, and a continuous membrane in the left eye.
+MRI: Orbital MRI: Optic nerve tortuosity and thickening in the left eye.
+Eye examination: Ocular evaluation showed a best-corrected visual acuity of 20/40 (right eye) and 20/80 (left eye), with intraocular pressures of 17 mmHg (right eye) and 22 mmHg (left eye). Slit-lamp biomicroscopy revealed multiple Lisch nodules on the right iris and leukoma with ectropion uveae in the left eye. Visual field: Glaucoma progression in the left eye.
+Genetic testing: Genetic examination: Mutations in the NF1 gene.
+Other investigations: Specular microscopy: Decreased endothelial cell density and increased polymegathism in the left eye. Fundoscopy: Cup-to-disc ratio of 0.6 in the left eye.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+30,,OpenEvidence|main|RD-004|SEL|3,RD-004,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 45-year-old male.
+Chief Complaint: Petechiae.
+History of Present Illness: Persistent pancytopenia suspected to be myelodysplastic syndrome (MDS). Later presented with abdominal pain, periodic fever, and bone marrow infiltration mimicking hematological diseases.
+Past Medical History: None explicitly mentioned.
+Personal History: None provided.
+Family History: Not documented.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. MRI
+D. Bone marrow examination
+E. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,

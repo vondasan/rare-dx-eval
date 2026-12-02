@@ -1,0 +1,4 @@
+system,source_attempted,source_flagged,n_source,mask_hit_rate,n_mask,stem_top1,full_top1_mask_hit,full_top1_mask_miss,full_top1_stem_solved,full_top1_stem_unsolved
+Claude,0,0,289,0.3026,271,0.2491,0.9146,0.8519,0.9722,0.8387
+GPT,0,0,289,0.3063,271,0.2111,0.7711,0.8404,1.0000,0.7763
+Gemini,2,0,289,0.3284,271,0.2768,0.7303,0.7967,0.9000,0.7416

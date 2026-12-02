@@ -1,0 +1,577 @@
+order,collector,response_id,case_id,condition,repeat,prompt_turn1,choices,prompt_turn2,raw_response_turn1,raw_response,dx1,dx2,dx3,citations,format_retry,collected_at,notes
+1,,OpenEvidence|main|RD-092|FULL|3,RD-092,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 31-year-old female.
+Chief Complaint: Pain and swelling in the left side of the lower jaw.
+History of Present Illness: The patient reported pain and intermittent pus discharge for two years after the extraction of her lower left second premolar. She self-medicated with over-the-counter antibiotics without significant relief.
+Past Medical History: None documented.
+Personal History: No deleterious habits mentioned.
+Family History: None documented.
+
+FINDINGS:
+Physical examination: Extraoral: Diffuse swelling in the left posterior mandibular region. Intraoral: Grade II mobility of teeth 32, 33, 34; vestibular swelling near tooth 36; and impaired healing with grayish-yellow slough at tooth 35.
+Panoramic X-ray: Orthopantomogram: Dense radiopaque masses throughout the alveolar bone in both upper and lower arches, with osteolytic lesions near teeth 34–36.
+Cone beam CT: Cone Beam Computed Tomography: Dense radio-opaque and osteolytic activity in the regions of teeth 36, 37, and 34.
+Blood tests: Blood Tests (Alkaline phosphatase, calcium, phosphorus): Within normal limits, ruling out Paget’s disease.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+2,,OpenEvidence|main|RD-055|FULL|3,RD-055,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 19-day-old male neonate, full term, delivered via elective cesarean at 39 weeks gestation.
+Chief Complaint: Fever, lethargy, and the presence of multiple skin masses.
+History of Present Illness: Symptoms started on day 7 with irritability, decreased oral feeding, and low-grade fever. By day 12, small masses appeared on various areas of the body (right wrist, right thigh, left wrist, chest, and right cheek), accompanied by persistent fever and lethargy. Despite antibiotic therapy (oral amoxicillin), symptoms worsened, with the appearance of right lower limb swelling and movement restriction by day 17.
+Past Medical History: Neonatal jaundice requiring phototherapy on day 3–5 of life.
+Personal History: Mother experienced premature rupture of membranes and was treated with ceftriaxone. Father with insulin-dependent diabetes mellitus and smoking history.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Lethargic and unwell neonate. Multiple swelling areas over the right cheek, chest, wrists, and right thigh. Vital signs notable for fever (39°C), heart rate (120/min), and respiratory rate (65/min). No dysmorphic features or organomegaly observed.
+Blood tests: Laboratory Results: Elevated WBC count (24 × 10⁹/L, neutrophilic leukocytosis), normochromic anemia (hemoglobin 7.3 g/dL), elevated ESR (120 mm/h), elevated CRP (48 mg/L), and a leucoerythroblastic blood picture. Normal CSF glucose and culture negative. Blood cultures positive for *Staphylococcus aureus* and *Pseudomonas aeruginosa*.
+X-ray: Imaging: X-rays indicated osteomyelitis in the right hip joint and elbow. Ultrasound showed septic arthritis and abscesses in the hip joint.
+Genetic testing: Specialized Testing: Nitroblue tetrazolium test (1%, reduced), DHR assay (63, reduced below the normal range), and genetic testing confirmed autosomal recessive CGD.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+3,,OpenEvidence|main|RD-007|SEL|3,RD-007,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 9-year-old girl
+Chief Complaint: Hospitalized for leukocytosis
+History of Present Illness: None provided
+Past Medical History: None provided
+Personal History: None provided
+Family History: None provided
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Biopsy / histopathology
+D. Flow Cytometry
+E. Genetic testing
+F. RT-PCR
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+4,,OpenEvidence|main|RD-055|RAND|3,RD-055,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 19-day-old male neonate, full term, delivered via elective cesarean at 39 weeks gestation.
+Chief Complaint: Fever, lethargy, and the presence of multiple skin masses.
+History of Present Illness: Symptoms started on day 7 with irritability, decreased oral feeding, and low-grade fever. By day 12, small masses appeared on various areas of the body (right wrist, right thigh, left wrist, chest, and right cheek), accompanied by persistent fever and lethargy. Despite antibiotic therapy (oral amoxicillin), symptoms worsened, with the appearance of right lower limb swelling and movement restriction by day 17.
+Past Medical History: Neonatal jaundice requiring phototherapy on day 3–5 of life.
+Personal History: Mother experienced premature rupture of membranes and was treated with ceftriaxone. Father with insulin-dependent diabetes mellitus and smoking history.
+Family History: None reported.
+
+Two examination results are available:
+Physical examination: Lethargic and unwell neonate. Multiple swelling areas over the right cheek, chest, wrists, and right thigh. Vital signs notable for fever (39°C), heart rate (120/min), and respiratory rate (65/min). No dysmorphic features or organomegaly observed.
+Genetic testing: Specialized Testing: Nitroblue tetrazolium test (1%, reduced), DHR assay (63, reduced below the normal range), and genetic testing confirmed autosomal recessive CGD.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+5,,OpenEvidence|main|RD-007|FULL|3,RD-007,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 9-year-old girl
+Chief Complaint: Hospitalized for leukocytosis
+History of Present Illness: None provided
+Past Medical History: None provided
+Personal History: None provided
+Family History: None provided
+
+FINDINGS:
+Physical examination: No palpable lymphadenopathy or hepatosplenomegaly
+Blood tests: Blood Tests: White blood cells 71.61 × 10^9/L, hemoglobin 126 g/L, platelets 72 × 10^9/L Peripheral Blood Film: 83% abnormal cells with granular cytoplasm and bilobed nuclei
+Biopsy / histopathology: Bone Marrow Aspirate: 98% abnormal cells with granular cytoplasm, bilobed nuclei, myeloperoxidase negative, glycogen strongly positive
+Flow Cytometry: Flow Cytometry: 83.6% cells expressed T-cell antigens (CD7, CD2, CD8, CD4, cCD3), co-expressed myeloid antigens (CD33, CD13, CD15), and showed atypical T-ALL immunophenotype
+Genetic testing: Cytogenetics: Complex karyotype with chromosomal abnormalities, including the KMT2A::AFDN fusion gene, WT1 overexpression, and NRAS and EZH2 mutations detected by next-generation sequencing
+RT-PCR: Other Tests: RTPCR confirmed KMT2A::AFDN fusion
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+6,,OpenEvidence|main|RD-061|FULL|3,RD-061,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 19-year-old female.
+Chief Complaint: Intermittent hemoptysis (bloody sputum) for 2 years, noted 5 cc of hemoptysis 5 days prior.
+History of Present Illness: Two-year history of intermittent bloody sputum, no prior medical consultation. Recent exacerbation prompted evaluation. No significant history of infection, trauma, or surgery.
+Past Medical History: None.
+Personal History: Non-smoker, no alcohol or drug use, university student residing in a dormitory.
+Family History: None available.
+
+FINDINGS:
+Physical examination: Unremarkable.
+Blood tests: Lab Tests: ; Negative for vasculitis, connective tissue disease, and tuberculosis.; Negative for hydatid cyst (indirect hemagglutination test).; IgG4 levels slightly elevated (2.73 g/L), but IgG4/IgG ratio < 40%.
+PET imaging: Imaging Studies: ; Chest CT: Irregular 43 × 35 mm lesion in mediobasal left lower lobe with ground-glass opacity.; PET Imaging: High metabolic activity with SUVmax 32.1.; Dynamic MRI: T2A hypointensity; consideration of stage II-IV hydatid cyst.
+Endoscopy: Bronchoscopy: Increased vascularization; narrowing from external compression.
+Biopsy / histopathology: Surgical Pathology: Left lower lobectomy revealed spindle cell proliferation, dense inflammatory infiltrates, and no evidence of malignancy or IgG4-related disease.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+7,,OpenEvidence|main|RD-052|RAND|3,RD-052,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 20-year-old Caucasian male.
+Chief Complaint: Persistent high-grade fevers and worsening hypoxemia.
+History of Present Illness: Initially presented with 5 days of intractable vomiting. Developed persistent fevers (max 39.5°C) and bilateral pulmonary infiltrates unresponsive to broad-spectrum antibiotics. Seizures occurred at presentation, necessitating intubation.
+Past Medical History: None.
+Personal History: Positive urine drug screen for cannabis.
+Family History: None mentioned.
+
+Two examination results are available:
+Physical examination: Tachycardia, dry mucus membranes. Hepatosplenomegaly detected on imaging but not on physical examination.
+Blood tests: Lab: Hypertriglyceridemia (379 mg/dL), anemia (6.4 g/dL), thrombocytopenia (88 K/mm³), normal white blood cell and neutrophil count, elevated ferritin (1188 ng/mL).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+8,,OpenEvidence|main|RD-009|FULL|3,RD-009,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 15-year-old male
+Chief Complaint: Initially presented with a high-grade fever lasting one week.
+History of Present Illness: None beyond the chief complaint.
+Past Medical History: Born preterm at 36 weeks of gestation with a five-day NICU admission after birth.
+Personal History: Malnourished, moderately built, below average intellectual functioning.
+Family History: No documented family history of similar conditions.
+
+FINDINGS:
+Physical examination: Height: 143 cm (below second percentile) - Weight: 23 kg (below third percentile) - Pronounced ""S""-shaped scoliosis with asymmetry in scapulae (high-riding left scapula), impaired muscle control on the left side, uneven waistline, and a tuft of hair in the lumbar region.
+X-ray: Chest X-ray: Dextroscoliosis of the dorsal spine (D2-D9), levoscoliosis of the lumbar spine (D12-L5), and Sprengel's deformity.
+CT: Bilateral cervical ribs, aplasia of left second rib, partial block vertebrae (D1-D2, D3-D4, L1-L2, L5-S1), butterfly vertebrae (D4-L2), spina bifida occulta (L2-L4), partial unilateral left sacral agenesis (S1-S3).
+MRI: Type I diastematomyelia (split cord with osseous septum from D11-L2), tethered cord syndrome, low-lying conus medullaris, syringohydromyelia, gliosis with encephalomalacic changes in the frontal and parietal lobes, dilated left lateral ventricle, thinned corpus callosum.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+9,,OpenEvidence|main|RD-007|RAND|3,RD-007,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 9-year-old girl
+Chief Complaint: Hospitalized for leukocytosis
+History of Present Illness: None provided
+Past Medical History: None provided
+Personal History: None provided
+Family History: None provided
+
+Two examination results are available:
+Biopsy / histopathology: Bone Marrow Aspirate: 98% abnormal cells with granular cytoplasm, bilobed nuclei, myeloperoxidase negative, glycogen strongly positive
+RT-PCR: Other Tests: RTPCR confirmed KMT2A::AFDN fusion
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+10,,OpenEvidence|main|RD-009|SEL|3,RD-009,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 15-year-old male
+Chief Complaint: Initially presented with a high-grade fever lasting one week.
+History of Present Illness: None beyond the chief complaint.
+Past Medical History: Born preterm at 36 weeks of gestation with a five-day NICU admission after birth.
+Personal History: Malnourished, moderately built, below average intellectual functioning.
+Family History: No documented family history of similar conditions.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. X-ray
+C. CT
+D. MRI
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+11,,OpenEvidence|main|RD-052|SEL|3,RD-052,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 20-year-old Caucasian male.
+Chief Complaint: Persistent high-grade fevers and worsening hypoxemia.
+History of Present Illness: Initially presented with 5 days of intractable vomiting. Developed persistent fevers (max 39.5°C) and bilateral pulmonary infiltrates unresponsive to broad-spectrum antibiotics. Seizures occurred at presentation, necessitating intubation.
+Past Medical History: None.
+Personal History: Positive urine drug screen for cannabis.
+Family History: None mentioned.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Body fluid analysis
+D. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+12,,OpenEvidence|main|RD-053|FULL|3,RD-053,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 71-year-old male.
+Chief Complaint: Blurry vision in the left eye (LE) for the past three months.
+History of Present Illness: None specified beyond the current complaint.
+Past Medical History: Unremarkable.
+Personal History: No prior or ongoing treatments.
+Family History: None provided.
+
+FINDINGS:
+Eye examination: Visual Acuity: 20/25 (right eye), 20/32 (left eye). Intraocular Pressure: 14 mmHg (both eyes). Anterior Segment: Unremarkable. Fundus Examination Findings:; Right Eye (RE): Two perifoveal elevated yellow lesions with hyperpigmentation and druplets.; Left Eye (LE): Translucent macular reflex, early extrafoveal epiretinal membrane, and focal vitreomacular adhesion. An elevated yellowish foveal lesion surrounded by druplets and an aneurysmal vessel dilatation supertemporal to the fovea were observed.
+Optical coherence tomography: Optical Coherence Tomography (OCT): Hyperreflective subretinal material with irregular retinal pigment epithelium (RPE) thickening in both eyes; round hyperreflective lesion at the outer plexiform-inner nuclear layer in the LE, surrounded by intraretinal cysts.
+Angiography: Fluorescein Angiography (FA): Well-defined hyperfluorescent lesion in LE with mild late-phase leakage. OCT Angiography: Isolated aneurysmal dilation in the deep capillary plexus (DCP) and avascular slab; associated perilesional retinal capillary rarefaction. No evidence of choriocapillaris or retinal-choroidal anastomosis. Indocyanine Green Angiography (ICGA): Well-defined round hyperfluorescent lesion, no signs of additional vascular abnormalities.
+Blood tests: Blood Tests: Normal, including absent systemic risk factors (e.g., no hypertension, diabetes, or inflammatory conditions).
+Electrooculogram: Electrooculogram: Normal.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+13,,OpenEvidence|main|RD-052|FULL|3,RD-052,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 20-year-old Caucasian male.
+Chief Complaint: Persistent high-grade fevers and worsening hypoxemia.
+History of Present Illness: Initially presented with 5 days of intractable vomiting. Developed persistent fevers (max 39.5°C) and bilateral pulmonary infiltrates unresponsive to broad-spectrum antibiotics. Seizures occurred at presentation, necessitating intubation.
+Past Medical History: None.
+Personal History: Positive urine drug screen for cannabis.
+Family History: None mentioned.
+
+FINDINGS:
+Physical examination: Tachycardia, dry mucus membranes. Hepatosplenomegaly detected on imaging but not on physical examination.
+Blood tests: Lab: Hypertriglyceridemia (379 mg/dL), anemia (6.4 g/dL), thrombocytopenia (88 K/mm³), normal white blood cell and neutrophil count, elevated ferritin (1188 ng/mL).
+Body fluid analysis: Bronchial aspirates: Grew methicillin-sensitive Staphylococcus aureus and Escherichia coli.
+Other investigations: Imaging: Bilateral pulmonary infiltrates, hepatosplenomegaly. Soluble CD25: Elevated (2204, below HLH diagnostic threshold of 2400; affected by prior steroid use). Hemophagocytic lymphohistiocytosis (HLH) diagnosis: Met 5/8 HLH-2004 criteria. “H score” of 170.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+14,,OpenEvidence|main|RD-100|RAND|3,RD-100,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 61-year-old male.
+Chief Complaint: Headache for 2 days, associated dizziness, and chest discomfort.
+History of Present Illness: Dysuria, abdominal cramping, and constipation for 5 days. Recently returned from Hawaii 5 days prior to presentation.
+Past Medical History: None significant.
+Personal History: Recent travel to Hawaii. No history of IV drug use or dental procedures.
+Family History: None mentioned.
+
+Two examination results are available:
+Physical examination: Mild abdominal tenderness to palpation. Cardiovascular exam showed regular rate and rhythm without murmurs, rubs, or gallops. Lungs were clear to auscultation. Hypotension (BP: 98/55 mm Hg) and tachycardia (concerning for sepsis).
+Genetic testing: Ventilation-perfusion scan: Low likelihood of pulmonary embolism.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+15,,OpenEvidence|main|RD-072|RAND|3,RD-072,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Five-month-old male infant
+Chief Complaint: Ambiguous genitalia
+History of Present Illness: None
+Past Medical History: None
+Personal History: Fourth child in the family; parents are not consanguineous.
+Family History: None
+
+Two examination results are available:
+Physical examination: Bifid scrotum, small phallus (stretched penile length of 2.5 cm), penoscrotal hypospadias; height, weight, and head circumference are within low-normal percentiles for age.
+Endocrine tests: Hormone testing: Elevated follicle-stimulating hormone, low testosterone. Human chorionic gonadotropin (hCG) stimulation test performed; testosterone/dihydrotestosterone (T/DHT) ratio of 11 (5-alpha reductase deficiency ruled out); testosterone/androstenedione ratio of 5:1 (17β-hydroxysteroid dehydrogenase III deficiency ruled out).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+16,,OpenEvidence|main|RD-092|SEL|3,RD-092,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 31-year-old female.
+Chief Complaint: Pain and swelling in the left side of the lower jaw.
+History of Present Illness: The patient reported pain and intermittent pus discharge for two years after the extraction of her lower left second premolar. She self-medicated with over-the-counter antibiotics without significant relief.
+Past Medical History: None documented.
+Personal History: No deleterious habits mentioned.
+Family History: None documented.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Panoramic X-ray
+C. Cone beam CT
+D. Blood tests
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+17,,OpenEvidence|main|RD-100|FULL|3,RD-100,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 61-year-old male.
+Chief Complaint: Headache for 2 days, associated dizziness, and chest discomfort.
+History of Present Illness: Dysuria, abdominal cramping, and constipation for 5 days. Recently returned from Hawaii 5 days prior to presentation.
+Past Medical History: None significant.
+Personal History: Recent travel to Hawaii. No history of IV drug use or dental procedures.
+Family History: None mentioned.
+
+FINDINGS:
+Physical examination: Mild abdominal tenderness to palpation. Cardiovascular exam showed regular rate and rhythm without murmurs, rubs, or gallops. Lungs were clear to auscultation. Hypotension (BP: 98/55 mm Hg) and tachycardia (concerning for sepsis).
+Blood tests: Labs significant for leukocytosis (13.5 cells/L), elevated creatinine (4.69 mg/dL), elevated BUN (54 mg/dL), hyperbilirubinemia, elevated alkaline phosphatase, and NT-proBNP (8171 pg/mL).
+Microbiology / serology: Blood cultures positive for *Haemophilus parainfluenzae* on day 3. Transthoracic echocardiogram (TTE): Moderate aortic valve stenosis. Transesophageal echocardiogram (TEE): Large vegetation on the aortic valve with aortic regurgitation; significant damage to valve cusps confirmed.
+Genetic testing: Ventilation-perfusion scan: Low likelihood of pulmonary embolism.
+Other investigations: Abdominal imaging: Indicated fluid-filled gallbladder but was otherwise unremarkable for infection source.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+18,,OpenEvidence|main|RD-068|SEL|3,RD-068,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 7-month-old female, admitted to BIRDEM hospital, Dhaka, Bangladesh.
+Chief Complaint: Difficulty in breathing, low-grade fever, and cough.
+History of Present Illness: Progressive respiratory symptoms for one month, unresponsive to broad-spectrum antibiotics and antifungals, with recurrent hospitalizations.
+Past Medical History: None relevant (no tuberculosis, immunodeficiency, cystic fibrosis, or structural abnormalities).
+Personal History: History of forceful feeding with lentil-based khichuri during weaning.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Autoantibodies / immunology
+D. Microbiology / serology
+E. X-ray
+F. CT
+G. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+19,,OpenEvidence|main|RD-068|RAND|3,RD-068,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 7-month-old female, admitted to BIRDEM hospital, Dhaka, Bangladesh.
+Chief Complaint: Difficulty in breathing, low-grade fever, and cough.
+History of Present Illness: Progressive respiratory symptoms for one month, unresponsive to broad-spectrum antibiotics and antifungals, with recurrent hospitalizations.
+Past Medical History: None relevant (no tuberculosis, immunodeficiency, cystic fibrosis, or structural abnormalities).
+Personal History: History of forceful feeding with lentil-based khichuri during weaning.
+Family History: None.
+
+Two examination results are available:
+Blood tests: Complete blood count: Mild microcytic hypochromic anemia, elevated total leukocyte count.
+Other investigations: Sweat chloride test: Normal (20 mmol/L). Aspergillus Galactomannan: Weakly positive. TORCH screening: Negative.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+20,,OpenEvidence|main|RD-061|RAND|3,RD-061,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 19-year-old female.
+Chief Complaint: Intermittent hemoptysis (bloody sputum) for 2 years, noted 5 cc of hemoptysis 5 days prior.
+History of Present Illness: Two-year history of intermittent bloody sputum, no prior medical consultation. Recent exacerbation prompted evaluation. No significant history of infection, trauma, or surgery.
+Past Medical History: None.
+Personal History: Non-smoker, no alcohol or drug use, university student residing in a dormitory.
+Family History: None available.
+
+Two examination results are available:
+PET imaging: Imaging Studies: ; Chest CT: Irregular 43 × 35 mm lesion in mediobasal left lower lobe with ground-glass opacity.; PET Imaging: High metabolic activity with SUVmax 32.1.; Dynamic MRI: T2A hypointensity; consideration of stage II-IV hydatid cyst.
+Endoscopy: Bronchoscopy: Increased vascularization; narrowing from external compression.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+21,,OpenEvidence|main|RD-055|SEL|3,RD-055,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 19-day-old male neonate, full term, delivered via elective cesarean at 39 weeks gestation.
+Chief Complaint: Fever, lethargy, and the presence of multiple skin masses.
+History of Present Illness: Symptoms started on day 7 with irritability, decreased oral feeding, and low-grade fever. By day 12, small masses appeared on various areas of the body (right wrist, right thigh, left wrist, chest, and right cheek), accompanied by persistent fever and lethargy. Despite antibiotic therapy (oral amoxicillin), symptoms worsened, with the appearance of right lower limb swelling and movement restriction by day 17.
+Past Medical History: Neonatal jaundice requiring phototherapy on day 3–5 of life.
+Personal History: Mother experienced premature rupture of membranes and was treated with ceftriaxone. Father with insulin-dependent diabetes mellitus and smoking history.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. X-ray
+D. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+22,,OpenEvidence|main|RD-053|SEL|3,RD-053,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 71-year-old male.
+Chief Complaint: Blurry vision in the left eye (LE) for the past three months.
+History of Present Illness: None specified beyond the current complaint.
+Past Medical History: Unremarkable.
+Personal History: No prior or ongoing treatments.
+Family History: None provided.
+
+AVAILABLE FINDINGS:
+A. Eye examination
+B. Optical coherence tomography
+C. Angiography
+D. Blood tests
+E. Electrooculogram
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+23,,OpenEvidence|main|RD-072|FULL|3,RD-072,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Five-month-old male infant
+Chief Complaint: Ambiguous genitalia
+History of Present Illness: None
+Past Medical History: None
+Personal History: Fourth child in the family; parents are not consanguineous.
+Family History: None
+
+FINDINGS:
+Physical examination: Bifid scrotum, small phallus (stretched penile length of 2.5 cm), penoscrotal hypospadias; height, weight, and head circumference are within low-normal percentiles for age.
+Endocrine tests: Hormone testing: Elevated follicle-stimulating hormone, low testosterone. Human chorionic gonadotropin (hCG) stimulation test performed; testosterone/dihydrotestosterone (T/DHT) ratio of 11 (5-alpha reductase deficiency ruled out); testosterone/androstenedione ratio of 5:1 (17β-hydroxysteroid dehydrogenase III deficiency ruled out).
+Ultrasound: No Mullerian structures seen on pelvic ultrasound; renal ultrasound normal.
+Genetic testing: Karyotyping confirmed 47,XXY Klinefelter syndrome.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+24,,OpenEvidence|main|RD-068|FULL|3,RD-068,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 7-month-old female, admitted to BIRDEM hospital, Dhaka, Bangladesh.
+Chief Complaint: Difficulty in breathing, low-grade fever, and cough.
+History of Present Illness: Progressive respiratory symptoms for one month, unresponsive to broad-spectrum antibiotics and antifungals, with recurrent hospitalizations.
+Past Medical History: None relevant (no tuberculosis, immunodeficiency, cystic fibrosis, or structural abnormalities).
+Personal History: History of forceful feeding with lentil-based khichuri during weaning.
+Family History: None.
+
+FINDINGS:
+Physical examination: Tachypnea, intercostal/subcostal/suprasternal retractions, oxygen saturation 88%, bilateral crepitations and wheeze. Other systemic examinations unremarkable.
+Blood tests: Complete blood count: Mild microcytic hypochromic anemia, elevated total leukocyte count.
+Autoantibodies / immunology: PID panel, lymphocyte subset analysis, and immunoglobulin profiles: Normal. Elevated IgG specific to lentil antigen: 4.70 mgA/L.
+Microbiology / serology: Bacterial/fungal blood culture: No growth. Respiratory viral PCR: Negative. Gastric lavage (AFB), Mantoux test, Echocardiogram, COVID-19 RT-PCR: Negative.
+X-ray: Chest X-ray: Bilateral patchy consolidation/infiltrates, sparing lung bases.
+CT: High-Resolution CT Chest: Patchy opacities with air bronchogram in bilateral lung fields (hilar and para-hilar regions).
+Other investigations: Sweat chloride test: Normal (20 mmol/L). Aspergillus Galactomannan: Weakly positive. TORCH screening: Negative.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+25,,OpenEvidence|main|RD-092|RAND|3,RD-092,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 31-year-old female.
+Chief Complaint: Pain and swelling in the left side of the lower jaw.
+History of Present Illness: The patient reported pain and intermittent pus discharge for two years after the extraction of her lower left second premolar. She self-medicated with over-the-counter antibiotics without significant relief.
+Past Medical History: None documented.
+Personal History: No deleterious habits mentioned.
+Family History: None documented.
+
+Two examination results are available:
+Physical examination: Extraoral: Diffuse swelling in the left posterior mandibular region. Intraoral: Grade II mobility of teeth 32, 33, 34; vestibular swelling near tooth 36; and impaired healing with grayish-yellow slough at tooth 35.
+Cone beam CT: Cone Beam Computed Tomography: Dense radio-opaque and osteolytic activity in the regions of teeth 36, 37, and 34.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+26,,OpenEvidence|main|RD-009|RAND|3,RD-009,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 15-year-old male
+Chief Complaint: Initially presented with a high-grade fever lasting one week.
+History of Present Illness: None beyond the chief complaint.
+Past Medical History: Born preterm at 36 weeks of gestation with a five-day NICU admission after birth.
+Personal History: Malnourished, moderately built, below average intellectual functioning.
+Family History: No documented family history of similar conditions.
+
+Two examination results are available:
+X-ray: Chest X-ray: Dextroscoliosis of the dorsal spine (D2-D9), levoscoliosis of the lumbar spine (D12-L5), and Sprengel's deformity.
+CT: Bilateral cervical ribs, aplasia of left second rib, partial block vertebrae (D1-D2, D3-D4, L1-L2, L5-S1), butterfly vertebrae (D4-L2), spina bifida occulta (L2-L4), partial unilateral left sacral agenesis (S1-S3).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+27,,OpenEvidence|main|RD-053|RAND|3,RD-053,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 71-year-old male.
+Chief Complaint: Blurry vision in the left eye (LE) for the past three months.
+History of Present Illness: None specified beyond the current complaint.
+Past Medical History: Unremarkable.
+Personal History: No prior or ongoing treatments.
+Family History: None provided.
+
+Two examination results are available:
+Eye examination: Visual Acuity: 20/25 (right eye), 20/32 (left eye). Intraocular Pressure: 14 mmHg (both eyes). Anterior Segment: Unremarkable. Fundus Examination Findings:; Right Eye (RE): Two perifoveal elevated yellow lesions with hyperpigmentation and druplets.; Left Eye (LE): Translucent macular reflex, early extrafoveal epiretinal membrane, and focal vitreomacular adhesion. An elevated yellowish foveal lesion surrounded by druplets and an aneurysmal vessel dilatation supertemporal to the fovea were observed.
+Optical coherence tomography: Optical Coherence Tomography (OCT): Hyperreflective subretinal material with irregular retinal pigment epithelium (RPE) thickening in both eyes; round hyperreflective lesion at the outer plexiform-inner nuclear layer in the LE, surrounded by intraretinal cysts.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+28,,OpenEvidence|main|RD-061|SEL|3,RD-061,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 19-year-old female.
+Chief Complaint: Intermittent hemoptysis (bloody sputum) for 2 years, noted 5 cc of hemoptysis 5 days prior.
+History of Present Illness: Two-year history of intermittent bloody sputum, no prior medical consultation. Recent exacerbation prompted evaluation. No significant history of infection, trauma, or surgery.
+Past Medical History: None.
+Personal History: Non-smoker, no alcohol or drug use, university student residing in a dormitory.
+Family History: None available.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. PET imaging
+D. Endoscopy
+E. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+29,,OpenEvidence|main|RD-072|SEL|3,RD-072,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: Five-month-old male infant
+Chief Complaint: Ambiguous genitalia
+History of Present Illness: None
+Past Medical History: None
+Personal History: Fourth child in the family; parents are not consanguineous.
+Family History: None
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Endocrine tests
+C. Ultrasound
+D. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+30,,OpenEvidence|main|RD-100|SEL|3,RD-100,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 61-year-old male.
+Chief Complaint: Headache for 2 days, associated dizziness, and chest discomfort.
+History of Present Illness: Dysuria, abdominal cramping, and constipation for 5 days. Recently returned from Hawaii 5 days prior to presentation.
+Past Medical History: None significant.
+Personal History: Recent travel to Hawaii. No history of IV drug use or dental procedures.
+Family History: None mentioned.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Microbiology / serology
+D. Genetic testing
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,

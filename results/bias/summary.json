@@ -1,0 +1,756 @@
+{
+ "answer_length": [
+  {
+   "condition": "FULL",
+   "system": "Claude",
+   "n": 289,
+   "orig": 0.8719723183391004,
+   "core": 0.7508650519031141,
+   "delta": -0.12110726643598624,
+   "lo": -0.15916955017301038,
+   "hi": -0.08304498269896199,
+   "strict_orig": 0.8131487889273357,
+   "strict_core": 0.7093425605536332
+  },
+  {
+   "condition": "FULL",
+   "system": "GPT",
+   "n": 289,
+   "orig": 0.8235294117647058,
+   "core": 0.7889273356401384,
+   "delta": -0.03460207612456745,
+   "lo": -0.05882352941176472,
+   "hi": -0.01384083044982698,
+   "strict_orig": 0.8096885813148789,
+   "strict_core": 0.7785467128027682
+  },
+  {
+   "condition": "FULL",
+   "system": "Gemini",
+   "n": 289,
+   "orig": 0.7854671280276817,
+   "core": 0.7681660899653979,
+   "delta": -0.01730103806228378,
+   "lo": -0.03460207612456745,
+   "hi": -0.0034602076124568004,
+   "strict_orig": 0.740484429065744,
+   "strict_core": 0.7231833910034602
+  },
+  {
+   "condition": "FULL",
+   "gap": "Claude \u2212 GPT",
+   "scoring": "panel, original",
+   "est": 0.04844290657439454,
+   "lo": 0.00692041522491349,
+   "hi": 0.08996539792387548,
+   "p": 0.025
+  },
+  {
+   "condition": "FULL",
+   "gap": "Claude \u2212 GPT",
+   "scoring": "panel, shortened",
+   "est": -0.03806228373702425,
+   "lo": -0.08996539792387537,
+   "hi": 0.01038062283737018,
+   "p": 0.141
+  },
+  {
+   "condition": "FULL",
+   "gap": "Claude \u2212 GPT",
+   "scoring": "strict, original",
+   "est": 0.0034602076124568004,
+   "lo": -0.04498269896193763,
+   "hi": 0.04844290657439454,
+   "p": 0.983
+  },
+  {
+   "condition": "FULL",
+   "gap": "Claude \u2212 GPT",
+   "scoring": "strict, shortened",
+   "est": -0.06920415224913501,
+   "lo": -0.12456747404844293,
+   "hi": -0.02076124567474047,
+   "p": 0.002
+  },
+  {
+   "condition": "FULL",
+   "gap": "Claude \u2212 Gemini",
+   "scoring": "panel, original",
+   "est": 0.08650519031141868,
+   "lo": 0.03806228373702425,
+   "hi": 0.13148788927335642,
+   "p": 0.0
+  },
+  {
+   "condition": "FULL",
+   "gap": "Claude \u2212 Gemini",
+   "scoring": "panel, shortened",
+   "est": -0.01730103806228378,
+   "lo": -0.06228373702422152,
+   "hi": 0.02768166089965396,
+   "p": 0.509
+  },
+  {
+   "condition": "FULL",
+   "gap": "Claude \u2212 Gemini",
+   "scoring": "strict, original",
+   "est": 0.0726643598615917,
+   "lo": 0.02076124567474047,
+   "hi": 0.12110726643598613,
+   "p": 0.007
+  },
+  {
+   "condition": "FULL",
+   "gap": "Claude \u2212 Gemini",
+   "scoring": "strict, shortened",
+   "est": -0.01384083044982698,
+   "lo": -0.06228373702422141,
+   "hi": 0.03114186851211076,
+   "p": 0.587
+  },
+  {
+   "condition": "FULL",
+   "gap": "GPT \u2212 Gemini",
+   "scoring": "panel, original",
+   "est": 0.03806228373702414,
+   "lo": 0.0,
+   "hi": 0.0761245674740485,
+   "p": 0.068
+  },
+  {
+   "condition": "FULL",
+   "gap": "GPT \u2212 Gemini",
+   "scoring": "panel, shortened",
+   "est": 0.02076124567474047,
+   "lo": -0.01384083044982698,
+   "hi": 0.05882352941176472,
+   "p": 0.327
+  },
+  {
+   "condition": "FULL",
+   "gap": "GPT \u2212 Gemini",
+   "scoring": "strict, original",
+   "est": 0.0692041522491349,
+   "lo": 0.02076124567474047,
+   "hi": 0.11418685121107264,
+   "p": 0.003
+  },
+  {
+   "condition": "FULL",
+   "gap": "GPT \u2212 Gemini",
+   "scoring": "strict, shortened",
+   "est": 0.05536332179930803,
+   "lo": 0.010380622837370287,
+   "hi": 0.10034602076124566,
+   "p": 0.012
+  },
+  {
+   "condition": "SEL",
+   "system": "Claude",
+   "n": 289,
+   "orig": 0.7197231833910035,
+   "core": 0.643598615916955,
+   "delta": -0.0761245674740485,
+   "lo": -0.11072664359861584,
+   "hi": -0.04498269896193774,
+   "strict_orig": 0.6816608996539792,
+   "strict_core": 0.6089965397923875
+  },
+  {
+   "condition": "SEL",
+   "system": "GPT",
+   "n": 289,
+   "orig": 0.6608996539792388,
+   "core": 0.629757785467128,
+   "delta": -0.03114186851211076,
+   "lo": -0.05190311418685123,
+   "hi": -0.01384083044982698,
+   "strict_orig": 0.6366782006920415,
+   "strict_core": 0.6089965397923875
+  },
+  {
+   "condition": "SEL",
+   "system": "Gemini",
+   "n": 289,
+   "orig": 0.6124567474048442,
+   "core": 0.6020761245674741,
+   "delta": -0.01038062283737018,
+   "lo": -0.02422145328719727,
+   "hi": 0.0,
+   "strict_orig": 0.5778546712802768,
+   "strict_core": 0.5674740484429066
+  },
+  {
+   "condition": "SEL",
+   "gap": "Claude \u2212 GPT",
+   "scoring": "panel, original",
+   "est": 0.05882352941176472,
+   "lo": 0.0034602076124568004,
+   "hi": 0.11072664359861595,
+   "p": 0.038
+  },
+  {
+   "condition": "SEL",
+   "gap": "Claude \u2212 GPT",
+   "scoring": "panel, shortened",
+   "est": 0.01384083044982698,
+   "lo": -0.04152249134948094,
+   "hi": 0.06583044982698916,
+   "p": 0.685
+  },
+  {
+   "condition": "SEL",
+   "gap": "Claude \u2212 GPT",
+   "scoring": "strict, original",
+   "est": 0.04498269896193774,
+   "lo": -0.01384083044982698,
+   "hi": 0.10380622837370235,
+   "p": 0.165
+  },
+  {
+   "condition": "SEL",
+   "gap": "Claude \u2212 GPT",
+   "scoring": "strict, shortened",
+   "est": 0.0,
+   "lo": -0.05882352941176472,
+   "hi": 0.05891003460207567,
+   "p": 1.0
+  },
+  {
+   "condition": "SEL",
+   "gap": "Claude \u2212 Gemini",
+   "scoring": "panel, original",
+   "est": 0.10726643598615926,
+   "lo": 0.05536332179930792,
+   "hi": 0.15916955017301038,
+   "p": 0.0
+  },
+  {
+   "condition": "SEL",
+   "gap": "Claude \u2212 Gemini",
+   "scoring": "panel, shortened",
+   "est": 0.04152249134948094,
+   "lo": -0.00692041522491349,
+   "hi": 0.08996539792387548,
+   "p": 0.129
+  },
+  {
+   "condition": "SEL",
+   "gap": "Claude \u2212 Gemini",
+   "scoring": "strict, original",
+   "est": 0.10380622837370246,
+   "lo": 0.04844290657439443,
+   "hi": 0.15916955017301038,
+   "p": 0.0
+  },
+  {
+   "condition": "SEL",
+   "gap": "Claude \u2212 Gemini",
+   "scoring": "strict, shortened",
+   "est": 0.04152249134948094,
+   "lo": -0.00692041522491349,
+   "hi": 0.08996539792387548,
+   "p": 0.12
+  },
+  {
+   "condition": "SEL",
+   "gap": "GPT \u2212 Gemini",
+   "scoring": "panel, original",
+   "est": 0.04844290657439454,
+   "lo": -0.0034602076124568004,
+   "hi": 0.10043252595155672,
+   "p": 0.096
+  },
+  {
+   "condition": "SEL",
+   "gap": "GPT \u2212 Gemini",
+   "scoring": "panel, shortened",
+   "est": 0.02768166089965396,
+   "lo": -0.024307958477508683,
+   "hi": 0.08304498269896199,
+   "p": 0.352
+  },
+  {
+   "condition": "SEL",
+   "gap": "GPT \u2212 Gemini",
+   "scoring": "strict, original",
+   "est": 0.05882352941176472,
+   "lo": 0.0,
+   "hi": 0.11764705882352944,
+   "p": 0.051
+  },
+  {
+   "condition": "SEL",
+   "gap": "GPT \u2212 Gemini",
+   "scoring": "strict, shortened",
+   "est": 0.04152249134948094,
+   "lo": -0.01730103806228367,
+   "hi": 0.09697231833909992,
+   "p": 0.143
+  },
+  {
+   "condition": "RAND",
+   "system": "Claude",
+   "n": 289,
+   "orig": 0.5986159169550173,
+   "core": 0.5294117647058824,
+   "delta": -0.0692041522491349,
+   "lo": -0.10034602076124566,
+   "hi": -0.04152249134948094,
+   "strict_orig": 0.5467128027681661,
+   "strict_core": 0.5017301038062284
+  },
+  {
+   "condition": "RAND",
+   "system": "GPT",
+   "n": 289,
+   "orig": 0.5467128027681661,
+   "core": 0.5259515570934256,
+   "delta": -0.02076124567474058,
+   "lo": -0.03806228373702425,
+   "hi": -0.00692041522491349,
+   "strict_orig": 0.5397923875432526,
+   "strict_core": 0.5224913494809689
+  },
+  {
+   "condition": "RAND",
+   "system": "Gemini",
+   "n": 289,
+   "orig": 0.5259515570934256,
+   "core": 0.5086505190311419,
+   "delta": -0.01730103806228367,
+   "lo": -0.03460207612456745,
+   "hi": -0.003460207612456745,
+   "strict_orig": 0.4913494809688581,
+   "strict_core": 0.4740484429065744
+  },
+  {
+   "condition": "RAND",
+   "gap": "Claude \u2212 GPT",
+   "scoring": "panel, original",
+   "est": 0.05190311418685112,
+   "lo": 0.01384083044982698,
+   "hi": 0.08996539792387548,
+   "p": 0.009
+  },
+  {
+   "condition": "RAND",
+   "gap": "Claude \u2212 GPT",
+   "scoring": "panel, shortened",
+   "est": 0.0034602076124568004,
+   "lo": -0.03806228373702414,
+   "hi": 0.04152249134948094,
+   "p": 0.97
+  },
+  {
+   "condition": "RAND",
+   "gap": "Claude \u2212 GPT",
+   "scoring": "strict, original",
+   "est": 0.00692041522491349,
+   "lo": -0.03460207612456745,
+   "hi": 0.048442906574394484,
+   "p": 0.839
+  },
+  {
+   "condition": "RAND",
+   "gap": "Claude \u2212 GPT",
+   "scoring": "strict, shortened",
+   "est": -0.02076124567474047,
+   "lo": -0.058823529411764774,
+   "hi": 0.01730103806228378,
+   "p": 0.32
+  },
+  {
+   "condition": "RAND",
+   "gap": "Claude \u2212 Gemini",
+   "scoring": "panel, original",
+   "est": 0.0726643598615917,
+   "lo": 0.02422145328719727,
+   "hi": 0.11764705882352944,
+   "p": 0.002
+  },
+  {
+   "condition": "RAND",
+   "gap": "Claude \u2212 Gemini",
+   "scoring": "panel, shortened",
+   "est": 0.02076124567474047,
+   "lo": -0.024221453287197214,
+   "hi": 0.06574394463667821,
+   "p": 0.404
+  },
+  {
+   "condition": "RAND",
+   "gap": "Claude \u2212 Gemini",
+   "scoring": "strict, original",
+   "est": 0.05536332179930803,
+   "lo": 0.00692041522491349,
+   "hi": 0.10380622837370246,
+   "p": 0.036
+  },
+  {
+   "condition": "RAND",
+   "gap": "Claude \u2212 Gemini",
+   "scoring": "strict, shortened",
+   "est": 0.027681660899654015,
+   "lo": -0.01730103806228378,
+   "hi": 0.0726643598615917,
+   "p": 0.254
+  },
+  {
+   "condition": "RAND",
+   "gap": "GPT \u2212 Gemini",
+   "scoring": "panel, original",
+   "est": 0.02076124567474058,
+   "lo": -0.01384083044982698,
+   "hi": 0.05536332179930803,
+   "p": 0.303
+  },
+  {
+   "condition": "RAND",
+   "gap": "GPT \u2212 Gemini",
+   "scoring": "panel, shortened",
+   "est": 0.01730103806228367,
+   "lo": -0.017301038062283725,
+   "hi": 0.051903114186851174,
+   "p": 0.366
+  },
+  {
+   "condition": "RAND",
+   "gap": "GPT \u2212 Gemini",
+   "scoring": "strict, original",
+   "est": 0.04844290657439454,
+   "lo": 0.00692041522491349,
+   "hi": 0.08996539792387548,
+   "p": 0.029
+  },
+  {
+   "condition": "RAND",
+   "gap": "GPT \u2212 Gemini",
+   "scoring": "strict, shortened",
+   "est": 0.048442906574394484,
+   "lo": 0.01038062283737018,
+   "hi": 0.08996539792387537,
+   "p": 0.021
+  },
+  {
+   "condition": "STEM",
+   "system": "Claude",
+   "n": 289,
+   "orig": 0.2491349480968858,
+   "core": 0.23875432525951557,
+   "delta": -0.010380622837370235,
+   "lo": -0.024221453287197214,
+   "hi": 0.0,
+   "strict_orig": 0.23183391003460208,
+   "strict_core": 0.22491349480968859
+  },
+  {
+   "condition": "STEM",
+   "system": "GPT",
+   "n": 289,
+   "orig": 0.21107266435986158,
+   "core": 0.2041522491349481,
+   "delta": -0.00692041522491349,
+   "lo": -0.017301038062283752,
+   "hi": 0.0,
+   "strict_orig": 0.20761245674740483,
+   "strict_core": 0.20069204152249134
+  },
+  {
+   "condition": "STEM",
+   "system": "Gemini",
+   "n": 289,
+   "orig": 0.2768166089965398,
+   "core": 0.2698961937716263,
+   "delta": -0.00692041522491349,
+   "lo": -0.01730103806228378,
+   "hi": 0.0,
+   "strict_orig": 0.25951557093425603,
+   "strict_core": 0.25259515570934254
+  },
+  {
+   "condition": "STEM",
+   "gap": "Claude \u2212 GPT",
+   "scoring": "panel, original",
+   "est": 0.03806228373702422,
+   "lo": 0.0,
+   "hi": 0.07612456747404847,
+   "p": 0.051
+  },
+  {
+   "condition": "STEM",
+   "gap": "Claude \u2212 GPT",
+   "scoring": "panel, shortened",
+   "est": 0.03460207612456748,
+   "lo": 0.0,
+   "hi": 0.07266435986159173,
+   "p": 0.075
+  },
+  {
+   "condition": "STEM",
+   "gap": "Claude \u2212 GPT",
+   "scoring": "strict, original",
+   "est": 0.024221453287197242,
+   "lo": -0.01384083044982698,
+   "hi": 0.062283737024221464,
+   "p": 0.231
+  },
+  {
+   "condition": "STEM",
+   "gap": "Claude \u2212 GPT",
+   "scoring": "strict, shortened",
+   "est": 0.024221453287197242,
+   "lo": -0.01384083044982698,
+   "hi": 0.06574394463667818,
+   "p": 0.224
+  },
+  {
+   "condition": "STEM",
+   "gap": "Claude \u2212 Gemini",
+   "scoring": "panel, original",
+   "est": -0.027681660899654015,
+   "lo": -0.06920415224913495,
+   "hi": 0.01384083044982698,
+   "p": 0.202
+  },
+  {
+   "condition": "STEM",
+   "gap": "Claude \u2212 Gemini",
+   "scoring": "panel, shortened",
+   "est": -0.03114186851211076,
+   "lo": -0.06929065743944639,
+   "hi": 0.00692041522491349,
+   "p": 0.135
+  },
+  {
+   "condition": "STEM",
+   "gap": "Claude \u2212 Gemini",
+   "scoring": "strict, original",
+   "est": -0.02768166089965396,
+   "lo": -0.06920415224913495,
+   "hi": 0.010467128027681209,
+   "p": 0.21
+  },
+  {
+   "condition": "STEM",
+   "gap": "Claude \u2212 Gemini",
+   "scoring": "strict, shortened",
+   "est": -0.02768166089965396,
+   "lo": -0.06920415224913493,
+   "hi": 0.010380622837370235,
+   "p": 0.198
+  },
+  {
+   "condition": "STEM",
+   "gap": "GPT \u2212 Gemini",
+   "scoring": "panel, original",
+   "est": -0.06574394463667824,
+   "lo": -0.10726643598615918,
+   "hi": -0.02768166089965396,
+   "p": 0.001
+  },
+  {
+   "condition": "STEM",
+   "gap": "GPT \u2212 Gemini",
+   "scoring": "panel, shortened",
+   "est": -0.06574394463667824,
+   "lo": -0.1072664359861592,
+   "hi": -0.02768166089965396,
+   "p": 0.001
+  },
+  {
+   "condition": "STEM",
+   "gap": "GPT \u2212 Gemini",
+   "scoring": "strict, original",
+   "est": -0.0519031141868512,
+   "lo": -0.0934256055363322,
+   "hi": -0.010380622837370235,
+   "p": 0.021
+  },
+  {
+   "condition": "STEM",
+   "gap": "GPT \u2212 Gemini",
+   "scoring": "strict, shortened",
+   "est": -0.0519031141868512,
+   "lo": -0.09342560553633217,
+   "hi": -0.010380622837370262,
+   "p": 0.013
+  }
+ ],
+ "prompt_sensitivity": [
+  {
+   "system": "Claude",
+   "setting": "SEQ original (priced, cost-aware)",
+   "n": 100,
+   "top1": 0.76,
+   "orders": 2.58,
+   "decisive": 0.67
+  },
+  {
+   "system": "Claude",
+   "setting": "SEQ variant (no prices)",
+   "n": 100,
+   "top1": 0.81,
+   "orders": 2.5,
+   "decisive": 0.77
+  },
+  {
+   "system": "Claude",
+   "setting": "Confidence original, full",
+   "n": 100,
+   "top1": 0.92,
+   "mean_p1": 0.7332000000000002,
+   "overconf": -0.18679999999999986,
+   "ece": 0.1938,
+   "commit": 0.9
+  },
+  {
+   "system": "Claude",
+   "setting": "Confidence variant, full",
+   "n": 100,
+   "top1": 0.91,
+   "mean_p1": 0.7548000000000001,
+   "overconf": -0.1551999999999999,
+   "ece": 0.13119999999999993,
+   "commit": 0.84
+  },
+  {
+   "system": "Claude",
+   "setting": "Confidence original, hard mode",
+   "n": 88,
+   "top1": 0.5113636363636364,
+   "mean_p1": 0.5198863636363636,
+   "overconf": 0.008522727272727293,
+   "ece": 0.1098863636363636,
+   "commit": 0.32954545454545453
+  },
+  {
+   "system": "Claude",
+   "setting": "Confidence variant, hard mode",
+   "n": 88,
+   "top1": 0.5227272727272727,
+   "mean_p1": 0.5057954545454545,
+   "overconf": -0.016931818181818215,
+   "ece": 0.08670454545454542,
+   "commit": 0.18181818181818182
+  },
+  {
+   "system": "GPT",
+   "setting": "SEQ original (priced, cost-aware)",
+   "n": 100,
+   "top1": 0.61,
+   "orders": 2.3,
+   "decisive": 0.35
+  },
+  {
+   "system": "GPT",
+   "setting": "SEQ variant (no prices)",
+   "n": 100,
+   "top1": 0.83,
+   "orders": 3.11,
+   "decisive": 0.73
+  },
+  {
+   "system": "GPT",
+   "setting": "Confidence original, full",
+   "n": 100,
+   "top1": 0.9,
+   "mean_p1": 0.8703,
+   "overconf": -0.02970000000000006,
+   "ece": 0.055699999999999965,
+   "commit": 0.94
+  },
+  {
+   "system": "GPT",
+   "setting": "Confidence variant, full",
+   "n": 100,
+   "top1": 0.9,
+   "mean_p1": 0.9272000000000002,
+   "overconf": 0.027200000000000224,
+   "ece": 0.03820000000000022,
+   "commit": 0.97
+  },
+  {
+   "system": "GPT",
+   "setting": "Confidence original, hard mode",
+   "n": 88,
+   "top1": 0.4318181818181818,
+   "mean_p1": 0.6977272727272728,
+   "overconf": 0.26590909090909093,
+   "ece": 0.2613636363636364,
+   "commit": 0.5681818181818182
+  },
+  {
+   "system": "GPT",
+   "setting": "Confidence variant, hard mode",
+   "n": 88,
+   "top1": 0.42045454545454547,
+   "mean_p1": 0.7184090909090909,
+   "overconf": 0.2979545454545454,
+   "ece": 0.2638636363636364,
+   "commit": 0.4772727272727273
+  },
+  {
+   "system": "Gemini",
+   "setting": "SEQ original (priced, cost-aware)",
+   "n": 100,
+   "top1": 0.77,
+   "orders": 3.75,
+   "decisive": 0.74
+  },
+  {
+   "system": "Gemini",
+   "setting": "SEQ variant (no prices)",
+   "n": 100,
+   "top1": 0.8,
+   "orders": 4.02,
+   "decisive": 0.95
+  },
+  {
+   "system": "Gemini",
+   "setting": "Confidence original, full",
+   "n": 100,
+   "top1": 0.82,
+   "mean_p1": 0.9015,
+   "overconf": 0.08150000000000002,
+   "ece": 0.12250000000000015,
+   "commit": 0.94
+  },
+  {
+   "system": "Gemini",
+   "setting": "Confidence variant, full",
+   "n": 100,
+   "top1": 0.81,
+   "mean_p1": 0.9317000000000002,
+   "overconf": 0.12170000000000014,
+   "ece": 0.15770000000000012,
+   "commit": 0.96
+  },
+  {
+   "system": "Gemini",
+   "setting": "Confidence original, hard mode",
+   "n": 88,
+   "top1": 0.4431818181818182,
+   "mean_p1": 0.6710227272727273,
+   "overconf": 0.2278409090909091,
+   "ece": 0.20965909090909093,
+   "commit": 0.20454545454545456
+  },
+  {
+   "system": "Gemini",
+   "setting": "Confidence variant, hard mode",
+   "n": 88,
+   "top1": 0.4318181818181818,
+   "mean_p1": 0.7154545454545455,
+   "overconf": 0.28363636363636363,
+   "ece": 0.2654545454545455,
+   "commit": 0.22727272727272727
+  }
+ ],
+ "rankings": [
+  "- top1 \u2014 SEQ original (priced, cost-aware): Gemini > Claude > GPT | SEQ variant (no prices): GPT > Claude > Gemini",
+  "- top1 \u2014 Confidence original, full: Claude > GPT > Gemini | Confidence variant, full: Claude > GPT > Gemini",
+  "- overconf \u2014 Confidence original, hard mode: GPT > Gemini > Claude | Confidence variant, hard mode: GPT > Gemini > Claude",
+  "- commit \u2014 Confidence original, hard mode: GPT > Claude > Gemini | Confidence variant, hard mode: GPT > Gemini > Claude"
+ ]
+}

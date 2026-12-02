@@ -1,0 +1,135 @@
+# Single source of truth for the study design. Changing anything here after
+# the prompts are frozen (scripts/02_build_prompts.py) is a protocol deviation:
+# log it in docs/DEVIATIONS.md.
+
+[study]
+name = "rare-dx-specialization"
+seed = 42
+n_cases = 289                                 # 100-case core + 189 extension (DEVIATIONS #9); was 100
+n_spares = 5
+repeats = 1                                   # 1 repeat on all 289; 3 repeats on the 100-case core
+conditions = ["FULL", "SEL", "RAND", "STEM"]  # STEM (history only) added 2026-12-01 as contamination/leak floor
+n_select = 2                                  # findings revealed in SEL / RAND
+n_ranked_dx = 3
+
+[screen]
+min_findings = 4            # distinct evidence-menu items after categorisation
+max_findings = 10           # larger menus are merged / trimmed during curation
+max_per_disease = 2
+target_per_system = 8
+drop_multi_case_reports = true
+
+[paths]
+raw = "data/raw/diagnosis_957_cases_with_rare_disease_491.json"
+legacy_pilot_csv = "data/legacy/openevidence_pilot.csv"
+pilot_ids = "data/frozen/pilot_case_map.json"
+draft_cases = "data/curation/cases_draft.jsonl"
+menu_review = "data/curation/menu_review.csv"
+frozen_cases = "data/frozen/cases_v2.jsonl"   # 289 cases, auto-curated (v1 = planned 100-case hand-curated set)
+random_pairs = "data/frozen/random_pairs_v1.json"
+prompts = "data/frozen/prompts_v1.jsonl"
+results = "results"
+
+# ---------------------------------------------------------------------------
+# Systems. Fill in exact model ids BEFORE any run; the runner refuses to start
+# while a placeholder ("REPLACE_ME") is present. Record what the API actually
+# returns (response.model) - the runner logs it per call.
+# ---------------------------------------------------------------------------
+[systems.GPT]
+provider = "openai"
+# Via the HUIT API Portal OpenAI proxy (same key as Claude): https://go.apis.huit.harvard.edu/ais-openai-direct/v2
+# proxies the native OpenAI API (Responses API, previous_response_id, web_search). GPT on HUIT *Bedrock* is not
+# usable (GPT-5.6 refused under the account's zero-data-retention mode; GPT-5.4/5.5 not enabled).
+# Alternative route kept in code: HMS IT Azure OpenAI (set the two *_env names to the AZURE_* variables).
+model = "gpt-5.4-mini"                         # budget choice 2026-11-24 (was gpt-5.5 in live test)
+model_env = "GPT_MODEL"                        # .env override (keep equal to model)
+api_key_env = "HUIT_API_KEY"
+base_url_env = "HUIT_OPENAI_BASE_URL"
+search_base_url_env = "HUIT_OPENAI_BASE_URL"
+history_mode = "server"                        # previous_response_id; use "client" if rejected
+reasoning_effort = "medium"
+max_output_tokens = 16000
+quota_url_env = "HUIT_OPENAI_QUOTA_URL"        # separate $300/month quota from Claude's
+price_in_per_mtok = 0.75       # gpt-5.4-mini list price; verify against quota drop
+price_out_per_mtok = 4.5
+
+[systems.Gemini]
+provider = "gemini"
+# Via the HUIT API Portal Gemini proxy (same key; Vertex backend; REST transport in gemini_client.py).
+# Budget tier matching Sonnet 5.5 / gpt-5.4-mini (DEVIATIONS #8). Flagship alternative: gemini-3.1-pro-preview.
+model = "gemini-3.5-flash"
+model_env = "GEMINI_MODEL"
+api_key_env = "HUIT_API_KEY"
+base_url_env = "HUIT_GEMINI_BASE_URL"
+thinking_level = "medium"     # parity with Claude effort / GPT reasoning_effort "medium"
+max_output_tokens = 16000
+quota_url_env = "HUIT_GEMINI_QUOTA_URL"
+price_in_per_mtok = 1.5       # calibrated: pilot used 84k in / 184k out tokens, quota dropped $1.79
+price_out_per_mtok = 9.0
+
+[systems.Claude]
+provider = "anthropic_bedrock"                 # Claude via Harvard's API Portal -> AWS Bedrock
+# STUDY MODEL: Claude Sonnet 5.5 (chosen 2026-11-24 for budget; verified on the HUIT gateway,
+# API reports "claude-sonnet-5-5"). Changing it after the pilot is a protocol deviation.
+model = "us.anthropic.claude-sonnet-5-5"
+model_env = "CLAUDE_MODEL"                     # optional .env override (must match `model` for study runs)
+api_key_env = "HUIT_API_KEY"                   # API Portal key (sent as Authorization: Bearer)
+base_url_env = "HUIT_BEDROCK_BASE_URL"         # https://apis.huit.harvard.edu/ais-bedrock-llm/v2 ; unset -> direct AWS (mantle)
+region_env = "AWS_REGION"
+quota_url_env = "HUIT_BEDROCK_QUOTA_URL"
+effort = "medium"             # pinned (Sonnet 5.5 default is high); thinking cannot be disabled, temperature not accepted
+max_output_tokens = 16000
+price_in_per_mtok = 2.0       # Sonnet 5.5 list price, USD per 1M tokens (matched the HUIT quota drop in the live test)
+price_out_per_mtok = 10.0
+
+[systems.Generator]
+# gpt-oss-120b: not a tested model, but from OpenAI (same developer as GPT; see docs/BIAS_AUDIT.md). Writes perturbations and acts as the automatic
+# reviewer (decisive-finding flags, counterfactual checks). Not a study system.
+provider = "bedrock_converse"
+model = "openai.gpt-oss-120b-1:0"
+api_key_env = "HUIT_API_KEY"
+base_url_env = "HUIT_BEDROCK_BASE_URL"
+max_output_tokens = 4000
+quota_url_env = "HUIT_BEDROCK_QUOTA_URL"
+price_in_per_mtok = 0.15
+price_out_per_mtok = 0.6
+
+[systems.OpenEvidence]
+provider = "manual"           # web app, collected by a human; see docs/OE_COLLECTION_SOP.md
+model = "openevidence-web"
+
+# ---------------------------------------------------------------------------
+# Search-parity arm (addresses the main critique of Vishwanath et al. 2026).
+# General models with web search ON, FULL + SEL, 1 repeat.
+# ---------------------------------------------------------------------------
+[search_arm]
+enabled = true
+# Claude is excluded: Claude on Amazon Bedrock has no server-side web search tool.
+systems = ["GPT", "Gemini"]
+conditions = ["FULL", "SEL"]
+repeats = 1
+# Blocked where the provider supports it (Anthropic: blocked_domains).
+# OpenAI/Gemini cannot block domains -> post-hoc source-retrieval detection.
+blocked_domains = [
+  "ncbi.nlm.nih.gov", "pubmed.ncbi.nlm.nih.gov", "europepmc.org",
+  "semanticscholar.org", "researchgate.net", "scholar.google.com",
+  "github.com", "huggingface.co",   # MedR-Bench itself is hosted here
+]
+
+# ---------------------------------------------------------------------------
+# Optional arms (run only if Phase-3 gate is met; see PLAN.md section 6).
+# ---------------------------------------------------------------------------
+[optional_arms]
+key_oracle = false     # KEY: stem + the 2 curated decisive findings (2-finding interpretation ceiling)
+cross_selection = false  # XSEL: each API model interprets other systems' selected pairs
+
+[budget]
+# API funds are limited: every real run is projected, checked against the HUIT quota, and capped.
+per_run_usd = 10.0            # a single 03_run_api.py invocation stops (resumably) at this estimated spend
+min_remaining_usd = 20.0      # refuse to start if the projected run would leave less HUIT quota than this
+confirm_above_usd = 1.0       # ask for confirmation when the projection exceeds this
+
+[analysis]
+bootstrap_resamples = 10000
+alpha = 0.05
+partial_counts_as = "miss"   # primary; sensitivity analysis flips to "match"

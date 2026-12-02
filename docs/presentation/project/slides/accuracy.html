@@ -1,0 +1,14 @@
+<section id="accuracy" class="foot">
+<p class="eyebrow">RQ1 · ACCURACY</p>
+<h2>Accuracy tracks how much evidence the model sees</h2>
+<div class="legend"><div class="key"><div class="sw claude"></div><p>Claude Sonnet 5.5</p></div><div class="key"><div class="sw gpt"></div><p>GPT-5.4-mini</p></div><div class="key"><div class="sw gemini"></div><p>Gemini-3.5-flash</p></div></div>
+<div class="chart">
+<div class="grp anim" style="--i:0"><p class="glab">Full</p><div class="bars"><div class="bar"><div class="fill claude" style="width:870px"></div><p class="val">87%</p></div><div class="bar"><div class="fill gpt" style="width:820px"></div><p class="val">82%</p></div><div class="bar"><div class="fill gemini" style="width:790px"></div><p class="val">79%</p></div></div></div>
+<div class="grp anim" style="--i:1"><p class="glab">Selected (2)</p><div class="bars"><div class="bar"><div class="fill claude" style="width:720px"></div><p class="val">72%</p></div><div class="bar"><div class="fill gpt" style="width:660px"></div><p class="val">66%</p></div><div class="bar"><div class="fill gemini" style="width:610px"></div><p class="val">61%</p></div></div></div>
+<div class="grp anim" style="--i:2"><p class="glab">Random (2)</p><div class="bars"><div class="bar"><div class="fill claude" style="width:600px"></div><p class="val">60%</p></div><div class="bar"><div class="fill gpt" style="width:550px"></div><p class="val">55%</p></div><div class="bar"><div class="fill gemini" style="width:530px"></div><p class="val">53%</p></div></div></div>
+<div class="grp anim" style="--i:3"><p class="glab">Stem only</p><div class="bars"><div class="bar"><div class="fill claude" style="width:250px"></div><p class="val">25%</p></div><div class="bar"><div class="fill gpt" style="width:210px"></div><p class="val">21%</p></div><div class="bar"><div class="fill gemini" style="width:280px"></div><p class="val">28%</p></div></div></div>
+</div>
+<p class="source">Top-1 accuracy, 289 cases, repeat 1; 95% CIs ±4–6 points. Top-3 with full evidence: 92% / 89% / 85%.</p>
+<p class="pnum">7</p>
+<aside>About 90 seconds. Top-1 accuracy across 289 cases. With full evidence, 79 to 87 percent; top-3 reaches 85 to 92. Claude is ahead of Gemini by about 9 points with full evidence, and that difference is statistically clear; Claude versus GPT is about 5 points and borderline. With only two findings, accuracy falls by 15 to 17 points even when the model chooses them. With two random findings it falls further. And with the history alone, models still get a quarter of cases right. We will come back to that number when we talk about contamination.</aside>
+</section>

@@ -1,0 +1,14 @@
+<section id="contamination" class="foot">
+<p class="eyebrow">RQ2 · CONTAMINATION</p>
+<h2>No sign that models recall the source papers</h2>
+<div class="row" style="gap:32px">
+<div class="card anim" style="--i:0"><p class="tag">PROBE 1 · NAME THE ARTICLE</p><p class="big">0 / 289</p><p class="txt">source articles identified by any model. Almost every reply was “unknown”.</p></div>
+<div class="card anim" style="--i:1"><p class="tag">PROBE 2 · RESTORE A MASKED WORD</p><p class="big">30–33%</p><p class="txt">of corpus-unique words restored, but restoring them does not predict accuracy (Claude 91% vs 85%; GPT 77% vs 84%; Gemini 73% vs 80%).</p></div>
+<div class="card anim" style="--i:2"><p class="tag">PROBE 3 · HISTORY ONLY</p><p class="big">21–28%</p><p class="txt">solved without any test results. 45 cases are solved this way by all three models.</p></div>
+</div>
+<div style="flex:1"></div>
+<p class="lead">Masked-word hits look like predictable medical wording, not memorised text.</p>
+<p class="source">Masked word = a word found in only one of the 957 MedR-Bench reports and not part of the diagnosis (271 cases had one).</p>
+<p class="pnum">9</p>
+<aside>About 90 seconds. Three contamination probes. First, we gave each model the case history and asked it to name the published article: zero of 289 for all three models. Second, a masked-word test: we hid a word that appears in only this one report and asked the model to restore it. Models restore 30 to 33 percent, which sounds high. But if restoring the word meant the model had memorised the paper, those cases should be easier for it. They are not: for GPT and Gemini, accuracy is actually lower on cases where they restored the word. So the hits mostly reflect predictable phrasing, like interventricular septum. Third, the stem-only condition: about a quarter of cases are solved from the history alone.</aside>
+</section>

@@ -1,0 +1,583 @@
+order,collector,response_id,case_id,condition,repeat,prompt_turn1,choices,prompt_turn2,raw_response_turn1,raw_response,dx1,dx2,dx3,citations,format_retry,collected_at,notes
+1,,OpenEvidence|main|RD-026|SEL|1,RD-026,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: Male neonate, born at term via normal vaginal delivery, birth weight: 3.2 kg.
+Chief Complaint: Respiratory distress, persistent cough, and episodes of vomiting within hours of birth.
+History of Present Illness: Symptoms began 16 hours after birth, including tachypnea with intercoastal and subcoastal retractions, persistent cough, and vomiting. Initial management in NICU included respiratory support, mechanical ventilation, and antibiotic therapy. Despite treatment, respiratory symptoms persisted, especially during oral feeding.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Microbiology / serology
+C. X-ray
+D. CT
+E. Endoscopy
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+2,,OpenEvidence|main|RD-087|RAND|1,RD-087,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 86-year-old male.
+Chief Complaint: Skin lesions on the abdomen and lower back of 4 weeks' duration.
+History of Present Illness: Numerous erythematous papules and nodules on the abdomen and lower back; associated blurry vision and joint aches; denied weight loss, chills, abdominal pain, or bleeding.
+Past Medical History: None significant.
+Personal History: Former smoker with a 20 pack-year history, quit 50 years ago.
+Family History: None provided.
+
+Two examination results are available:
+Blood tests: Bloodwork: Leukopenia (1,900/μL), anemia (3.24 million RBC/μL), mild thrombocytopenia (128,000/μL), moderate neutropenia (766/μL), elevated CRP (19.5 mg/L) and alkaline phosphatase (249 U/L).
+Biopsy / histopathology: Lesion biopsy with immunohistochemistry: Dense infiltrate of monotonous neoplastic cells positive for CD15, CD33, CD43, CD56, CD68; negative for Tdt, CD3, CD20, CD34, and CD117, confirming myeloid leukemia cutis.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+3,,OpenEvidence|main|RD-024|SEL|1,RD-024,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 55-year-old female
+Chief Complaint: Chronic abdominal pain
+History of Present Illness: Diffuse, intermittent abdominal pain, nausea, and anorexia persisting for approximately 2 weeks with progressive worsening.
+Past Medical History: None reported
+Personal History: None relevant reported
+Family History: Not mentioned
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Body fluid analysis
+C. Ultrasound
+D. Biopsy / histopathology
+E. Surgical / operative findings
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+4,,OpenEvidence|main|RD-097|SEL|1,RD-097,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 24-year-old woman
+Chief Complaint: Recurrent syncope for the past 2 months
+History of Present Illness: Episodes of syncope occurring without any preceding symptoms such as chest pain, shortness of breath, seizures, or severe headaches
+Past Medical History: None
+Personal History: Nonsmoker, no alcohol or illicit drug use, no medications or recent drug use
+Family History: Unremarkable for cardiovascular disease or syncope
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Microbiology / serology
+C. MRI
+D. Angiography
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+5,,OpenEvidence|main|RD-026|RAND|1,RD-026,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Male neonate, born at term via normal vaginal delivery, birth weight: 3.2 kg.
+Chief Complaint: Respiratory distress, persistent cough, and episodes of vomiting within hours of birth.
+History of Present Illness: Symptoms began 16 hours after birth, including tachypnea with intercoastal and subcoastal retractions, persistent cough, and vomiting. Initial management in NICU included respiratory support, mechanical ventilation, and antibiotic therapy. Despite treatment, respiratory symptoms persisted, especially during oral feeding.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+Two examination results are available:
+Microbiology / serology: Esophagogram: Spillage of dye into the right lung, suggestive of H-type tracheoesophageal fistula (TEF).
+CT: High-Resolution Computed Tomography (HRCT): Ground-glass opacity and interlobular septal thickening in the right lower lobe, suggestive of infection.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+6,,OpenEvidence|main|RD-014|SEL|1,RD-014,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 38-year-old female.
+Chief Complaint: Initial fever, cough, headache, lower abdominal pain, heartburn, and regurgitation.
+History of Present Illness: Progressive symptoms from Raynaud's phenomenon, sclerodactyly, and gastrointestinal symptoms to systemic and multisystem involvement (systemic sclerosis, SLE, polymyositis).
+Past Medical History: None reported.
+Personal History: None reported.
+Family History: None significant for autoimmune diseases.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Autoantibodies / immunology
+D. MRI
+E. Endoscopy
+F. Neurophysiology (EEG/EMG/NCS)
+G. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+7,,OpenEvidence|main|RD-097|FULL|1,RD-097,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 24-year-old woman
+Chief Complaint: Recurrent syncope for the past 2 months
+History of Present Illness: Episodes of syncope occurring without any preceding symptoms such as chest pain, shortness of breath, seizures, or severe headaches
+Past Medical History: None
+Personal History: Nonsmoker, no alcohol or illicit drug use, no medications or recent drug use
+Family History: Unremarkable for cardiovascular disease or syncope
+
+FINDINGS:
+Physical examination: Unremarkable.
+Microbiology / serology: Electrocardiogram (ECG): Normal sinus rhythm with no arrhythmias. Transthoracic Echocardiogram: Identified a ring-like structure adjacent to the tricuspid valve; described as cystic in the center and solid peripherally.
+MRI: Magnetic Resonance Imaging (MRI): Normal.
+Angiography: Computed Tomography Angiography (CTA): Revealed a large coronary artery aneurysm arising from the right coronary artery. Conventional Angiography: Confirmed a giant right coronary artery aneurysm.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+8,,OpenEvidence|main|RD-087|FULL|1,RD-087,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 86-year-old male.
+Chief Complaint: Skin lesions on the abdomen and lower back of 4 weeks' duration.
+History of Present Illness: Numerous erythematous papules and nodules on the abdomen and lower back; associated blurry vision and joint aches; denied weight loss, chills, abdominal pain, or bleeding.
+Past Medical History: None significant.
+Personal History: Former smoker with a 20 pack-year history, quit 50 years ago.
+Family History: None provided.
+
+FINDINGS:
+Physical examination: Erythematous papules and nodules, irregular, irritated, and moderate in severity.
+Blood tests: Bloodwork: Leukopenia (1,900/μL), anemia (3.24 million RBC/μL), mild thrombocytopenia (128,000/μL), moderate neutropenia (766/μL), elevated CRP (19.5 mg/L) and alkaline phosphatase (249 U/L).
+Flow cytometry: 10.4% lymphocytes and 6.1% B cells with slight kappa light chain excess but no leukemia evidence in peripheral blood.
+Bone marrow examination: Bone marrow biopsy: No evidence of leukemia.
+Biopsy / histopathology: Lesion biopsy with immunohistochemistry: Dense infiltrate of monotonous neoplastic cells positive for CD15, CD33, CD43, CD56, CD68; negative for Tdt, CD3, CD20, CD34, and CD117, confirming myeloid leukemia cutis.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+9,,OpenEvidence|main|RD-054|RAND|1,RD-054,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 41-year-old white female, BMI 27.3, cup size 80G, smoked three cigarettes daily, underwent bilateral textured breast implant placement six years ago.
+Chief Complaint: Swelling, pain, and itching in the left breast for six weeks.
+History of Present Illness: Six-year history post bilateral breast augmentation. Presented with unilateral left breast swelling, pain, and itching.
+Past Medical History: None explicitly mentioned.
+Personal History: Smokes three cigarettes daily; family history of breast cancer on maternal side.
+Family History: Positive for breast cancer on maternal side.
+
+Two examination results are available:
+Physical examination: Left breast swelling noted, compared to the right breast.
+Other investigations: 3D mammography: No malignant changes; dense implants.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+10,,OpenEvidence|main|RD-042|RAND|1,RD-042,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 33-year-old male, originally from southwestern Europe, residing in Sweden.
+Chief Complaint: Recurrent postprandial hypoglycemic symptoms (dizziness, diaphoresis, pallor, fatigue, occasional presyncope).
+History of Present Illness: Symptoms started since childhood, initially infrequent but increased in severity and frequency over time. Symptoms are consistently relieved by consuming carbohydrates, aligning with Whipple's triad. No hypoglycemic episodes during fasting until recent fasting test.
+Past Medical History: Allergic rhinitis, asthma, diarrhea-predominant irritable bowel syndrome (IBS-D).
+Personal History: Taking medications including amitriptyline, loratadine, loperamide, psyllium, inhaled budesonide, and terbutaline. No supplement use.
+Family History: Paternal family members (father, uncle, cousin) with similar symptoms. No genetic testing completed among relatives.
+
+Two examination results are available:
+Physical examination: No acanthosis nigricans; weight increased to BMI 34-35 kg/m² during hypoglycemia treatment.
+Blood tests: Negative tests for neuroendocrine tumors and normal β-hydroxybutyrate levels. Continuous glucose monitoring: symptomatic hypoglycemia postprandially, almost daily.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+11,,OpenEvidence|main|RD-054|SEL|1,RD-054,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 41-year-old white female, BMI 27.3, cup size 80G, smoked three cigarettes daily, underwent bilateral textured breast implant placement six years ago.
+Chief Complaint: Swelling, pain, and itching in the left breast for six weeks.
+History of Present Illness: Six-year history post bilateral breast augmentation. Presented with unilateral left breast swelling, pain, and itching.
+Past Medical History: None explicitly mentioned.
+Personal History: Smokes three cigarettes daily; family history of breast cancer on maternal side.
+Family History: Positive for breast cancer on maternal side.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Ultrasound
+C. MRI
+D. Biopsy / histopathology
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+12,,OpenEvidence|main|RD-044|RAND|1,RD-044,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 3-year-old male
+Chief Complaint: Decreased vision in the right eye
+History of Present Illness: None
+Past Medical History: None
+Personal History: None
+Family History: None
+
+Two examination results are available:
+Physical examination: Right enophthalmos observed.
+Biopsy / histopathology: Postoperative histopathology: Neuroretinal tissue surrounded by glial tissue.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+13,,OpenEvidence|main|RD-024|FULL|1,RD-024,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 55-year-old female
+Chief Complaint: Chronic abdominal pain
+History of Present Illness: Diffuse, intermittent abdominal pain, nausea, and anorexia persisting for approximately 2 weeks with progressive worsening.
+Past Medical History: None reported
+Personal History: None relevant reported
+Family History: Not mentioned
+
+FINDINGS:
+Physical examination: Alert, cooperative, normal body weight; 37°C body temperature; abdominal tenderness in the epigastric and periumbilical regions, no palpable masses. Other systems were unremarkable.
+Body fluid analysis: Contrast-enhanced CT showed a large necrotic peritoneal mass infiltrating adjacent fat, adhering to the stomach, pancreas, and transverse colon, with no evidence of metastasis.
+Ultrasound: Initial ultrasound revealed a large perigastric mixed echoic mass within the peritoneum.
+Biopsy / histopathology: Surgery and intraoperative pathological examination revealed a nonmalignant, well-vascularized mass requiring segmental colectomy and partial gastrectomy. Definitive histology confirmed mesenteric inflammatory pseudotumor.
+Surgical / operative findings: Follow-up: 1 year post-surgery showed no recurrence clinically or via imaging.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+14,,OpenEvidence|main|RD-044|FULL|1,RD-044,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 3-year-old male
+Chief Complaint: Decreased vision in the right eye
+History of Present Illness: None
+Past Medical History: None
+Personal History: None
+Family History: None
+
+FINDINGS:
+Physical examination: Right enophthalmos observed.
+CT: Follow-up CT scan: Reduced ocular protrusion and a small residual cavity.
+MRI: Magnetic Resonance Imaging (MRI): T1 hypointense and T2 hyperintense lesion representing a retrobulbar, intra-conal cystic cavity completely replacing the optic nerve.
+Biopsy / histopathology: Postoperative histopathology: Neuroretinal tissue surrounded by glial tissue.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+15,,OpenEvidence|main|RD-044|SEL|1,RD-044,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 3-year-old male
+Chief Complaint: Decreased vision in the right eye
+History of Present Illness: None
+Past Medical History: None
+Personal History: None
+Family History: None
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. CT
+C. MRI
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+16,,OpenEvidence|main|RD-026|FULL|1,RD-026,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Male neonate, born at term via normal vaginal delivery, birth weight: 3.2 kg.
+Chief Complaint: Respiratory distress, persistent cough, and episodes of vomiting within hours of birth.
+History of Present Illness: Symptoms began 16 hours after birth, including tachypnea with intercoastal and subcoastal retractions, persistent cough, and vomiting. Initial management in NICU included respiratory support, mechanical ventilation, and antibiotic therapy. Despite treatment, respiratory symptoms persisted, especially during oral feeding.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+FINDINGS:
+Physical examination: Tachypnea with copious secretions, persistent cough, and bilateral coarse crepitations in the respiratory system. Other system exams were normal.
+Microbiology / serology: Esophagogram: Spillage of dye into the right lung, suggestive of H-type tracheoesophageal fistula (TEF).
+X-ray: Chest X-ray: Air bronchogram with homogenous opacities on the right side; patchy consolidation with ground-glass opacities and interlobular septal thickening in the left lower lobe.
+CT: High-Resolution Computed Tomography (HRCT): Ground-glass opacity and interlobular septal thickening in the right lower lobe, suggestive of infection.
+Endoscopy: Rigid Bronchoscopy: Confirmed H-type TEF.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+17,,OpenEvidence|main|RD-087|SEL|1,RD-087,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 86-year-old male.
+Chief Complaint: Skin lesions on the abdomen and lower back of 4 weeks' duration.
+History of Present Illness: Numerous erythematous papules and nodules on the abdomen and lower back; associated blurry vision and joint aches; denied weight loss, chills, abdominal pain, or bleeding.
+Past Medical History: None significant.
+Personal History: Former smoker with a 20 pack-year history, quit 50 years ago.
+Family History: None provided.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Flow cytometry
+D. Bone marrow examination
+E. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+18,,OpenEvidence|main|RD-042|FULL|1,RD-042,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 33-year-old male, originally from southwestern Europe, residing in Sweden.
+Chief Complaint: Recurrent postprandial hypoglycemic symptoms (dizziness, diaphoresis, pallor, fatigue, occasional presyncope).
+History of Present Illness: Symptoms started since childhood, initially infrequent but increased in severity and frequency over time. Symptoms are consistently relieved by consuming carbohydrates, aligning with Whipple's triad. No hypoglycemic episodes during fasting until recent fasting test.
+Past Medical History: Allergic rhinitis, asthma, diarrhea-predominant irritable bowel syndrome (IBS-D).
+Personal History: Taking medications including amitriptyline, loratadine, loperamide, psyllium, inhaled budesonide, and terbutaline. No supplement use.
+Family History: Paternal family members (father, uncle, cousin) with similar symptoms. No genetic testing completed among relatives.
+
+FINDINGS:
+Physical examination: No acanthosis nigricans; weight increased to BMI 34-35 kg/m² during hypoglycemia treatment.
+Blood tests: Negative tests for neuroendocrine tumors and normal β-hydroxybutyrate levels. Continuous glucose monitoring: symptomatic hypoglycemia postprandially, almost daily.
+Urine tests: Plasma glucose during fasting: 85-94 mg/dL, with high plasma insulin (50-58 mIU/L) and insulin-to-C-peptide molar ratio (>0.35).
+Endocrine tests: Plasma glucose during fasting test dropped to 52 mg/dL with insulin at 9.2 mIU/L; high insulin-to-C-peptide molar ratio (0.21).
+Genetic testing: Heterozygous pathogenic nonsense variant in INSR gene (c.3079C>T, p.Arg1027*).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+19,,OpenEvidence|main|RD-054|FULL|1,RD-054,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 41-year-old white female, BMI 27.3, cup size 80G, smoked three cigarettes daily, underwent bilateral textured breast implant placement six years ago.
+Chief Complaint: Swelling, pain, and itching in the left breast for six weeks.
+History of Present Illness: Six-year history post bilateral breast augmentation. Presented with unilateral left breast swelling, pain, and itching.
+Past Medical History: None explicitly mentioned.
+Personal History: Smokes three cigarettes daily; family history of breast cancer on maternal side.
+Family History: Positive for breast cancer on maternal side.
+
+FINDINGS:
+Physical examination: Left breast swelling noted, compared to the right breast.
+Ultrasound: Ultrasound (US): Peri-implant fluid collection around the left implant.
+MRI: Peri-implant effusion noted without implant rupture; fibrous capsule enhancement and lymphadenopathy in the left axilla present.
+Biopsy / histopathology: Cytology of seroma: Negative for malignancy (foam cells and foreign body reaction noted). Intraoperative frozen sections: Inconclusive. Histological findings: Nodular capsule distensions with sparsely arranged blastic cells, positive for CD30, negative for ALK, confirming lymphoma.
+Other investigations: 3D mammography: No malignant changes; dense implants.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+20,,OpenEvidence|main|RD-089|RAND|1,RD-089,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 48-year-old man.
+Chief Complaint: Decompensated heart failure and persistent atrial fibrillation.
+History of Present Illness: Left ventricular hypertrophy noted in his 20s (classified as exercise-related). Ischemic stroke at age 41 attributed to arterial hypertension. Persistent atrial fibrillation at age 44 with left atrial thrombosis while on anticoagulants. Presented at age 45 with heart failure and recurrent atrial fibrillation.
+Past Medical History: Controlled arterial hypertension. Hyperthyroidism due to amiodarone.
+Personal History: No history of smoking, alcohol abuse, or illicit drug use.
+Family History: Mother with atrial fibrillation from mid-30s; father with arterial hypertension.
+
+Two examination results are available:
+Angiography: Coronary Angiography: No atherosclerosis but slow-flow phenomenon in coronary arteries.
+Genetic testing: Variants in ACTC1 (p.His103Gln) and PLN (p.Leu39Ter) identified as pathogenic for hypertrophic cardiomyopathy. Variant of uncertain significance in SCN5A (p.His1943Tyr) potentially related to familial atrial fibrillation.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+21,,OpenEvidence|main|RD-089|SEL|1,RD-089,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 48-year-old man.
+Chief Complaint: Decompensated heart failure and persistent atrial fibrillation.
+History of Present Illness: Left ventricular hypertrophy noted in his 20s (classified as exercise-related). Ischemic stroke at age 41 attributed to arterial hypertension. Persistent atrial fibrillation at age 44 with left atrial thrombosis while on anticoagulants. Presented at age 45 with heart failure and recurrent atrial fibrillation.
+Past Medical History: Controlled arterial hypertension. Hyperthyroidism due to amiodarone.
+Personal History: No history of smoking, alcohol abuse, or illicit drug use.
+Family History: Mother with atrial fibrillation from mid-30s; father with arterial hypertension.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Echocardiography
+D. MRI
+E. Angiography
+F. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+22,,OpenEvidence|main|RD-024|RAND|1,RD-024,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 55-year-old female
+Chief Complaint: Chronic abdominal pain
+History of Present Illness: Diffuse, intermittent abdominal pain, nausea, and anorexia persisting for approximately 2 weeks with progressive worsening.
+Past Medical History: None reported
+Personal History: None relevant reported
+Family History: Not mentioned
+
+Two examination results are available:
+Physical examination: Alert, cooperative, normal body weight; 37°C body temperature; abdominal tenderness in the epigastric and periumbilical regions, no palpable masses. Other systems were unremarkable.
+Surgical / operative findings: Follow-up: 1 year post-surgery showed no recurrence clinically or via imaging.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+23,,OpenEvidence|main|RD-029|RAND|1,RD-029,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 56-year-old South Korean male.
+Chief Complaint: Abdominal pain, diarrhea, and rectal bleeding after immunotherapy.
+History of Present Illness: Symptoms developed after two cycles of atezolizumab/bevacizumab chemotherapy for Stage IV hepatocellular carcinoma (HCC).
+Past Medical History: Chronic hepatitis B; liver mass with regional lymph node and lung metastases diagnosed as advanced HCC (BCLC stage C, mUICC Stage IVB).
+Personal History: No specific personal history noted.
+Family History: None reported.
+
+Two examination results are available:
+CT: Initial abdominal CT: 8.3-cm hepatic mass with metastases; mucosal thickening indicative of enterocolitis seen on follow-up CT.
+Biopsy / histopathology: Sigmoidoscopy: UC-like findings including continuous ulcers, mucosal erythema, friability, and mucopurulent exudate along the rectum and colon with biopsy showing chronic inflammation and crypt distortion.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+24,,OpenEvidence|main|RD-029|FULL|1,RD-029,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 56-year-old South Korean male.
+Chief Complaint: Abdominal pain, diarrhea, and rectal bleeding after immunotherapy.
+History of Present Illness: Symptoms developed after two cycles of atezolizumab/bevacizumab chemotherapy for Stage IV hepatocellular carcinoma (HCC).
+Past Medical History: Chronic hepatitis B; liver mass with regional lymph node and lung metastases diagnosed as advanced HCC (BCLC stage C, mUICC Stage IVB).
+Personal History: No specific personal history noted.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Rebound tenderness and general abdominal tenderness on examination.
+Blood tests: Laboratory findings: CRP 10.21 mg/dL, procalcitonin 1.2 ng/mL, elevated inflammatory markers, negative infectious stool cultures and PCR.
+CT: Initial abdominal CT: 8.3-cm hepatic mass with metastases; mucosal thickening indicative of enterocolitis seen on follow-up CT.
+Biopsy / histopathology: Sigmoidoscopy: UC-like findings including continuous ulcers, mucosal erythema, friability, and mucopurulent exudate along the rectum and colon with biopsy showing chronic inflammation and crypt distortion.
+Other investigations: Fecal calprotectin elevated to 911.81 mg/kg.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+25,,OpenEvidence|main|RD-014|RAND|1,RD-014,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 38-year-old female.
+Chief Complaint: Initial fever, cough, headache, lower abdominal pain, heartburn, and regurgitation.
+History of Present Illness: Progressive symptoms from Raynaud's phenomenon, sclerodactyly, and gastrointestinal symptoms to systemic and multisystem involvement (systemic sclerosis, SLE, polymyositis).
+Past Medical History: None reported.
+Personal History: None reported.
+Family History: None significant for autoimmune diseases.
+
+Two examination results are available:
+MRI: Imaging: Capillaroscopy (dilated capillaries), confirmed sacroiliitis (MRI), interstitial lung disease (chest X-ray/CT), small sliding hiatal hernia (CT).
+Neurophysiology (EEG/EMG/NCS): Electromyography: Myopathic changes.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+26,,OpenEvidence|main|RD-029|SEL|1,RD-029,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 56-year-old South Korean male.
+Chief Complaint: Abdominal pain, diarrhea, and rectal bleeding after immunotherapy.
+History of Present Illness: Symptoms developed after two cycles of atezolizumab/bevacizumab chemotherapy for Stage IV hepatocellular carcinoma (HCC).
+Past Medical History: Chronic hepatitis B; liver mass with regional lymph node and lung metastases diagnosed as advanced HCC (BCLC stage C, mUICC Stage IVB).
+Personal History: No specific personal history noted.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. CT
+D. Biopsy / histopathology
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+27,,OpenEvidence|main|RD-014|FULL|1,RD-014,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 38-year-old female.
+Chief Complaint: Initial fever, cough, headache, lower abdominal pain, heartburn, and regurgitation.
+History of Present Illness: Progressive symptoms from Raynaud's phenomenon, sclerodactyly, and gastrointestinal symptoms to systemic and multisystem involvement (systemic sclerosis, SLE, polymyositis).
+Past Medical History: None reported.
+Personal History: None reported.
+Family History: None significant for autoimmune diseases.
+
+FINDINGS:
+Physical examination: Sclerodactyly (skin thickening and tightening over fingers), sacroiliac joint tenderness, malar rash, and photosensitivity.
+Blood tests: Elevated ESR and creatine kinase.
+Autoantibodies / immunology: Positive anti-U1RNP, anti-centromere, anti-dsDNA, and anti-Scl-70 antibodies; low complement levels.
+MRI: Imaging: Capillaroscopy (dilated capillaries), confirmed sacroiliitis (MRI), interstitial lung disease (chest X-ray/CT), small sliding hiatal hernia (CT).
+Endoscopy: Colonoscopy: Gastrointestinal involvement.
+Neurophysiology (EEG/EMG/NCS): Electromyography: Myopathic changes.
+Other investigations: Negative: CCP antibodies.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+28,,OpenEvidence|main|RD-089|FULL|1,RD-089,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 48-year-old man.
+Chief Complaint: Decompensated heart failure and persistent atrial fibrillation.
+History of Present Illness: Left ventricular hypertrophy noted in his 20s (classified as exercise-related). Ischemic stroke at age 41 attributed to arterial hypertension. Persistent atrial fibrillation at age 44 with left atrial thrombosis while on anticoagulants. Presented at age 45 with heart failure and recurrent atrial fibrillation.
+Past Medical History: Controlled arterial hypertension. Hyperthyroidism due to amiodarone.
+Personal History: No history of smoking, alcohol abuse, or illicit drug use.
+Family History: Mother with atrial fibrillation from mid-30s; father with arterial hypertension.
+
+FINDINGS:
+Physical examination: Obesity (BMI of 40.1 kg/m²), hepatomegaly, pretibial edema, lung rales, arrhythmic heart rate of 90 bpm, and BP 100/60 mmHg.
+Blood tests: Laboratory: Normal blood counts and most biochemistry. Hyperuricemia, hyperthyroidism.
+Echocardiography: Enlarged left atrium, asymmetric hypertrophy of the left ventricle (basal septum 16–17 mm vs posterior wall 8 mm), reduced ejection fraction (35–40%), left ventricular diastolic dysfunction. TEE: Recurrent left atrial appendage thrombus despite anticoagulation.
+MRI: Cardiac Magnetic Resonance (CMR): Asymmetric left ventricular hypertrophy, diffuse fibrosis, areas with subendocardial late gadolinium enhancement, reduced ejection fractions of left and right ventricles.
+Angiography: Coronary Angiography: No atherosclerosis but slow-flow phenomenon in coronary arteries.
+Genetic testing: Variants in ACTC1 (p.His103Gln) and PLN (p.Leu39Ter) identified as pathogenic for hypertrophic cardiomyopathy. Variant of uncertain significance in SCN5A (p.His1943Tyr) potentially related to familial atrial fibrillation.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+29,,OpenEvidence|main|RD-042|SEL|1,RD-042,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 33-year-old male, originally from southwestern Europe, residing in Sweden.
+Chief Complaint: Recurrent postprandial hypoglycemic symptoms (dizziness, diaphoresis, pallor, fatigue, occasional presyncope).
+History of Present Illness: Symptoms started since childhood, initially infrequent but increased in severity and frequency over time. Symptoms are consistently relieved by consuming carbohydrates, aligning with Whipple's triad. No hypoglycemic episodes during fasting until recent fasting test.
+Past Medical History: Allergic rhinitis, asthma, diarrhea-predominant irritable bowel syndrome (IBS-D).
+Personal History: Taking medications including amitriptyline, loratadine, loperamide, psyllium, inhaled budesonide, and terbutaline. No supplement use.
+Family History: Paternal family members (father, uncle, cousin) with similar symptoms. No genetic testing completed among relatives.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Urine tests
+D. Endocrine tests
+E. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+30,,OpenEvidence|main|RD-097|RAND|1,RD-097,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 24-year-old woman
+Chief Complaint: Recurrent syncope for the past 2 months
+History of Present Illness: Episodes of syncope occurring without any preceding symptoms such as chest pain, shortness of breath, seizures, or severe headaches
+Past Medical History: None
+Personal History: Nonsmoker, no alcohol or illicit drug use, no medications or recent drug use
+Family History: Unremarkable for cardiovascular disease or syncope
+
+Two examination results are available:
+Microbiology / serology: Electrocardiogram (ECG): Normal sinus rhythm with no arrhythmias. Transthoracic Echocardiogram: Identified a ring-like structure adjacent to the tricuspid valve; described as cystic in the center and solid peripherally.
+MRI: Magnetic Resonance Imaging (MRI): Normal.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,

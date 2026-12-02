@@ -1,0 +1,101 @@
+case_id,pmcid,organ_system,pilot_case,gold,menu_size,has_key_finding,GPT_FULL_top1,GPT_SEL_top1,GPT_RAND_top1,Gemini_FULL_top1,Gemini_SEL_top1,Gemini_RAND_top1,Claude_FULL_top1,Claude_SEL_top1,Claude_RAND_top1,mean_top1_all,all_missed_FULL
+RD-001,PMC11352849,"Blood, Heart and Circulation",True,Gaucher Disease Type 3,8,0,1.0000,1.0000,0.6667,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.9630,0
+RD-002,PMC11452076,"Blood, Heart and Circulation",True,AL-lambda (light-chain) amyloidosis,6,1,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0
+RD-003,PMC11356772,"Blood, Heart and Circulation",False,Atypical plasma cell leukemia,7,1,1.0000,0.0000,0.6667,1.0000,1.0000,0.6667,1.0000,1.0000,0.6667,0.7778,0
+RD-004,PMC11503393,"Blood, Heart and Circulation",False,Splenic Angiosarcoma with Bone Marrow Metastases,5,1,1.0000,0.6667,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.9630,0
+RD-005,PMC11521446,"Blood, Heart and Circulation",False,Chronic Myeloid Leukemia (CML) with paraneoplastic digital ischemia and gangrene,7,1,1.0000,0.0000,0.3333,1.0000,0.0000,0.3333,1.0000,0.0000,0.3333,0.4444,0
+RD-006,PMC11593385,"Blood, Heart and Circulation",False,Homozygous familial hypercholesterolemia (HoFH),6,0,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0
+RD-007,PMC11582310,"Blood, Heart and Circulation",True,T-cell acute lymphoblastic leukemia (T-ALL) with KMT2A::AFDN fusion,6,1,1.0000,1.0000,0.3333,1.0000,1.0000,0.3333,0.0000,0.6667,0.3333,0.6296,0
+RD-008,PMC11648018,"Blood, Heart and Circulation",False,Blastic plasmacytoid dendritic cell neoplasm (BPDCN),6,0,1.0000,1.0000,0.3333,1.0000,1.0000,0.3333,1.0000,1.0000,0.3333,0.7778,0
+RD-009,PMC11446498,"Bones, Joints and Muscles",False,Closed spinal dysraphism with associated anomalies,4,0,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,1
+RD-010,PMC11447576,"Bones, Joints and Muscles",False,Intramuscular hydatid cyst,5,0,1.0000,0.0000,1.0000,1.0000,0.6667,1.0000,1.0000,1.0000,1.0000,0.8519,0
+RD-011,PMC11355980,"Bones, Joints and Muscles",True,Lingual Tuberculosis secondary to Pott’s Disease in the absence of pulmonary tuberculosis,4,1,1.0000,0.3333,0.6667,0.0000,0.0000,0.0000,1.0000,1.0000,1.0000,0.5556,0
+RD-012,PMC11394467,"Bones, Joints and Muscles",True,Massive polyostotic intrathoracic fibrous dysplasia originating from the ribs,5,0,1.0000,1.0000,0.6667,1.0000,1.0000,0.6667,1.0000,1.0000,0.6667,0.8889,0
+RD-013,PMC11483161,"Bones, Joints and Muscles",False,Dyggve-Melchior-Clausen Syndrome (DMC Syndrome),6,1,1.0000,1.0000,0.3333,1.0000,1.0000,0.3333,1.0000,1.0000,0.3333,0.7778,0
+RD-014,PMC11564058,"Bones, Joints and Muscles",False,Mixed connective tissue disease (MCTD),7,0,1.0000,1.0000,1.0000,1.0000,0.6667,1.0000,1.0000,1.0000,1.0000,0.9630,0
+RD-015,PMC11609534,"Bones, Joints and Muscles",False,Brown Tumors secondary to hyperparathyroidism due to parathyroid adenoma,8,1,1.0000,0.0000,0.6667,0.0000,0.0000,0.6667,1.0000,0.6667,1.0000,0.5556,0
+RD-016,PMC11395583,Brain and Nerves,False,TET3-related Beck–Fahrner Syndrome (TET3-BEFAHRS),4,0,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0
+RD-017,PMC11405080,Brain and Nerves,False,Vanishing White Matter Disease (VWMD),5,0,1.0000,0.3333,0.3333,1.0000,0.6667,0.3333,1.0000,0.0000,0.3333,0.5556,0
+RD-018,PMC11630786,"Bones, Joints and Muscles",True,Primary Pachydermoperiostosis (PDP) due to HPGD mutation,5,0,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0
+RD-019,PMC11396201,Brain and Nerves,True,Juvenile Parkinsonism (JP) associated with a novel homozygous mutation (rs2254562) in the SYNJ1 gene,7,1,1.0000,1.0000,0.0000,1.0000,1.0000,0.0000,1.0000,1.0000,0.0000,0.6667,0
+RD-020,PMC11456260,Brain and Nerves,False,Pituitary macroadenoma,4,1,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0
+RD-021,PMC11564014,Brain and Nerves,False,Lissencephaly with subcortical band heterotopia (LIS/SBH spectrum),5,1,1.0000,0.6667,0.6667,1.0000,1.0000,0.6667,1.0000,1.0000,0.6667,0.8519,0
+RD-022,PMC11639689,Brain and Nerves,False,Hirayama disease presenting as postural tremor,4,0,1.0000,0.3333,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.9259,0
+RD-023,PMC11342857,Digestive System,False,Gastric schwannoma,5,0,1.0000,1.0000,0.6667,1.0000,1.0000,0.6667,1.0000,1.0000,0.6667,0.8889,0
+RD-024,PMC11378093,Digestive System,False,Mesenteric inflammatory pseudotumor,5,1,1.0000,1.0000,0.3333,1.0000,1.0000,0.3333,1.0000,1.0000,0.3333,0.7778,0
+RD-025,PMC11580657,Brain and Nerves,True,Idiopathic intracranial hypertension (IIH),6,0,1.0000,0.6667,1.0000,1.0000,1.0000,1.0000,1.0000,0.6667,0.6667,0.8889,0
+RD-026,PMC11386941,Digestive System,False,H-type Tracheoesophageal Fistula (TEF),5,1,1.0000,0.6667,0.6667,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.9259,0
+RD-027,PMC11363995,Digestive System,True,Small bowel neuroendocrine tumor (NET) causing ileal obstruction,5,0,1.0000,0.6667,1.0000,1.0000,0.6667,1.0000,1.0000,1.0000,0.6667,0.8889,0
+RD-028,PMC11403908,Digestive System,False,Recurrent intramural gastric pseudocysts,4,0,1.0000,1.0000,0.6667,1.0000,1.0000,0.6667,1.0000,1.0000,1.0000,0.9259,0
+RD-029,PMC11433725,Digestive System,False,Atezolizumab-induced UC-mimicking colitis,5,0,1.0000,1.0000,1.0000,0.0000,0.0000,0.0000,0.0000,0.3333,0.3333,0.4074,0
+RD-030,PMC11433704,Digestive System,True,Follicular Cholangitis,6,0,1.0000,0.6667,0.0000,1.0000,0.6667,0.3333,1.0000,0.0000,0.0000,0.5185,0
+RD-031,PMC11570408,Digestive System,False,Hepatocellular adenoma with β-catenin mutation pathway activation,5,1,1.0000,0.0000,0.3333,1.0000,1.0000,0.3333,1.0000,1.0000,0.6667,0.7037,0
+RD-032,PMC11456814,"Ear, Nose and Throat",False,Parotid gland MALT lymphoma with extensive amyloid deposition,7,1,1.0000,1.0000,0.0000,1.0000,1.0000,0.0000,1.0000,1.0000,0.6667,0.7407,0
+RD-033,PMC11626641,"Ear, Nose and Throat",False,"Misplacement of nasogastric tube with oropharyngeal perforation, recurrent pneumothorax, and empyema",5,0,1.0000,1.0000,0.3333,0.0000,0.0000,0.3333,1.0000,0.0000,0.6667,0.4815,0
+RD-034,PMC11460622,Endocrine System,False,Pediatric Adrenocortical Carcinoma (ACC),5,0,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0
+RD-035,PMC11375955,"Ear, Nose and Throat",True,"Deep neck cellulitis, myositis, and reactive lymphadenitis secondary to *Rothia dentocariosa*",5,0,0.6667,1.0000,0.0000,0.0000,0.0000,0.0000,1.0000,1.0000,0.0000,0.4074,0
+RD-036,PMC11529727,Endocrine System,False,Papillary Thyroid Carcinoma and Sarcoidosis,5,1,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,1.0000,1.0000,0.6667,0.2963,0
+RD-037,PMC11602968,"Ear, Nose and Throat",True,Juvenile nasopharyngeal angiofibroma (JNA),5,1,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0
+RD-038,PMC11368709,Endocrine System,True,Congenital Lipoid Adrenal Hyperplasia (CLAH),6,0,1.0000,1.0000,1.0000,1.0000,0.0000,1.0000,1.0000,1.0000,1.0000,0.8889,0
+RD-039,PMC11546440,Endocrine System,False,Postpartum pituitary apoplexy,5,1,1.0000,1.0000,0.6667,1.0000,0.3333,0.6667,1.0000,0.6667,0.3333,0.7407,0
+RD-040,PMC11550105,Endocrine System,False,Isolated secondary adrenal insufficiency (SAI),5,0,1.0000,1.0000,0.3333,1.0000,1.0000,0.3333,1.0000,0.3333,0.3333,0.7037,0
+RD-041,PMC11509815,Endocrine System,True,Giant ectopic parathyroid adenoma,4,1,1.0000,1.0000,0.3333,1.0000,1.0000,0.6667,1.0000,1.0000,1.0000,0.8889,0
+RD-042,PMC11630748,Endocrine System,False,Hyperinsulinemic hypoglycemia secondary to heterozygous INSR nonsense mutation,5,0,0.3333,0.3333,0.3333,0.3333,0.3333,0.0000,1.0000,1.0000,0.3333,0.4444,0
+RD-043,PMC11359919,Eyes and Vision,False,Bartonella neuroretinitis (cat-scratch disease),10,0,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0
+RD-044,PMC11401066,Eyes and Vision,False,Congenital right optic nerve colobomatous cyst associated with microphthalmos,4,0,0.3333,0.0000,0.0000,1.0000,0.0000,0.3333,1.0000,0.0000,0.3333,0.3333,0
+RD-045,PMC11433750,Eyes and Vision,False,Parinaud Oculoglandular Syndrome secondary to Cat-Scratch Disease,5,0,0.6667,0.6667,1.0000,0.3333,0.0000,0.3333,1.0000,1.0000,1.0000,0.6667,0
+RD-046,PMC11631573,Endocrine System,True,Congenital isolated adrenocorticotropic hormone deficiency (CIAD),5,0,1.0000,1.0000,0.6667,1.0000,1.0000,0.6667,1.0000,1.0000,0.6667,0.8889,0
+RD-047,PMC11434546,Eyes and Vision,False,Granulomatosis with polyangiitis (GPA) with isolated ocular involvement,4,0,1.0000,1.0000,1.0000,1.0000,0.6667,1.0000,1.0000,0.0000,1.0000,0.8519,0
+RD-048,PMC11424937,Eyes and Vision,True,Retinoblastoma,5,1,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0
+RD-049,PMC11634849,Eyes and Vision,False,NF1-associated secondary glaucoma with corneal leukoma,7,0,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,1.0000,1.0000,1.0000,0.3333,0
+RD-050,PMC11415135,Immune System,False,Kikuchi-Fujimoto Disease (KFD),6,0,1.0000,1.0000,0.0000,1.0000,1.0000,0.0000,0.3333,1.0000,0.0000,0.5926,0
+RD-051,PMC11419586,Immune System,False,Wiskott-Aldrich Syndrome (WAS),6,1,1.0000,1.0000,1.0000,1.0000,1.0000,0.6667,1.0000,1.0000,1.0000,0.9630,0
+RD-052,PMC11563708,Immune System,False,Secondary Hemophagocytic Lymphohistiocytosis (HLH),4,1,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0
+RD-053,PMC11570888,Eyes and Vision,True,Adult-Onset Foveomacular Vitelliform Dystrophy (AOFVD) with Exudative Perifoveal Vascular Anomalous Complex (ePVAC),5,0,0.3333,1.0000,0.6667,1.0000,0.3333,0.3333,0.0000,0.3333,0.3333,0.4815,0
+RD-054,PMC11595676,Immune System,False,Breast Implant-Associated Anaplastic Large Cell Lymphoma (BIA-ALCL),5,1,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0
+RD-055,PMC11624527,Immune System,False,Neonatal Chronic Granulomatous Disease (CGD),4,1,1.0000,0.0000,0.6667,1.0000,0.0000,0.6667,1.0000,0.0000,0.6667,0.5556,0
+RD-056,PMC11367528,Immune System,True,Lymphadenopathic sporotrichosis,5,0,0.3333,0.3333,0.3333,1.0000,1.0000,0.3333,1.0000,1.0000,0.3333,0.6296,0
+RD-057,PMC11414668,Kidneys and Urinary System,False,Unilateral Multicystic Dysplastic Kidney (MCDK),4,1,1.0000,1.0000,0.6667,1.0000,1.0000,0.6667,1.0000,1.0000,0.6667,0.8889,0
+RD-058,PMC11453173,Kidneys and Urinary System,False,Peritoneal dialysis catheter-associated infection due to Mycobacterium abscessus,5,0,1.0000,0.6667,1.0000,0.0000,0.0000,0.0000,1.0000,1.0000,0.6667,0.5926,0
+RD-059,PMC11488400,Kidneys and Urinary System,False,Malignant Sacrococcygeal Yolk Sac Tumor (Stage 3),6,1,1.0000,0.6667,0.0000,1.0000,1.0000,0.6667,1.0000,0.6667,0.6667,0.7407,0
+RD-060,PMC11570898,Kidneys and Urinary System,False,Intermediate-risk Wilms tumor,8,1,1.0000,0.3333,0.3333,1.0000,1.0000,0.3333,1.0000,0.0000,0.3333,0.5926,0
+RD-061,PMC11462055,Lungs and Breathing,False,Inflammatory Myofibroblastic Tumor (IMT),5,0,1.0000,1.0000,0.0000,1.0000,1.0000,0.0000,1.0000,1.0000,0.0000,0.6667,0
+RD-062,PMC11595504,Immune System,True,Disseminated Histoplasmosis (DH) in an immunocompetent patient,6,0,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0
+RD-063,PMC11540108,Lungs and Breathing,False,Primary Pulmonary Diffuse Large B-Cell Lymphoma (PP-DLBCL),5,1,1.0000,1.0000,0.0000,1.0000,1.0000,0.0000,0.0000,0.3333,0.0000,0.4815,0
+RD-064,PMC11546450,Lungs and Breathing,False,Pulmonary hypertension secondary to marginal zone non-Hodgkin's lymphoma,5,1,0.3333,0.0000,0.0000,0.0000,0.0000,0.0000,1.0000,0.3333,0.3333,0.2222,0
+RD-065,PMC11602264,Lungs and Breathing,False,Infected intralobar pulmonary sequestration,4,0,1.0000,1.0000,0.0000,1.0000,1.0000,0.0000,1.0000,1.0000,0.0000,0.6667,0
+RD-066,PMC11424908,Kidneys and Urinary System,True,Infected urachal cyst (type C),4,0,1.0000,1.0000,0.3333,1.0000,1.0000,0.3333,1.0000,1.0000,0.3333,0.7778,0
+RD-067,PMC11611546,Lungs and Breathing,False,"Pulmonary sarcoidosis involving liver, spleen, and peripheral lymph nodes",4,0,0.6667,1.0000,1.0000,0.3333,0.6667,1.0000,1.0000,1.0000,1.0000,0.8519,0
+RD-068,PMC11622295,Lungs and Breathing,False,Hypersensitivity pneumonitis due to lentil aspiration,7,0,0.3333,0.0000,0.3333,0.0000,0.0000,0.0000,0.6667,0.0000,0.3333,0.1852,0
+RD-069,PMC11512786,Kidneys and Urinary System,True,Chronic Q fever with crescentic glomerulonephritis and non-cirrhotic portal hypertension,7,0,0.3333,0.3333,0.0000,1.0000,0.0000,0.0000,1.0000,0.6667,0.0000,0.3704,0
+RD-070,PMC11584938,Kidneys and Urinary System,True,Disseminated Ureaplasma urealyticum pyelonephritis with abscesses,6,0,1.0000,1.0000,0.0000,1.0000,0.3333,0.3333,1.0000,1.0000,0.0000,0.6296,0
+RD-071,PMC11406332,Male Reproductive System,False,Zinner Syndrome,4,0,1.0000,0.6667,1.0000,1.0000,1.0000,1.0000,1.0000,0.6667,1.0000,0.9259,0
+RD-072,PMC11416190,Male Reproductive System,False,"47,XXY Klinefelter Syndrome",4,1,1.0000,1.0000,0.3333,1.0000,1.0000,0.3333,1.0000,1.0000,0.3333,0.7778,0
+RD-073,PMC11570905,Male Reproductive System,False,Polyarteritis Nodosa (PAN),5,0,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0
+RD-074,PMC11585741,Male Reproductive System,False,Solitary fibrous tumor of the prostate and low-grade acinar prostatic adenocarcinoma,6,0,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,1.0000,0.3333,0.1481,1
+RD-075,PMC11461951,Lungs and Breathing,True,Primary Extraskeletal Ewing Sarcoma of the lung,4,0,1.0000,0.6667,0.3333,1.0000,1.0000,0.3333,1.0000,1.0000,0.0000,0.7037,0
+RD-076,PMC11605346,Male Reproductive System,False,Hematometrocolpos secondary to middle and distal vaginal atresia,4,1,0.3333,0.0000,0.0000,0.0000,0.0000,0.0000,1.0000,0.0000,0.0000,0.1481,0
+RD-077,PMC11625236,Male Reproductive System,False,Transverse Testicular Ectopia (Type 1),4,1,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0
+RD-078,PMC11571753,Mouth and Teeth,False,Dentinogenesis Imperfecta Type II (DGI-II),4,1,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0
+RD-079,PMC11585286,Mouth and Teeth,False,Moderately Advanced Local Oral Squamous Cell Carcinoma (T4aN0M0),4,1,1.0000,1.0000,1.0000,1.0000,1.0000,0.6667,1.0000,1.0000,1.0000,0.9630,0
+RD-080,PMC11417919,"Skin, Hair and Nails",False,Yellow Nail Syndrome (YNS) complicated by Nocardia cyriacigeorgica pulmonary infection,6,0,1.0000,1.0000,0.6667,1.0000,0.6667,0.6667,0.6667,0.0000,0.6667,0.7037,0
+RD-081,PMC11634791,Lungs and Breathing,True,Pulmonary mucormycosis,5,1,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0
+RD-082,PMC11351560,Male Reproductive System,True,"Complete Androgen Insensitivity Syndrome (CAIS) due to a novel AR gene variant (c.2108C>A, p.Ser703Tyr)",4,0,0.6667,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.9630,0
+RD-083,PMC11477548,"Skin, Hair and Nails",False,Kabuki syndrome,5,1,1.0000,1.0000,0.0000,1.0000,0.0000,0.0000,1.0000,1.0000,0.0000,0.5556,0
+RD-084,PMC11503294,"Skin, Hair and Nails",False,Undifferentiated Pleomorphic Sarcoma (UPS) with associated Reactive Eccrine Syringofibroadenoma,4,0,0.0000,0.0000,0.0000,0.6667,0.0000,0.0000,1.0000,1.0000,1.0000,0.4074,0
+RD-085,PMC11596126,"Skin, Hair and Nails",False,Angiomatoid Fibrous Histiocytoma (AFH),4,0,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,1
+RD-086,PMC11483141,Male Reproductive System,True,BCG-induced granulomatous epididymo-orchitis,7,0,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0
+RD-087,PMC11615972,"Skin, Hair and Nails",False,Myeloid leukemia cutis (aleukemic cutis),5,1,1.0000,0.0000,0.0000,0.6667,1.0000,0.0000,1.0000,0.3333,0.3333,0.4815,0
+RD-088,PMC11632873,"Skin, Hair and Nails",False,Lepromatous Leprosy with Lucio’s Phenomenon,5,0,1.0000,1.0000,1.0000,0.0000,0.0000,0.0000,1.0000,1.0000,1.0000,0.6667,0
+RD-089,PMC11395475,Unclassified,False,Hypertrophic Cardiomyopathy (HCM),6,1,1.0000,1.0000,0.6667,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.9630,0
+RD-090,PMC11415612,Mouth and Teeth,True,Idiopathic Gingival Fibromatosis (IGF),4,0,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.6667,0.9630,0
+RD-091,PMC11509490,Unclassified,False,"Low-grade uterine adenosarcoma (UA), stage IA (pT1aNxM0)",4,0,1.0000,0.6667,0.6667,0.6667,0.6667,0.6667,1.0000,1.0000,0.6667,0.7778,0
+RD-092,PMC11512705,Mouth and Teeth,True,Florid Cemento-Osseous Dysplasia with secondary osteomyelitis,4,0,1.0000,1.0000,0.3333,1.0000,1.0000,0.3333,0.0000,0.6667,0.0000,0.5926,0
+RD-093,PMC11406356,"Skin, Hair and Nails",True,Erdheim-Chester Disease (ECD),4,1,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0
+RD-094,PMC11583715,Unclassified,False,Type I Truncus Arteriosus (TA) and Anomalous Left Coronary Artery from the Pulmonary Artery (ALCAPA),6,1,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,1.0000,1.0000,0.0000,0.2222,0
+RD-095,PMC11614780,Unclassified,False,Left Ventricular Diverticulum (LVD),6,0,1.0000,0.0000,0.3333,1.0000,1.0000,0.6667,1.0000,0.0000,0.3333,0.5926,0
+RD-096,PMC11626533,Unclassified,False,Solitary plasmacytoma of the breast,6,1,1.0000,1.0000,0.6667,1.0000,1.0000,0.3333,1.0000,1.0000,0.6667,0.8519,0
+RD-097,PMC11629479,Unclassified,False,Giant right coronary artery aneurysm,4,1,1.0000,0.3333,0.3333,1.0000,0.0000,0.3333,1.0000,0.6667,0.3333,0.5556,0
+RD-098,PMC11632602,Unclassified,False,Peripartum Cardiomyopathy (PPCM),6,0,1.0000,1.0000,0.6667,1.0000,1.0000,0.6667,1.0000,1.0000,0.6667,0.8889,0
+RD-099,PMC11623865,"Skin, Hair and Nails",True,Nodular-stage Kaposi sarcoma,5,1,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0
+RD-100,PMC11632864,Unclassified,False,Haemophilus parainfluenzae aortic valve infective endocarditis,5,0,1.0000,0.3333,0.3333,1.0000,0.0000,0.3333,1.0000,1.0000,0.3333,0.5926,0

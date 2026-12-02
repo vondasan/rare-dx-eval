@@ -1,0 +1,573 @@
+order,collector,response_id,case_id,condition,repeat,prompt_turn1,choices,prompt_turn2,raw_response_turn1,raw_response,dx1,dx2,dx3,citations,format_retry,collected_at,notes
+1,,OpenEvidence|main|RD-074|FULL|1,RD-074,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 51-year-old male.
+Chief Complaint: None (routine prostate cancer screening).
+History of Present Illness: None.
+Past Medical History: Hodgkin's lymphoma (1987), papillary thyroid carcinoma (1995), basal cell carcinoma of the skin (2015).
+Personal History: None.
+Family History: None.
+
+FINDINGS:
+Physical examination: Routine prostate screening revealed a suspicious transrectal digital examination.
+Tumor markers: PSA: 1.13 ng/ml (normal).
+CT: Staging CT scan: Bipulmonary nodules; histopathological diagnosis confirmed metastatic papillary thyroid carcinoma.
+MRI: Multiparametric MRI: 2 cm T2 hypointense mass (PI-RADS 3) in the peripheral zone of the prostate.
+Biopsy / histopathology: Surgical specimen pathology: 23-mm SFT with NAB2-STAT6 fusion (low mitotic rate and low Ki-67 index, classified as low-risk) and concurrent acinar prostatic adenocarcinoma (Gleason score 3+3, Grade Group 1, pT2b, no lymph node involvement, no invasions).
+Genetic testing: Perineal MRI fusion biopsy: Dense spindle cell lesion with staghorn vessels; immune markers CD34, BCL2, STAT6 positive (diagnostic for SFT), desmin and SMA negative. Variant of uncertain significance in MSH6, no germline mutations for tumor predisposition syndromes identified.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+2,,OpenEvidence|main|RD-047|RAND|1,RD-047,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 25-year-old Japanese female.
+Chief Complaint: Repeated left upper eyelid swelling and conjunctival/episcleral hyperemia.
+History of Present Illness: Persistent left eye pain and redness for one month, unresponsive to antibacterial and steroid eye drops. Symptoms worsened and improved weekly.
+Past Medical History: None reported.
+Personal History: Worn 1-month disposable contact lenses since age 15; no food or drug allergies.
+Family History: None reported.
+
+Two examination results are available:
+Autoantibodies / immunology: Positive PR3-ANCA serology.
+MRI: Orbital MRI: Edematous changes in the left eyelid and periorbital skin.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+3,,OpenEvidence|main|RD-091|FULL|1,RD-091,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 72-year-old woman.
+Chief Complaint: Postmenopausal genital bleeding.
+History of Present Illness: None.
+Past Medical History: Appendectomy and cholecystectomy.
+Personal History: None provided.
+Family History: None described.
+
+FINDINGS:
+Tumor markers: Elevated serum tumor markers CA 125 (113 U/mL) and CA 19-9 (63.7 U/mL).
+MRI: Heterogeneous mass (11 × 5 × 7 cm) in the uterine cavity with no myometrial invasion.
+PET imaging: FDG-PET/MRI: Increased FDG uptake (SUVmax: 6.2).
+Biopsy / histopathology: Immunohistochemistry: Mesenchymal cells positive for smooth muscle markers (h-caldesmon, α-SMA), WT1, CD10, ER, PR, MDM2, and CDK4. No sarcomatous overgrowth or lymphovascular invasion noted.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+4,,OpenEvidence|main|RD-074|RAND|1,RD-074,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 51-year-old male.
+Chief Complaint: None (routine prostate cancer screening).
+History of Present Illness: None.
+Past Medical History: Hodgkin's lymphoma (1987), papillary thyroid carcinoma (1995), basal cell carcinoma of the skin (2015).
+Personal History: None.
+Family History: None.
+
+Two examination results are available:
+CT: Staging CT scan: Bipulmonary nodules; histopathological diagnosis confirmed metastatic papillary thyroid carcinoma.
+MRI: Multiparametric MRI: 2 cm T2 hypointense mass (PI-RADS 3) in the peripheral zone of the prostate.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+5,,OpenEvidence|main|RD-074|SEL|1,RD-074,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 51-year-old male.
+Chief Complaint: None (routine prostate cancer screening).
+History of Present Illness: None.
+Past Medical History: Hodgkin's lymphoma (1987), papillary thyroid carcinoma (1995), basal cell carcinoma of the skin (2015).
+Personal History: None.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Tumor markers
+C. CT
+D. MRI
+E. Biopsy / histopathology
+F. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+6,,OpenEvidence|main|RD-033|RAND|1,RD-033,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 51-year-old male.
+Chief Complaint: Complications following abdominal hernia repair surgery.
+History of Present Illness: The patient was admitted to the ICU due to postoperative complications from abdominal hernia repair, including eventration, mesenteric laceration, and small bowel necrosis. After intestinal resection and subsequent procedures, the patient was extubated on postoperative day 2 but experienced a severe desaturation episode post-nasogastric tube (NGT) placement, accompanied by pain and a right-sided pneumothorax.
+Past Medical History: None explicitly stated.
+Personal History: None provided.
+Family History: None provided.
+
+Two examination results are available:
+CT: Contrast-enhanced CT revealed NGT perforation of the left oropharynx, tracking through unusual anatomical spaces (left parapharyngeal, left visceral, retrotracheal, and retrodiaphragmatic regions).
+Genetic testing: Persistent right pneumothorax and right pleural effusion were noted on follow-up CT, suggestive of empyema.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+7,,OpenEvidence|main|RD-022|SEL|1,RD-022,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 20-year-old male
+Chief Complaint: Progressive hand tremors over the past five years
+History of Present Illness: Tremors affecting both hands with aggravation upon extension and nervousness, and improvement at rest. Mild distal finger muscle wasting noted. Incorrectly diagnosed as essential tremor at a clinic, with no improvement under arotinolol treatment.
+Past Medical History: None
+Personal History: High school graduate working as a baker, no history of smoking, alcohol abuse, or significant caffeine intake.
+Family History: Nonconsanguineous parents, no similar symptoms in family members.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. MRI
+D. Neurophysiology (EEG/EMG/NCS)
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+8,,OpenEvidence|main|RD-009|RAND|1,RD-009,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 15-year-old male
+Chief Complaint: Initially presented with a high-grade fever lasting one week.
+History of Present Illness: None beyond the chief complaint.
+Past Medical History: Born preterm at 36 weeks of gestation with a five-day NICU admission after birth.
+Personal History: Malnourished, moderately built, below average intellectual functioning.
+Family History: No documented family history of similar conditions.
+
+Two examination results are available:
+Physical examination: Height: 143 cm (below second percentile) - Weight: 23 kg (below third percentile) - Pronounced ""S""-shaped scoliosis with asymmetry in scapulae (high-riding left scapula), impaired muscle control on the left side, uneven waistline, and a tuft of hair in the lumbar region.
+MRI: Type I diastematomyelia (split cord with osseous septum from D11-L2), tethered cord syndrome, low-lying conus medullaris, syringohydromyelia, gliosis with encephalomalacic changes in the frontal and parietal lobes, dilated left lateral ventricle, thinned corpus callosum.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+9,,OpenEvidence|main|RD-009|FULL|1,RD-009,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 15-year-old male
+Chief Complaint: Initially presented with a high-grade fever lasting one week.
+History of Present Illness: None beyond the chief complaint.
+Past Medical History: Born preterm at 36 weeks of gestation with a five-day NICU admission after birth.
+Personal History: Malnourished, moderately built, below average intellectual functioning.
+Family History: No documented family history of similar conditions.
+
+FINDINGS:
+Physical examination: Height: 143 cm (below second percentile) - Weight: 23 kg (below third percentile) - Pronounced ""S""-shaped scoliosis with asymmetry in scapulae (high-riding left scapula), impaired muscle control on the left side, uneven waistline, and a tuft of hair in the lumbar region.
+X-ray: Chest X-ray: Dextroscoliosis of the dorsal spine (D2-D9), levoscoliosis of the lumbar spine (D12-L5), and Sprengel's deformity.
+CT: Bilateral cervical ribs, aplasia of left second rib, partial block vertebrae (D1-D2, D3-D4, L1-L2, L5-S1), butterfly vertebrae (D4-L2), spina bifida occulta (L2-L4), partial unilateral left sacral agenesis (S1-S3).
+MRI: Type I diastematomyelia (split cord with osseous septum from D11-L2), tethered cord syndrome, low-lying conus medullaris, syringohydromyelia, gliosis with encephalomalacic changes in the frontal and parietal lobes, dilated left lateral ventricle, thinned corpus callosum.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+10,,OpenEvidence|main|RD-033|FULL|1,RD-033,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 51-year-old male.
+Chief Complaint: Complications following abdominal hernia repair surgery.
+History of Present Illness: The patient was admitted to the ICU due to postoperative complications from abdominal hernia repair, including eventration, mesenteric laceration, and small bowel necrosis. After intestinal resection and subsequent procedures, the patient was extubated on postoperative day 2 but experienced a severe desaturation episode post-nasogastric tube (NGT) placement, accompanied by pain and a right-sided pneumothorax.
+Past Medical History: None explicitly stated.
+Personal History: None provided.
+Family History: None provided.
+
+FINDINGS:
+Physical examination: Clinical signs not explicitly detailed.
+Microbiology / serology: Perioperative cultures confirmed *Curtibacterium acnes*.
+X-ray: Chest X-ray showed a moderate right pneumothorax and atypical placement of the NGT towards the right hypochondriac region.
+CT: Contrast-enhanced CT revealed NGT perforation of the left oropharynx, tracking through unusual anatomical spaces (left parapharyngeal, left visceral, retrotracheal, and retrodiaphragmatic regions).
+Genetic testing: Persistent right pneumothorax and right pleural effusion were noted on follow-up CT, suggestive of empyema.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+11,,OpenEvidence|main|RD-047|SEL|1,RD-047,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 25-year-old Japanese female.
+Chief Complaint: Repeated left upper eyelid swelling and conjunctival/episcleral hyperemia.
+History of Present Illness: Persistent left eye pain and redness for one month, unresponsive to antibacterial and steroid eye drops. Symptoms worsened and improved weekly.
+Past Medical History: None reported.
+Personal History: Worn 1-month disposable contact lenses since age 15; no food or drug allergies.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Autoantibodies / immunology
+C. Microbiology / serology
+D. MRI
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+12,,OpenEvidence|main|RD-058|RAND|1,RD-058,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Nine-year-old male with trisomy 21 and end-stage renal disease (ESRD) secondary to reflux nephropathy.
+Chief Complaint: Fever, fatigue, decreased oral intake, abdominal pain, and bloody peritoneal dialysis (PD) fluid over a week's duration.
+History of Present Illness: Persistent peritonitis symptoms despite intraperitoneal antibiotics, with abdominal pain, fever, scrotal pain, bloody PD fluid, and diarrhea occurring after a history of Staphylococcus aureus PD-associated peritonitis and partial catheter cuff removal.
+Past Medical History: ESRD, trisomy 21, history of prior PD catheter-associated peritonitis, previous partial catheter cuff erosion/removal, and prior antibiotic therapy.
+Personal History: On peritoneal dialysis for 10 months.
+Family History: None mentioned.
+
+Two examination results are available:
+Physical examination: Enlarged, tender abdomen; no exit site tenderness, redness, or discharge.
+Body fluid analysis: Normal abdominal ultrasound and CT showing peritoneal wall enhancement and ascites consistent with acute inflammation. Intraoperative peritoneal fluid culture later positive for acid-fast bacilli, Mycobacterium abscessus detected.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+13,,OpenEvidence|main|RD-058|FULL|1,RD-058,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Nine-year-old male with trisomy 21 and end-stage renal disease (ESRD) secondary to reflux nephropathy.
+Chief Complaint: Fever, fatigue, decreased oral intake, abdominal pain, and bloody peritoneal dialysis (PD) fluid over a week's duration.
+History of Present Illness: Persistent peritonitis symptoms despite intraperitoneal antibiotics, with abdominal pain, fever, scrotal pain, bloody PD fluid, and diarrhea occurring after a history of Staphylococcus aureus PD-associated peritonitis and partial catheter cuff removal.
+Past Medical History: ESRD, trisomy 21, history of prior PD catheter-associated peritonitis, previous partial catheter cuff erosion/removal, and prior antibiotic therapy.
+Personal History: On peritoneal dialysis for 10 months.
+Family History: None mentioned.
+
+FINDINGS:
+Physical examination: Enlarged, tender abdomen; no exit site tenderness, redness, or discharge.
+Blood tests: Persistent leukocytosis in PD fluid samples (initial count: 243 WBC with 86% monocytes; subsequent count: 1756 WBC with 76% segmented cells).
+Microbiology / serology: Negative bacterial, fungal, and initial mycobacterial cultures.
+Body fluid analysis: Normal abdominal ultrasound and CT showing peritoneal wall enhancement and ascites consistent with acute inflammation. Intraoperative peritoneal fluid culture later positive for acid-fast bacilli, Mycobacterium abscessus detected.
+Other investigations: No signs of infection or symptoms after the catheter removal.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+14,,OpenEvidence|main|RD-040|FULL|1,RD-040,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 80-year-old woman with a past medical history of hypothyroidism, hypertension, esophageal spasms, peripheral artery disease, neuropathy, previous tobacco use, and squamous cell carcinoma of the left ankle status post resection one year prior.
+Chief Complaint: Generalized weakness and fatigue.
+History of Present Illness: One-week history of nausea, vomiting, and febrile episodes, accompanied by lethargy and declining functional status.
+Past Medical History: Hypothyroidism, hypertension, esophageal spasms, peripheral artery disease, neuropathy, squamous cell carcinoma of the ankle (status post-resection), and previous tobacco use.
+Personal History: History of 5-pack-year smoking (quit 20 years ago).
+Family History: None mentioned.
+
+FINDINGS:
+Physical examination: Lethargy, altered mental status, a left foot ulcer with purulent drainage, vitals: BP 141/75, HR 84/min, RR 18/min, T 37.9°C.
+Blood tests: Labs: Persistent hyponatremia (initially 126 mEq/L) with declining sodium levels despite fluid restriction, elevated ESR (83 mm/hr), normal renal function, hemoglobin (11.3 g/dL), mildly elevated inflammatory markers, and low morning AM cortisol (1.2 → 0.8 mcg/dL).
+Endocrine tests: Hormonal Studies: Low ACTH (3.0 pg/mL), low DHEA-S levels (9.9 μg/dL), normal renin and aldosterone, no deficiency in FSH, LH, or prolactin.
+MRI: Imaging: Mediastinal lymphadenopathy on chest CT, atrophic adrenal glands on abdominal CT, and normal pituitary findings on MRI.
+Other investigations: Intervention Attempts: Sodium normalization failed with urea, water restriction, and tolvaptan but improved after hydrocortisone sodium succinate therapy.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+15,,OpenEvidence|main|RD-076|RAND|1,RD-076,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Female, 12 years old.
+Chief Complaint: Severe acute pelvic pain.
+History of Present Illness: Absence of menarche; not associated with vomiting, diarrhea, or fever.
+Past Medical History: Unremarkable.
+Personal History: None provided.
+Family History: None provided.
+
+Two examination results are available:
+Physical examination: Pelvic pain with lower abdominal and right flank tenderness. Vital signs within normal limits.
+Blood tests: Laboratory investigations: Normal, with minor white blood cell increase, mild neutrophilia, and slight decrease in hematocrit.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+16,,OpenEvidence|main|RD-047|FULL|1,RD-047,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 25-year-old Japanese female.
+Chief Complaint: Repeated left upper eyelid swelling and conjunctival/episcleral hyperemia.
+History of Present Illness: Persistent left eye pain and redness for one month, unresponsive to antibacterial and steroid eye drops. Symptoms worsened and improved weekly.
+Past Medical History: None reported.
+Personal History: Worn 1-month disposable contact lenses since age 15; no food or drug allergies.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Upper eyelid swelling with conjunctival and episcleral hyperemia (left eye). - Normal posterior ocular structures and intraocular pressure (15 mmHg right, 18 mmHg left). - No ocular protrusion (Hertel exophthalmometry: right 16 mm/left 16–17 mm). - Reduced lacrimal secretion (Schirmer’s method: 2 mm right, 3 mm left). - No anterior chamber, vitreous, or fundus inflammation noted during follow-up.
+Autoantibodies / immunology: Positive PR3-ANCA serology.
+Microbiology / serology: Normal otolaryngological examination, electrocardiogram, and chest CT.
+MRI: Orbital MRI: Edematous changes in the left eyelid and periorbital skin.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+17,,OpenEvidence|main|RD-076|FULL|1,RD-076,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Female, 12 years old.
+Chief Complaint: Severe acute pelvic pain.
+History of Present Illness: Absence of menarche; not associated with vomiting, diarrhea, or fever.
+Past Medical History: Unremarkable.
+Personal History: None provided.
+Family History: None provided.
+
+FINDINGS:
+Physical examination: Pelvic pain with lower abdominal and right flank tenderness. Vital signs within normal limits.
+Blood tests: Laboratory investigations: Normal, with minor white blood cell increase, mild neutrophilia, and slight decrease in hematocrit.
+Ultrasound: Abdominal ultrasound: Normal ovaries; distension of the cervix and upper vagina with fluid-blood level, consistent with hemorrhage at different stages.
+MRI: Pelvic MRI: Marked distension of cervix and upper vagina with hyperintense fluid-blood levels on T1 and T2 imaging. Middle and distal vaginal atresia (thread-like appearance). Normal uterus with arcuate variant and well-visualized ovaries without abnormalities. No free fluid in the Douglas pouch.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+18,,OpenEvidence|main|RD-022|FULL|1,RD-022,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 20-year-old male
+Chief Complaint: Progressive hand tremors over the past five years
+History of Present Illness: Tremors affecting both hands with aggravation upon extension and nervousness, and improvement at rest. Mild distal finger muscle wasting noted. Incorrectly diagnosed as essential tremor at a clinic, with no improvement under arotinolol treatment.
+Past Medical History: None
+Personal History: High school graduate working as a baker, no history of smoking, alcohol abuse, or significant caffeine intake.
+Family History: Nonconsanguineous parents, no similar symptoms in family members.
+
+FINDINGS:
+Physical examination: Asymmetric postural tremors in both hands, mild distal finger muscle wasting, subtle kinetic tremors. Cranial nerve functions, muscle strength, tone, sensation, reflexes, and coordination normal. Absence of pathological reflexes.
+Blood tests: Routine laboratory tests (CBC, renal/liver function, electrolytes, thyroid function, ceruloplasmin, etc.): Normal.
+MRI: Brain MRI: Unremarkable. Cervical spine MRI: Normal in neutral position. On neck flexion, anterior shift of cervical cord noted along with engorged epidural venous plexus (C6-T3 levels).
+Neurophysiology (EEG/EMG/NCS): NCS/EMG: Neurogenic changes in C7-C8 myotome, synchronous discharges in forearm flexors/extensors (~8 Hz), normal nerve conduction velocity.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+19,,OpenEvidence|main|RD-021|FULL|1,RD-021,FULL,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 3-year-old East African female.
+Chief Complaint: Developmental delay and recurrent seizures.
+History of Present Illness: Developmental delay noticed at 7 months, with lack of neck control; first seizure at 14 months characterized by right-sided focal seizures and loss of consciousness. Seizures later triggered by mild febrile illnesses.
+Past Medical History: Antenatal ultrasound suggested fetal hydrocephalus, but no hydrocephalus was observed after birth. No history of cytomegalovirus infection or perinatal complications.
+Personal History: Delivered by elective cesarean section due to prior surgeries (mother had two uterine scars). No complications at birth or postnatally. Physiotherapy initiated at 7 months.
+Family History: No reported sibling or family history of similar neurological presentations or consanguinity.
+
+FINDINGS:
+Physical examination: Floppy tone with normal muscle bulk; no facial or skeletal dysmorphisms; cranial nerve examination unremarkable.
+Blood tests: Laboratory investigations: Unremarkable for seizure-related causes.
+MRI: MRI at 14 months: Ventricular dilation (Evans index 49%), shallow cortical sulci, and a continuous thick band of grey matter just beneath the cortex suggestive of lissencephaly with subcortical band heterotopia. MRI at 3 years: Mild ventriculomegaly with a continuous ribbon of grey matter deep to the cortex, confirming lissencephaly with subcortical band heterotopia.
+Neurophysiology (EEG/EMG/NCS): EEG: Left cerebral slowing.
+Genetic testing: Not performed due to cost constraints.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+20,,OpenEvidence|main|RD-076|SEL|1,RD-076,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: Female, 12 years old.
+Chief Complaint: Severe acute pelvic pain.
+History of Present Illness: Absence of menarche; not associated with vomiting, diarrhea, or fever.
+Past Medical History: Unremarkable.
+Personal History: None provided.
+Family History: None provided.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Ultrasound
+D. MRI
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+21,,OpenEvidence|main|RD-040|RAND|1,RD-040,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 80-year-old woman with a past medical history of hypothyroidism, hypertension, esophageal spasms, peripheral artery disease, neuropathy, previous tobacco use, and squamous cell carcinoma of the left ankle status post resection one year prior.
+Chief Complaint: Generalized weakness and fatigue.
+History of Present Illness: One-week history of nausea, vomiting, and febrile episodes, accompanied by lethargy and declining functional status.
+Past Medical History: Hypothyroidism, hypertension, esophageal spasms, peripheral artery disease, neuropathy, squamous cell carcinoma of the ankle (status post-resection), and previous tobacco use.
+Personal History: History of 5-pack-year smoking (quit 20 years ago).
+Family History: None mentioned.
+
+Two examination results are available:
+Physical examination: Lethargy, altered mental status, a left foot ulcer with purulent drainage, vitals: BP 141/75, HR 84/min, RR 18/min, T 37.9°C.
+Blood tests: Labs: Persistent hyponatremia (initially 126 mEq/L) with declining sodium levels despite fluid restriction, elevated ESR (83 mm/hr), normal renal function, hemoglobin (11.3 g/dL), mildly elevated inflammatory markers, and low morning AM cortisol (1.2 → 0.8 mcg/dL).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+22,,OpenEvidence|main|RD-091|RAND|1,RD-091,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 72-year-old woman.
+Chief Complaint: Postmenopausal genital bleeding.
+History of Present Illness: None.
+Past Medical History: Appendectomy and cholecystectomy.
+Personal History: None provided.
+Family History: None described.
+
+Two examination results are available:
+Tumor markers: Elevated serum tumor markers CA 125 (113 U/mL) and CA 19-9 (63.7 U/mL).
+Biopsy / histopathology: Immunohistochemistry: Mesenchymal cells positive for smooth muscle markers (h-caldesmon, α-SMA), WT1, CD10, ER, PR, MDM2, and CDK4. No sarcomatous overgrowth or lymphovascular invasion noted.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+23,,OpenEvidence|main|RD-021|SEL|1,RD-021,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 3-year-old East African female.
+Chief Complaint: Developmental delay and recurrent seizures.
+History of Present Illness: Developmental delay noticed at 7 months, with lack of neck control; first seizure at 14 months characterized by right-sided focal seizures and loss of consciousness. Seizures later triggered by mild febrile illnesses.
+Past Medical History: Antenatal ultrasound suggested fetal hydrocephalus, but no hydrocephalus was observed after birth. No history of cytomegalovirus infection or perinatal complications.
+Personal History: Delivered by elective cesarean section due to prior surgeries (mother had two uterine scars). No complications at birth or postnatally. Physiotherapy initiated at 7 months.
+Family History: No reported sibling or family history of similar neurological presentations or consanguinity.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. MRI
+D. Neurophysiology (EEG/EMG/NCS)
+E. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+24,,OpenEvidence|main|RD-021|RAND|1,RD-021,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 3-year-old East African female.
+Chief Complaint: Developmental delay and recurrent seizures.
+History of Present Illness: Developmental delay noticed at 7 months, with lack of neck control; first seizure at 14 months characterized by right-sided focal seizures and loss of consciousness. Seizures later triggered by mild febrile illnesses.
+Past Medical History: Antenatal ultrasound suggested fetal hydrocephalus, but no hydrocephalus was observed after birth. No history of cytomegalovirus infection or perinatal complications.
+Personal History: Delivered by elective cesarean section due to prior surgeries (mother had two uterine scars). No complications at birth or postnatally. Physiotherapy initiated at 7 months.
+Family History: No reported sibling or family history of similar neurological presentations or consanguinity.
+
+Two examination results are available:
+Neurophysiology (EEG/EMG/NCS): EEG: Left cerebral slowing.
+Genetic testing: Not performed due to cost constraints.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+25,,OpenEvidence|main|RD-033|SEL|1,RD-033,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 51-year-old male.
+Chief Complaint: Complications following abdominal hernia repair surgery.
+History of Present Illness: The patient was admitted to the ICU due to postoperative complications from abdominal hernia repair, including eventration, mesenteric laceration, and small bowel necrosis. After intestinal resection and subsequent procedures, the patient was extubated on postoperative day 2 but experienced a severe desaturation episode post-nasogastric tube (NGT) placement, accompanied by pain and a right-sided pneumothorax.
+Past Medical History: None explicitly stated.
+Personal History: None provided.
+Family History: None provided.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Microbiology / serology
+C. X-ray
+D. CT
+E. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+26,,OpenEvidence|main|RD-009|SEL|1,RD-009,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 15-year-old male
+Chief Complaint: Initially presented with a high-grade fever lasting one week.
+History of Present Illness: None beyond the chief complaint.
+Past Medical History: Born preterm at 36 weeks of gestation with a five-day NICU admission after birth.
+Personal History: Malnourished, moderately built, below average intellectual functioning.
+Family History: No documented family history of similar conditions.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. X-ray
+C. CT
+D. MRI
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+27,,OpenEvidence|main|RD-022|RAND|1,RD-022,RAND,1,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 20-year-old male
+Chief Complaint: Progressive hand tremors over the past five years
+History of Present Illness: Tremors affecting both hands with aggravation upon extension and nervousness, and improvement at rest. Mild distal finger muscle wasting noted. Incorrectly diagnosed as essential tremor at a clinic, with no improvement under arotinolol treatment.
+Past Medical History: None
+Personal History: High school graduate working as a baker, no history of smoking, alcohol abuse, or significant caffeine intake.
+Family History: Nonconsanguineous parents, no similar symptoms in family members.
+
+Two examination results are available:
+Physical examination: Asymmetric postural tremors in both hands, mild distal finger muscle wasting, subtle kinetic tremors. Cranial nerve functions, muscle strength, tone, sensation, reflexes, and coordination normal. Absence of pathological reflexes.
+Blood tests: Routine laboratory tests (CBC, renal/liver function, electrolytes, thyroid function, ceruloplasmin, etc.): Normal.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+28,,OpenEvidence|main|RD-091|SEL|1,RD-091,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 72-year-old woman.
+Chief Complaint: Postmenopausal genital bleeding.
+History of Present Illness: None.
+Past Medical History: Appendectomy and cholecystectomy.
+Personal History: None provided.
+Family History: None described.
+
+AVAILABLE FINDINGS:
+A. Tumor markers
+B. MRI
+C. PET imaging
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+29,,OpenEvidence|main|RD-040|SEL|1,RD-040,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 80-year-old woman with a past medical history of hypothyroidism, hypertension, esophageal spasms, peripheral artery disease, neuropathy, previous tobacco use, and squamous cell carcinoma of the left ankle status post resection one year prior.
+Chief Complaint: Generalized weakness and fatigue.
+History of Present Illness: One-week history of nausea, vomiting, and febrile episodes, accompanied by lethargy and declining functional status.
+Past Medical History: Hypothyroidism, hypertension, esophageal spasms, peripheral artery disease, neuropathy, squamous cell carcinoma of the ankle (status post-resection), and previous tobacco use.
+Personal History: History of 5-pack-year smoking (quit 20 years ago).
+Family History: None mentioned.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Endocrine tests
+D. MRI
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+30,,OpenEvidence|main|RD-058|SEL|1,RD-058,SEL,1,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: Nine-year-old male with trisomy 21 and end-stage renal disease (ESRD) secondary to reflux nephropathy.
+Chief Complaint: Fever, fatigue, decreased oral intake, abdominal pain, and bloody peritoneal dialysis (PD) fluid over a week's duration.
+History of Present Illness: Persistent peritonitis symptoms despite intraperitoneal antibiotics, with abdominal pain, fever, scrotal pain, bloody PD fluid, and diarrhea occurring after a history of Staphylococcus aureus PD-associated peritonitis and partial catheter cuff removal.
+Past Medical History: ESRD, trisomy 21, history of prior PD catheter-associated peritonitis, previous partial catheter cuff erosion/removal, and prior antibiotic therapy.
+Personal History: On peritoneal dialysis for 10 months.
+Family History: None mentioned.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Microbiology / serology
+D. Body fluid analysis
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,

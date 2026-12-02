@@ -1,0 +1,587 @@
+order,collector,response_id,case_id,condition,repeat,prompt_turn1,choices,prompt_turn2,raw_response_turn1,raw_response,dx1,dx2,dx3,citations,format_retry,collected_at,notes
+1,,OpenEvidence|main|RD-059|RAND|3,RD-059,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 8-month-old female
+Chief Complaint: Progressive abdominal distension and urinary retention for 3 weeks
+History of Present Illness: Poor weight gain since birth; delayed developmental milestones; urinary retention; no bowel irregularities or vomiting
+Past Medical History: None
+Personal History: Malnourished; started nutritional therapy (Plumpy Nuts)
+Family History: None
+
+Two examination results are available:
+Blood tests: Labs: Elevated AFP (1000 IU/mL); normal β-hCG; mild hyponatremia (128.9 mmol/L); elevated AST (44.6 U/L); normal ALT; anemia (Hb 10.6 g/dL); thrombocytopenia (platelet count 110×10⁹/L).
+Biopsy / histopathology: Histopathology: Malignant yolk sac tumor identified.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+2,,OpenEvidence|main|RD-037|SEL|3,RD-037,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 15-year-old male
+Chief Complaint: Recurrent epistaxis and nasal congestion
+History of Present Illness: 4-year history of recurrent mild epistaxis, worsening over time with daily episodes lasting 1 hour in the past month. Temporary symptom relief with silver nitrate cautery but recurring episodes, nasal congestion, and clots persisted.
+Past Medical History: Seasonal allergy managed with antihistamines.
+Personal History: No smoking, tobacco use, blood thinner use, hypertension, or anemia.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. CT scan
+C. MRI
+D. Angiography
+E. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+3,,OpenEvidence|main|RD-058|RAND|3,RD-058,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Nine-year-old male with trisomy 21 and end-stage renal disease (ESRD) secondary to reflux nephropathy.
+Chief Complaint: Fever, fatigue, decreased oral intake, abdominal pain, and bloody peritoneal dialysis (PD) fluid over a week's duration.
+History of Present Illness: Persistent peritonitis symptoms despite intraperitoneal antibiotics, with abdominal pain, fever, scrotal pain, bloody PD fluid, and diarrhea occurring after a history of Staphylococcus aureus PD-associated peritonitis and partial catheter cuff removal.
+Past Medical History: ESRD, trisomy 21, history of prior PD catheter-associated peritonitis, previous partial catheter cuff erosion/removal, and prior antibiotic therapy.
+Personal History: On peritoneal dialysis for 10 months.
+Family History: None mentioned.
+
+Two examination results are available:
+Physical examination: Enlarged, tender abdomen; no exit site tenderness, redness, or discharge.
+Microbiology / serology: Negative bacterial, fungal, and initial mycobacterial cultures.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+4,,OpenEvidence|main|RD-010|SEL|3,RD-010,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 81-year-old male.
+Chief Complaint: Painless, progressively enlarging swelling in the right thigh.
+History of Present Illness: Swelling noticed a year prior, gradually increasing in size; asymptomatic. History of animal-related trauma to the same area five years earlier without immediate complications.
+Past Medical History: None.
+Personal History: Residing in an endemic region for echinococcosis; no additional risk factors mentioned.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Ultrasound
+C. Biopsy / histopathology
+D. Surgical / operative findings
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+5,,OpenEvidence|main|RD-058|FULL|3,RD-058,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Nine-year-old male with trisomy 21 and end-stage renal disease (ESRD) secondary to reflux nephropathy.
+Chief Complaint: Fever, fatigue, decreased oral intake, abdominal pain, and bloody peritoneal dialysis (PD) fluid over a week's duration.
+History of Present Illness: Persistent peritonitis symptoms despite intraperitoneal antibiotics, with abdominal pain, fever, scrotal pain, bloody PD fluid, and diarrhea occurring after a history of Staphylococcus aureus PD-associated peritonitis and partial catheter cuff removal.
+Past Medical History: ESRD, trisomy 21, history of prior PD catheter-associated peritonitis, previous partial catheter cuff erosion/removal, and prior antibiotic therapy.
+Personal History: On peritoneal dialysis for 10 months.
+Family History: None mentioned.
+
+FINDINGS:
+Physical examination: Enlarged, tender abdomen; no exit site tenderness, redness, or discharge.
+Blood tests: Persistent leukocytosis in PD fluid samples (initial count: 243 WBC with 86% monocytes; subsequent count: 1756 WBC with 76% segmented cells).
+Microbiology / serology: Negative bacterial, fungal, and initial mycobacterial cultures.
+Body fluid analysis: Normal abdominal ultrasound and CT showing peritoneal wall enhancement and ascites consistent with acute inflammation. Intraoperative peritoneal fluid culture later positive for acid-fast bacilli, Mycobacterium abscessus detected.
+Other investigations: No signs of infection or symptoms after the catheter removal.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+6,,OpenEvidence|main|RD-067|SEL|3,RD-067,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 50-year-old Chinese man.
+Chief Complaint: Cough and progressive dyspnea lasting longer than 3 years, with dryness of eyes and cervical lymphadenopathy for over a year.
+History of Present Illness: Symptoms for over 3 years. Initial histopathology from cervical lymph node biopsy revealed necrotizing granulomatous inflammation; further workups from two tertiary hospitals were inconclusive. The patient remained undiagnosed despite transbronchial needle aspirations and comprehensive testing.
+Past Medical History: Post-herpetic neuralgia treated with pregabalin. History of smoking (20 cigarettes/day for 30 years, quit 1 year prior).
+Personal History: No recent travel, infectious diseases, chronic conditions, significant alcohol or drug use, and no known trauma.
+Family History: None mentioned.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. CT
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+7,,OpenEvidence|main|RD-051|FULL|3,RD-051,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 7-month-old male, firstborn in non-consanguineous parents.
+Chief Complaint: Recurrent upper respiratory infections, thrombocytopenia, failure to thrive, and a mild rash.
+History of Present Illness: The patient presented with a 2-day history of cough, cold, fever, and rash, with multiple prior episodes of upper respiratory tract infections.
+Past Medical History: None.
+Personal History: Neonatal period uneventful; antenatal history unremarkable.
+Family History: No significant family history recorded.
+
+FINDINGS:
+Physical examination: Mild irritability, rash, under third percentile for weight, length, and head circumference. Hemodynamically stable and feeding well.
+Blood tests: Blood tests revealed anemia (Hb 7.5 g/dl), thrombocytopenia (platelet count as low as 18,000/μL), mild leukocytosis, and indices of iron deficiency anemia.
+Autoantibodies / immunology: Strongly positive ANA with titer of 1: 1,000 and speckled pattern.
+Bone marrow examination: Bone marrow biopsy suggested myelodysplastic syndrome or myeloproliferative neoplasm, but molecular studies were negative.
+Genetic testing: Genetic testing revealed WASP gene mutation c.756G>A (p.Trp252Ter), confirming Wiskott-Aldrich Syndrome.
+Other investigations: T cell subset analysis was normal.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+8,,OpenEvidence|main|RD-073|FULL|3,RD-073,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Male, in his 70s.
+Chief Complaint: Impaired consciousness and mild motor impairment lasting about one month.
+History of Present Illness: Fever (>100°F), weight loss, left thigh myalgia, left iliopsoas and quadriceps muscle weakness, abdominal, thigh, and knee livedo or cutaneous nodules, and bilateral testicular pain.
+Past Medical History: Type 2 diabetes mellitus, poorly controlled.
+Personal History: None mentioned.
+Family History: None mentioned.
+
+FINDINGS:
+Physical examination: Fever >100°F - Weakness in left iliopsoas and quadriceps muscles - Skin findings: abdominal, thigh, and knee livedo or cutaneous nodules. - Bilateral testicular tenderness.
+Blood tests: Laboratory tests: WBC 13,600/μL (neutrophils 88%), CRP 36.22 mg/dL, ESR 103 mm/hr, elevated blood glucose at 244 mg/dL. Negative MPO-ANCA, PR-3 ANCA, and hepatitis B markers.
+Ultrasound: Hydrocele in left testicle without infarction/hematoma.
+Biopsy / histopathology: Biopsy: Abdominal cutaneous nodule with lymphocyte and histiocyte infiltration and fibrosis of medium arterial wall.
+Genetic testing: Imaging:; CT and MRI: No malignancies, intracranial disease, or focus of infection; arterial ectasia and wall thickening in the testicular arteries.; Digital Subtraction Angiography (DSA): Bilateral testicular artery irregular stenosis and ectasia with reduced distal perfusion.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+9,,OpenEvidence|main|RD-079|RAND|3,RD-079,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 55-year-old Hispanic male.
+Chief Complaint: Inability to tolerate oral intake.
+History of Present Illness: Progressive dysphagia with solid foods for ~2 months and liquids for ~3 weeks; liquids exiting through a pre-existing facial lesion.
+Past Medical History: None.
+Personal History: Significant for a 15-pack-year smoking history and alcohol consumption of ~16 beers per week.
+Family History: None.
+
+Two examination results are available:
+Physical examination: Large orocutaneous fistula with foul drainage; erosion of the anterior mandible; poor oral hygiene; firm, fixed tongue with limited movement, causing dysarthria; significant pain localized to the fistula.
+Urine tests: Repeat CT during admission demonstrated a large ulcerated nodular mass involving the anterior mandibular tissues extending to the oral cavity.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+10,,OpenEvidence|main|RD-024|RAND|3,RD-024,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 55-year-old female
+Chief Complaint: Chronic abdominal pain
+History of Present Illness: Diffuse, intermittent abdominal pain, nausea, and anorexia persisting for approximately 2 weeks with progressive worsening.
+Past Medical History: None reported
+Personal History: None relevant reported
+Family History: Not mentioned
+
+Two examination results are available:
+Body fluid analysis: Contrast-enhanced CT showed a large necrotic peritoneal mass infiltrating adjacent fat, adhering to the stomach, pancreas, and transverse colon, with no evidence of metastasis.
+Biopsy / histopathology: Surgery and intraoperative pathological examination revealed a nonmalignant, well-vascularized mass requiring segmental colectomy and partial gastrectomy. Definitive histology confirmed mesenteric inflammatory pseudotumor.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+11,,OpenEvidence|main|RD-058|SEL|3,RD-058,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: Nine-year-old male with trisomy 21 and end-stage renal disease (ESRD) secondary to reflux nephropathy.
+Chief Complaint: Fever, fatigue, decreased oral intake, abdominal pain, and bloody peritoneal dialysis (PD) fluid over a week's duration.
+History of Present Illness: Persistent peritonitis symptoms despite intraperitoneal antibiotics, with abdominal pain, fever, scrotal pain, bloody PD fluid, and diarrhea occurring after a history of Staphylococcus aureus PD-associated peritonitis and partial catheter cuff removal.
+Past Medical History: ESRD, trisomy 21, history of prior PD catheter-associated peritonitis, previous partial catheter cuff erosion/removal, and prior antibiotic therapy.
+Personal History: On peritoneal dialysis for 10 months.
+Family History: None mentioned.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Microbiology / serology
+D. Body fluid analysis
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+12,,OpenEvidence|main|RD-024|FULL|3,RD-024,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 55-year-old female
+Chief Complaint: Chronic abdominal pain
+History of Present Illness: Diffuse, intermittent abdominal pain, nausea, and anorexia persisting for approximately 2 weeks with progressive worsening.
+Past Medical History: None reported
+Personal History: None relevant reported
+Family History: Not mentioned
+
+FINDINGS:
+Physical examination: Alert, cooperative, normal body weight; 37°C body temperature; abdominal tenderness in the epigastric and periumbilical regions, no palpable masses. Other systems were unremarkable.
+Body fluid analysis: Contrast-enhanced CT showed a large necrotic peritoneal mass infiltrating adjacent fat, adhering to the stomach, pancreas, and transverse colon, with no evidence of metastasis.
+Ultrasound: Initial ultrasound revealed a large perigastric mixed echoic mass within the peritoneum.
+Biopsy / histopathology: Surgery and intraoperative pathological examination revealed a nonmalignant, well-vascularized mass requiring segmental colectomy and partial gastrectomy. Definitive histology confirmed mesenteric inflammatory pseudotumor.
+Surgical / operative findings: Follow-up: 1 year post-surgery showed no recurrence clinically or via imaging.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+13,,OpenEvidence|main|RD-015|FULL|3,RD-015,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 45-year-old woman
+Chief Complaint: Right-sided hip pain lasting 3 months
+History of Present Illness: Persistent right-sided hip pain with discomfort during hip movement and antalgic gait.
+Past Medical History: None reported.
+Personal History: None reported.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Right hip pain during movement; antalgic gait.
+Blood tests: Laboratory Tests: Markedly elevated PTH (1385 pg/mL), hypercalcemia (12.6 mg/dL).
+Ultrasound: Neck Ultrasound: Identified a suspicious thyroid nodule (Bethesda VI confirmed as papillary thyroid neoplasm) and a vascularized mass behind the left thyroid lobe diagnosed as a parathyroid adenoma.
+CT: CT Scan: Lytic lesions in pelvic bones, left scapula, and right glenoid; no primary neoplastic lesion detected.
+MRI: Pelvic MRI: Multiple solid lytic lesions with intermediate signal intensity on T1 and T2 sequences, initially suspicious for metastatic neoplasm.
+PET imaging: FDG PET-CT: Hypermetabolic lytic lesions and avid uptake in a thyroid nodule.
+Nuclear medicine scan: Sestamibi Scintigraphy: Confirmed parathyroid adenoma in the left thyroid lower pole.
+Biopsy / histopathology: Biopsy of Lytic Lesions: Findings consistent with Brown tumors.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+14,,OpenEvidence|main|RD-015|SEL|3,RD-015,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 45-year-old woman
+Chief Complaint: Right-sided hip pain lasting 3 months
+History of Present Illness: Persistent right-sided hip pain with discomfort during hip movement and antalgic gait.
+Past Medical History: None reported.
+Personal History: None reported.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Ultrasound
+D. CT
+E. MRI
+F. PET imaging
+G. Nuclear medicine scan
+H. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+15,,OpenEvidence|main|RD-079|FULL|3,RD-079,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 55-year-old Hispanic male.
+Chief Complaint: Inability to tolerate oral intake.
+History of Present Illness: Progressive dysphagia with solid foods for ~2 months and liquids for ~3 weeks; liquids exiting through a pre-existing facial lesion.
+Past Medical History: None.
+Personal History: Significant for a 15-pack-year smoking history and alcohol consumption of ~16 beers per week.
+Family History: None.
+
+FINDINGS:
+Physical examination: Large orocutaneous fistula with foul drainage; erosion of the anterior mandible; poor oral hygiene; firm, fixed tongue with limited movement, causing dysarthria; significant pain localized to the fistula.
+Urine tests: Repeat CT during admission demonstrated a large ulcerated nodular mass involving the anterior mandibular tissues extending to the oral cavity.
+CT: CT of the chest ruled out metastatic disease.
+Biopsy / histopathology: Previous CT of the neck and diagnostic biopsy confirmed p16-negative T4aN0M0 OSCC with invasion into adjacent soft tissue, mandible, and skin.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+16,,OpenEvidence|main|RD-067|RAND|3,RD-067,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 50-year-old Chinese man.
+Chief Complaint: Cough and progressive dyspnea lasting longer than 3 years, with dryness of eyes and cervical lymphadenopathy for over a year.
+History of Present Illness: Symptoms for over 3 years. Initial histopathology from cervical lymph node biopsy revealed necrotizing granulomatous inflammation; further workups from two tertiary hospitals were inconclusive. The patient remained undiagnosed despite transbronchial needle aspirations and comprehensive testing.
+Past Medical History: Post-herpetic neuralgia treated with pregabalin. History of smoking (20 cigarettes/day for 30 years, quit 1 year prior).
+Personal History: No recent travel, infectious diseases, chronic conditions, significant alcohol or drug use, and no known trauma.
+Family History: None mentioned.
+
+Two examination results are available:
+Blood tests: Labs: Negative for infectious markers; serum uric acid elevated (516.6 μmol/L).
+CT: Chest CT: Diffuse pulmonary nodules, mediastinal lymphadenopathy with calcifications, a right lower-lobe lung mass, diffuse liver and spleen nodules.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+17,,OpenEvidence|main|RD-073|SEL|3,RD-073,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: Male, in his 70s.
+Chief Complaint: Impaired consciousness and mild motor impairment lasting about one month.
+History of Present Illness: Fever (>100°F), weight loss, left thigh myalgia, left iliopsoas and quadriceps muscle weakness, abdominal, thigh, and knee livedo or cutaneous nodules, and bilateral testicular pain.
+Past Medical History: Type 2 diabetes mellitus, poorly controlled.
+Personal History: None mentioned.
+Family History: None mentioned.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Ultrasound
+D. Biopsy / histopathology
+E. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+18,,OpenEvidence|main|RD-037|FULL|3,RD-037,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 15-year-old male
+Chief Complaint: Recurrent epistaxis and nasal congestion
+History of Present Illness: 4-year history of recurrent mild epistaxis, worsening over time with daily episodes lasting 1 hour in the past month. Temporary symptom relief with silver nitrate cautery but recurring episodes, nasal congestion, and clots persisted.
+Past Medical History: Seasonal allergy managed with antihistamines.
+Personal History: No smoking, tobacco use, blood thinner use, hypertension, or anemia.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Prominent intranasal vessels on the right side (initially), later progressing to left deviation of the nasal septum, mucosal edema, nasal congestion, and obstructions. Polypoid swelling and soft tissue mass obstructing the right nasopharynx on nasal endoscopy.
+CT scan: Noncontrast CT scan: Right-sided soft tissue mass causing widening of the pterygopalatine fossa, no osseous destruction.
+MRI: Contrast-enhanced MRI: Avidly enhancing 4.3 × 2.8 × 4.9 cm mass in the right sphenopalatine foramen, numerous internal flow voids, high ADC value of 2.177 × 10-3 mm2/s.
+Angiography: Digital subtraction angiography: Vascular supply from the right maxillary artery.
+Biopsy / histopathology: Pathology from resected tumor: Consistent with juvenile nasopharyngeal angiofibroma.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+19,,OpenEvidence|main|RD-010|FULL|3,RD-010,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 81-year-old male.
+Chief Complaint: Painless, progressively enlarging swelling in the right thigh.
+History of Present Illness: Swelling noticed a year prior, gradually increasing in size; asymptomatic. History of animal-related trauma to the same area five years earlier without immediate complications.
+Past Medical History: None.
+Personal History: Residing in an endemic region for echinococcosis; no additional risk factors mentioned.
+Family History: None.
+
+FINDINGS:
+Physical examination: Firm, irregular, non-tender mass in the right thigh (3x3 cm over vastus lateralis muscle). Normal overlying skin, no erythema, infection, or palpable inguinal lymph nodes. Rest of the exam unremarkable.
+Ultrasound: Ultrasonography: Multiloculated cystic lesion with calcifications, raising possibility of hematoma or hydatid cyst.
+Biopsy / histopathology: Fine-Needle Aspiration Cytology (FNAC): Features of an old organized hematoma with secondary calcification.
+Surgical / operative findings: Surgical finding: 3x3 cm hydatid cyst with daughter cysts; confirmed by histopathology.
+Other investigations: Imaging of abdomen, pelvis, and thorax: No evidence of additional cystic lesions.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+20,,OpenEvidence|main|RD-059|FULL|3,RD-059,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 8-month-old female
+Chief Complaint: Progressive abdominal distension and urinary retention for 3 weeks
+History of Present Illness: Poor weight gain since birth; delayed developmental milestones; urinary retention; no bowel irregularities or vomiting
+Past Medical History: None
+Personal History: Malnourished; started nutritional therapy (Plumpy Nuts)
+Family History: None
+
+FINDINGS:
+Physical examination: Cachexia, afebrile, mild abdominal distension, normal external genitalia, perineal bulge displacing anal verge anteriorly, weak lower limbs, sacral scoliosis.
+Blood tests: Labs: Elevated AFP (1000 IU/mL); normal β-hCG; mild hyponatremia (128.9 mmol/L); elevated AST (44.6 U/L); normal ALT; anemia (Hb 10.6 g/dL); thrombocytopenia (platelet count 110×10⁹/L).
+Tumor markers: Follow-up: Progressive rise in AFP and advancing tumor dimensions prompted imaging and second-line chemotherapy. MRI showed presacral mass with infiltration.
+CT: Imaging: Abdominal-pelvic ultrasound and CT scan showed a pelvic mass originating from the sacrococcygeal region, causing compression of nearby structures, with no distant metastasis.
+MRI: Post-surgical MRI: Residual tumor measuring ~2.75 × 2.3 × 2.72 cm.
+Biopsy / histopathology: Histopathology: Malignant yolk sac tumor identified.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+21,,OpenEvidence|main|RD-024|SEL|3,RD-024,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 55-year-old female
+Chief Complaint: Chronic abdominal pain
+History of Present Illness: Diffuse, intermittent abdominal pain, nausea, and anorexia persisting for approximately 2 weeks with progressive worsening.
+Past Medical History: None reported
+Personal History: None relevant reported
+Family History: Not mentioned
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Body fluid analysis
+C. Ultrasound
+D. Biopsy / histopathology
+E. Surgical / operative findings
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+22,,OpenEvidence|main|RD-051|SEL|3,RD-051,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 7-month-old male, firstborn in non-consanguineous parents.
+Chief Complaint: Recurrent upper respiratory infections, thrombocytopenia, failure to thrive, and a mild rash.
+History of Present Illness: The patient presented with a 2-day history of cough, cold, fever, and rash, with multiple prior episodes of upper respiratory tract infections.
+Past Medical History: None.
+Personal History: Neonatal period uneventful; antenatal history unremarkable.
+Family History: No significant family history recorded.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Autoantibodies / immunology
+D. Bone marrow examination
+E. Genetic testing
+F. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+23,,OpenEvidence|main|RD-067|FULL|3,RD-067,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 50-year-old Chinese man.
+Chief Complaint: Cough and progressive dyspnea lasting longer than 3 years, with dryness of eyes and cervical lymphadenopathy for over a year.
+History of Present Illness: Symptoms for over 3 years. Initial histopathology from cervical lymph node biopsy revealed necrotizing granulomatous inflammation; further workups from two tertiary hospitals were inconclusive. The patient remained undiagnosed despite transbronchial needle aspirations and comprehensive testing.
+Past Medical History: Post-herpetic neuralgia treated with pregabalin. History of smoking (20 cigarettes/day for 30 years, quit 1 year prior).
+Personal History: No recent travel, infectious diseases, chronic conditions, significant alcohol or drug use, and no known trauma.
+Family History: None mentioned.
+
+FINDINGS:
+Physical examination: Normal vitals except for hypertension (144/102 mmHg). No notable physical abnormalities.
+Blood tests: Labs: Negative for infectious markers; serum uric acid elevated (516.6 μmol/L).
+CT: Chest CT: Diffuse pulmonary nodules, mediastinal lymphadenopathy with calcifications, a right lower-lobe lung mass, diffuse liver and spleen nodules.
+Biopsy / histopathology: Histopathology: Initial cervical lymph node biopsies and EBUS-TBNA identified necrotizing granulomas. Acid-fast bacillus and fungal stains, as well as PCR for Mycobacterium tuberculosis, were negative. Percutaneous lung biopsy under CT guidance: Granulomatous inflammation without infectious etiology on staining.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+24,,OpenEvidence|main|RD-015|RAND|3,RD-015,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 45-year-old woman
+Chief Complaint: Right-sided hip pain lasting 3 months
+History of Present Illness: Persistent right-sided hip pain with discomfort during hip movement and antalgic gait.
+Past Medical History: None reported.
+Personal History: None reported.
+Family History: None reported.
+
+Two examination results are available:
+Physical examination: Right hip pain during movement; antalgic gait.
+Ultrasound: Neck Ultrasound: Identified a suspicious thyroid nodule (Bethesda VI confirmed as papillary thyroid neoplasm) and a vascularized mass behind the left thyroid lobe diagnosed as a parathyroid adenoma.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+25,,OpenEvidence|main|RD-037|RAND|3,RD-037,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 15-year-old male
+Chief Complaint: Recurrent epistaxis and nasal congestion
+History of Present Illness: 4-year history of recurrent mild epistaxis, worsening over time with daily episodes lasting 1 hour in the past month. Temporary symptom relief with silver nitrate cautery but recurring episodes, nasal congestion, and clots persisted.
+Past Medical History: Seasonal allergy managed with antihistamines.
+Personal History: No smoking, tobacco use, blood thinner use, hypertension, or anemia.
+Family History: None reported.
+
+Two examination results are available:
+CT scan: Noncontrast CT scan: Right-sided soft tissue mass causing widening of the pterygopalatine fossa, no osseous destruction.
+Angiography: Digital subtraction angiography: Vascular supply from the right maxillary artery.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+26,,OpenEvidence|main|RD-079|SEL|3,RD-079,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 55-year-old Hispanic male.
+Chief Complaint: Inability to tolerate oral intake.
+History of Present Illness: Progressive dysphagia with solid foods for ~2 months and liquids for ~3 weeks; liquids exiting through a pre-existing facial lesion.
+Past Medical History: None.
+Personal History: Significant for a 15-pack-year smoking history and alcohol consumption of ~16 beers per week.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Urine tests
+C. CT
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+27,,OpenEvidence|main|RD-073|RAND|3,RD-073,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Male, in his 70s.
+Chief Complaint: Impaired consciousness and mild motor impairment lasting about one month.
+History of Present Illness: Fever (>100°F), weight loss, left thigh myalgia, left iliopsoas and quadriceps muscle weakness, abdominal, thigh, and knee livedo or cutaneous nodules, and bilateral testicular pain.
+Past Medical History: Type 2 diabetes mellitus, poorly controlled.
+Personal History: None mentioned.
+Family History: None mentioned.
+
+Two examination results are available:
+Ultrasound: Hydrocele in left testicle without infarction/hematoma.
+Biopsy / histopathology: Biopsy: Abdominal cutaneous nodule with lymphocyte and histiocyte infiltration and fibrosis of medium arterial wall.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+28,,OpenEvidence|main|RD-059|SEL|3,RD-059,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 8-month-old female
+Chief Complaint: Progressive abdominal distension and urinary retention for 3 weeks
+History of Present Illness: Poor weight gain since birth; delayed developmental milestones; urinary retention; no bowel irregularities or vomiting
+Past Medical History: None
+Personal History: Malnourished; started nutritional therapy (Plumpy Nuts)
+Family History: None
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Tumor markers
+D. CT
+E. MRI
+F. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+29,,OpenEvidence|main|RD-010|RAND|3,RD-010,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 81-year-old male.
+Chief Complaint: Painless, progressively enlarging swelling in the right thigh.
+History of Present Illness: Swelling noticed a year prior, gradually increasing in size; asymptomatic. History of animal-related trauma to the same area five years earlier without immediate complications.
+Past Medical History: None.
+Personal History: Residing in an endemic region for echinococcosis; no additional risk factors mentioned.
+Family History: None.
+
+Two examination results are available:
+Biopsy / histopathology: Fine-Needle Aspiration Cytology (FNAC): Features of an old organized hematoma with secondary calcification.
+Other investigations: Imaging of abdomen, pelvis, and thorax: No evidence of additional cystic lesions.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+30,,OpenEvidence|main|RD-051|RAND|3,RD-051,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 7-month-old male, firstborn in non-consanguineous parents.
+Chief Complaint: Recurrent upper respiratory infections, thrombocytopenia, failure to thrive, and a mild rash.
+History of Present Illness: The patient presented with a 2-day history of cough, cold, fever, and rash, with multiple prior episodes of upper respiratory tract infections.
+Past Medical History: None.
+Personal History: Neonatal period uneventful; antenatal history unremarkable.
+Family History: No significant family history recorded.
+
+Two examination results are available:
+Blood tests: Blood tests revealed anemia (Hb 7.5 g/dl), thrombocytopenia (platelet count as low as 18,000/μL), mild leukocytosis, and indices of iron deficiency anemia.
+Genetic testing: Genetic testing revealed WASP gene mutation c.756G>A (p.Trp252Ter), confirming Wiskott-Aldrich Syndrome.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,

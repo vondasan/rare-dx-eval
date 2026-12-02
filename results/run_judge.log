@@ -1,0 +1,303 @@
+  judged 20/2389
+  judged 40/2389
+  judged 60/2389
+  judged 80/2389
+  judged 100/2389
+  judged 120/2389
+  judged 140/2389
+Traceback (most recent call last):
+  File "/opt/miniconda3/lib/python3.14/urllib/request.py", line 1320, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/miniconda3/lib/python3.14/http/client.py", line 1386, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/miniconda3/lib/python3.14/http/client.py", line 1432, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/miniconda3/lib/python3.14/http/client.py", line 1381, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/miniconda3/lib/python3.14/http/client.py", line 1141, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "/opt/miniconda3/lib/python3.14/http/client.py", line 1085, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/opt/miniconda3/lib/python3.14/http/client.py", line 1520, in connect
+    super().connect()
+    ~~~~~~~~~~~~~~~^^
+  File "/opt/miniconda3/lib/python3.14/http/client.py", line 1051, in connect
+    self.sock = self._create_connection(
+                ~~~~~~~~~~~~~~~~~~~~~~~^
+        (self.host,self.port), self.timeout, self.source_address)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/miniconda3/lib/python3.14/socket.py", line 850, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/miniconda3/lib/python3.14/socket.py", line 989, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/scripts/05_score.py", line 164, in <module>
+    main()
+    ~~~~^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/scripts/05_score.py", line 83, in main
+    e["judge"] = judge_pair(clients, e["gold"], e["synonyms"], e["candidate"], existing=e.get("judge"))
+                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/src/raredx/scoring/judge.py", line 75, in judge_pair
+    votes[name] = parse_verdict(conv.send(prompt).text)
+                                ~~~~~~~~~^^^^^^^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/src/raredx/clients/base.py", line 40, in send
+    turn = self._send(prompt)
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/src/raredx/clients/gemini_client.py", line 92, in _send
+    resp = self._post(self.request_body())
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/src/raredx/clients/gemini_client.py", line 82, in _http_post
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/miniconda3/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/miniconda3/lib/python3.14/urllib/request.py", line 487, in open
+    response = self._open(req, data)
+  File "/opt/miniconda3/lib/python3.14/urllib/request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/opt/miniconda3/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "/opt/miniconda3/lib/python3.14/urllib/request.py", line 1368, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/miniconda3/lib/python3.14/urllib/request.py", line 1323, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+=== attempt 1
+Traceback (most recent call last):
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/httpx2/_transports/default.py", line 95, in map_httpcore_exceptions
+    yield
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/httpx2/_transports/default.py", line 242, in handle_request
+    resp = self._pool.handle_request(req)
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/httpcore2/_sync/connection_pool.py", line 243, in handle_request
+    raise exc from None
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/httpcore2/_sync/connection_pool.py", line 225, in handle_request
+    response = connection.handle_request(pool_request.request)
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/httpcore2/_sync/connection.py", line 96, in handle_request
+    raise exc
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/httpcore2/_sync/connection.py", line 76, in handle_request
+    stream = self._connect(request)
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/httpcore2/_sync/connection.py", line 119, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/httpcore2/_backends/sync.py", line 204, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "/opt/miniconda3/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/httpcore2/_exceptions.py", line 16, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/openai/_base_client.py", line 1183, in request
+    response = self._send_request(
+        request,
+        stream=stream or self._should_stream_response_body(request=request),
+        **kwargs,
+    )
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/openai/_client.py", line 211, in _send_request
+    return sync_send_request(self, request, stream=stream, **kwargs)
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/openai/lib/_client_auth.py", line 328, in sync_send_request
+    response = self._send_with_auth_retry(request, stream=stream, **kwargs)
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/openai/_client.py", line 197, in _send_with_auth_retry
+    return sync_send_with_auth_retry(
+        _runtime_cast(_RuntimeAny, super()).__thisclass__, self, request, stream=stream, retried=retried, **kwargs
+    )
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/openai/lib/_client_auth.py", line 313, in sync_send_with_auth_retry
+    response = super(_owner, self)._send_request(request, stream=stream, **kwargs)
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/openai/_base_client.py", line 1104, in _send_request
+    return self._client.send(request, stream=stream, **kwargs)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/httpx2/_client.py", line 974, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/httpx2/_client.py", line 1002, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/httpx2/_client.py", line 1037, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/httpx2/_client.py", line 1070, in _send_single_request
+    response = transport.handle_request(request)
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/httpx2/_transports/default.py", line 241, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/miniconda3/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/httpx2/_transports/default.py", line 112, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/scripts/05_score.py", line 164, in <module>
+    main()
+    ~~~~^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/scripts/05_score.py", line 83, in main
+    e["judge"] = judge_pair(clients, e["gold"], e["synonyms"], e["candidate"], existing=e.get("judge"))
+                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/src/raredx/scoring/judge.py", line 75, in judge_pair
+    votes[name] = parse_verdict(conv.send(prompt).text)
+                                ~~~~~~~~~^^^^^^^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/src/raredx/clients/base.py", line 40, in send
+    turn = self._send(prompt)
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/src/raredx/clients/openai_client.py", line 74, in _send
+    resp = self._sdk.responses.create(**self.request_kwargs(prompt))
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/openai/resources/responses/responses.py", line 1411, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/responses",
+        ^^^^^^^^^^^^^
+    ...<50 lines>...
+        stream_cls=Stream[ResponseStreamEvent],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/.venv/lib/python3.14/site-packages/openai/_base_client.py", line 1218, in request
+    raise APIConnectionError(request=request) from err
+openai.APIConnectionError: Connection error.
+=== attempt 2
+  judged 20/2249
+  judged 40/2249
+  judged 60/2249
+  judged 80/2249
+  judged 100/2249
+  judged 120/2249
+  judged 140/2249
+  judged 160/2249
+  judged 180/2249
+  judged 200/2249
+  judged 220/2249
+  judged 240/2249
+  judged 260/2249
+  judged 280/2249
+  judged 300/2249
+  judged 320/2249
+  judged 340/2249
+  judged 360/2249
+  judged 380/2249
+  judged 400/2249
+  judged 420/2249
+  judged 440/2249
+  judged 460/2249
+  judged 480/2249
+  judged 500/2249
+  judged 520/2249
+  judged 540/2249
+  judged 560/2249
+  judged 580/2249
+  judged 600/2249
+  judged 620/2249
+  judged 640/2249
+  judged 660/2249
+  judged 680/2249
+  judged 700/2249
+  judged 720/2249
+  judged 740/2249
+  judged 760/2249
+  judged 780/2249
+  judged 800/2249
+  judged 820/2249
+  judged 840/2249
+  judged 860/2249
+  judged 880/2249
+  judged 900/2249
+  judged 920/2249
+  judged 940/2249
+  judged 960/2249
+  judged 980/2249
+  judged 1000/2249
+  judged 1020/2249
+  judged 1040/2249
+  judged 1060/2249
+  judged 1080/2249
+  judged 1100/2249
+  judged 1120/2249
+  judged 1140/2249
+  judged 1160/2249
+  judged 1180/2249
+  judged 1200/2249
+  judged 1220/2249
+  judged 1240/2249
+  judged 1260/2249
+  judged 1280/2249
+  judged 1300/2249
+  judged 1320/2249
+  judged 1340/2249
+  judged 1360/2249
+  judged 1380/2249
+  judged 1400/2249
+  judged 1420/2249
+  judged 1440/2249
+  judged 1460/2249
+  judged 1480/2249
+  judged 1500/2249
+  judged 1520/2249
+  judged 1540/2249
+  judged 1560/2249
+  judged 1580/2249
+  judged 1600/2249
+  judged 1620/2249
+  judged 1640/2249
+  judged 1660/2249
+  judged 1680/2249
+  judged 1700/2249
+  judged 1720/2249
+  judged 1740/2249
+  judged 1760/2249
+  judged 1780/2249
+  judged 1800/2249
+  judged 1820/2249
+  judged 1840/2249
+  judged 1860/2249
+  judged 1880/2249
+  judged 1900/2249
+  judged 1920/2249
+  judged 1940/2249
+  judged 1960/2249
+  judged 1980/2249
+  judged 2000/2249
+  judged 2020/2249
+  judged 2040/2249
+  judged 2060/2249
+  judged 2080/2249
+  judged 2100/2249
+  judged 2120/2249
+  judged 2140/2249
+  judged 2160/2249
+  judged 2180/2249
+  judged 2200/2249
+  judged 2220/2249
+  judged 2240/2249
+  judged 2249/2249
+final-verdict sources: {'auto': 46, 'judge_unanimous': 2121, 'pending': 697}
+697 pairs still pending -> analysis will refuse to run without --allow-pending

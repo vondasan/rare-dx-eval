@@ -1,0 +1,4 @@
+system,n_responses,est_cost_usd_total,mean_cost_FULL,mean_cost_SEL,mean_cost_RAND
+GPT,900,7.1572,0.0049,0.0127,0.0062
+Gemini,900,17.1696,0.0139,0.0280,0.0153
+Claude,900,3.3861,0.0024,0.0068,0.0021

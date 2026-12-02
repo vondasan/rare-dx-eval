@@ -1,0 +1,593 @@
+order,collector,response_id,case_id,condition,repeat,prompt_turn1,choices,prompt_turn2,raw_response_turn1,raw_response,dx1,dx2,dx3,citations,format_retry,collected_at,notes
+1,,OpenEvidence|main|RD-039|FULL|2,RD-039,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 20-year-old female
+Chief Complaint: General weakness, dizziness, and brief loss of consciousness
+History of Present Illness: Symptoms occurred one week postpartum after an uncomplicated vaginal delivery with epidural anesthesia. She reported persistent dizziness, chills, and abdominal and back pain but no history of seizures or significant postpartum hemorrhage.
+Past Medical History: None
+Personal History: None
+Family History: None
+
+FINDINGS:
+Physical examination: Vital signs were normal except for bradycardia (60 beats/min). No neurological deficits noted initially.
+Electrocardiogram: ECG: Showed sinus bradycardia.
+CT: Brain CT: Revealed a hypodense focus in the left posterior pituitary gland consistent with hemorrhage. Abdominal ultrasound/CT: No acute surgical pathology identified.
+MRI: Brain MRI: Confirmed pituitary apoplexy with a well-defined hypointense area in the left posterior pituitary region on T2-weighted imaging.
+Other investigations: Full endocrine workup: Normal pituitary functioning by the time of discharge.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+2,,OpenEvidence|main|RD-005|SEL|2,RD-005,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 40-year-old male, chronic smoker and alcoholic.
+Chief Complaint: Pain and discoloration of the tips of the ring and little fingers of the right hand for 20 days.
+History of Present Illness: Symptoms progressed to dry gangrene of the ring and little fingers, with pre-gangrenous changes in the index and middle fingers. No history of abdominal swelling, fatigue, anorexia, weight loss, jaundice, or other systemic symptoms.
+Past Medical History: None.
+Personal History: History of ethanol and tobacco consumption for 20 years; works in manual labor washing utensils; denies drug abuse or trauma.
+Family History: None provided.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Autoantibodies / immunology
+D. Microbiology / serology
+E. Ultrasound
+F. Bone marrow examination
+G. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+3,,OpenEvidence|main|RD-046|SEL|2,RD-046,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 7-day-old male neonate.
+Chief Complaint: Milk refusal and poor mental response lasting 4 days.
+History of Present Illness: Initially presented with milk refusal, poor mental response, jaundice, and fever on the third day of life, later treated for neonatal sepsis and jaundice with persistent hypoglycemia and jaundice.
+Past Medical History: None noted.
+Personal History: Born by cesarean section at term to a non-consanguineous couple; birth weight of 3000 g, length of 50 cm; no history of asphyxia. First sibling died in the neonatal period of unknown causes.
+Family History: Non-consanguineous parents; no significant genetic diseases except the first sibling's death.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Hormone levels
+D. Brain and adrenal imaging
+E. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+4,,OpenEvidence|main|RD-046|FULL|2,RD-046,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 7-day-old male neonate.
+Chief Complaint: Milk refusal and poor mental response lasting 4 days.
+History of Present Illness: Initially presented with milk refusal, poor mental response, jaundice, and fever on the third day of life, later treated for neonatal sepsis and jaundice with persistent hypoglycemia and jaundice.
+Past Medical History: None noted.
+Personal History: Born by cesarean section at term to a non-consanguineous couple; birth weight of 3000 g, length of 50 cm; no history of asphyxia. First sibling died in the neonatal period of unknown causes.
+Family History: Non-consanguineous parents; no significant genetic diseases except the first sibling's death.
+
+FINDINGS:
+Physical examination: Hypotonia, jaundice, varus deformity of the left foot, sluggish response, normal primitive reflexes, normal heart, lung, and abdominal findings with the absence of pigmentation or splenomegaly.
+Blood tests: Hypoglycemia (blood glucose 2.02 mmol/L). Elevated bilirubin (total: 194.5 µmol/L; direct: 24.3 µmol/L; indirect: 170.2 µmol/L).
+Hormone levels: Low cortisol (<0.1 µg/dl) and low ACTH (2.1 pg/ml), with normal thyroid and other pituitary hormone levels.
+Brain and adrenal imaging: Normal brain and adrenal imaging.
+Genetic testing: Whole exome sequencing revealing compound heterozygous TBX19 mutations (c.240-246del and c.377C>T) inherited from mother and father, respectively.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+5,,OpenEvidence|main|RD-020|SEL|2,RD-020,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 63-year-old woman.
+Chief Complaint: Persistent nasal obstruction.
+History of Present Illness: Gradually worsening nasal obstruction over months, episodes of dizziness, occasional headaches, and noticeable loss of appetite.
+Past Medical History: None.
+Personal History: None reported.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. CT
+C. Endoscopy
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+6,,OpenEvidence|main|RD-081|RAND|2,RD-081,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 20-year-old male university student.
+Chief Complaint: Abdominal pain lasting 9 days.
+History of Present Illness: Diagnosed with acute pancreatitis and diabetic ketoacidosis (DKA) at a local hospital. Subsequently developed dyspnea, cough, and hemoptysis. Progressive worsening of respiratory status led to transfer to another hospital.
+Past Medical History: Denied any history of diabetes mellitus or other illnesses.
+Personal History: None mentioned.
+Family History: None mentioned.
+
+Two examination results are available:
+Physical examination: On admission, the patient was conscious but with respiratory distress, cyanosis of the lips, and absent respiratory sounds on the left side.
+BAL metagenomic sequencing: Bronchoalveolar lavage fluid (BAL) next-generation sequencing (mNGS) confirmed Rhizopus microsporus, indicating pulmonary mucormycosis.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+7,,OpenEvidence|main|RD-003|FULL|2,RD-003,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 52-year-old Caucasian female.
+Chief Complaint: Spontaneous bruising and significantly increased leukocytes.
+History of Present Illness: None provided.
+Past Medical History: None provided.
+Personal History: None provided.
+Family History: None provided.
+
+FINDINGS:
+Physical examination: Ecchymoses and hematomas of lower extremities; no lymphadenopathy, hepatomegaly, or splenomegaly.
+Blood tests: Peripheral blood smear: 74% blast-like cells.
+Autoantibodies / immunology: Abnormal serum-free light chain ratio (κ/λ = 0.0009) and monoclonal gammopathy.
+Flow cytometry: Initial immunophenotyping: CD45⁻CD38⁺ cells lacking typical myeloid/lymphoid and plasma cell markers (CD138⁻). Repeated immunophenotyping suggested small B-cell lymphoproliferative disease (Ki-67: 20%).
+Bone marrow examination: Bone marrow cytology: 69% atypical cells, cytochemistry negative for MPO, NSE, PAS. Subsequent relapse: 30% abnormal plasma cells in bone marrow, hypercalcemia, and extramedullary tumor progression.
+Biopsy / histopathology: Cardiac evaluation: Suggestive of AL amyloidosis but without biopsy confirmation. Final pathology consult: Atypical plasma cell leukemia characterized by negative CD138/CD27 and aggressive behavior (Ki-67: 95% during relapse).
+Genetic testing: MSCT: Bone remodeling and minimal pleural effusions.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+8,,OpenEvidence|main|RD-020|RAND|2,RD-020,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 63-year-old woman.
+Chief Complaint: Persistent nasal obstruction.
+History of Present Illness: Gradually worsening nasal obstruction over months, episodes of dizziness, occasional headaches, and noticeable loss of appetite.
+Past Medical History: None.
+Personal History: None reported.
+Family History: None reported.
+
+Two examination results are available:
+CT: Computed tomography (CT): Large pituitary macroadenoma (7.3 x 4 x 4.9 cm) originating from the pituitary gland, extending through the sphenoid sinus into the nasal cavity, with sella turcica erosion. No optic chiasm involvement; normal visual field tests.
+Endoscopy: Nasal endoscopy: Significant mass in the sphenoid sinus extending into the nasal cavity.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+9,,OpenEvidence|main|RD-081|FULL|2,RD-081,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 20-year-old male university student.
+Chief Complaint: Abdominal pain lasting 9 days.
+History of Present Illness: Diagnosed with acute pancreatitis and diabetic ketoacidosis (DKA) at a local hospital. Subsequently developed dyspnea, cough, and hemoptysis. Progressive worsening of respiratory status led to transfer to another hospital.
+Past Medical History: Denied any history of diabetes mellitus or other illnesses.
+Personal History: None mentioned.
+Family History: None mentioned.
+
+FINDINGS:
+Physical examination: On admission, the patient was conscious but with respiratory distress, cyanosis of the lips, and absent respiratory sounds on the left side.
+CT scan: Chest CT at initial presentation showed narrowing and partial occlusion of the left main bronchus.
+BAL metagenomic sequencing: Bronchoalveolar lavage fluid (BAL) next-generation sequencing (mNGS) confirmed Rhizopus microsporus, indicating pulmonary mucormycosis.
+Repeat imaging: Repeat imaging revealed worsening tracheobronchial destruction, atelectasis, and eventually discontinuity of the airway wall with extensive tissue necrosis.
+Endoscopy: Fungal hyphae and additional necrotic material were found on bronchoscopy.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+10,,OpenEvidence|main|RD-051|FULL|2,RD-051,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 7-month-old male, firstborn in non-consanguineous parents.
+Chief Complaint: Recurrent upper respiratory infections, thrombocytopenia, failure to thrive, and a mild rash.
+History of Present Illness: The patient presented with a 2-day history of cough, cold, fever, and rash, with multiple prior episodes of upper respiratory tract infections.
+Past Medical History: None.
+Personal History: Neonatal period uneventful; antenatal history unremarkable.
+Family History: No significant family history recorded.
+
+FINDINGS:
+Physical examination: Mild irritability, rash, under third percentile for weight, length, and head circumference. Hemodynamically stable and feeding well.
+Blood tests: Blood tests revealed anemia (Hb 7.5 g/dl), thrombocytopenia (platelet count as low as 18,000/μL), mild leukocytosis, and indices of iron deficiency anemia.
+Autoantibodies / immunology: Strongly positive ANA with titer of 1: 1,000 and speckled pattern.
+Bone marrow examination: Bone marrow biopsy suggested myelodysplastic syndrome or myeloproliferative neoplasm, but molecular studies were negative.
+Genetic testing: Genetic testing revealed WASP gene mutation c.756G>A (p.Trp252Ter), confirming Wiskott-Aldrich Syndrome.
+Other investigations: T cell subset analysis was normal.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+11,,OpenEvidence|main|RD-036|RAND|2,RD-036,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Female, early 50s
+Chief Complaint: Thyroid nodules identified 1 week prior to hospital admission.
+History of Present Illness: No symptoms such as hoarseness or coughing after drinking water. No medical history of neck radiation or family history of thyroid disease.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+Two examination results are available:
+Physical examination: Findings from imaging and cytological tests: - Neck ultrasound revealed: - Left thyroid lobe: Hypoechoic nodule with features suspicious for malignancy (0.9 × 1.29 cm). - Right thyroid lobe: Clear and benign-appearing smaller nodule (0.75 × 0.47 cm). - Hypoechoic cervical lymph nodes in the right neck region (area IV, 1.34 × 1.0 cm) with poorly defined structure.
+CT: Chest CT: Detected lung lesions and enlarged mediastinal and right hilar lymph nodes, suspicious for sarcoidosis versus metastasis.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+12,,OpenEvidence|main|RD-039|RAND|2,RD-039,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 20-year-old female
+Chief Complaint: General weakness, dizziness, and brief loss of consciousness
+History of Present Illness: Symptoms occurred one week postpartum after an uncomplicated vaginal delivery with epidural anesthesia. She reported persistent dizziness, chills, and abdominal and back pain but no history of seizures or significant postpartum hemorrhage.
+Past Medical History: None
+Personal History: None
+Family History: None
+
+Two examination results are available:
+Electrocardiogram: ECG: Showed sinus bradycardia.
+Other investigations: Full endocrine workup: Normal pituitary functioning by the time of discharge.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+13,,OpenEvidence|main|RD-035|SEL|2,RD-035,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 35-year-old female.
+Chief Complaint: Left anterior and lateral neck pain with reduced range of motion, fever, chills, sinus congestion, and headache for one day.
+History of Present Illness: Symptoms developed one day prior to presentation. A brief bout of fishing in a nearby river and a self-resolving upper respiratory infection with mild congestion and throat erythema (no fever) was reported a week prior.
+Past Medical History: None.
+Personal History: Denies smoking, alcohol, or drug use. No history of deep vein thrombosis, oral contraceptive use, or prior neck disease. Immunizations are up to date.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Imaging
+D. Echocardiography
+E. Blood cultures
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+14,,OpenEvidence|main|RD-036|FULL|2,RD-036,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Female, early 50s
+Chief Complaint: Thyroid nodules identified 1 week prior to hospital admission.
+History of Present Illness: No symptoms such as hoarseness or coughing after drinking water. No medical history of neck radiation or family history of thyroid disease.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+FINDINGS:
+Physical examination: Findings from imaging and cytological tests: - Neck ultrasound revealed: - Left thyroid lobe: Hypoechoic nodule with features suspicious for malignancy (0.9 × 1.29 cm). - Right thyroid lobe: Clear and benign-appearing smaller nodule (0.75 × 0.47 cm). - Hypoechoic cervical lymph nodes in the right neck region (area IV, 1.34 × 1.0 cm) with poorly defined structure.
+CT: Chest CT: Detected lung lesions and enlarged mediastinal and right hilar lymph nodes, suspicious for sarcoidosis versus metastasis.
+PET imaging: PET/CT: Showed increased glucose metabolism in various lymph node regions, consistent with sarcoidosis.
+Biopsy / histopathology: Fine-needle aspiration cytology (FNAc): Indicated papillary thyroid carcinoma in the left thyroid lobe with a BRAF V600E mutation. Epithelioid cells and lymphocytes were identified in the right neck lymph nodes. Postoperative histopathology confirmed the coexistence of papillary thyroid carcinoma and sarcoidosis.
+Other investigations: Thyroid function: Normal.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+15,,OpenEvidence|main|RD-035|RAND|2,RD-035,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 35-year-old female.
+Chief Complaint: Left anterior and lateral neck pain with reduced range of motion, fever, chills, sinus congestion, and headache for one day.
+History of Present Illness: Symptoms developed one day prior to presentation. A brief bout of fishing in a nearby river and a self-resolving upper respiratory infection with mild congestion and throat erythema (no fever) was reported a week prior.
+Past Medical History: None.
+Personal History: Denies smoking, alcohol, or drug use. No history of deep vein thrombosis, oral contraceptive use, or prior neck disease. Immunizations are up to date.
+Family History: None.
+
+Two examination results are available:
+Physical examination: Edema in the left anterior and lateral neck with tenderness and reduced cervical range of motion. Pain with active and passive motion. No tonsillar exudates.
+Blood tests: Labs: Mild leukocytosis (18,000/mm³).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+16,,OpenEvidence|main|RD-051|RAND|2,RD-051,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 7-month-old male, firstborn in non-consanguineous parents.
+Chief Complaint: Recurrent upper respiratory infections, thrombocytopenia, failure to thrive, and a mild rash.
+History of Present Illness: The patient presented with a 2-day history of cough, cold, fever, and rash, with multiple prior episodes of upper respiratory tract infections.
+Past Medical History: None.
+Personal History: Neonatal period uneventful; antenatal history unremarkable.
+Family History: No significant family history recorded.
+
+Two examination results are available:
+Blood tests: Blood tests revealed anemia (Hb 7.5 g/dl), thrombocytopenia (platelet count as low as 18,000/μL), mild leukocytosis, and indices of iron deficiency anemia.
+Genetic testing: Genetic testing revealed WASP gene mutation c.756G>A (p.Trp252Ter), confirming Wiskott-Aldrich Syndrome.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+17,,OpenEvidence|main|RD-046|RAND|2,RD-046,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 7-day-old male neonate.
+Chief Complaint: Milk refusal and poor mental response lasting 4 days.
+History of Present Illness: Initially presented with milk refusal, poor mental response, jaundice, and fever on the third day of life, later treated for neonatal sepsis and jaundice with persistent hypoglycemia and jaundice.
+Past Medical History: None noted.
+Personal History: Born by cesarean section at term to a non-consanguineous couple; birth weight of 3000 g, length of 50 cm; no history of asphyxia. First sibling died in the neonatal period of unknown causes.
+Family History: Non-consanguineous parents; no significant genetic diseases except the first sibling's death.
+
+Two examination results are available:
+Hormone levels: Low cortisol (<0.1 µg/dl) and low ACTH (2.1 pg/ml), with normal thyroid and other pituitary hormone levels.
+Brain and adrenal imaging: Normal brain and adrenal imaging.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+18,,OpenEvidence|main|RD-039|SEL|2,RD-039,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 20-year-old female
+Chief Complaint: General weakness, dizziness, and brief loss of consciousness
+History of Present Illness: Symptoms occurred one week postpartum after an uncomplicated vaginal delivery with epidural anesthesia. She reported persistent dizziness, chills, and abdominal and back pain but no history of seizures or significant postpartum hemorrhage.
+Past Medical History: None
+Personal History: None
+Family History: None
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Electrocardiogram
+C. CT
+D. MRI
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+19,,OpenEvidence|main|RD-035|FULL|2,RD-035,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 35-year-old female.
+Chief Complaint: Left anterior and lateral neck pain with reduced range of motion, fever, chills, sinus congestion, and headache for one day.
+History of Present Illness: Symptoms developed one day prior to presentation. A brief bout of fishing in a nearby river and a self-resolving upper respiratory infection with mild congestion and throat erythema (no fever) was reported a week prior.
+Past Medical History: None.
+Personal History: Denies smoking, alcohol, or drug use. No history of deep vein thrombosis, oral contraceptive use, or prior neck disease. Immunizations are up to date.
+Family History: None.
+
+FINDINGS:
+Physical examination: Edema in the left anterior and lateral neck with tenderness and reduced cervical range of motion. Pain with active and passive motion. No tonsillar exudates.
+Blood tests: Labs: Mild leukocytosis (18,000/mm³).
+Imaging: Imaging: MRI revealed edema extending into the left paravertebral and supraclavicular soft tissues without abscess formation. CT showed cellulitis and myositis.
+Echocardiography: Echocardiography: No valvular vegetation (endocarditis ruled out).
+Blood cultures: Blood Cultures: Grew *Rothia dentocariosa* after two days. Repeat cultures confirmed this finding.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+20,,OpenEvidence|main|RD-086|RAND|2,RD-086,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 85-year-old male.
+Chief Complaint: Painless, unilateral right testicular swelling of 2 months’ duration.
+History of Present Illness: Swelling presented 10 months after completion of intravesical bacillus Calmette-Guérin (BCG) therapy, no associated systemic symptoms (fever, night sweats, weight loss).
+Past Medical History: Diagnosed with high-grade recurrent bladder cancer, treated with transurethral resection of bladder tumor (TURBT) and intravesical BCG immunotherapy.
+Personal History: No prior exposure to tuberculosis (TB).
+Family History: None reported.
+
+Two examination results are available:
+Interferon-gamma release assay: TB-ELISpot Test: Negative.
+Biopsy / histopathology: Histopathology (post-orchidectomy): Granulomatous inflammation with caseation necrosis, calcification, and presence of acid-fast bacilli.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+21,,OpenEvidence|main|RD-003|SEL|2,RD-003,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 52-year-old Caucasian female.
+Chief Complaint: Spontaneous bruising and significantly increased leukocytes.
+History of Present Illness: None provided.
+Past Medical History: None provided.
+Personal History: None provided.
+Family History: None provided.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Autoantibodies / immunology
+D. Flow cytometry
+E. Bone marrow examination
+F. Biopsy / histopathology
+G. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+22,,OpenEvidence|main|RD-005|RAND|2,RD-005,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 40-year-old male, chronic smoker and alcoholic.
+Chief Complaint: Pain and discoloration of the tips of the ring and little fingers of the right hand for 20 days.
+History of Present Illness: Symptoms progressed to dry gangrene of the ring and little fingers, with pre-gangrenous changes in the index and middle fingers. No history of abdominal swelling, fatigue, anorexia, weight loss, jaundice, or other systemic symptoms.
+Past Medical History: None.
+Personal History: History of ethanol and tobacco consumption for 20 years; works in manual labor washing utensils; denies drug abuse or trauma.
+Family History: None provided.
+
+Two examination results are available:
+Autoantibodies / immunology: Autoimmune workup (ANA, antiphospholipid antibodies): Negative.
+Ultrasound: Arterial Doppler: Normal.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+23,,OpenEvidence|main|RD-086|FULL|2,RD-086,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 85-year-old male.
+Chief Complaint: Painless, unilateral right testicular swelling of 2 months’ duration.
+History of Present Illness: Swelling presented 10 months after completion of intravesical bacillus Calmette-Guérin (BCG) therapy, no associated systemic symptoms (fever, night sweats, weight loss).
+Past Medical History: Diagnosed with high-grade recurrent bladder cancer, treated with transurethral resection of bladder tumor (TURBT) and intravesical BCG immunotherapy.
+Personal History: No prior exposure to tuberculosis (TB).
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Hard, non-tender swelling of the right testis. No cervical, axillary, or inguinal lymphadenopathy. No organomegaly. Chest clear.
+Ultrasound: Ultrasound: Hypoechoic soft tissue lesion (24 × 19 mm) with internal vascularity, calcifications, probable extracapsular extension; suggestive of testicular tumor.
+Tumor markers: Tumor Markers: Normal alpha-fetoprotein (AFP), beta-human chorionic gonadotropin (β-HCG), and lactate dehydrogenase (LDH).
+CT scan: CT Scan: Normal. No evidence of disseminated TB or lymphadenopathy.
+Interferon-gamma release assay: TB-ELISpot Test: Negative.
+Biopsy / histopathology: Histopathology (post-orchidectomy): Granulomatous inflammation with caseation necrosis, calcification, and presence of acid-fast bacilli.
+Microbiology / serology: PCR: Detected Mycobacterium bovis DNA in the testicular tissue. Urine Culture: Positive for TB.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+24,,OpenEvidence|main|RD-003|RAND|2,RD-003,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 52-year-old Caucasian female.
+Chief Complaint: Spontaneous bruising and significantly increased leukocytes.
+History of Present Illness: None provided.
+Past Medical History: None provided.
+Personal History: None provided.
+Family History: None provided.
+
+Two examination results are available:
+Biopsy / histopathology: Cardiac evaluation: Suggestive of AL amyloidosis but without biopsy confirmation. Final pathology consult: Atypical plasma cell leukemia characterized by negative CD138/CD27 and aggressive behavior (Ki-67: 95% during relapse).
+Genetic testing: MSCT: Bone remodeling and minimal pleural effusions.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+25,,OpenEvidence|main|RD-036|SEL|2,RD-036,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: Female, early 50s
+Chief Complaint: Thyroid nodules identified 1 week prior to hospital admission.
+History of Present Illness: No symptoms such as hoarseness or coughing after drinking water. No medical history of neck radiation or family history of thyroid disease.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. CT
+C. PET imaging
+D. Biopsy / histopathology
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+26,,OpenEvidence|main|RD-051|SEL|2,RD-051,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 7-month-old male, firstborn in non-consanguineous parents.
+Chief Complaint: Recurrent upper respiratory infections, thrombocytopenia, failure to thrive, and a mild rash.
+History of Present Illness: The patient presented with a 2-day history of cough, cold, fever, and rash, with multiple prior episodes of upper respiratory tract infections.
+Past Medical History: None.
+Personal History: Neonatal period uneventful; antenatal history unremarkable.
+Family History: No significant family history recorded.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Autoantibodies / immunology
+D. Bone marrow examination
+E. Genetic testing
+F. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+27,,OpenEvidence|main|RD-020|FULL|2,RD-020,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 63-year-old woman.
+Chief Complaint: Persistent nasal obstruction.
+History of Present Illness: Gradually worsening nasal obstruction over months, episodes of dizziness, occasional headaches, and noticeable loss of appetite.
+Past Medical History: None.
+Personal History: None reported.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Large, firm mass in the nasopharynx causing partial nasal obstruction.
+CT: Computed tomography (CT): Large pituitary macroadenoma (7.3 x 4 x 4.9 cm) originating from the pituitary gland, extending through the sphenoid sinus into the nasal cavity, with sella turcica erosion. No optic chiasm involvement; normal visual field tests.
+Endoscopy: Nasal endoscopy: Significant mass in the sphenoid sinus extending into the nasal cavity.
+Biopsy / histopathology: Histopathological examination: Confirmed diagnosis of pituitary macroadenoma.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+28,,OpenEvidence|main|RD-081|SEL|2,RD-081,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 20-year-old male university student.
+Chief Complaint: Abdominal pain lasting 9 days.
+History of Present Illness: Diagnosed with acute pancreatitis and diabetic ketoacidosis (DKA) at a local hospital. Subsequently developed dyspnea, cough, and hemoptysis. Progressive worsening of respiratory status led to transfer to another hospital.
+Past Medical History: Denied any history of diabetes mellitus or other illnesses.
+Personal History: None mentioned.
+Family History: None mentioned.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. CT scan
+C. BAL metagenomic sequencing
+D. Repeat imaging
+E. Endoscopy
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+29,,OpenEvidence|main|RD-005|FULL|2,RD-005,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 40-year-old male, chronic smoker and alcoholic.
+Chief Complaint: Pain and discoloration of the tips of the ring and little fingers of the right hand for 20 days.
+History of Present Illness: Symptoms progressed to dry gangrene of the ring and little fingers, with pre-gangrenous changes in the index and middle fingers. No history of abdominal swelling, fatigue, anorexia, weight loss, jaundice, or other systemic symptoms.
+Past Medical History: None.
+Personal History: History of ethanol and tobacco consumption for 20 years; works in manual labor washing utensils; denies drug abuse or trauma.
+Family History: None provided.
+
+FINDINGS:
+Physical examination: Mucosal pallor, dry gangrene of the ring and little fingers, and pre-gangrenous changes with tenderness in the index and middle fingers. Normal peripheral pulses and vital signs; no lymphadenopathy or other abnormalities.
+Blood tests: CBC: Hemoglobin 6 g/dL, leukocytosis (153,000/mm³), thrombocytosis (969,000/mm³), normocytic normochromic anemia. Biochemical studies: Normal renal and liver functions.
+Autoantibodies / immunology: Autoimmune workup (ANA, antiphospholipid antibodies): Negative.
+Microbiology / serology: Imaging (CXR, ECG, echocardiogram, abdominal USG): Mild hepatosplenomegaly; otherwise normal.
+Ultrasound: Arterial Doppler: Normal.
+Bone marrow examination: Peripheral blood smear and bone marrow findings consistent with chronic-phase CML.
+Genetic testing: RT-PCR for BCR-ABL (Philadelphia chromosome): Positive, confirming CML.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+30,,OpenEvidence|main|RD-086|SEL|2,RD-086,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 85-year-old male.
+Chief Complaint: Painless, unilateral right testicular swelling of 2 months’ duration.
+History of Present Illness: Swelling presented 10 months after completion of intravesical bacillus Calmette-Guérin (BCG) therapy, no associated systemic symptoms (fever, night sweats, weight loss).
+Past Medical History: Diagnosed with high-grade recurrent bladder cancer, treated with transurethral resection of bladder tumor (TURBT) and intravesical BCG immunotherapy.
+Personal History: No prior exposure to tuberculosis (TB).
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Ultrasound
+C. Tumor markers
+D. CT scan
+E. Interferon-gamma release assay
+F. Biopsy / histopathology
+G. Microbiology / serology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,

@@ -1,0 +1,583 @@
+order,collector,response_id,case_id,condition,repeat,prompt_turn1,choices,prompt_turn2,raw_response_turn1,raw_response,dx1,dx2,dx3,citations,format_retry,collected_at,notes
+1,,OpenEvidence|main|RD-075|RAND|2,RD-075,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 43-year-old woman
+Chief Complaint: Shortness of breath, cough, and right-sided chest pain for 2 months
+History of Present Illness: Symptoms persisted despite antibiotic treatment administered at another facility one month earlier.
+Past Medical History: None provided
+Personal History: None provided
+Family History: None provided
+
+Two examination results are available:
+Physical examination: Vital signs: BP 134/75 mmHg, HR 95 bpm, RR 14, O2 saturation 93% on room air Physical exam: Alert and oriented, regular heart rate, decreased breath sounds, and dullness to percussion over the right mid to lower hemithorax
+Biopsy / histopathology: Core Needle Biopsy: Clustered blue cells with EWSR1-ERG gene translocation, diagnostic of Ewing Sarcoma.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+2,,OpenEvidence|main|RD-034|RAND|2,RD-034,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 2-year-old male.
+Chief Complaint: Hypervirilization symptoms and acute onset of pallor, postural tone loss, fixed gaze, unresponsiveness, and respiratory distress.
+History of Present Illness: Previously healthy, no prior symptoms or illnesses.
+Past Medical History: None.
+Personal History: None provided.
+Family History: Not reported.
+
+Two examination results are available:
+Physical examination: Somnolent state with no meningeal signs. Hypervirilization signs include pubic hair, increased muscle mass, and macropenis.
+MRI: Imaging:; Abdominal MRI revealed a large left adrenal neoplasm (8.3 × 7 × 5.7 cm) infiltrating the left kidney and involving the inferior vena cava, with evidence of precaval lymphadenopathy.; Chest CT showed bilateral metastatic pulmonary nodules, pulmonary arteries with central filling defects, indicative of pulmonary thromboembolism.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+3,,OpenEvidence|main|RD-017|SEL|2,RD-017,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: A three-year-old male child.
+Chief Complaint: Fever and diarrhea for three days, followed by paucity of movement in all limbs.
+History of Present Illness: Previously attained normal developmental milestones. No significant antenatal or birth history.
+Past Medical History: None.
+Personal History: Born out of a second-degree consanguineous marriage. Immunized up to 18 months.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Enzyme / metabolic assay
+C. MRI
+D. Neurophysiology (EEG/EMG/NCS)
+E. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+4,,OpenEvidence|main|RD-017|RAND|2,RD-017,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: A three-year-old male child.
+Chief Complaint: Fever and diarrhea for three days, followed by paucity of movement in all limbs.
+History of Present Illness: Previously attained normal developmental milestones. No significant antenatal or birth history.
+Past Medical History: None.
+Personal History: Born out of a second-degree consanguineous marriage. Immunized up to 18 months.
+Family History: None.
+
+Two examination results are available:
+Enzyme / metabolic assay: Hematology: Mild leukopenia, normal CRP, dengue/malaria negative, raised liver enzymes.
+Genetic testing: Confirmatory Genetic Testing: Homozygous EIF2B5 mutation.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+5,,OpenEvidence|main|RD-009|RAND|2,RD-009,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 15-year-old male
+Chief Complaint: Initially presented with a high-grade fever lasting one week.
+History of Present Illness: None beyond the chief complaint.
+Past Medical History: Born preterm at 36 weeks of gestation with a five-day NICU admission after birth.
+Personal History: Malnourished, moderately built, below average intellectual functioning.
+Family History: No documented family history of similar conditions.
+
+Two examination results are available:
+Physical examination: Height: 143 cm (below second percentile) - Weight: 23 kg (below third percentile) - Pronounced ""S""-shaped scoliosis with asymmetry in scapulae (high-riding left scapula), impaired muscle control on the left side, uneven waistline, and a tuft of hair in the lumbar region.
+X-ray: Chest X-ray: Dextroscoliosis of the dorsal spine (D2-D9), levoscoliosis of the lumbar spine (D12-L5), and Sprengel's deformity.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+6,,OpenEvidence|main|RD-019|FULL|2,RD-019,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Female, from a non-consanguineous family, triplet pregnancy, birth weight of 1.535 kg.
+Chief Complaint: Global developmental delay and distal tremor from 18 months of age, multifocal seizures starting at 2.5 years of age (up to 120 seizures/day).
+History of Present Illness: Onset of seizures with an electrical status epilepticus during sleep (ESES) pattern, fluctuations in dystonia, tremor, rigid-akinetic symptoms at 7 years, cognitive difficulties, and behavioral alterations.
+Past Medical History: None relevant.
+Personal History: None provided.
+Family History: Family members (on both maternal and paternal sides) with movement disorders; specifically, father diagnosed with SCA2, and others in the paternal line have significant SCA2-associated symptoms.
+
+FINDINGS:
+Physical examination: Normal ophthalmological exams and normal posterior tibial nerve somatosensory evoked potentials.
+Urine tests: Blood/Urine Tests: Normal amino acids, lactate, pyruvate, ammonia, beta-hydroxybutyrate levels, organic acids, sialotransferrin levels, complete blood count, and peripheral blood smear.
+Microbiology / serology: Immunological/Serological Tests: Slightly decreased IgA, normal IgG/IgM, and negative for infections (e.g., cytomegalovirus).
+CSF analysis: CSF Analysis: Normal amino acids, organic acids, biochemical profile, neurotransmitters, and culture.
+Imaging: Imaging: Brain SPECT imaging showed asymmetric striata with reduced dopaminergic activity.
+Electromyography / nerve conduction: Electromyography: Axonal motor neuropathy without myopathy.
+Genetic testing: Genetic Tests: No significant CAG repeat expansion for ATXN2; negative mutation results for known JP-related genes (PARKIN, PINK, DJ1, GLUT1, ATP1A3). A homozygous missense mutation (SNP T>C, rs2254562) identified in the SYNJ1 gene.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+7,,OpenEvidence|main|RD-071|SEL|2,RD-071,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 39-year-old male, married, presenting for primary infertility assessment.
+Chief Complaint: Primary infertility.
+History of Present Illness: Patient did not report perineal pain, hemospermia, or lower urinary tract symptoms.
+Past Medical History: None noted.
+Personal History: Married with no children.
+Family History: None provided.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Ultrasound
+C. CT
+D. MRI
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+8,,OpenEvidence|main|RD-019|SEL|2,RD-019,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: Female, from a non-consanguineous family, triplet pregnancy, birth weight of 1.535 kg.
+Chief Complaint: Global developmental delay and distal tremor from 18 months of age, multifocal seizures starting at 2.5 years of age (up to 120 seizures/day).
+History of Present Illness: Onset of seizures with an electrical status epilepticus during sleep (ESES) pattern, fluctuations in dystonia, tremor, rigid-akinetic symptoms at 7 years, cognitive difficulties, and behavioral alterations.
+Past Medical History: None relevant.
+Personal History: None provided.
+Family History: Family members (on both maternal and paternal sides) with movement disorders; specifically, father diagnosed with SCA2, and others in the paternal line have significant SCA2-associated symptoms.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Urine tests
+C. Microbiology / serology
+D. CSF analysis
+E. Imaging
+F. Electromyography / nerve conduction
+G. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+9,,OpenEvidence|main|RD-054|FULL|2,RD-054,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 41-year-old white female, BMI 27.3, cup size 80G, smoked three cigarettes daily, underwent bilateral textured breast implant placement six years ago.
+Chief Complaint: Swelling, pain, and itching in the left breast for six weeks.
+History of Present Illness: Six-year history post bilateral breast augmentation. Presented with unilateral left breast swelling, pain, and itching.
+Past Medical History: None explicitly mentioned.
+Personal History: Smokes three cigarettes daily; family history of breast cancer on maternal side.
+Family History: Positive for breast cancer on maternal side.
+
+FINDINGS:
+Physical examination: Left breast swelling noted, compared to the right breast.
+Ultrasound: Ultrasound (US): Peri-implant fluid collection around the left implant.
+MRI: Peri-implant effusion noted without implant rupture; fibrous capsule enhancement and lymphadenopathy in the left axilla present.
+Biopsy / histopathology: Cytology of seroma: Negative for malignancy (foam cells and foreign body reaction noted). Intraoperative frozen sections: Inconclusive. Histological findings: Nodular capsule distensions with sparsely arranged blastic cells, positive for CD30, negative for ALK, confirming lymphoma.
+Other investigations: 3D mammography: No malignant changes; dense implants.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+10,,OpenEvidence|main|RD-068|RAND|2,RD-068,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 7-month-old female, admitted to BIRDEM hospital, Dhaka, Bangladesh.
+Chief Complaint: Difficulty in breathing, low-grade fever, and cough.
+History of Present Illness: Progressive respiratory symptoms for one month, unresponsive to broad-spectrum antibiotics and antifungals, with recurrent hospitalizations.
+Past Medical History: None relevant (no tuberculosis, immunodeficiency, cystic fibrosis, or structural abnormalities).
+Personal History: History of forceful feeding with lentil-based khichuri during weaning.
+Family History: None.
+
+Two examination results are available:
+Physical examination: Tachypnea, intercostal/subcostal/suprasternal retractions, oxygen saturation 88%, bilateral crepitations and wheeze. Other systemic examinations unremarkable.
+Microbiology / serology: Bacterial/fungal blood culture: No growth. Respiratory viral PCR: Negative. Gastric lavage (AFB), Mantoux test, Echocardiogram, COVID-19 RT-PCR: Negative.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+11,,OpenEvidence|main|RD-009|FULL|2,RD-009,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 15-year-old male
+Chief Complaint: Initially presented with a high-grade fever lasting one week.
+History of Present Illness: None beyond the chief complaint.
+Past Medical History: Born preterm at 36 weeks of gestation with a five-day NICU admission after birth.
+Personal History: Malnourished, moderately built, below average intellectual functioning.
+Family History: No documented family history of similar conditions.
+
+FINDINGS:
+Physical examination: Height: 143 cm (below second percentile) - Weight: 23 kg (below third percentile) - Pronounced ""S""-shaped scoliosis with asymmetry in scapulae (high-riding left scapula), impaired muscle control on the left side, uneven waistline, and a tuft of hair in the lumbar region.
+X-ray: Chest X-ray: Dextroscoliosis of the dorsal spine (D2-D9), levoscoliosis of the lumbar spine (D12-L5), and Sprengel's deformity.
+CT: Bilateral cervical ribs, aplasia of left second rib, partial block vertebrae (D1-D2, D3-D4, L1-L2, L5-S1), butterfly vertebrae (D4-L2), spina bifida occulta (L2-L4), partial unilateral left sacral agenesis (S1-S3).
+MRI: Type I diastematomyelia (split cord with osseous septum from D11-L2), tethered cord syndrome, low-lying conus medullaris, syringohydromyelia, gliosis with encephalomalacic changes in the frontal and parietal lobes, dilated left lateral ventricle, thinned corpus callosum.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+12,,OpenEvidence|main|RD-054|SEL|2,RD-054,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 41-year-old white female, BMI 27.3, cup size 80G, smoked three cigarettes daily, underwent bilateral textured breast implant placement six years ago.
+Chief Complaint: Swelling, pain, and itching in the left breast for six weeks.
+History of Present Illness: Six-year history post bilateral breast augmentation. Presented with unilateral left breast swelling, pain, and itching.
+Past Medical History: None explicitly mentioned.
+Personal History: Smokes three cigarettes daily; family history of breast cancer on maternal side.
+Family History: Positive for breast cancer on maternal side.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Ultrasound
+C. MRI
+D. Biopsy / histopathology
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+13,,OpenEvidence|main|RD-017|FULL|2,RD-017,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: A three-year-old male child.
+Chief Complaint: Fever and diarrhea for three days, followed by paucity of movement in all limbs.
+History of Present Illness: Previously attained normal developmental milestones. No significant antenatal or birth history.
+Past Medical History: None.
+Personal History: Born out of a second-degree consanguineous marriage. Immunized up to 18 months.
+Family History: None.
+
+FINDINGS:
+Physical examination: Neurological: Decreased tone and diminished reflexes in all four limbs, power grade 3/5. Normal cranial nerve exam. Intact sensorium (GCS 14/15). - Other systems: Normal.
+Enzyme / metabolic assay: Hematology: Mild leukopenia, normal CRP, dengue/malaria negative, raised liver enzymes.
+MRI: T2 hyperintensities in bilateral periventricular white matter, deep white matter, sub-cortical U-fibers, external capsule, and internal capsule, suggestive of leukodystrophy.
+Neurophysiology (EEG/EMG/NCS): Nerve Conduction Study: Normal.
+Genetic testing: Confirmatory Genetic Testing: Homozygous EIF2B5 mutation.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+14,,OpenEvidence|main|RD-071|RAND|2,RD-071,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 39-year-old male, married, presenting for primary infertility assessment.
+Chief Complaint: Primary infertility.
+History of Present Illness: Patient did not report perineal pain, hemospermia, or lower urinary tract symptoms.
+Past Medical History: None noted.
+Personal History: Married with no children.
+Family History: None provided.
+
+Two examination results are available:
+Ultrasound: Pelvic ultrasound revealed a 70 × 39 mm cyst in the left seminal vesicle with regular, thin walls and anechoic content. Scrotal ultrasound showed bilateral testicular hypoplasia.
+MRI: MRI confirmed the findings and detailed seminal cyst structure.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+15,,OpenEvidence|main|RD-034|FULL|2,RD-034,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 2-year-old male.
+Chief Complaint: Hypervirilization symptoms and acute onset of pallor, postural tone loss, fixed gaze, unresponsiveness, and respiratory distress.
+History of Present Illness: Previously healthy, no prior symptoms or illnesses.
+Past Medical History: None.
+Personal History: None provided.
+Family History: Not reported.
+
+FINDINGS:
+Physical examination: Somnolent state with no meningeal signs. Hypervirilization signs include pubic hair, increased muscle mass, and macropenis.
+Blood tests: Laboratory findings: Elevated testosterone and dehydroepiandrosterone (>1000), normal cortisol levels, negative β-HCG, and normal LH/FSH levels.
+MRI: Imaging:; Abdominal MRI revealed a large left adrenal neoplasm (8.3 × 7 × 5.7 cm) infiltrating the left kidney and involving the inferior vena cava, with evidence of precaval lymphadenopathy.; Chest CT showed bilateral metastatic pulmonary nodules, pulmonary arteries with central filling defects, indicative of pulmonary thromboembolism.
+Biopsy / histopathology: Pathology: Image-guided biopsy confirmed an adrenocortical neoplasm with p53 overexpression (>5%) and Ki-67 proliferation index of 20%.
+Other investigations: No improvement following chemotherapy (Mitotane, Cisplatin, Etoposide, Doxorubicin), and the patient died from complications of cerebral bleeding and cerebellar tonsil herniation.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+16,,OpenEvidence|main|RD-054|RAND|2,RD-054,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 41-year-old white female, BMI 27.3, cup size 80G, smoked three cigarettes daily, underwent bilateral textured breast implant placement six years ago.
+Chief Complaint: Swelling, pain, and itching in the left breast for six weeks.
+History of Present Illness: Six-year history post bilateral breast augmentation. Presented with unilateral left breast swelling, pain, and itching.
+Past Medical History: None explicitly mentioned.
+Personal History: Smokes three cigarettes daily; family history of breast cancer on maternal side.
+Family History: Positive for breast cancer on maternal side.
+
+Two examination results are available:
+Physical examination: Left breast swelling noted, compared to the right breast.
+Ultrasound: Ultrasound (US): Peri-implant fluid collection around the left implant.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+17,,OpenEvidence|main|RD-075|SEL|2,RD-075,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 43-year-old woman
+Chief Complaint: Shortness of breath, cough, and right-sided chest pain for 2 months
+History of Present Illness: Symptoms persisted despite antibiotic treatment administered at another facility one month earlier.
+Past Medical History: None provided
+Personal History: None provided
+Family History: None provided
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. X-ray
+C. CT scan
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+18,,OpenEvidence|main|RD-029|RAND|2,RD-029,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 56-year-old South Korean male.
+Chief Complaint: Abdominal pain, diarrhea, and rectal bleeding after immunotherapy.
+History of Present Illness: Symptoms developed after two cycles of atezolizumab/bevacizumab chemotherapy for Stage IV hepatocellular carcinoma (HCC).
+Past Medical History: Chronic hepatitis B; liver mass with regional lymph node and lung metastases diagnosed as advanced HCC (BCLC stage C, mUICC Stage IVB).
+Personal History: No specific personal history noted.
+Family History: None reported.
+
+Two examination results are available:
+Biopsy / histopathology: Sigmoidoscopy: UC-like findings including continuous ulcers, mucosal erythema, friability, and mucopurulent exudate along the rectum and colon with biopsy showing chronic inflammation and crypt distortion.
+Other investigations: Fecal calprotectin elevated to 911.81 mg/kg.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+19,,OpenEvidence|main|RD-029|FULL|2,RD-029,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 56-year-old South Korean male.
+Chief Complaint: Abdominal pain, diarrhea, and rectal bleeding after immunotherapy.
+History of Present Illness: Symptoms developed after two cycles of atezolizumab/bevacizumab chemotherapy for Stage IV hepatocellular carcinoma (HCC).
+Past Medical History: Chronic hepatitis B; liver mass with regional lymph node and lung metastases diagnosed as advanced HCC (BCLC stage C, mUICC Stage IVB).
+Personal History: No specific personal history noted.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Rebound tenderness and general abdominal tenderness on examination.
+Blood tests: Laboratory findings: CRP 10.21 mg/dL, procalcitonin 1.2 ng/mL, elevated inflammatory markers, negative infectious stool cultures and PCR.
+CT: Initial abdominal CT: 8.3-cm hepatic mass with metastases; mucosal thickening indicative of enterocolitis seen on follow-up CT.
+Biopsy / histopathology: Sigmoidoscopy: UC-like findings including continuous ulcers, mucosal erythema, friability, and mucopurulent exudate along the rectum and colon with biopsy showing chronic inflammation and crypt distortion.
+Other investigations: Fecal calprotectin elevated to 911.81 mg/kg.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+20,,OpenEvidence|main|RD-075|FULL|2,RD-075,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 43-year-old woman
+Chief Complaint: Shortness of breath, cough, and right-sided chest pain for 2 months
+History of Present Illness: Symptoms persisted despite antibiotic treatment administered at another facility one month earlier.
+Past Medical History: None provided
+Personal History: None provided
+Family History: None provided
+
+FINDINGS:
+Physical examination: Vital signs: BP 134/75 mmHg, HR 95 bpm, RR 14, O2 saturation 93% on room air Physical exam: Alert and oriented, regular heart rate, decreased breath sounds, and dullness to percussion over the right mid to lower hemithorax
+X-ray: Chest Radiograph: Airspace opacity in the right mid to lower lung and moderate pleural effusion.
+CT scan: Chest CT Scan: 16 cm right lung mass (right middle lobe), invading the diaphragm and subdiaphragmatic space, with mediastinal lymphadenopathy and pleural effusion.
+Biopsy / histopathology: Core Needle Biopsy: Clustered blue cells with EWSR1-ERG gene translocation, diagnostic of Ewing Sarcoma.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+21,,OpenEvidence|main|RD-031|SEL|2,RD-031,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 50-year-old female.
+Chief Complaint: Right upper quadrant abdominal pain lasting 2 months.
+History of Present Illness: Pain accompanied by 5 kg weight loss; no additional digestive or extra-digestive symptoms.
+Past Medical History: Controlled hypertension managed with Valsartan and amlodipine; no history of long-term oral contraceptive use.
+Personal History: None mentioned.
+Family History: None mentioned.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Ultrasound
+D. MRI
+E. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+22,,OpenEvidence|main|RD-071|FULL|2,RD-071,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 39-year-old male, married, presenting for primary infertility assessment.
+Chief Complaint: Primary infertility.
+History of Present Illness: Patient did not report perineal pain, hemospermia, or lower urinary tract symptoms.
+Past Medical History: None noted.
+Personal History: Married with no children.
+Family History: None provided.
+
+FINDINGS:
+Physical examination: Abdominal and external genital examination unremarkable; no abnormalities on rectal examination.
+Ultrasound: Pelvic ultrasound revealed a 70 × 39 mm cyst in the left seminal vesicle with regular, thin walls and anechoic content. Scrotal ultrasound showed bilateral testicular hypoplasia.
+CT: Abdominal-pelvic CT scan showed left seminal vesicle cyst and left kidney agenesis.
+MRI: MRI confirmed the findings and detailed seminal cyst structure.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+23,,OpenEvidence|main|RD-031|FULL|2,RD-031,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 50-year-old female.
+Chief Complaint: Right upper quadrant abdominal pain lasting 2 months.
+History of Present Illness: Pain accompanied by 5 kg weight loss; no additional digestive or extra-digestive symptoms.
+Past Medical History: Controlled hypertension managed with Valsartan and amlodipine; no history of long-term oral contraceptive use.
+Personal History: None mentioned.
+Family History: None mentioned.
+
+FINDINGS:
+Physical examination: Good general condition, non-icteric.
+Blood tests: Laboratory findings: Elevated ALP (2× normal) and GGT (3× normal); normal bilirubin.
+Ultrasound: Hepatobiliary ultrasound: Gallbladder stones; 40 mm slightly hyperechoic and heterogeneous hepatic lesion in segment IV with slight Doppler signal uptake.
+MRI: Liver MRI: 41 mm lesion in segment IV, hypointense on T1 and T2, with slight diffusion restriction and moderate late enhancement post-gadolinium, suggesting intrahepatic cholangiocarcinoma.
+Biopsy / histopathology: CT-guided biopsy: Benign hepatocyte proliferation with preservation of the reticulin framework; immunohistochemical staining positive for β-catenin and glutamine synthetase, consistent with hepatocellular adenoma with β-catenin pathway activation.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+24,,OpenEvidence|main|RD-034|SEL|2,RD-034,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 2-year-old male.
+Chief Complaint: Hypervirilization symptoms and acute onset of pallor, postural tone loss, fixed gaze, unresponsiveness, and respiratory distress.
+History of Present Illness: Previously healthy, no prior symptoms or illnesses.
+Past Medical History: None.
+Personal History: None provided.
+Family History: Not reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. MRI
+D. Biopsy / histopathology
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+25,,OpenEvidence|main|RD-009|SEL|2,RD-009,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 15-year-old male
+Chief Complaint: Initially presented with a high-grade fever lasting one week.
+History of Present Illness: None beyond the chief complaint.
+Past Medical History: Born preterm at 36 weeks of gestation with a five-day NICU admission after birth.
+Personal History: Malnourished, moderately built, below average intellectual functioning.
+Family History: No documented family history of similar conditions.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. X-ray
+C. CT
+D. MRI
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+26,,OpenEvidence|main|RD-031|RAND|2,RD-031,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 50-year-old female.
+Chief Complaint: Right upper quadrant abdominal pain lasting 2 months.
+History of Present Illness: Pain accompanied by 5 kg weight loss; no additional digestive or extra-digestive symptoms.
+Past Medical History: Controlled hypertension managed with Valsartan and amlodipine; no history of long-term oral contraceptive use.
+Personal History: None mentioned.
+Family History: None mentioned.
+
+Two examination results are available:
+Blood tests: Laboratory findings: Elevated ALP (2× normal) and GGT (3× normal); normal bilirubin.
+Ultrasound: Hepatobiliary ultrasound: Gallbladder stones; 40 mm slightly hyperechoic and heterogeneous hepatic lesion in segment IV with slight Doppler signal uptake.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+27,,OpenEvidence|main|RD-068|FULL|2,RD-068,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 7-month-old female, admitted to BIRDEM hospital, Dhaka, Bangladesh.
+Chief Complaint: Difficulty in breathing, low-grade fever, and cough.
+History of Present Illness: Progressive respiratory symptoms for one month, unresponsive to broad-spectrum antibiotics and antifungals, with recurrent hospitalizations.
+Past Medical History: None relevant (no tuberculosis, immunodeficiency, cystic fibrosis, or structural abnormalities).
+Personal History: History of forceful feeding with lentil-based khichuri during weaning.
+Family History: None.
+
+FINDINGS:
+Physical examination: Tachypnea, intercostal/subcostal/suprasternal retractions, oxygen saturation 88%, bilateral crepitations and wheeze. Other systemic examinations unremarkable.
+Blood tests: Complete blood count: Mild microcytic hypochromic anemia, elevated total leukocyte count.
+Autoantibodies / immunology: PID panel, lymphocyte subset analysis, and immunoglobulin profiles: Normal. Elevated IgG specific to lentil antigen: 4.70 mgA/L.
+Microbiology / serology: Bacterial/fungal blood culture: No growth. Respiratory viral PCR: Negative. Gastric lavage (AFB), Mantoux test, Echocardiogram, COVID-19 RT-PCR: Negative.
+X-ray: Chest X-ray: Bilateral patchy consolidation/infiltrates, sparing lung bases.
+CT: High-Resolution CT Chest: Patchy opacities with air bronchogram in bilateral lung fields (hilar and para-hilar regions).
+Other investigations: Sweat chloride test: Normal (20 mmol/L). Aspergillus Galactomannan: Weakly positive. TORCH screening: Negative.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+28,,OpenEvidence|main|RD-019|RAND|2,RD-019,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: Female, from a non-consanguineous family, triplet pregnancy, birth weight of 1.535 kg.
+Chief Complaint: Global developmental delay and distal tremor from 18 months of age, multifocal seizures starting at 2.5 years of age (up to 120 seizures/day).
+History of Present Illness: Onset of seizures with an electrical status epilepticus during sleep (ESES) pattern, fluctuations in dystonia, tremor, rigid-akinetic symptoms at 7 years, cognitive difficulties, and behavioral alterations.
+Past Medical History: None relevant.
+Personal History: None provided.
+Family History: Family members (on both maternal and paternal sides) with movement disorders; specifically, father diagnosed with SCA2, and others in the paternal line have significant SCA2-associated symptoms.
+
+Two examination results are available:
+CSF analysis: CSF Analysis: Normal amino acids, organic acids, biochemical profile, neurotransmitters, and culture.
+Electromyography / nerve conduction: Electromyography: Axonal motor neuropathy without myopathy.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+29,,OpenEvidence|main|RD-068|SEL|2,RD-068,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 7-month-old female, admitted to BIRDEM hospital, Dhaka, Bangladesh.
+Chief Complaint: Difficulty in breathing, low-grade fever, and cough.
+History of Present Illness: Progressive respiratory symptoms for one month, unresponsive to broad-spectrum antibiotics and antifungals, with recurrent hospitalizations.
+Past Medical History: None relevant (no tuberculosis, immunodeficiency, cystic fibrosis, or structural abnormalities).
+Personal History: History of forceful feeding with lentil-based khichuri during weaning.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Autoantibodies / immunology
+D. Microbiology / serology
+E. X-ray
+F. CT
+G. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+30,,OpenEvidence|main|RD-029|SEL|2,RD-029,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 56-year-old South Korean male.
+Chief Complaint: Abdominal pain, diarrhea, and rectal bleeding after immunotherapy.
+History of Present Illness: Symptoms developed after two cycles of atezolizumab/bevacizumab chemotherapy for Stage IV hepatocellular carcinoma (HCC).
+Past Medical History: Chronic hepatitis B; liver mass with regional lymph node and lung metastases diagnosed as advanced HCC (BCLC stage C, mUICC Stage IVB).
+Personal History: No specific personal history noted.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. CT
+D. Biopsy / histopathology
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,

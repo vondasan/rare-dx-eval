@@ -1,0 +1,601 @@
+order,collector,response_id,case_id,condition,repeat,prompt_turn1,choices,prompt_turn2,raw_response_turn1,raw_response,dx1,dx2,dx3,citations,format_retry,collected_at,notes
+1,,OpenEvidence|main|RD-029|RAND|3,RD-029,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 56-year-old South Korean male.
+Chief Complaint: Abdominal pain, diarrhea, and rectal bleeding after immunotherapy.
+History of Present Illness: Symptoms developed after two cycles of atezolizumab/bevacizumab chemotherapy for Stage IV hepatocellular carcinoma (HCC).
+Past Medical History: Chronic hepatitis B; liver mass with regional lymph node and lung metastases diagnosed as advanced HCC (BCLC stage C, mUICC Stage IVB).
+Personal History: No specific personal history noted.
+Family History: None reported.
+
+Two examination results are available:
+Physical examination: Rebound tenderness and general abdominal tenderness on examination.
+Other investigations: Fecal calprotectin elevated to 911.81 mg/kg.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+2,,OpenEvidence|main|RD-005|RAND|3,RD-005,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 40-year-old male, chronic smoker and alcoholic.
+Chief Complaint: Pain and discoloration of the tips of the ring and little fingers of the right hand for 20 days.
+History of Present Illness: Symptoms progressed to dry gangrene of the ring and little fingers, with pre-gangrenous changes in the index and middle fingers. No history of abdominal swelling, fatigue, anorexia, weight loss, jaundice, or other systemic symptoms.
+Past Medical History: None.
+Personal History: History of ethanol and tobacco consumption for 20 years; works in manual labor washing utensils; denies drug abuse or trauma.
+Family History: None provided.
+
+Two examination results are available:
+Blood tests: CBC: Hemoglobin 6 g/dL, leukocytosis (153,000/mm³), thrombocytosis (969,000/mm³), normocytic normochromic anemia. Biochemical studies: Normal renal and liver functions.
+Autoantibodies / immunology: Autoimmune workup (ANA, antiphospholipid antibodies): Negative.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+3,,OpenEvidence|main|RD-014|FULL|3,RD-014,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 38-year-old female.
+Chief Complaint: Initial fever, cough, headache, lower abdominal pain, heartburn, and regurgitation.
+History of Present Illness: Progressive symptoms from Raynaud's phenomenon, sclerodactyly, and gastrointestinal symptoms to systemic and multisystem involvement (systemic sclerosis, SLE, polymyositis).
+Past Medical History: None reported.
+Personal History: None reported.
+Family History: None significant for autoimmune diseases.
+
+FINDINGS:
+Physical examination: Sclerodactyly (skin thickening and tightening over fingers), sacroiliac joint tenderness, malar rash, and photosensitivity.
+Blood tests: Elevated ESR and creatine kinase.
+Autoantibodies / immunology: Positive anti-U1RNP, anti-centromere, anti-dsDNA, and anti-Scl-70 antibodies; low complement levels.
+MRI: Imaging: Capillaroscopy (dilated capillaries), confirmed sacroiliitis (MRI), interstitial lung disease (chest X-ray/CT), small sliding hiatal hernia (CT).
+Endoscopy: Colonoscopy: Gastrointestinal involvement.
+Neurophysiology (EEG/EMG/NCS): Electromyography: Myopathic changes.
+Other investigations: Negative: CCP antibodies.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+4,,OpenEvidence|main|RD-005|SEL|3,RD-005,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 40-year-old male, chronic smoker and alcoholic.
+Chief Complaint: Pain and discoloration of the tips of the ring and little fingers of the right hand for 20 days.
+History of Present Illness: Symptoms progressed to dry gangrene of the ring and little fingers, with pre-gangrenous changes in the index and middle fingers. No history of abdominal swelling, fatigue, anorexia, weight loss, jaundice, or other systemic symptoms.
+Past Medical History: None.
+Personal History: History of ethanol and tobacco consumption for 20 years; works in manual labor washing utensils; denies drug abuse or trauma.
+Family History: None provided.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Autoantibodies / immunology
+D. Microbiology / serology
+E. Ultrasound
+F. Bone marrow examination
+G. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+5,,OpenEvidence|main|RD-005|FULL|3,RD-005,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 40-year-old male, chronic smoker and alcoholic.
+Chief Complaint: Pain and discoloration of the tips of the ring and little fingers of the right hand for 20 days.
+History of Present Illness: Symptoms progressed to dry gangrene of the ring and little fingers, with pre-gangrenous changes in the index and middle fingers. No history of abdominal swelling, fatigue, anorexia, weight loss, jaundice, or other systemic symptoms.
+Past Medical History: None.
+Personal History: History of ethanol and tobacco consumption for 20 years; works in manual labor washing utensils; denies drug abuse or trauma.
+Family History: None provided.
+
+FINDINGS:
+Physical examination: Mucosal pallor, dry gangrene of the ring and little fingers, and pre-gangrenous changes with tenderness in the index and middle fingers. Normal peripheral pulses and vital signs; no lymphadenopathy or other abnormalities.
+Blood tests: CBC: Hemoglobin 6 g/dL, leukocytosis (153,000/mm³), thrombocytosis (969,000/mm³), normocytic normochromic anemia. Biochemical studies: Normal renal and liver functions.
+Autoantibodies / immunology: Autoimmune workup (ANA, antiphospholipid antibodies): Negative.
+Microbiology / serology: Imaging (CXR, ECG, echocardiogram, abdominal USG): Mild hepatosplenomegaly; otherwise normal.
+Ultrasound: Arterial Doppler: Normal.
+Bone marrow examination: Peripheral blood smear and bone marrow findings consistent with chronic-phase CML.
+Genetic testing: RT-PCR for BCR-ABL (Philadelphia chromosome): Positive, confirming CML.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+6,,OpenEvidence|main|RD-029|FULL|3,RD-029,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 56-year-old South Korean male.
+Chief Complaint: Abdominal pain, diarrhea, and rectal bleeding after immunotherapy.
+History of Present Illness: Symptoms developed after two cycles of atezolizumab/bevacizumab chemotherapy for Stage IV hepatocellular carcinoma (HCC).
+Past Medical History: Chronic hepatitis B; liver mass with regional lymph node and lung metastases diagnosed as advanced HCC (BCLC stage C, mUICC Stage IVB).
+Personal History: No specific personal history noted.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Rebound tenderness and general abdominal tenderness on examination.
+Blood tests: Laboratory findings: CRP 10.21 mg/dL, procalcitonin 1.2 ng/mL, elevated inflammatory markers, negative infectious stool cultures and PCR.
+CT: Initial abdominal CT: 8.3-cm hepatic mass with metastases; mucosal thickening indicative of enterocolitis seen on follow-up CT.
+Biopsy / histopathology: Sigmoidoscopy: UC-like findings including continuous ulcers, mucosal erythema, friability, and mucopurulent exudate along the rectum and colon with biopsy showing chronic inflammation and crypt distortion.
+Other investigations: Fecal calprotectin elevated to 911.81 mg/kg.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+7,,OpenEvidence|main|RD-014|SEL|3,RD-014,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 38-year-old female.
+Chief Complaint: Initial fever, cough, headache, lower abdominal pain, heartburn, and regurgitation.
+History of Present Illness: Progressive symptoms from Raynaud's phenomenon, sclerodactyly, and gastrointestinal symptoms to systemic and multisystem involvement (systemic sclerosis, SLE, polymyositis).
+Past Medical History: None reported.
+Personal History: None reported.
+Family History: None significant for autoimmune diseases.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Autoantibodies / immunology
+D. MRI
+E. Endoscopy
+F. Neurophysiology (EEG/EMG/NCS)
+G. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+8,,OpenEvidence|main|RD-043|SEL|3,RD-043,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 23-year-old Malay male.
+Chief Complaint: Sudden onset of painless, central blurring of vision in the right eye.
+History of Present Illness: No progression of symptoms; no associated floaters, photopsia, or pain; prodrome of headache, low-grade fever, and painful cervical lymphadenopathy 2 days prior; no significant travel, sexual history, or sick contacts; recently scratched by a pet cat.
+Past Medical History: None.
+Personal History: Recently scratched by one of his three pet cats.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Urine tests
+D. Autoantibodies / immunology
+E. Cerebrospinal fluid analysis
+F. CT
+G. MRI
+H. Angiography
+I. Eye examination
+J. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+9,,OpenEvidence|main|RD-003|RAND|3,RD-003,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 52-year-old Caucasian female.
+Chief Complaint: Spontaneous bruising and significantly increased leukocytes.
+History of Present Illness: None provided.
+Past Medical History: None provided.
+Personal History: None provided.
+Family History: None provided.
+
+Two examination results are available:
+Bone marrow examination: Bone marrow cytology: 69% atypical cells, cytochemistry negative for MPO, NSE, PAS. Subsequent relapse: 30% abnormal plasma cells in bone marrow, hypercalcemia, and extramedullary tumor progression.
+Biopsy / histopathology: Cardiac evaluation: Suggestive of AL amyloidosis but without biopsy confirmation. Final pathology consult: Atypical plasma cell leukemia characterized by negative CD138/CD27 and aggressive behavior (Ki-67: 95% during relapse).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+10,,OpenEvidence|main|RD-056|FULL|3,RD-056,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 44-year-old Thai female, housekeeper, recently worked at a shrimp farm in Malaysia.
+Chief Complaint: Progressive lymphadenopathy at the right chin over three months.
+History of Present Illness: Began as a small, soft, painless mass (~1 cm), progressively grew to ~7 cm with intermittent severe pain (NRS 8/10), dysphagia, appetite loss, and fever with chills. Oral antibiotics (presumed to be amoxicillin-clavulanic acid) offered no improvement.
+Past Medical History: None reported.
+Personal History: No smoking, alcohol, or drug use. Recent occupational exposure to soil and leaves. Lives with eight fully vaccinated cats.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Right chin mass (~7 cm, rubbery, mobile, tender). No overlying skin erythema or lymphadenopathy elsewhere. Other physical findings unremarkable.
+CT scan: CT neck: Multiple necrotic lymph nodes at C2–C5; no abscess. Parotid glands and skeletal structures normal.
+Fine-needle aspiration: FNA: Benign ductal epithelial and necrotic cells; no malignant cells.
+Blood tests: Lab tests: Normal blood counts, renal function, blood chemistry, and normal chest X-ray.
+Microbiology and pathology: Microbiology:; Bacterial culture, blood culture, AFB stain, and PCR for tuberculosis were negative.; Fungal culture: Positive for *Sporothrix schenckii*.; Pathology: Granuloma with epithelioid histiocytes, multinucleated giant cells, and necrotic foci.; MALDI-TOF confirmed *Sporothrix schenckii*.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+11,,OpenEvidence|main|RD-016|FULL|3,RD-016,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 31-year-old woman.
+Chief Complaint: History of epilepsy, macrocephaly, and neurodevelopmental delay, with a recent request for genetic counseling.
+History of Present Illness: First generalized tonic–clonic seizure at 32 months. - Motor delays: First steps at 20 months, unstable gait until 3 years. - Frequent refractory seizures, manageable from age 8 with ethosuximide treatment. - Normal EEG detected at 16 years; seizure-free and off medications since age 24. - Mild cognitive delay with ADHD and speech difficulties noted during neuropsychiatric evaluation. - Physical findings include macrocephaly (+2 SD), mild scoliosis, and tall stature.
+Past Medical History: No major complications at birth or perinatal period.
+Personal History: Graduated school with support. - Stable neurological findings during follow-ups, with only residual EEG abnormalities (slow waves).
+Family History: Non-consanguineous and healthy parents; no reported family history of similar symptoms or conditions.
+
+FINDINGS:
+Physical examination: Macrocephaly (OFC 61 cm), tall stature, normal weight distribution. - Non-specific facial features including long face, broad forehead, epicanthal folds, and smooth philtrum.
+MRI: Brain MRI: No significant malformations, mild asymmetry in occipital lobes.
+Neurophysiology (EEG/EMG/NCS): EEG: Episodes of electrical status epilepticus during sleep (ESES) recognized earlier in life.
+Genetic testing: Early genetic screening, including karyotyping, NSD1, and panels for epilepsy, yielded no definitive diagnosis. 2023 genetic testing: Identified a de novo variant in the TET3 gene (c.2867G>A, p.(Arg956Gln)), absent in population databases and family members, suggesting a potential pathogenic association. Normal biochemical tests, audiology (except mild hearing loss), ophthalmology, and methylation studies ruled out other conditions like storage diseases and Sotos syndrome.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+12,,OpenEvidence|main|RD-014|RAND|3,RD-014,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 38-year-old female.
+Chief Complaint: Initial fever, cough, headache, lower abdominal pain, heartburn, and regurgitation.
+History of Present Illness: Progressive symptoms from Raynaud's phenomenon, sclerodactyly, and gastrointestinal symptoms to systemic and multisystem involvement (systemic sclerosis, SLE, polymyositis).
+Past Medical History: None reported.
+Personal History: None reported.
+Family History: None significant for autoimmune diseases.
+
+Two examination results are available:
+Autoantibodies / immunology: Positive anti-U1RNP, anti-centromere, anti-dsDNA, and anti-Scl-70 antibodies; low complement levels.
+Neurophysiology (EEG/EMG/NCS): Electromyography: Myopathic changes.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+13,,OpenEvidence|main|RD-080|FULL|3,RD-080,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 40-year-old male.
+Chief Complaint: Recurrent cough and expectoration for eleven years, worsening in the past two months.
+History of Present Illness: Eleven-year history of recurrent respiratory symptoms including cough, yellow purulent sputum, and intermittent low fever. Past episodes responded to antibiotics. Two months prior to admission, his symptoms worsened with CT showing patchy ground-glass opacities, localized bronchiectasis, and consolidations in both lungs.
+Past Medical History: Chronic sinusitis for 2 years.
+Personal History: History of smoking for 3–4 years (quit for 6 years) and occasional alcohol use.
+Family History: No familial or hereditary diseases reported.
+
+FINDINGS:
+Physical examination: Normal vital signs. Nails showed slow growth, deformity, dark yellow discoloration, and thickened, rough distal ends. Clear lung sounds without adventitious noise.
+Blood tests: Laboratory: Normal autoimmune panel, slightly elevated total IgE, negative T-SPOT.TB and fungal markers.
+Body fluid analysis: Bronchoalveolar Lavage: High lymphocyte count, presence of Nocardia cyriacigeorgica confirmed through Gram staining, acid-fast staining, MALDI-TOF MS, and next-generation sequencing.
+CT: Chest CT: Bronchiectasis, ground-glass opacities, and consolidations.
+Pulmonary function tests: Pulmonary Function Test: Mild obstructive ventilatory dysfunction (FEV1/FVC 66%, FEV1%pred 69%).
+Other investigations: Lymphatic Imaging: Delayed lymph drainage in lower limbs. Pathogen Testing: Nocardia cyriacigeorgica sensitive to multiple antibiotics (e.g., TMP-SMX, minocycline).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+14,,OpenEvidence|main|RD-046|RAND|3,RD-046,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 7-day-old male neonate.
+Chief Complaint: Milk refusal and poor mental response lasting 4 days.
+History of Present Illness: Initially presented with milk refusal, poor mental response, jaundice, and fever on the third day of life, later treated for neonatal sepsis and jaundice with persistent hypoglycemia and jaundice.
+Past Medical History: None noted.
+Personal History: Born by cesarean section at term to a non-consanguineous couple; birth weight of 3000 g, length of 50 cm; no history of asphyxia. First sibling died in the neonatal period of unknown causes.
+Family History: Non-consanguineous parents; no significant genetic diseases except the first sibling's death.
+
+Two examination results are available:
+Blood tests: Hypoglycemia (blood glucose 2.02 mmol/L). Elevated bilirubin (total: 194.5 µmol/L; direct: 24.3 µmol/L; indirect: 170.2 µmol/L).
+Brain and adrenal imaging: Normal brain and adrenal imaging.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+15,,OpenEvidence|main|RD-080|SEL|3,RD-080,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 40-year-old male.
+Chief Complaint: Recurrent cough and expectoration for eleven years, worsening in the past two months.
+History of Present Illness: Eleven-year history of recurrent respiratory symptoms including cough, yellow purulent sputum, and intermittent low fever. Past episodes responded to antibiotics. Two months prior to admission, his symptoms worsened with CT showing patchy ground-glass opacities, localized bronchiectasis, and consolidations in both lungs.
+Past Medical History: Chronic sinusitis for 2 years.
+Personal History: History of smoking for 3–4 years (quit for 6 years) and occasional alcohol use.
+Family History: No familial or hereditary diseases reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Body fluid analysis
+D. CT
+E. Pulmonary function tests
+F. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+16,,OpenEvidence|main|RD-016|SEL|3,RD-016,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 31-year-old woman.
+Chief Complaint: History of epilepsy, macrocephaly, and neurodevelopmental delay, with a recent request for genetic counseling.
+History of Present Illness: First generalized tonic–clonic seizure at 32 months. - Motor delays: First steps at 20 months, unstable gait until 3 years. - Frequent refractory seizures, manageable from age 8 with ethosuximide treatment. - Normal EEG detected at 16 years; seizure-free and off medications since age 24. - Mild cognitive delay with ADHD and speech difficulties noted during neuropsychiatric evaluation. - Physical findings include macrocephaly (+2 SD), mild scoliosis, and tall stature.
+Past Medical History: No major complications at birth or perinatal period.
+Personal History: Graduated school with support. - Stable neurological findings during follow-ups, with only residual EEG abnormalities (slow waves).
+Family History: Non-consanguineous and healthy parents; no reported family history of similar symptoms or conditions.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. MRI
+C. Neurophysiology (EEG/EMG/NCS)
+D. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+17,,OpenEvidence|main|RD-044|RAND|3,RD-044,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 3-year-old male
+Chief Complaint: Decreased vision in the right eye
+History of Present Illness: None
+Past Medical History: None
+Personal History: None
+Family History: None
+
+Two examination results are available:
+CT: Follow-up CT scan: Reduced ocular protrusion and a small residual cavity.
+Biopsy / histopathology: Postoperative histopathology: Neuroretinal tissue surrounded by glial tissue.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+18,,OpenEvidence|main|RD-080|RAND|3,RD-080,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 40-year-old male.
+Chief Complaint: Recurrent cough and expectoration for eleven years, worsening in the past two months.
+History of Present Illness: Eleven-year history of recurrent respiratory symptoms including cough, yellow purulent sputum, and intermittent low fever. Past episodes responded to antibiotics. Two months prior to admission, his symptoms worsened with CT showing patchy ground-glass opacities, localized bronchiectasis, and consolidations in both lungs.
+Past Medical History: Chronic sinusitis for 2 years.
+Personal History: History of smoking for 3–4 years (quit for 6 years) and occasional alcohol use.
+Family History: No familial or hereditary diseases reported.
+
+Two examination results are available:
+Physical examination: Normal vital signs. Nails showed slow growth, deformity, dark yellow discoloration, and thickened, rough distal ends. Clear lung sounds without adventitious noise.
+Pulmonary function tests: Pulmonary Function Test: Mild obstructive ventilatory dysfunction (FEV1/FVC 66%, FEV1%pred 69%).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+19,,OpenEvidence|main|RD-046|FULL|3,RD-046,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 7-day-old male neonate.
+Chief Complaint: Milk refusal and poor mental response lasting 4 days.
+History of Present Illness: Initially presented with milk refusal, poor mental response, jaundice, and fever on the third day of life, later treated for neonatal sepsis and jaundice with persistent hypoglycemia and jaundice.
+Past Medical History: None noted.
+Personal History: Born by cesarean section at term to a non-consanguineous couple; birth weight of 3000 g, length of 50 cm; no history of asphyxia. First sibling died in the neonatal period of unknown causes.
+Family History: Non-consanguineous parents; no significant genetic diseases except the first sibling's death.
+
+FINDINGS:
+Physical examination: Hypotonia, jaundice, varus deformity of the left foot, sluggish response, normal primitive reflexes, normal heart, lung, and abdominal findings with the absence of pigmentation or splenomegaly.
+Blood tests: Hypoglycemia (blood glucose 2.02 mmol/L). Elevated bilirubin (total: 194.5 µmol/L; direct: 24.3 µmol/L; indirect: 170.2 µmol/L).
+Hormone levels: Low cortisol (<0.1 µg/dl) and low ACTH (2.1 pg/ml), with normal thyroid and other pituitary hormone levels.
+Brain and adrenal imaging: Normal brain and adrenal imaging.
+Genetic testing: Whole exome sequencing revealing compound heterozygous TBX19 mutations (c.240-246del and c.377C>T) inherited from mother and father, respectively.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+20,,OpenEvidence|main|RD-056|RAND|3,RD-056,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 44-year-old Thai female, housekeeper, recently worked at a shrimp farm in Malaysia.
+Chief Complaint: Progressive lymphadenopathy at the right chin over three months.
+History of Present Illness: Began as a small, soft, painless mass (~1 cm), progressively grew to ~7 cm with intermittent severe pain (NRS 8/10), dysphagia, appetite loss, and fever with chills. Oral antibiotics (presumed to be amoxicillin-clavulanic acid) offered no improvement.
+Past Medical History: None reported.
+Personal History: No smoking, alcohol, or drug use. Recent occupational exposure to soil and leaves. Lives with eight fully vaccinated cats.
+Family History: None reported.
+
+Two examination results are available:
+Fine-needle aspiration: FNA: Benign ductal epithelial and necrotic cells; no malignant cells.
+Blood tests: Lab tests: Normal blood counts, renal function, blood chemistry, and normal chest X-ray.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+21,,OpenEvidence|main|RD-044|FULL|3,RD-044,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 3-year-old male
+Chief Complaint: Decreased vision in the right eye
+History of Present Illness: None
+Past Medical History: None
+Personal History: None
+Family History: None
+
+FINDINGS:
+Physical examination: Right enophthalmos observed.
+CT: Follow-up CT scan: Reduced ocular protrusion and a small residual cavity.
+MRI: Magnetic Resonance Imaging (MRI): T1 hypointense and T2 hyperintense lesion representing a retrobulbar, intra-conal cystic cavity completely replacing the optic nerve.
+Biopsy / histopathology: Postoperative histopathology: Neuroretinal tissue surrounded by glial tissue.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+22,,OpenEvidence|main|RD-016|RAND|3,RD-016,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 31-year-old woman.
+Chief Complaint: History of epilepsy, macrocephaly, and neurodevelopmental delay, with a recent request for genetic counseling.
+History of Present Illness: First generalized tonic–clonic seizure at 32 months. - Motor delays: First steps at 20 months, unstable gait until 3 years. - Frequent refractory seizures, manageable from age 8 with ethosuximide treatment. - Normal EEG detected at 16 years; seizure-free and off medications since age 24. - Mild cognitive delay with ADHD and speech difficulties noted during neuropsychiatric evaluation. - Physical findings include macrocephaly (+2 SD), mild scoliosis, and tall stature.
+Past Medical History: No major complications at birth or perinatal period.
+Personal History: Graduated school with support. - Stable neurological findings during follow-ups, with only residual EEG abnormalities (slow waves).
+Family History: Non-consanguineous and healthy parents; no reported family history of similar symptoms or conditions.
+
+Two examination results are available:
+Physical examination: Macrocephaly (OFC 61 cm), tall stature, normal weight distribution. - Non-specific facial features including long face, broad forehead, epicanthal folds, and smooth philtrum.
+Genetic testing: Early genetic screening, including karyotyping, NSD1, and panels for epilepsy, yielded no definitive diagnosis. 2023 genetic testing: Identified a de novo variant in the TET3 gene (c.2867G>A, p.(Arg956Gln)), absent in population databases and family members, suggesting a potential pathogenic association. Normal biochemical tests, audiology (except mild hearing loss), ophthalmology, and methylation studies ruled out other conditions like storage diseases and Sotos syndrome.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+23,,OpenEvidence|main|RD-029|SEL|3,RD-029,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 56-year-old South Korean male.
+Chief Complaint: Abdominal pain, diarrhea, and rectal bleeding after immunotherapy.
+History of Present Illness: Symptoms developed after two cycles of atezolizumab/bevacizumab chemotherapy for Stage IV hepatocellular carcinoma (HCC).
+Past Medical History: Chronic hepatitis B; liver mass with regional lymph node and lung metastases diagnosed as advanced HCC (BCLC stage C, mUICC Stage IVB).
+Personal History: No specific personal history noted.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. CT
+D. Biopsy / histopathology
+E. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+24,,OpenEvidence|main|RD-003|FULL|3,RD-003,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 52-year-old Caucasian female.
+Chief Complaint: Spontaneous bruising and significantly increased leukocytes.
+History of Present Illness: None provided.
+Past Medical History: None provided.
+Personal History: None provided.
+Family History: None provided.
+
+FINDINGS:
+Physical examination: Ecchymoses and hematomas of lower extremities; no lymphadenopathy, hepatomegaly, or splenomegaly.
+Blood tests: Peripheral blood smear: 74% blast-like cells.
+Autoantibodies / immunology: Abnormal serum-free light chain ratio (κ/λ = 0.0009) and monoclonal gammopathy.
+Flow cytometry: Initial immunophenotyping: CD45⁻CD38⁺ cells lacking typical myeloid/lymphoid and plasma cell markers (CD138⁻). Repeated immunophenotyping suggested small B-cell lymphoproliferative disease (Ki-67: 20%).
+Bone marrow examination: Bone marrow cytology: 69% atypical cells, cytochemistry negative for MPO, NSE, PAS. Subsequent relapse: 30% abnormal plasma cells in bone marrow, hypercalcemia, and extramedullary tumor progression.
+Biopsy / histopathology: Cardiac evaluation: Suggestive of AL amyloidosis but without biopsy confirmation. Final pathology consult: Atypical plasma cell leukemia characterized by negative CD138/CD27 and aggressive behavior (Ki-67: 95% during relapse).
+Genetic testing: MSCT: Bone remodeling and minimal pleural effusions.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+25,,OpenEvidence|main|RD-046|SEL|3,RD-046,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 7-day-old male neonate.
+Chief Complaint: Milk refusal and poor mental response lasting 4 days.
+History of Present Illness: Initially presented with milk refusal, poor mental response, jaundice, and fever on the third day of life, later treated for neonatal sepsis and jaundice with persistent hypoglycemia and jaundice.
+Past Medical History: None noted.
+Personal History: Born by cesarean section at term to a non-consanguineous couple; birth weight of 3000 g, length of 50 cm; no history of asphyxia. First sibling died in the neonatal period of unknown causes.
+Family History: Non-consanguineous parents; no significant genetic diseases except the first sibling's death.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Hormone levels
+D. Brain and adrenal imaging
+E. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+26,,OpenEvidence|main|RD-056|SEL|3,RD-056,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 44-year-old Thai female, housekeeper, recently worked at a shrimp farm in Malaysia.
+Chief Complaint: Progressive lymphadenopathy at the right chin over three months.
+History of Present Illness: Began as a small, soft, painless mass (~1 cm), progressively grew to ~7 cm with intermittent severe pain (NRS 8/10), dysphagia, appetite loss, and fever with chills. Oral antibiotics (presumed to be amoxicillin-clavulanic acid) offered no improvement.
+Past Medical History: None reported.
+Personal History: No smoking, alcohol, or drug use. Recent occupational exposure to soil and leaves. Lives with eight fully vaccinated cats.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. CT scan
+C. Fine-needle aspiration
+D. Blood tests
+E. Microbiology and pathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+27,,OpenEvidence|main|RD-043|RAND|3,RD-043,RAND,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 23-year-old Malay male.
+Chief Complaint: Sudden onset of painless, central blurring of vision in the right eye.
+History of Present Illness: No progression of symptoms; no associated floaters, photopsia, or pain; prodrome of headache, low-grade fever, and painful cervical lymphadenopathy 2 days prior; no significant travel, sexual history, or sick contacts; recently scratched by a pet cat.
+Past Medical History: None.
+Personal History: Recently scratched by one of his three pet cats.
+Family History: None.
+
+Two examination results are available:
+Urine tests: Visual acuity improved spontaneously during the course of disease and with treatment.
+Angiography: Fundus fluorescein angiography (FFA): Right-disc leakage.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+28,,OpenEvidence|main|RD-043|FULL|3,RD-043,FULL,3,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 23-year-old Malay male.
+Chief Complaint: Sudden onset of painless, central blurring of vision in the right eye.
+History of Present Illness: No progression of symptoms; no associated floaters, photopsia, or pain; prodrome of headache, low-grade fever, and painful cervical lymphadenopathy 2 days prior; no significant travel, sexual history, or sick contacts; recently scratched by a pet cat.
+Past Medical History: None.
+Personal History: Recently scratched by one of his three pet cats.
+Family History: None.
+
+FINDINGS:
+Physical examination: Best corrected visual acuity (BCVA) of counting fingers in the right eye and 6/6 in the left eye; grade-1 relative afferent pupillary defect (RAPD) and marked red desaturation in the right eye; diffusely swollen optic disc and macular edema in the right eye on fundus examination; left eye normal; left submandibular lymphadenopathy.
+Blood tests: Leukocytosis, neutrophilia, elevated C-reactive protein, and erythrocyte sedimentation rate.
+Urine tests: Visual acuity improved spontaneously during the course of disease and with treatment.
+Autoantibodies / immunology: Bartonella and Borrelia IgG negative initially, but repeat Bartonella IgG serology after one week showed rising titres (1:128).
+Cerebrospinal fluid analysis: Lumbar puncture: Unremarkable.
+CT: Optical coherence tomography (OCT): Intraretinal and subretinal fluid in the right eye.
+MRI: Magnetic resonance imaging (MRI) brain and orbit with contrast: Unremarkable.
+Angiography: Fundus fluorescein angiography (FFA): Right-disc leakage.
+Eye examination: Serial dilated fundus examinations: Half-star of hard exudates progressing to macular star 5 days after symptom onset.
+Other investigations: Autoimmune panel: Negative.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+29,,OpenEvidence|main|RD-003|SEL|3,RD-003,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 52-year-old Caucasian female.
+Chief Complaint: Spontaneous bruising and significantly increased leukocytes.
+History of Present Illness: None provided.
+Past Medical History: None provided.
+Personal History: None provided.
+Family History: None provided.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Autoantibodies / immunology
+D. Flow cytometry
+E. Bone marrow examination
+F. Biopsy / histopathology
+G. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+30,,OpenEvidence|main|RD-044|SEL|3,RD-044,SEL,3,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 3-year-old male
+Chief Complaint: Decreased vision in the right eye
+History of Present Illness: None
+Past Medical History: None
+Personal History: None
+Family History: None
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. CT
+C. MRI
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,

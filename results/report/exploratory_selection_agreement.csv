@@ -1,0 +1,4 @@
+pair,n,identical_pair,share_ge1_finding
+GPT vs Gemini,300,0.5900,0.9667
+GPT vs Claude,300,0.5267,0.9700
+Gemini vs Claude,300,0.5633,0.9700

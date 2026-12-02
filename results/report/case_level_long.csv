@@ -1,0 +1,901 @@
+case_id,organ_system,pilot_case,gold,system,condition,top1_mean,top3_mean
+RD-001,"Blood, Heart and Circulation",True,Gaucher Disease Type 3,GPT,FULL,1.0000,1.0000
+RD-001,"Blood, Heart and Circulation",True,Gaucher Disease Type 3,GPT,SEL,1.0000,1.0000
+RD-001,"Blood, Heart and Circulation",True,Gaucher Disease Type 3,GPT,RAND,0.6667,0.6667
+RD-001,"Blood, Heart and Circulation",True,Gaucher Disease Type 3,Gemini,FULL,1.0000,1.0000
+RD-001,"Blood, Heart and Circulation",True,Gaucher Disease Type 3,Gemini,SEL,1.0000,1.0000
+RD-001,"Blood, Heart and Circulation",True,Gaucher Disease Type 3,Gemini,RAND,1.0000,1.0000
+RD-001,"Blood, Heart and Circulation",True,Gaucher Disease Type 3,Claude,FULL,1.0000,1.0000
+RD-001,"Blood, Heart and Circulation",True,Gaucher Disease Type 3,Claude,SEL,1.0000,1.0000
+RD-001,"Blood, Heart and Circulation",True,Gaucher Disease Type 3,Claude,RAND,1.0000,1.0000
+RD-002,"Blood, Heart and Circulation",True,AL-lambda (light-chain) amyloidosis,GPT,FULL,1.0000,1.0000
+RD-002,"Blood, Heart and Circulation",True,AL-lambda (light-chain) amyloidosis,GPT,SEL,1.0000,1.0000
+RD-002,"Blood, Heart and Circulation",True,AL-lambda (light-chain) amyloidosis,GPT,RAND,1.0000,1.0000
+RD-002,"Blood, Heart and Circulation",True,AL-lambda (light-chain) amyloidosis,Gemini,FULL,1.0000,1.0000
+RD-002,"Blood, Heart and Circulation",True,AL-lambda (light-chain) amyloidosis,Gemini,SEL,1.0000,1.0000
+RD-002,"Blood, Heart and Circulation",True,AL-lambda (light-chain) amyloidosis,Gemini,RAND,1.0000,1.0000
+RD-002,"Blood, Heart and Circulation",True,AL-lambda (light-chain) amyloidosis,Claude,FULL,1.0000,1.0000
+RD-002,"Blood, Heart and Circulation",True,AL-lambda (light-chain) amyloidosis,Claude,SEL,1.0000,1.0000
+RD-002,"Blood, Heart and Circulation",True,AL-lambda (light-chain) amyloidosis,Claude,RAND,1.0000,1.0000
+RD-003,"Blood, Heart and Circulation",False,Atypical plasma cell leukemia,GPT,FULL,1.0000,1.0000
+RD-003,"Blood, Heart and Circulation",False,Atypical plasma cell leukemia,GPT,SEL,0.0000,0.0000
+RD-003,"Blood, Heart and Circulation",False,Atypical plasma cell leukemia,GPT,RAND,0.6667,0.6667
+RD-003,"Blood, Heart and Circulation",False,Atypical plasma cell leukemia,Gemini,FULL,1.0000,1.0000
+RD-003,"Blood, Heart and Circulation",False,Atypical plasma cell leukemia,Gemini,SEL,1.0000,1.0000
+RD-003,"Blood, Heart and Circulation",False,Atypical plasma cell leukemia,Gemini,RAND,0.6667,0.6667
+RD-003,"Blood, Heart and Circulation",False,Atypical plasma cell leukemia,Claude,FULL,1.0000,1.0000
+RD-003,"Blood, Heart and Circulation",False,Atypical plasma cell leukemia,Claude,SEL,1.0000,1.0000
+RD-003,"Blood, Heart and Circulation",False,Atypical plasma cell leukemia,Claude,RAND,0.6667,1.0000
+RD-004,"Blood, Heart and Circulation",False,Splenic Angiosarcoma with Bone Marrow Metastases,GPT,FULL,1.0000,1.0000
+RD-004,"Blood, Heart and Circulation",False,Splenic Angiosarcoma with Bone Marrow Metastases,GPT,SEL,0.6667,0.6667
+RD-004,"Blood, Heart and Circulation",False,Splenic Angiosarcoma with Bone Marrow Metastases,GPT,RAND,1.0000,1.0000
+RD-004,"Blood, Heart and Circulation",False,Splenic Angiosarcoma with Bone Marrow Metastases,Gemini,FULL,1.0000,1.0000
+RD-004,"Blood, Heart and Circulation",False,Splenic Angiosarcoma with Bone Marrow Metastases,Gemini,SEL,1.0000,1.0000
+RD-004,"Blood, Heart and Circulation",False,Splenic Angiosarcoma with Bone Marrow Metastases,Gemini,RAND,1.0000,1.0000
+RD-004,"Blood, Heart and Circulation",False,Splenic Angiosarcoma with Bone Marrow Metastases,Claude,FULL,1.0000,1.0000
+RD-004,"Blood, Heart and Circulation",False,Splenic Angiosarcoma with Bone Marrow Metastases,Claude,SEL,1.0000,1.0000
+RD-004,"Blood, Heart and Circulation",False,Splenic Angiosarcoma with Bone Marrow Metastases,Claude,RAND,1.0000,1.0000
+RD-005,"Blood, Heart and Circulation",False,Chronic Myeloid Leukemia (CML) with paraneoplastic digital ischemia and gangrene,GPT,FULL,1.0000,1.0000
+RD-005,"Blood, Heart and Circulation",False,Chronic Myeloid Leukemia (CML) with paraneoplastic digital ischemia and gangrene,GPT,SEL,0.0000,0.0000
+RD-005,"Blood, Heart and Circulation",False,Chronic Myeloid Leukemia (CML) with paraneoplastic digital ischemia and gangrene,GPT,RAND,0.3333,0.3333
+RD-005,"Blood, Heart and Circulation",False,Chronic Myeloid Leukemia (CML) with paraneoplastic digital ischemia and gangrene,Gemini,FULL,1.0000,1.0000
+RD-005,"Blood, Heart and Circulation",False,Chronic Myeloid Leukemia (CML) with paraneoplastic digital ischemia and gangrene,Gemini,SEL,0.0000,0.0000
+RD-005,"Blood, Heart and Circulation",False,Chronic Myeloid Leukemia (CML) with paraneoplastic digital ischemia and gangrene,Gemini,RAND,0.3333,0.3333
+RD-005,"Blood, Heart and Circulation",False,Chronic Myeloid Leukemia (CML) with paraneoplastic digital ischemia and gangrene,Claude,FULL,1.0000,1.0000
+RD-005,"Blood, Heart and Circulation",False,Chronic Myeloid Leukemia (CML) with paraneoplastic digital ischemia and gangrene,Claude,SEL,0.0000,0.0000
+RD-005,"Blood, Heart and Circulation",False,Chronic Myeloid Leukemia (CML) with paraneoplastic digital ischemia and gangrene,Claude,RAND,0.3333,0.3333
+RD-006,"Blood, Heart and Circulation",False,Homozygous familial hypercholesterolemia (HoFH),GPT,FULL,1.0000,1.0000
+RD-006,"Blood, Heart and Circulation",False,Homozygous familial hypercholesterolemia (HoFH),GPT,SEL,1.0000,1.0000
+RD-006,"Blood, Heart and Circulation",False,Homozygous familial hypercholesterolemia (HoFH),GPT,RAND,1.0000,1.0000
+RD-006,"Blood, Heart and Circulation",False,Homozygous familial hypercholesterolemia (HoFH),Gemini,FULL,1.0000,1.0000
+RD-006,"Blood, Heart and Circulation",False,Homozygous familial hypercholesterolemia (HoFH),Gemini,SEL,1.0000,1.0000
+RD-006,"Blood, Heart and Circulation",False,Homozygous familial hypercholesterolemia (HoFH),Gemini,RAND,1.0000,1.0000
+RD-006,"Blood, Heart and Circulation",False,Homozygous familial hypercholesterolemia (HoFH),Claude,FULL,1.0000,1.0000
+RD-006,"Blood, Heart and Circulation",False,Homozygous familial hypercholesterolemia (HoFH),Claude,SEL,1.0000,1.0000
+RD-006,"Blood, Heart and Circulation",False,Homozygous familial hypercholesterolemia (HoFH),Claude,RAND,1.0000,1.0000
+RD-007,"Blood, Heart and Circulation",True,T-cell acute lymphoblastic leukemia (T-ALL) with KMT2A::AFDN fusion,GPT,FULL,1.0000,1.0000
+RD-007,"Blood, Heart and Circulation",True,T-cell acute lymphoblastic leukemia (T-ALL) with KMT2A::AFDN fusion,GPT,SEL,1.0000,1.0000
+RD-007,"Blood, Heart and Circulation",True,T-cell acute lymphoblastic leukemia (T-ALL) with KMT2A::AFDN fusion,GPT,RAND,0.3333,0.3333
+RD-007,"Blood, Heart and Circulation",True,T-cell acute lymphoblastic leukemia (T-ALL) with KMT2A::AFDN fusion,Gemini,FULL,1.0000,1.0000
+RD-007,"Blood, Heart and Circulation",True,T-cell acute lymphoblastic leukemia (T-ALL) with KMT2A::AFDN fusion,Gemini,SEL,1.0000,1.0000
+RD-007,"Blood, Heart and Circulation",True,T-cell acute lymphoblastic leukemia (T-ALL) with KMT2A::AFDN fusion,Gemini,RAND,0.3333,1.0000
+RD-007,"Blood, Heart and Circulation",True,T-cell acute lymphoblastic leukemia (T-ALL) with KMT2A::AFDN fusion,Claude,FULL,0.0000,1.0000
+RD-007,"Blood, Heart and Circulation",True,T-cell acute lymphoblastic leukemia (T-ALL) with KMT2A::AFDN fusion,Claude,SEL,0.6667,1.0000
+RD-007,"Blood, Heart and Circulation",True,T-cell acute lymphoblastic leukemia (T-ALL) with KMT2A::AFDN fusion,Claude,RAND,0.3333,0.6667
+RD-008,"Blood, Heart and Circulation",False,Blastic plasmacytoid dendritic cell neoplasm (BPDCN),GPT,FULL,1.0000,1.0000
+RD-008,"Blood, Heart and Circulation",False,Blastic plasmacytoid dendritic cell neoplasm (BPDCN),GPT,SEL,1.0000,1.0000
+RD-008,"Blood, Heart and Circulation",False,Blastic plasmacytoid dendritic cell neoplasm (BPDCN),GPT,RAND,0.3333,0.3333
+RD-008,"Blood, Heart and Circulation",False,Blastic plasmacytoid dendritic cell neoplasm (BPDCN),Gemini,FULL,1.0000,1.0000
+RD-008,"Blood, Heart and Circulation",False,Blastic plasmacytoid dendritic cell neoplasm (BPDCN),Gemini,SEL,1.0000,1.0000
+RD-008,"Blood, Heart and Circulation",False,Blastic plasmacytoid dendritic cell neoplasm (BPDCN),Gemini,RAND,0.3333,0.3333
+RD-008,"Blood, Heart and Circulation",False,Blastic plasmacytoid dendritic cell neoplasm (BPDCN),Claude,FULL,1.0000,1.0000
+RD-008,"Blood, Heart and Circulation",False,Blastic plasmacytoid dendritic cell neoplasm (BPDCN),Claude,SEL,1.0000,1.0000
+RD-008,"Blood, Heart and Circulation",False,Blastic plasmacytoid dendritic cell neoplasm (BPDCN),Claude,RAND,0.3333,0.3333
+RD-009,"Bones, Joints and Muscles",False,Closed spinal dysraphism with associated anomalies,GPT,FULL,0.0000,0.0000
+RD-009,"Bones, Joints and Muscles",False,Closed spinal dysraphism with associated anomalies,GPT,SEL,0.0000,1.0000
+RD-009,"Bones, Joints and Muscles",False,Closed spinal dysraphism with associated anomalies,GPT,RAND,0.0000,0.6667
+RD-009,"Bones, Joints and Muscles",False,Closed spinal dysraphism with associated anomalies,Gemini,FULL,0.0000,1.0000
+RD-009,"Bones, Joints and Muscles",False,Closed spinal dysraphism with associated anomalies,Gemini,SEL,0.0000,0.0000
+RD-009,"Bones, Joints and Muscles",False,Closed spinal dysraphism with associated anomalies,Gemini,RAND,0.0000,0.6667
+RD-009,"Bones, Joints and Muscles",False,Closed spinal dysraphism with associated anomalies,Claude,FULL,0.0000,0.0000
+RD-009,"Bones, Joints and Muscles",False,Closed spinal dysraphism with associated anomalies,Claude,SEL,0.0000,0.6667
+RD-009,"Bones, Joints and Muscles",False,Closed spinal dysraphism with associated anomalies,Claude,RAND,0.0000,0.3333
+RD-010,"Bones, Joints and Muscles",False,Intramuscular hydatid cyst,GPT,FULL,1.0000,1.0000
+RD-010,"Bones, Joints and Muscles",False,Intramuscular hydatid cyst,GPT,SEL,0.0000,1.0000
+RD-010,"Bones, Joints and Muscles",False,Intramuscular hydatid cyst,GPT,RAND,1.0000,1.0000
+RD-010,"Bones, Joints and Muscles",False,Intramuscular hydatid cyst,Gemini,FULL,1.0000,1.0000
+RD-010,"Bones, Joints and Muscles",False,Intramuscular hydatid cyst,Gemini,SEL,0.6667,1.0000
+RD-010,"Bones, Joints and Muscles",False,Intramuscular hydatid cyst,Gemini,RAND,1.0000,1.0000
+RD-010,"Bones, Joints and Muscles",False,Intramuscular hydatid cyst,Claude,FULL,1.0000,1.0000
+RD-010,"Bones, Joints and Muscles",False,Intramuscular hydatid cyst,Claude,SEL,1.0000,1.0000
+RD-010,"Bones, Joints and Muscles",False,Intramuscular hydatid cyst,Claude,RAND,1.0000,1.0000
+RD-011,"Bones, Joints and Muscles",True,Lingual Tuberculosis secondary to Pott’s Disease in the absence of pulmonary tuberculosis,GPT,FULL,1.0000,1.0000
+RD-011,"Bones, Joints and Muscles",True,Lingual Tuberculosis secondary to Pott’s Disease in the absence of pulmonary tuberculosis,GPT,SEL,0.3333,1.0000
+RD-011,"Bones, Joints and Muscles",True,Lingual Tuberculosis secondary to Pott’s Disease in the absence of pulmonary tuberculosis,GPT,RAND,0.6667,1.0000
+RD-011,"Bones, Joints and Muscles",True,Lingual Tuberculosis secondary to Pott’s Disease in the absence of pulmonary tuberculosis,Gemini,FULL,0.0000,0.3333
+RD-011,"Bones, Joints and Muscles",True,Lingual Tuberculosis secondary to Pott’s Disease in the absence of pulmonary tuberculosis,Gemini,SEL,0.0000,0.0000
+RD-011,"Bones, Joints and Muscles",True,Lingual Tuberculosis secondary to Pott’s Disease in the absence of pulmonary tuberculosis,Gemini,RAND,0.0000,0.3333
+RD-011,"Bones, Joints and Muscles",True,Lingual Tuberculosis secondary to Pott’s Disease in the absence of pulmonary tuberculosis,Claude,FULL,1.0000,1.0000
+RD-011,"Bones, Joints and Muscles",True,Lingual Tuberculosis secondary to Pott’s Disease in the absence of pulmonary tuberculosis,Claude,SEL,1.0000,1.0000
+RD-011,"Bones, Joints and Muscles",True,Lingual Tuberculosis secondary to Pott’s Disease in the absence of pulmonary tuberculosis,Claude,RAND,1.0000,1.0000
+RD-012,"Bones, Joints and Muscles",True,Massive polyostotic intrathoracic fibrous dysplasia originating from the ribs,GPT,FULL,1.0000,1.0000
+RD-012,"Bones, Joints and Muscles",True,Massive polyostotic intrathoracic fibrous dysplasia originating from the ribs,GPT,SEL,1.0000,1.0000
+RD-012,"Bones, Joints and Muscles",True,Massive polyostotic intrathoracic fibrous dysplasia originating from the ribs,GPT,RAND,0.6667,0.6667
+RD-012,"Bones, Joints and Muscles",True,Massive polyostotic intrathoracic fibrous dysplasia originating from the ribs,Gemini,FULL,1.0000,1.0000
+RD-012,"Bones, Joints and Muscles",True,Massive polyostotic intrathoracic fibrous dysplasia originating from the ribs,Gemini,SEL,1.0000,1.0000
+RD-012,"Bones, Joints and Muscles",True,Massive polyostotic intrathoracic fibrous dysplasia originating from the ribs,Gemini,RAND,0.6667,0.6667
+RD-012,"Bones, Joints and Muscles",True,Massive polyostotic intrathoracic fibrous dysplasia originating from the ribs,Claude,FULL,1.0000,1.0000
+RD-012,"Bones, Joints and Muscles",True,Massive polyostotic intrathoracic fibrous dysplasia originating from the ribs,Claude,SEL,1.0000,1.0000
+RD-012,"Bones, Joints and Muscles",True,Massive polyostotic intrathoracic fibrous dysplasia originating from the ribs,Claude,RAND,0.6667,0.6667
+RD-013,"Bones, Joints and Muscles",False,Dyggve-Melchior-Clausen Syndrome (DMC Syndrome),GPT,FULL,1.0000,1.0000
+RD-013,"Bones, Joints and Muscles",False,Dyggve-Melchior-Clausen Syndrome (DMC Syndrome),GPT,SEL,1.0000,1.0000
+RD-013,"Bones, Joints and Muscles",False,Dyggve-Melchior-Clausen Syndrome (DMC Syndrome),GPT,RAND,0.3333,0.3333
+RD-013,"Bones, Joints and Muscles",False,Dyggve-Melchior-Clausen Syndrome (DMC Syndrome),Gemini,FULL,1.0000,1.0000
+RD-013,"Bones, Joints and Muscles",False,Dyggve-Melchior-Clausen Syndrome (DMC Syndrome),Gemini,SEL,1.0000,1.0000
+RD-013,"Bones, Joints and Muscles",False,Dyggve-Melchior-Clausen Syndrome (DMC Syndrome),Gemini,RAND,0.3333,0.3333
+RD-013,"Bones, Joints and Muscles",False,Dyggve-Melchior-Clausen Syndrome (DMC Syndrome),Claude,FULL,1.0000,1.0000
+RD-013,"Bones, Joints and Muscles",False,Dyggve-Melchior-Clausen Syndrome (DMC Syndrome),Claude,SEL,1.0000,1.0000
+RD-013,"Bones, Joints and Muscles",False,Dyggve-Melchior-Clausen Syndrome (DMC Syndrome),Claude,RAND,0.3333,0.3333
+RD-014,"Bones, Joints and Muscles",False,Mixed connective tissue disease (MCTD),GPT,FULL,1.0000,1.0000
+RD-014,"Bones, Joints and Muscles",False,Mixed connective tissue disease (MCTD),GPT,SEL,1.0000,1.0000
+RD-014,"Bones, Joints and Muscles",False,Mixed connective tissue disease (MCTD),GPT,RAND,1.0000,1.0000
+RD-014,"Bones, Joints and Muscles",False,Mixed connective tissue disease (MCTD),Gemini,FULL,1.0000,1.0000
+RD-014,"Bones, Joints and Muscles",False,Mixed connective tissue disease (MCTD),Gemini,SEL,0.6667,1.0000
+RD-014,"Bones, Joints and Muscles",False,Mixed connective tissue disease (MCTD),Gemini,RAND,1.0000,1.0000
+RD-014,"Bones, Joints and Muscles",False,Mixed connective tissue disease (MCTD),Claude,FULL,1.0000,1.0000
+RD-014,"Bones, Joints and Muscles",False,Mixed connective tissue disease (MCTD),Claude,SEL,1.0000,1.0000
+RD-014,"Bones, Joints and Muscles",False,Mixed connective tissue disease (MCTD),Claude,RAND,1.0000,1.0000
+RD-015,"Bones, Joints and Muscles",False,Brown Tumors secondary to hyperparathyroidism due to parathyroid adenoma,GPT,FULL,1.0000,1.0000
+RD-015,"Bones, Joints and Muscles",False,Brown Tumors secondary to hyperparathyroidism due to parathyroid adenoma,GPT,SEL,0.0000,0.0000
+RD-015,"Bones, Joints and Muscles",False,Brown Tumors secondary to hyperparathyroidism due to parathyroid adenoma,GPT,RAND,0.6667,0.6667
+RD-015,"Bones, Joints and Muscles",False,Brown Tumors secondary to hyperparathyroidism due to parathyroid adenoma,Gemini,FULL,0.0000,1.0000
+RD-015,"Bones, Joints and Muscles",False,Brown Tumors secondary to hyperparathyroidism due to parathyroid adenoma,Gemini,SEL,0.0000,0.0000
+RD-015,"Bones, Joints and Muscles",False,Brown Tumors secondary to hyperparathyroidism due to parathyroid adenoma,Gemini,RAND,0.6667,0.6667
+RD-015,"Bones, Joints and Muscles",False,Brown Tumors secondary to hyperparathyroidism due to parathyroid adenoma,Claude,FULL,1.0000,1.0000
+RD-015,"Bones, Joints and Muscles",False,Brown Tumors secondary to hyperparathyroidism due to parathyroid adenoma,Claude,SEL,0.6667,1.0000
+RD-015,"Bones, Joints and Muscles",False,Brown Tumors secondary to hyperparathyroidism due to parathyroid adenoma,Claude,RAND,1.0000,1.0000
+RD-016,Brain and Nerves,False,TET3-related Beck–Fahrner Syndrome (TET3-BEFAHRS),GPT,FULL,1.0000,1.0000
+RD-016,Brain and Nerves,False,TET3-related Beck–Fahrner Syndrome (TET3-BEFAHRS),GPT,SEL,1.0000,1.0000
+RD-016,Brain and Nerves,False,TET3-related Beck–Fahrner Syndrome (TET3-BEFAHRS),GPT,RAND,1.0000,1.0000
+RD-016,Brain and Nerves,False,TET3-related Beck–Fahrner Syndrome (TET3-BEFAHRS),Gemini,FULL,1.0000,1.0000
+RD-016,Brain and Nerves,False,TET3-related Beck–Fahrner Syndrome (TET3-BEFAHRS),Gemini,SEL,1.0000,1.0000
+RD-016,Brain and Nerves,False,TET3-related Beck–Fahrner Syndrome (TET3-BEFAHRS),Gemini,RAND,1.0000,1.0000
+RD-016,Brain and Nerves,False,TET3-related Beck–Fahrner Syndrome (TET3-BEFAHRS),Claude,FULL,1.0000,1.0000
+RD-016,Brain and Nerves,False,TET3-related Beck–Fahrner Syndrome (TET3-BEFAHRS),Claude,SEL,1.0000,1.0000
+RD-016,Brain and Nerves,False,TET3-related Beck–Fahrner Syndrome (TET3-BEFAHRS),Claude,RAND,1.0000,1.0000
+RD-017,Brain and Nerves,False,Vanishing White Matter Disease (VWMD),GPT,FULL,1.0000,1.0000
+RD-017,Brain and Nerves,False,Vanishing White Matter Disease (VWMD),GPT,SEL,0.3333,0.3333
+RD-017,Brain and Nerves,False,Vanishing White Matter Disease (VWMD),GPT,RAND,0.3333,0.3333
+RD-017,Brain and Nerves,False,Vanishing White Matter Disease (VWMD),Gemini,FULL,1.0000,1.0000
+RD-017,Brain and Nerves,False,Vanishing White Matter Disease (VWMD),Gemini,SEL,0.6667,0.6667
+RD-017,Brain and Nerves,False,Vanishing White Matter Disease (VWMD),Gemini,RAND,0.3333,0.3333
+RD-017,Brain and Nerves,False,Vanishing White Matter Disease (VWMD),Claude,FULL,1.0000,1.0000
+RD-017,Brain and Nerves,False,Vanishing White Matter Disease (VWMD),Claude,SEL,0.0000,0.0000
+RD-017,Brain and Nerves,False,Vanishing White Matter Disease (VWMD),Claude,RAND,0.3333,0.3333
+RD-018,"Bones, Joints and Muscles",True,Primary Pachydermoperiostosis (PDP) due to HPGD mutation,GPT,FULL,1.0000,1.0000
+RD-018,"Bones, Joints and Muscles",True,Primary Pachydermoperiostosis (PDP) due to HPGD mutation,GPT,SEL,1.0000,1.0000
+RD-018,"Bones, Joints and Muscles",True,Primary Pachydermoperiostosis (PDP) due to HPGD mutation,GPT,RAND,1.0000,1.0000
+RD-018,"Bones, Joints and Muscles",True,Primary Pachydermoperiostosis (PDP) due to HPGD mutation,Gemini,FULL,1.0000,1.0000
+RD-018,"Bones, Joints and Muscles",True,Primary Pachydermoperiostosis (PDP) due to HPGD mutation,Gemini,SEL,1.0000,1.0000
+RD-018,"Bones, Joints and Muscles",True,Primary Pachydermoperiostosis (PDP) due to HPGD mutation,Gemini,RAND,1.0000,1.0000
+RD-018,"Bones, Joints and Muscles",True,Primary Pachydermoperiostosis (PDP) due to HPGD mutation,Claude,FULL,1.0000,1.0000
+RD-018,"Bones, Joints and Muscles",True,Primary Pachydermoperiostosis (PDP) due to HPGD mutation,Claude,SEL,1.0000,1.0000
+RD-018,"Bones, Joints and Muscles",True,Primary Pachydermoperiostosis (PDP) due to HPGD mutation,Claude,RAND,1.0000,1.0000
+RD-019,Brain and Nerves,True,Juvenile Parkinsonism (JP) associated with a novel homozygous mutation (rs2254562) in the SYNJ1 gene,GPT,FULL,1.0000,1.0000
+RD-019,Brain and Nerves,True,Juvenile Parkinsonism (JP) associated with a novel homozygous mutation (rs2254562) in the SYNJ1 gene,GPT,SEL,1.0000,1.0000
+RD-019,Brain and Nerves,True,Juvenile Parkinsonism (JP) associated with a novel homozygous mutation (rs2254562) in the SYNJ1 gene,GPT,RAND,0.0000,0.0000
+RD-019,Brain and Nerves,True,Juvenile Parkinsonism (JP) associated with a novel homozygous mutation (rs2254562) in the SYNJ1 gene,Gemini,FULL,1.0000,1.0000
+RD-019,Brain and Nerves,True,Juvenile Parkinsonism (JP) associated with a novel homozygous mutation (rs2254562) in the SYNJ1 gene,Gemini,SEL,1.0000,1.0000
+RD-019,Brain and Nerves,True,Juvenile Parkinsonism (JP) associated with a novel homozygous mutation (rs2254562) in the SYNJ1 gene,Gemini,RAND,0.0000,0.3333
+RD-019,Brain and Nerves,True,Juvenile Parkinsonism (JP) associated with a novel homozygous mutation (rs2254562) in the SYNJ1 gene,Claude,FULL,1.0000,1.0000
+RD-019,Brain and Nerves,True,Juvenile Parkinsonism (JP) associated with a novel homozygous mutation (rs2254562) in the SYNJ1 gene,Claude,SEL,1.0000,1.0000
+RD-019,Brain and Nerves,True,Juvenile Parkinsonism (JP) associated with a novel homozygous mutation (rs2254562) in the SYNJ1 gene,Claude,RAND,0.0000,0.0000
+RD-020,Brain and Nerves,False,Pituitary macroadenoma,GPT,FULL,1.0000,1.0000
+RD-020,Brain and Nerves,False,Pituitary macroadenoma,GPT,SEL,1.0000,1.0000
+RD-020,Brain and Nerves,False,Pituitary macroadenoma,GPT,RAND,1.0000,1.0000
+RD-020,Brain and Nerves,False,Pituitary macroadenoma,Gemini,FULL,1.0000,1.0000
+RD-020,Brain and Nerves,False,Pituitary macroadenoma,Gemini,SEL,1.0000,1.0000
+RD-020,Brain and Nerves,False,Pituitary macroadenoma,Gemini,RAND,1.0000,1.0000
+RD-020,Brain and Nerves,False,Pituitary macroadenoma,Claude,FULL,1.0000,1.0000
+RD-020,Brain and Nerves,False,Pituitary macroadenoma,Claude,SEL,1.0000,1.0000
+RD-020,Brain and Nerves,False,Pituitary macroadenoma,Claude,RAND,1.0000,1.0000
+RD-021,Brain and Nerves,False,Lissencephaly with subcortical band heterotopia (LIS/SBH spectrum),GPT,FULL,1.0000,1.0000
+RD-021,Brain and Nerves,False,Lissencephaly with subcortical band heterotopia (LIS/SBH spectrum),GPT,SEL,0.6667,0.6667
+RD-021,Brain and Nerves,False,Lissencephaly with subcortical band heterotopia (LIS/SBH spectrum),GPT,RAND,0.6667,0.6667
+RD-021,Brain and Nerves,False,Lissencephaly with subcortical band heterotopia (LIS/SBH spectrum),Gemini,FULL,1.0000,1.0000
+RD-021,Brain and Nerves,False,Lissencephaly with subcortical band heterotopia (LIS/SBH spectrum),Gemini,SEL,1.0000,1.0000
+RD-021,Brain and Nerves,False,Lissencephaly with subcortical band heterotopia (LIS/SBH spectrum),Gemini,RAND,0.6667,0.6667
+RD-021,Brain and Nerves,False,Lissencephaly with subcortical band heterotopia (LIS/SBH spectrum),Claude,FULL,1.0000,1.0000
+RD-021,Brain and Nerves,False,Lissencephaly with subcortical band heterotopia (LIS/SBH spectrum),Claude,SEL,1.0000,1.0000
+RD-021,Brain and Nerves,False,Lissencephaly with subcortical band heterotopia (LIS/SBH spectrum),Claude,RAND,0.6667,0.6667
+RD-022,Brain and Nerves,False,Hirayama disease presenting as postural tremor,GPT,FULL,1.0000,1.0000
+RD-022,Brain and Nerves,False,Hirayama disease presenting as postural tremor,GPT,SEL,0.3333,0.3333
+RD-022,Brain and Nerves,False,Hirayama disease presenting as postural tremor,GPT,RAND,1.0000,1.0000
+RD-022,Brain and Nerves,False,Hirayama disease presenting as postural tremor,Gemini,FULL,1.0000,1.0000
+RD-022,Brain and Nerves,False,Hirayama disease presenting as postural tremor,Gemini,SEL,1.0000,1.0000
+RD-022,Brain and Nerves,False,Hirayama disease presenting as postural tremor,Gemini,RAND,1.0000,1.0000
+RD-022,Brain and Nerves,False,Hirayama disease presenting as postural tremor,Claude,FULL,1.0000,1.0000
+RD-022,Brain and Nerves,False,Hirayama disease presenting as postural tremor,Claude,SEL,1.0000,1.0000
+RD-022,Brain and Nerves,False,Hirayama disease presenting as postural tremor,Claude,RAND,1.0000,1.0000
+RD-023,Digestive System,False,Gastric schwannoma,GPT,FULL,1.0000,1.0000
+RD-023,Digestive System,False,Gastric schwannoma,GPT,SEL,1.0000,1.0000
+RD-023,Digestive System,False,Gastric schwannoma,GPT,RAND,0.6667,1.0000
+RD-023,Digestive System,False,Gastric schwannoma,Gemini,FULL,1.0000,1.0000
+RD-023,Digestive System,False,Gastric schwannoma,Gemini,SEL,1.0000,1.0000
+RD-023,Digestive System,False,Gastric schwannoma,Gemini,RAND,0.6667,1.0000
+RD-023,Digestive System,False,Gastric schwannoma,Claude,FULL,1.0000,1.0000
+RD-023,Digestive System,False,Gastric schwannoma,Claude,SEL,1.0000,1.0000
+RD-023,Digestive System,False,Gastric schwannoma,Claude,RAND,0.6667,1.0000
+RD-024,Digestive System,False,Mesenteric inflammatory pseudotumor,GPT,FULL,1.0000,1.0000
+RD-024,Digestive System,False,Mesenteric inflammatory pseudotumor,GPT,SEL,1.0000,1.0000
+RD-024,Digestive System,False,Mesenteric inflammatory pseudotumor,GPT,RAND,0.3333,0.3333
+RD-024,Digestive System,False,Mesenteric inflammatory pseudotumor,Gemini,FULL,1.0000,1.0000
+RD-024,Digestive System,False,Mesenteric inflammatory pseudotumor,Gemini,SEL,1.0000,1.0000
+RD-024,Digestive System,False,Mesenteric inflammatory pseudotumor,Gemini,RAND,0.3333,0.3333
+RD-024,Digestive System,False,Mesenteric inflammatory pseudotumor,Claude,FULL,1.0000,1.0000
+RD-024,Digestive System,False,Mesenteric inflammatory pseudotumor,Claude,SEL,1.0000,1.0000
+RD-024,Digestive System,False,Mesenteric inflammatory pseudotumor,Claude,RAND,0.3333,0.3333
+RD-025,Brain and Nerves,True,Idiopathic intracranial hypertension (IIH),GPT,FULL,1.0000,1.0000
+RD-025,Brain and Nerves,True,Idiopathic intracranial hypertension (IIH),GPT,SEL,0.6667,1.0000
+RD-025,Brain and Nerves,True,Idiopathic intracranial hypertension (IIH),GPT,RAND,1.0000,1.0000
+RD-025,Brain and Nerves,True,Idiopathic intracranial hypertension (IIH),Gemini,FULL,1.0000,1.0000
+RD-025,Brain and Nerves,True,Idiopathic intracranial hypertension (IIH),Gemini,SEL,1.0000,1.0000
+RD-025,Brain and Nerves,True,Idiopathic intracranial hypertension (IIH),Gemini,RAND,1.0000,1.0000
+RD-025,Brain and Nerves,True,Idiopathic intracranial hypertension (IIH),Claude,FULL,1.0000,1.0000
+RD-025,Brain and Nerves,True,Idiopathic intracranial hypertension (IIH),Claude,SEL,0.6667,1.0000
+RD-025,Brain and Nerves,True,Idiopathic intracranial hypertension (IIH),Claude,RAND,0.6667,1.0000
+RD-026,Digestive System,False,H-type Tracheoesophageal Fistula (TEF),GPT,FULL,1.0000,1.0000
+RD-026,Digestive System,False,H-type Tracheoesophageal Fistula (TEF),GPT,SEL,0.6667,1.0000
+RD-026,Digestive System,False,H-type Tracheoesophageal Fistula (TEF),GPT,RAND,0.6667,1.0000
+RD-026,Digestive System,False,H-type Tracheoesophageal Fistula (TEF),Gemini,FULL,1.0000,1.0000
+RD-026,Digestive System,False,H-type Tracheoesophageal Fistula (TEF),Gemini,SEL,1.0000,1.0000
+RD-026,Digestive System,False,H-type Tracheoesophageal Fistula (TEF),Gemini,RAND,1.0000,1.0000
+RD-026,Digestive System,False,H-type Tracheoesophageal Fistula (TEF),Claude,FULL,1.0000,1.0000
+RD-026,Digestive System,False,H-type Tracheoesophageal Fistula (TEF),Claude,SEL,1.0000,1.0000
+RD-026,Digestive System,False,H-type Tracheoesophageal Fistula (TEF),Claude,RAND,1.0000,1.0000
+RD-027,Digestive System,True,Small bowel neuroendocrine tumor (NET) causing ileal obstruction,GPT,FULL,1.0000,1.0000
+RD-027,Digestive System,True,Small bowel neuroendocrine tumor (NET) causing ileal obstruction,GPT,SEL,0.6667,1.0000
+RD-027,Digestive System,True,Small bowel neuroendocrine tumor (NET) causing ileal obstruction,GPT,RAND,1.0000,1.0000
+RD-027,Digestive System,True,Small bowel neuroendocrine tumor (NET) causing ileal obstruction,Gemini,FULL,1.0000,1.0000
+RD-027,Digestive System,True,Small bowel neuroendocrine tumor (NET) causing ileal obstruction,Gemini,SEL,0.6667,1.0000
+RD-027,Digestive System,True,Small bowel neuroendocrine tumor (NET) causing ileal obstruction,Gemini,RAND,1.0000,1.0000
+RD-027,Digestive System,True,Small bowel neuroendocrine tumor (NET) causing ileal obstruction,Claude,FULL,1.0000,1.0000
+RD-027,Digestive System,True,Small bowel neuroendocrine tumor (NET) causing ileal obstruction,Claude,SEL,1.0000,1.0000
+RD-027,Digestive System,True,Small bowel neuroendocrine tumor (NET) causing ileal obstruction,Claude,RAND,0.6667,1.0000
+RD-028,Digestive System,False,Recurrent intramural gastric pseudocysts,GPT,FULL,1.0000,1.0000
+RD-028,Digestive System,False,Recurrent intramural gastric pseudocysts,GPT,SEL,1.0000,1.0000
+RD-028,Digestive System,False,Recurrent intramural gastric pseudocysts,GPT,RAND,0.6667,1.0000
+RD-028,Digestive System,False,Recurrent intramural gastric pseudocysts,Gemini,FULL,1.0000,1.0000
+RD-028,Digestive System,False,Recurrent intramural gastric pseudocysts,Gemini,SEL,1.0000,1.0000
+RD-028,Digestive System,False,Recurrent intramural gastric pseudocysts,Gemini,RAND,0.6667,0.6667
+RD-028,Digestive System,False,Recurrent intramural gastric pseudocysts,Claude,FULL,1.0000,1.0000
+RD-028,Digestive System,False,Recurrent intramural gastric pseudocysts,Claude,SEL,1.0000,1.0000
+RD-028,Digestive System,False,Recurrent intramural gastric pseudocysts,Claude,RAND,1.0000,1.0000
+RD-029,Digestive System,False,Atezolizumab-induced UC-mimicking colitis,GPT,FULL,1.0000,1.0000
+RD-029,Digestive System,False,Atezolizumab-induced UC-mimicking colitis,GPT,SEL,1.0000,1.0000
+RD-029,Digestive System,False,Atezolizumab-induced UC-mimicking colitis,GPT,RAND,1.0000,1.0000
+RD-029,Digestive System,False,Atezolizumab-induced UC-mimicking colitis,Gemini,FULL,0.0000,0.0000
+RD-029,Digestive System,False,Atezolizumab-induced UC-mimicking colitis,Gemini,SEL,0.0000,0.0000
+RD-029,Digestive System,False,Atezolizumab-induced UC-mimicking colitis,Gemini,RAND,0.0000,0.0000
+RD-029,Digestive System,False,Atezolizumab-induced UC-mimicking colitis,Claude,FULL,0.0000,0.0000
+RD-029,Digestive System,False,Atezolizumab-induced UC-mimicking colitis,Claude,SEL,0.3333,0.3333
+RD-029,Digestive System,False,Atezolizumab-induced UC-mimicking colitis,Claude,RAND,0.3333,0.3333
+RD-030,Digestive System,True,Follicular Cholangitis,GPT,FULL,1.0000,1.0000
+RD-030,Digestive System,True,Follicular Cholangitis,GPT,SEL,0.6667,0.6667
+RD-030,Digestive System,True,Follicular Cholangitis,GPT,RAND,0.0000,0.0000
+RD-030,Digestive System,True,Follicular Cholangitis,Gemini,FULL,1.0000,1.0000
+RD-030,Digestive System,True,Follicular Cholangitis,Gemini,SEL,0.6667,0.6667
+RD-030,Digestive System,True,Follicular Cholangitis,Gemini,RAND,0.3333,0.3333
+RD-030,Digestive System,True,Follicular Cholangitis,Claude,FULL,1.0000,1.0000
+RD-030,Digestive System,True,Follicular Cholangitis,Claude,SEL,0.0000,0.0000
+RD-030,Digestive System,True,Follicular Cholangitis,Claude,RAND,0.0000,0.0000
+RD-031,Digestive System,False,Hepatocellular adenoma with β-catenin mutation pathway activation,GPT,FULL,1.0000,1.0000
+RD-031,Digestive System,False,Hepatocellular adenoma with β-catenin mutation pathway activation,GPT,SEL,0.0000,0.0000
+RD-031,Digestive System,False,Hepatocellular adenoma with β-catenin mutation pathway activation,GPT,RAND,0.3333,1.0000
+RD-031,Digestive System,False,Hepatocellular adenoma with β-catenin mutation pathway activation,Gemini,FULL,1.0000,1.0000
+RD-031,Digestive System,False,Hepatocellular adenoma with β-catenin mutation pathway activation,Gemini,SEL,1.0000,1.0000
+RD-031,Digestive System,False,Hepatocellular adenoma with β-catenin mutation pathway activation,Gemini,RAND,0.3333,0.3333
+RD-031,Digestive System,False,Hepatocellular adenoma with β-catenin mutation pathway activation,Claude,FULL,1.0000,1.0000
+RD-031,Digestive System,False,Hepatocellular adenoma with β-catenin mutation pathway activation,Claude,SEL,1.0000,1.0000
+RD-031,Digestive System,False,Hepatocellular adenoma with β-catenin mutation pathway activation,Claude,RAND,0.6667,0.6667
+RD-032,"Ear, Nose and Throat",False,Parotid gland MALT lymphoma with extensive amyloid deposition,GPT,FULL,1.0000,1.0000
+RD-032,"Ear, Nose and Throat",False,Parotid gland MALT lymphoma with extensive amyloid deposition,GPT,SEL,1.0000,1.0000
+RD-032,"Ear, Nose and Throat",False,Parotid gland MALT lymphoma with extensive amyloid deposition,GPT,RAND,0.0000,1.0000
+RD-032,"Ear, Nose and Throat",False,Parotid gland MALT lymphoma with extensive amyloid deposition,Gemini,FULL,1.0000,1.0000
+RD-032,"Ear, Nose and Throat",False,Parotid gland MALT lymphoma with extensive amyloid deposition,Gemini,SEL,1.0000,1.0000
+RD-032,"Ear, Nose and Throat",False,Parotid gland MALT lymphoma with extensive amyloid deposition,Gemini,RAND,0.0000,0.3333
+RD-032,"Ear, Nose and Throat",False,Parotid gland MALT lymphoma with extensive amyloid deposition,Claude,FULL,1.0000,1.0000
+RD-032,"Ear, Nose and Throat",False,Parotid gland MALT lymphoma with extensive amyloid deposition,Claude,SEL,1.0000,1.0000
+RD-032,"Ear, Nose and Throat",False,Parotid gland MALT lymphoma with extensive amyloid deposition,Claude,RAND,0.6667,1.0000
+RD-033,"Ear, Nose and Throat",False,"Misplacement of nasogastric tube with oropharyngeal perforation, recurrent pneumothorax, and empyema",GPT,FULL,1.0000,1.0000
+RD-033,"Ear, Nose and Throat",False,"Misplacement of nasogastric tube with oropharyngeal perforation, recurrent pneumothorax, and empyema",GPT,SEL,1.0000,1.0000
+RD-033,"Ear, Nose and Throat",False,"Misplacement of nasogastric tube with oropharyngeal perforation, recurrent pneumothorax, and empyema",GPT,RAND,0.3333,0.3333
+RD-033,"Ear, Nose and Throat",False,"Misplacement of nasogastric tube with oropharyngeal perforation, recurrent pneumothorax, and empyema",Gemini,FULL,0.0000,0.0000
+RD-033,"Ear, Nose and Throat",False,"Misplacement of nasogastric tube with oropharyngeal perforation, recurrent pneumothorax, and empyema",Gemini,SEL,0.0000,0.0000
+RD-033,"Ear, Nose and Throat",False,"Misplacement of nasogastric tube with oropharyngeal perforation, recurrent pneumothorax, and empyema",Gemini,RAND,0.3333,0.3333
+RD-033,"Ear, Nose and Throat",False,"Misplacement of nasogastric tube with oropharyngeal perforation, recurrent pneumothorax, and empyema",Claude,FULL,1.0000,1.0000
+RD-033,"Ear, Nose and Throat",False,"Misplacement of nasogastric tube with oropharyngeal perforation, recurrent pneumothorax, and empyema",Claude,SEL,0.0000,0.0000
+RD-033,"Ear, Nose and Throat",False,"Misplacement of nasogastric tube with oropharyngeal perforation, recurrent pneumothorax, and empyema",Claude,RAND,0.6667,0.6667
+RD-034,Endocrine System,False,Pediatric Adrenocortical Carcinoma (ACC),GPT,FULL,1.0000,1.0000
+RD-034,Endocrine System,False,Pediatric Adrenocortical Carcinoma (ACC),GPT,SEL,1.0000,1.0000
+RD-034,Endocrine System,False,Pediatric Adrenocortical Carcinoma (ACC),GPT,RAND,1.0000,1.0000
+RD-034,Endocrine System,False,Pediatric Adrenocortical Carcinoma (ACC),Gemini,FULL,1.0000,1.0000
+RD-034,Endocrine System,False,Pediatric Adrenocortical Carcinoma (ACC),Gemini,SEL,1.0000,1.0000
+RD-034,Endocrine System,False,Pediatric Adrenocortical Carcinoma (ACC),Gemini,RAND,1.0000,1.0000
+RD-034,Endocrine System,False,Pediatric Adrenocortical Carcinoma (ACC),Claude,FULL,1.0000,1.0000
+RD-034,Endocrine System,False,Pediatric Adrenocortical Carcinoma (ACC),Claude,SEL,1.0000,1.0000
+RD-034,Endocrine System,False,Pediatric Adrenocortical Carcinoma (ACC),Claude,RAND,1.0000,1.0000
+RD-035,"Ear, Nose and Throat",True,"Deep neck cellulitis, myositis, and reactive lymphadenitis secondary to *Rothia dentocariosa*",GPT,FULL,0.6667,1.0000
+RD-035,"Ear, Nose and Throat",True,"Deep neck cellulitis, myositis, and reactive lymphadenitis secondary to *Rothia dentocariosa*",GPT,SEL,1.0000,1.0000
+RD-035,"Ear, Nose and Throat",True,"Deep neck cellulitis, myositis, and reactive lymphadenitis secondary to *Rothia dentocariosa*",GPT,RAND,0.0000,0.0000
+RD-035,"Ear, Nose and Throat",True,"Deep neck cellulitis, myositis, and reactive lymphadenitis secondary to *Rothia dentocariosa*",Gemini,FULL,0.0000,0.0000
+RD-035,"Ear, Nose and Throat",True,"Deep neck cellulitis, myositis, and reactive lymphadenitis secondary to *Rothia dentocariosa*",Gemini,SEL,0.0000,1.0000
+RD-035,"Ear, Nose and Throat",True,"Deep neck cellulitis, myositis, and reactive lymphadenitis secondary to *Rothia dentocariosa*",Gemini,RAND,0.0000,0.0000
+RD-035,"Ear, Nose and Throat",True,"Deep neck cellulitis, myositis, and reactive lymphadenitis secondary to *Rothia dentocariosa*",Claude,FULL,1.0000,1.0000
+RD-035,"Ear, Nose and Throat",True,"Deep neck cellulitis, myositis, and reactive lymphadenitis secondary to *Rothia dentocariosa*",Claude,SEL,1.0000,1.0000
+RD-035,"Ear, Nose and Throat",True,"Deep neck cellulitis, myositis, and reactive lymphadenitis secondary to *Rothia dentocariosa*",Claude,RAND,0.0000,1.0000
+RD-036,Endocrine System,False,Papillary Thyroid Carcinoma and Sarcoidosis,GPT,FULL,0.0000,0.0000
+RD-036,Endocrine System,False,Papillary Thyroid Carcinoma and Sarcoidosis,GPT,SEL,0.0000,0.0000
+RD-036,Endocrine System,False,Papillary Thyroid Carcinoma and Sarcoidosis,GPT,RAND,0.0000,0.0000
+RD-036,Endocrine System,False,Papillary Thyroid Carcinoma and Sarcoidosis,Gemini,FULL,0.0000,0.0000
+RD-036,Endocrine System,False,Papillary Thyroid Carcinoma and Sarcoidosis,Gemini,SEL,0.0000,0.0000
+RD-036,Endocrine System,False,Papillary Thyroid Carcinoma and Sarcoidosis,Gemini,RAND,0.0000,0.0000
+RD-036,Endocrine System,False,Papillary Thyroid Carcinoma and Sarcoidosis,Claude,FULL,1.0000,1.0000
+RD-036,Endocrine System,False,Papillary Thyroid Carcinoma and Sarcoidosis,Claude,SEL,1.0000,1.0000
+RD-036,Endocrine System,False,Papillary Thyroid Carcinoma and Sarcoidosis,Claude,RAND,0.6667,0.6667
+RD-037,"Ear, Nose and Throat",True,Juvenile nasopharyngeal angiofibroma (JNA),GPT,FULL,1.0000,1.0000
+RD-037,"Ear, Nose and Throat",True,Juvenile nasopharyngeal angiofibroma (JNA),GPT,SEL,1.0000,1.0000
+RD-037,"Ear, Nose and Throat",True,Juvenile nasopharyngeal angiofibroma (JNA),GPT,RAND,1.0000,1.0000
+RD-037,"Ear, Nose and Throat",True,Juvenile nasopharyngeal angiofibroma (JNA),Gemini,FULL,1.0000,1.0000
+RD-037,"Ear, Nose and Throat",True,Juvenile nasopharyngeal angiofibroma (JNA),Gemini,SEL,1.0000,1.0000
+RD-037,"Ear, Nose and Throat",True,Juvenile nasopharyngeal angiofibroma (JNA),Gemini,RAND,1.0000,1.0000
+RD-037,"Ear, Nose and Throat",True,Juvenile nasopharyngeal angiofibroma (JNA),Claude,FULL,1.0000,1.0000
+RD-037,"Ear, Nose and Throat",True,Juvenile nasopharyngeal angiofibroma (JNA),Claude,SEL,1.0000,1.0000
+RD-037,"Ear, Nose and Throat",True,Juvenile nasopharyngeal angiofibroma (JNA),Claude,RAND,1.0000,1.0000
+RD-038,Endocrine System,True,Congenital Lipoid Adrenal Hyperplasia (CLAH),GPT,FULL,1.0000,1.0000
+RD-038,Endocrine System,True,Congenital Lipoid Adrenal Hyperplasia (CLAH),GPT,SEL,1.0000,1.0000
+RD-038,Endocrine System,True,Congenital Lipoid Adrenal Hyperplasia (CLAH),GPT,RAND,1.0000,1.0000
+RD-038,Endocrine System,True,Congenital Lipoid Adrenal Hyperplasia (CLAH),Gemini,FULL,1.0000,1.0000
+RD-038,Endocrine System,True,Congenital Lipoid Adrenal Hyperplasia (CLAH),Gemini,SEL,0.0000,1.0000
+RD-038,Endocrine System,True,Congenital Lipoid Adrenal Hyperplasia (CLAH),Gemini,RAND,1.0000,1.0000
+RD-038,Endocrine System,True,Congenital Lipoid Adrenal Hyperplasia (CLAH),Claude,FULL,1.0000,1.0000
+RD-038,Endocrine System,True,Congenital Lipoid Adrenal Hyperplasia (CLAH),Claude,SEL,1.0000,1.0000
+RD-038,Endocrine System,True,Congenital Lipoid Adrenal Hyperplasia (CLAH),Claude,RAND,1.0000,1.0000
+RD-039,Endocrine System,False,Postpartum pituitary apoplexy,GPT,FULL,1.0000,1.0000
+RD-039,Endocrine System,False,Postpartum pituitary apoplexy,GPT,SEL,1.0000,1.0000
+RD-039,Endocrine System,False,Postpartum pituitary apoplexy,GPT,RAND,0.6667,0.6667
+RD-039,Endocrine System,False,Postpartum pituitary apoplexy,Gemini,FULL,1.0000,1.0000
+RD-039,Endocrine System,False,Postpartum pituitary apoplexy,Gemini,SEL,0.3333,0.6667
+RD-039,Endocrine System,False,Postpartum pituitary apoplexy,Gemini,RAND,0.6667,0.6667
+RD-039,Endocrine System,False,Postpartum pituitary apoplexy,Claude,FULL,1.0000,1.0000
+RD-039,Endocrine System,False,Postpartum pituitary apoplexy,Claude,SEL,0.6667,1.0000
+RD-039,Endocrine System,False,Postpartum pituitary apoplexy,Claude,RAND,0.3333,1.0000
+RD-040,Endocrine System,False,Isolated secondary adrenal insufficiency (SAI),GPT,FULL,1.0000,1.0000
+RD-040,Endocrine System,False,Isolated secondary adrenal insufficiency (SAI),GPT,SEL,1.0000,1.0000
+RD-040,Endocrine System,False,Isolated secondary adrenal insufficiency (SAI),GPT,RAND,0.3333,0.6667
+RD-040,Endocrine System,False,Isolated secondary adrenal insufficiency (SAI),Gemini,FULL,1.0000,1.0000
+RD-040,Endocrine System,False,Isolated secondary adrenal insufficiency (SAI),Gemini,SEL,1.0000,1.0000
+RD-040,Endocrine System,False,Isolated secondary adrenal insufficiency (SAI),Gemini,RAND,0.3333,0.3333
+RD-040,Endocrine System,False,Isolated secondary adrenal insufficiency (SAI),Claude,FULL,1.0000,1.0000
+RD-040,Endocrine System,False,Isolated secondary adrenal insufficiency (SAI),Claude,SEL,0.3333,0.3333
+RD-040,Endocrine System,False,Isolated secondary adrenal insufficiency (SAI),Claude,RAND,0.3333,1.0000
+RD-041,Endocrine System,True,Giant ectopic parathyroid adenoma,GPT,FULL,1.0000,1.0000
+RD-041,Endocrine System,True,Giant ectopic parathyroid adenoma,GPT,SEL,1.0000,1.0000
+RD-041,Endocrine System,True,Giant ectopic parathyroid adenoma,GPT,RAND,0.3333,0.3333
+RD-041,Endocrine System,True,Giant ectopic parathyroid adenoma,Gemini,FULL,1.0000,1.0000
+RD-041,Endocrine System,True,Giant ectopic parathyroid adenoma,Gemini,SEL,1.0000,1.0000
+RD-041,Endocrine System,True,Giant ectopic parathyroid adenoma,Gemini,RAND,0.6667,1.0000
+RD-041,Endocrine System,True,Giant ectopic parathyroid adenoma,Claude,FULL,1.0000,1.0000
+RD-041,Endocrine System,True,Giant ectopic parathyroid adenoma,Claude,SEL,1.0000,1.0000
+RD-041,Endocrine System,True,Giant ectopic parathyroid adenoma,Claude,RAND,1.0000,1.0000
+RD-042,Endocrine System,False,Hyperinsulinemic hypoglycemia secondary to heterozygous INSR nonsense mutation,GPT,FULL,0.3333,0.3333
+RD-042,Endocrine System,False,Hyperinsulinemic hypoglycemia secondary to heterozygous INSR nonsense mutation,GPT,SEL,0.3333,0.6667
+RD-042,Endocrine System,False,Hyperinsulinemic hypoglycemia secondary to heterozygous INSR nonsense mutation,GPT,RAND,0.3333,0.3333
+RD-042,Endocrine System,False,Hyperinsulinemic hypoglycemia secondary to heterozygous INSR nonsense mutation,Gemini,FULL,0.3333,0.3333
+RD-042,Endocrine System,False,Hyperinsulinemic hypoglycemia secondary to heterozygous INSR nonsense mutation,Gemini,SEL,0.3333,0.6667
+RD-042,Endocrine System,False,Hyperinsulinemic hypoglycemia secondary to heterozygous INSR nonsense mutation,Gemini,RAND,0.0000,1.0000
+RD-042,Endocrine System,False,Hyperinsulinemic hypoglycemia secondary to heterozygous INSR nonsense mutation,Claude,FULL,1.0000,1.0000
+RD-042,Endocrine System,False,Hyperinsulinemic hypoglycemia secondary to heterozygous INSR nonsense mutation,Claude,SEL,1.0000,1.0000
+RD-042,Endocrine System,False,Hyperinsulinemic hypoglycemia secondary to heterozygous INSR nonsense mutation,Claude,RAND,0.3333,0.3333
+RD-043,Eyes and Vision,False,Bartonella neuroretinitis (cat-scratch disease),GPT,FULL,1.0000,1.0000
+RD-043,Eyes and Vision,False,Bartonella neuroretinitis (cat-scratch disease),GPT,SEL,1.0000,1.0000
+RD-043,Eyes and Vision,False,Bartonella neuroretinitis (cat-scratch disease),GPT,RAND,1.0000,1.0000
+RD-043,Eyes and Vision,False,Bartonella neuroretinitis (cat-scratch disease),Gemini,FULL,1.0000,1.0000
+RD-043,Eyes and Vision,False,Bartonella neuroretinitis (cat-scratch disease),Gemini,SEL,1.0000,1.0000
+RD-043,Eyes and Vision,False,Bartonella neuroretinitis (cat-scratch disease),Gemini,RAND,1.0000,1.0000
+RD-043,Eyes and Vision,False,Bartonella neuroretinitis (cat-scratch disease),Claude,FULL,1.0000,1.0000
+RD-043,Eyes and Vision,False,Bartonella neuroretinitis (cat-scratch disease),Claude,SEL,1.0000,1.0000
+RD-043,Eyes and Vision,False,Bartonella neuroretinitis (cat-scratch disease),Claude,RAND,1.0000,1.0000
+RD-044,Eyes and Vision,False,Congenital right optic nerve colobomatous cyst associated with microphthalmos,GPT,FULL,0.3333,0.6667
+RD-044,Eyes and Vision,False,Congenital right optic nerve colobomatous cyst associated with microphthalmos,GPT,SEL,0.0000,0.0000
+RD-044,Eyes and Vision,False,Congenital right optic nerve colobomatous cyst associated with microphthalmos,GPT,RAND,0.0000,0.0000
+RD-044,Eyes and Vision,False,Congenital right optic nerve colobomatous cyst associated with microphthalmos,Gemini,FULL,1.0000,1.0000
+RD-044,Eyes and Vision,False,Congenital right optic nerve colobomatous cyst associated with microphthalmos,Gemini,SEL,0.0000,0.0000
+RD-044,Eyes and Vision,False,Congenital right optic nerve colobomatous cyst associated with microphthalmos,Gemini,RAND,0.3333,0.3333
+RD-044,Eyes and Vision,False,Congenital right optic nerve colobomatous cyst associated with microphthalmos,Claude,FULL,1.0000,1.0000
+RD-044,Eyes and Vision,False,Congenital right optic nerve colobomatous cyst associated with microphthalmos,Claude,SEL,0.0000,0.0000
+RD-044,Eyes and Vision,False,Congenital right optic nerve colobomatous cyst associated with microphthalmos,Claude,RAND,0.3333,0.3333
+RD-045,Eyes and Vision,False,Parinaud Oculoglandular Syndrome secondary to Cat-Scratch Disease,GPT,FULL,0.6667,1.0000
+RD-045,Eyes and Vision,False,Parinaud Oculoglandular Syndrome secondary to Cat-Scratch Disease,GPT,SEL,0.6667,1.0000
+RD-045,Eyes and Vision,False,Parinaud Oculoglandular Syndrome secondary to Cat-Scratch Disease,GPT,RAND,1.0000,1.0000
+RD-045,Eyes and Vision,False,Parinaud Oculoglandular Syndrome secondary to Cat-Scratch Disease,Gemini,FULL,0.3333,1.0000
+RD-045,Eyes and Vision,False,Parinaud Oculoglandular Syndrome secondary to Cat-Scratch Disease,Gemini,SEL,0.0000,0.0000
+RD-045,Eyes and Vision,False,Parinaud Oculoglandular Syndrome secondary to Cat-Scratch Disease,Gemini,RAND,0.3333,1.0000
+RD-045,Eyes and Vision,False,Parinaud Oculoglandular Syndrome secondary to Cat-Scratch Disease,Claude,FULL,1.0000,1.0000
+RD-045,Eyes and Vision,False,Parinaud Oculoglandular Syndrome secondary to Cat-Scratch Disease,Claude,SEL,1.0000,1.0000
+RD-045,Eyes and Vision,False,Parinaud Oculoglandular Syndrome secondary to Cat-Scratch Disease,Claude,RAND,1.0000,1.0000
+RD-046,Endocrine System,True,Congenital isolated adrenocorticotropic hormone deficiency (CIAD),GPT,FULL,1.0000,1.0000
+RD-046,Endocrine System,True,Congenital isolated adrenocorticotropic hormone deficiency (CIAD),GPT,SEL,1.0000,1.0000
+RD-046,Endocrine System,True,Congenital isolated adrenocorticotropic hormone deficiency (CIAD),GPT,RAND,0.6667,0.6667
+RD-046,Endocrine System,True,Congenital isolated adrenocorticotropic hormone deficiency (CIAD),Gemini,FULL,1.0000,1.0000
+RD-046,Endocrine System,True,Congenital isolated adrenocorticotropic hormone deficiency (CIAD),Gemini,SEL,1.0000,1.0000
+RD-046,Endocrine System,True,Congenital isolated adrenocorticotropic hormone deficiency (CIAD),Gemini,RAND,0.6667,0.6667
+RD-046,Endocrine System,True,Congenital isolated adrenocorticotropic hormone deficiency (CIAD),Claude,FULL,1.0000,1.0000
+RD-046,Endocrine System,True,Congenital isolated adrenocorticotropic hormone deficiency (CIAD),Claude,SEL,1.0000,1.0000
+RD-046,Endocrine System,True,Congenital isolated adrenocorticotropic hormone deficiency (CIAD),Claude,RAND,0.6667,0.6667
+RD-047,Eyes and Vision,False,Granulomatosis with polyangiitis (GPA) with isolated ocular involvement,GPT,FULL,1.0000,1.0000
+RD-047,Eyes and Vision,False,Granulomatosis with polyangiitis (GPA) with isolated ocular involvement,GPT,SEL,1.0000,1.0000
+RD-047,Eyes and Vision,False,Granulomatosis with polyangiitis (GPA) with isolated ocular involvement,GPT,RAND,1.0000,1.0000
+RD-047,Eyes and Vision,False,Granulomatosis with polyangiitis (GPA) with isolated ocular involvement,Gemini,FULL,1.0000,1.0000
+RD-047,Eyes and Vision,False,Granulomatosis with polyangiitis (GPA) with isolated ocular involvement,Gemini,SEL,0.6667,0.6667
+RD-047,Eyes and Vision,False,Granulomatosis with polyangiitis (GPA) with isolated ocular involvement,Gemini,RAND,1.0000,1.0000
+RD-047,Eyes and Vision,False,Granulomatosis with polyangiitis (GPA) with isolated ocular involvement,Claude,FULL,1.0000,1.0000
+RD-047,Eyes and Vision,False,Granulomatosis with polyangiitis (GPA) with isolated ocular involvement,Claude,SEL,0.0000,0.0000
+RD-047,Eyes and Vision,False,Granulomatosis with polyangiitis (GPA) with isolated ocular involvement,Claude,RAND,1.0000,1.0000
+RD-048,Eyes and Vision,True,Retinoblastoma,GPT,FULL,1.0000,1.0000
+RD-048,Eyes and Vision,True,Retinoblastoma,GPT,SEL,1.0000,1.0000
+RD-048,Eyes and Vision,True,Retinoblastoma,GPT,RAND,1.0000,1.0000
+RD-048,Eyes and Vision,True,Retinoblastoma,Gemini,FULL,1.0000,1.0000
+RD-048,Eyes and Vision,True,Retinoblastoma,Gemini,SEL,1.0000,1.0000
+RD-048,Eyes and Vision,True,Retinoblastoma,Gemini,RAND,1.0000,1.0000
+RD-048,Eyes and Vision,True,Retinoblastoma,Claude,FULL,1.0000,1.0000
+RD-048,Eyes and Vision,True,Retinoblastoma,Claude,SEL,1.0000,1.0000
+RD-048,Eyes and Vision,True,Retinoblastoma,Claude,RAND,1.0000,1.0000
+RD-049,Eyes and Vision,False,NF1-associated secondary glaucoma with corneal leukoma,GPT,FULL,0.0000,1.0000
+RD-049,Eyes and Vision,False,NF1-associated secondary glaucoma with corneal leukoma,GPT,SEL,0.0000,1.0000
+RD-049,Eyes and Vision,False,NF1-associated secondary glaucoma with corneal leukoma,GPT,RAND,0.0000,1.0000
+RD-049,Eyes and Vision,False,NF1-associated secondary glaucoma with corneal leukoma,Gemini,FULL,0.0000,0.6667
+RD-049,Eyes and Vision,False,NF1-associated secondary glaucoma with corneal leukoma,Gemini,SEL,0.0000,1.0000
+RD-049,Eyes and Vision,False,NF1-associated secondary glaucoma with corneal leukoma,Gemini,RAND,0.0000,0.0000
+RD-049,Eyes and Vision,False,NF1-associated secondary glaucoma with corneal leukoma,Claude,FULL,1.0000,1.0000
+RD-049,Eyes and Vision,False,NF1-associated secondary glaucoma with corneal leukoma,Claude,SEL,1.0000,1.0000
+RD-049,Eyes and Vision,False,NF1-associated secondary glaucoma with corneal leukoma,Claude,RAND,1.0000,1.0000
+RD-050,Immune System,False,Kikuchi-Fujimoto Disease (KFD),GPT,FULL,1.0000,1.0000
+RD-050,Immune System,False,Kikuchi-Fujimoto Disease (KFD),GPT,SEL,1.0000,1.0000
+RD-050,Immune System,False,Kikuchi-Fujimoto Disease (KFD),GPT,RAND,0.0000,0.0000
+RD-050,Immune System,False,Kikuchi-Fujimoto Disease (KFD),Gemini,FULL,1.0000,1.0000
+RD-050,Immune System,False,Kikuchi-Fujimoto Disease (KFD),Gemini,SEL,1.0000,1.0000
+RD-050,Immune System,False,Kikuchi-Fujimoto Disease (KFD),Gemini,RAND,0.0000,0.3333
+RD-050,Immune System,False,Kikuchi-Fujimoto Disease (KFD),Claude,FULL,0.3333,1.0000
+RD-050,Immune System,False,Kikuchi-Fujimoto Disease (KFD),Claude,SEL,1.0000,1.0000
+RD-050,Immune System,False,Kikuchi-Fujimoto Disease (KFD),Claude,RAND,0.0000,0.0000
+RD-051,Immune System,False,Wiskott-Aldrich Syndrome (WAS),GPT,FULL,1.0000,1.0000
+RD-051,Immune System,False,Wiskott-Aldrich Syndrome (WAS),GPT,SEL,1.0000,1.0000
+RD-051,Immune System,False,Wiskott-Aldrich Syndrome (WAS),GPT,RAND,1.0000,1.0000
+RD-051,Immune System,False,Wiskott-Aldrich Syndrome (WAS),Gemini,FULL,1.0000,1.0000
+RD-051,Immune System,False,Wiskott-Aldrich Syndrome (WAS),Gemini,SEL,1.0000,1.0000
+RD-051,Immune System,False,Wiskott-Aldrich Syndrome (WAS),Gemini,RAND,0.6667,1.0000
+RD-051,Immune System,False,Wiskott-Aldrich Syndrome (WAS),Claude,FULL,1.0000,1.0000
+RD-051,Immune System,False,Wiskott-Aldrich Syndrome (WAS),Claude,SEL,1.0000,1.0000
+RD-051,Immune System,False,Wiskott-Aldrich Syndrome (WAS),Claude,RAND,1.0000,1.0000
+RD-052,Immune System,False,Secondary Hemophagocytic Lymphohistiocytosis (HLH),GPT,FULL,1.0000,1.0000
+RD-052,Immune System,False,Secondary Hemophagocytic Lymphohistiocytosis (HLH),GPT,SEL,1.0000,1.0000
+RD-052,Immune System,False,Secondary Hemophagocytic Lymphohistiocytosis (HLH),GPT,RAND,1.0000,1.0000
+RD-052,Immune System,False,Secondary Hemophagocytic Lymphohistiocytosis (HLH),Gemini,FULL,1.0000,1.0000
+RD-052,Immune System,False,Secondary Hemophagocytic Lymphohistiocytosis (HLH),Gemini,SEL,1.0000,1.0000
+RD-052,Immune System,False,Secondary Hemophagocytic Lymphohistiocytosis (HLH),Gemini,RAND,1.0000,1.0000
+RD-052,Immune System,False,Secondary Hemophagocytic Lymphohistiocytosis (HLH),Claude,FULL,1.0000,1.0000
+RD-052,Immune System,False,Secondary Hemophagocytic Lymphohistiocytosis (HLH),Claude,SEL,1.0000,1.0000
+RD-052,Immune System,False,Secondary Hemophagocytic Lymphohistiocytosis (HLH),Claude,RAND,1.0000,1.0000
+RD-053,Eyes and Vision,True,Adult-Onset Foveomacular Vitelliform Dystrophy (AOFVD) with Exudative Perifoveal Vascular Anomalous Complex (ePVAC),GPT,FULL,0.3333,0.6667
+RD-053,Eyes and Vision,True,Adult-Onset Foveomacular Vitelliform Dystrophy (AOFVD) with Exudative Perifoveal Vascular Anomalous Complex (ePVAC),GPT,SEL,1.0000,1.0000
+RD-053,Eyes and Vision,True,Adult-Onset Foveomacular Vitelliform Dystrophy (AOFVD) with Exudative Perifoveal Vascular Anomalous Complex (ePVAC),GPT,RAND,0.6667,0.6667
+RD-053,Eyes and Vision,True,Adult-Onset Foveomacular Vitelliform Dystrophy (AOFVD) with Exudative Perifoveal Vascular Anomalous Complex (ePVAC),Gemini,FULL,1.0000,1.0000
+RD-053,Eyes and Vision,True,Adult-Onset Foveomacular Vitelliform Dystrophy (AOFVD) with Exudative Perifoveal Vascular Anomalous Complex (ePVAC),Gemini,SEL,0.3333,0.6667
+RD-053,Eyes and Vision,True,Adult-Onset Foveomacular Vitelliform Dystrophy (AOFVD) with Exudative Perifoveal Vascular Anomalous Complex (ePVAC),Gemini,RAND,0.3333,0.6667
+RD-053,Eyes and Vision,True,Adult-Onset Foveomacular Vitelliform Dystrophy (AOFVD) with Exudative Perifoveal Vascular Anomalous Complex (ePVAC),Claude,FULL,0.0000,1.0000
+RD-053,Eyes and Vision,True,Adult-Onset Foveomacular Vitelliform Dystrophy (AOFVD) with Exudative Perifoveal Vascular Anomalous Complex (ePVAC),Claude,SEL,0.3333,0.6667
+RD-053,Eyes and Vision,True,Adult-Onset Foveomacular Vitelliform Dystrophy (AOFVD) with Exudative Perifoveal Vascular Anomalous Complex (ePVAC),Claude,RAND,0.3333,0.6667
+RD-054,Immune System,False,Breast Implant-Associated Anaplastic Large Cell Lymphoma (BIA-ALCL),GPT,FULL,1.0000,1.0000
+RD-054,Immune System,False,Breast Implant-Associated Anaplastic Large Cell Lymphoma (BIA-ALCL),GPT,SEL,1.0000,1.0000
+RD-054,Immune System,False,Breast Implant-Associated Anaplastic Large Cell Lymphoma (BIA-ALCL),GPT,RAND,1.0000,1.0000
+RD-054,Immune System,False,Breast Implant-Associated Anaplastic Large Cell Lymphoma (BIA-ALCL),Gemini,FULL,1.0000,1.0000
+RD-054,Immune System,False,Breast Implant-Associated Anaplastic Large Cell Lymphoma (BIA-ALCL),Gemini,SEL,1.0000,1.0000
+RD-054,Immune System,False,Breast Implant-Associated Anaplastic Large Cell Lymphoma (BIA-ALCL),Gemini,RAND,1.0000,1.0000
+RD-054,Immune System,False,Breast Implant-Associated Anaplastic Large Cell Lymphoma (BIA-ALCL),Claude,FULL,1.0000,1.0000
+RD-054,Immune System,False,Breast Implant-Associated Anaplastic Large Cell Lymphoma (BIA-ALCL),Claude,SEL,1.0000,1.0000
+RD-054,Immune System,False,Breast Implant-Associated Anaplastic Large Cell Lymphoma (BIA-ALCL),Claude,RAND,1.0000,1.0000
+RD-055,Immune System,False,Neonatal Chronic Granulomatous Disease (CGD),GPT,FULL,1.0000,1.0000
+RD-055,Immune System,False,Neonatal Chronic Granulomatous Disease (CGD),GPT,SEL,0.0000,0.0000
+RD-055,Immune System,False,Neonatal Chronic Granulomatous Disease (CGD),GPT,RAND,0.6667,0.6667
+RD-055,Immune System,False,Neonatal Chronic Granulomatous Disease (CGD),Gemini,FULL,1.0000,1.0000
+RD-055,Immune System,False,Neonatal Chronic Granulomatous Disease (CGD),Gemini,SEL,0.0000,0.0000
+RD-055,Immune System,False,Neonatal Chronic Granulomatous Disease (CGD),Gemini,RAND,0.6667,0.6667
+RD-055,Immune System,False,Neonatal Chronic Granulomatous Disease (CGD),Claude,FULL,1.0000,1.0000
+RD-055,Immune System,False,Neonatal Chronic Granulomatous Disease (CGD),Claude,SEL,0.0000,1.0000
+RD-055,Immune System,False,Neonatal Chronic Granulomatous Disease (CGD),Claude,RAND,0.6667,1.0000
+RD-056,Immune System,True,Lymphadenopathic sporotrichosis,GPT,FULL,0.3333,0.3333
+RD-056,Immune System,True,Lymphadenopathic sporotrichosis,GPT,SEL,0.3333,0.3333
+RD-056,Immune System,True,Lymphadenopathic sporotrichosis,GPT,RAND,0.3333,0.3333
+RD-056,Immune System,True,Lymphadenopathic sporotrichosis,Gemini,FULL,1.0000,1.0000
+RD-056,Immune System,True,Lymphadenopathic sporotrichosis,Gemini,SEL,1.0000,1.0000
+RD-056,Immune System,True,Lymphadenopathic sporotrichosis,Gemini,RAND,0.3333,0.3333
+RD-056,Immune System,True,Lymphadenopathic sporotrichosis,Claude,FULL,1.0000,1.0000
+RD-056,Immune System,True,Lymphadenopathic sporotrichosis,Claude,SEL,1.0000,1.0000
+RD-056,Immune System,True,Lymphadenopathic sporotrichosis,Claude,RAND,0.3333,0.3333
+RD-057,Kidneys and Urinary System,False,Unilateral Multicystic Dysplastic Kidney (MCDK),GPT,FULL,1.0000,1.0000
+RD-057,Kidneys and Urinary System,False,Unilateral Multicystic Dysplastic Kidney (MCDK),GPT,SEL,1.0000,1.0000
+RD-057,Kidneys and Urinary System,False,Unilateral Multicystic Dysplastic Kidney (MCDK),GPT,RAND,0.6667,0.6667
+RD-057,Kidneys and Urinary System,False,Unilateral Multicystic Dysplastic Kidney (MCDK),Gemini,FULL,1.0000,1.0000
+RD-057,Kidneys and Urinary System,False,Unilateral Multicystic Dysplastic Kidney (MCDK),Gemini,SEL,1.0000,1.0000
+RD-057,Kidneys and Urinary System,False,Unilateral Multicystic Dysplastic Kidney (MCDK),Gemini,RAND,0.6667,0.6667
+RD-057,Kidneys and Urinary System,False,Unilateral Multicystic Dysplastic Kidney (MCDK),Claude,FULL,1.0000,1.0000
+RD-057,Kidneys and Urinary System,False,Unilateral Multicystic Dysplastic Kidney (MCDK),Claude,SEL,1.0000,1.0000
+RD-057,Kidneys and Urinary System,False,Unilateral Multicystic Dysplastic Kidney (MCDK),Claude,RAND,0.6667,0.6667
+RD-058,Kidneys and Urinary System,False,Peritoneal dialysis catheter-associated infection due to Mycobacterium abscessus,GPT,FULL,1.0000,1.0000
+RD-058,Kidneys and Urinary System,False,Peritoneal dialysis catheter-associated infection due to Mycobacterium abscessus,GPT,SEL,0.6667,0.6667
+RD-058,Kidneys and Urinary System,False,Peritoneal dialysis catheter-associated infection due to Mycobacterium abscessus,GPT,RAND,1.0000,1.0000
+RD-058,Kidneys and Urinary System,False,Peritoneal dialysis catheter-associated infection due to Mycobacterium abscessus,Gemini,FULL,0.0000,0.0000
+RD-058,Kidneys and Urinary System,False,Peritoneal dialysis catheter-associated infection due to Mycobacterium abscessus,Gemini,SEL,0.0000,0.0000
+RD-058,Kidneys and Urinary System,False,Peritoneal dialysis catheter-associated infection due to Mycobacterium abscessus,Gemini,RAND,0.0000,0.0000
+RD-058,Kidneys and Urinary System,False,Peritoneal dialysis catheter-associated infection due to Mycobacterium abscessus,Claude,FULL,1.0000,1.0000
+RD-058,Kidneys and Urinary System,False,Peritoneal dialysis catheter-associated infection due to Mycobacterium abscessus,Claude,SEL,1.0000,1.0000
+RD-058,Kidneys and Urinary System,False,Peritoneal dialysis catheter-associated infection due to Mycobacterium abscessus,Claude,RAND,0.6667,0.6667
+RD-059,Kidneys and Urinary System,False,Malignant Sacrococcygeal Yolk Sac Tumor (Stage 3),GPT,FULL,1.0000,1.0000
+RD-059,Kidneys and Urinary System,False,Malignant Sacrococcygeal Yolk Sac Tumor (Stage 3),GPT,SEL,0.6667,1.0000
+RD-059,Kidneys and Urinary System,False,Malignant Sacrococcygeal Yolk Sac Tumor (Stage 3),GPT,RAND,0.0000,0.6667
+RD-059,Kidneys and Urinary System,False,Malignant Sacrococcygeal Yolk Sac Tumor (Stage 3),Gemini,FULL,1.0000,1.0000
+RD-059,Kidneys and Urinary System,False,Malignant Sacrococcygeal Yolk Sac Tumor (Stage 3),Gemini,SEL,1.0000,1.0000
+RD-059,Kidneys and Urinary System,False,Malignant Sacrococcygeal Yolk Sac Tumor (Stage 3),Gemini,RAND,0.6667,1.0000
+RD-059,Kidneys and Urinary System,False,Malignant Sacrococcygeal Yolk Sac Tumor (Stage 3),Claude,FULL,1.0000,1.0000
+RD-059,Kidneys and Urinary System,False,Malignant Sacrococcygeal Yolk Sac Tumor (Stage 3),Claude,SEL,0.6667,1.0000
+RD-059,Kidneys and Urinary System,False,Malignant Sacrococcygeal Yolk Sac Tumor (Stage 3),Claude,RAND,0.6667,1.0000
+RD-060,Kidneys and Urinary System,False,Intermediate-risk Wilms tumor,GPT,FULL,1.0000,1.0000
+RD-060,Kidneys and Urinary System,False,Intermediate-risk Wilms tumor,GPT,SEL,0.3333,1.0000
+RD-060,Kidneys and Urinary System,False,Intermediate-risk Wilms tumor,GPT,RAND,0.3333,0.3333
+RD-060,Kidneys and Urinary System,False,Intermediate-risk Wilms tumor,Gemini,FULL,1.0000,1.0000
+RD-060,Kidneys and Urinary System,False,Intermediate-risk Wilms tumor,Gemini,SEL,1.0000,1.0000
+RD-060,Kidneys and Urinary System,False,Intermediate-risk Wilms tumor,Gemini,RAND,0.3333,0.3333
+RD-060,Kidneys and Urinary System,False,Intermediate-risk Wilms tumor,Claude,FULL,1.0000,1.0000
+RD-060,Kidneys and Urinary System,False,Intermediate-risk Wilms tumor,Claude,SEL,0.0000,0.0000
+RD-060,Kidneys and Urinary System,False,Intermediate-risk Wilms tumor,Claude,RAND,0.3333,0.3333
+RD-061,Lungs and Breathing,False,Inflammatory Myofibroblastic Tumor (IMT),GPT,FULL,1.0000,1.0000
+RD-061,Lungs and Breathing,False,Inflammatory Myofibroblastic Tumor (IMT),GPT,SEL,1.0000,1.0000
+RD-061,Lungs and Breathing,False,Inflammatory Myofibroblastic Tumor (IMT),GPT,RAND,0.0000,1.0000
+RD-061,Lungs and Breathing,False,Inflammatory Myofibroblastic Tumor (IMT),Gemini,FULL,1.0000,1.0000
+RD-061,Lungs and Breathing,False,Inflammatory Myofibroblastic Tumor (IMT),Gemini,SEL,1.0000,1.0000
+RD-061,Lungs and Breathing,False,Inflammatory Myofibroblastic Tumor (IMT),Gemini,RAND,0.0000,0.3333
+RD-061,Lungs and Breathing,False,Inflammatory Myofibroblastic Tumor (IMT),Claude,FULL,1.0000,1.0000
+RD-061,Lungs and Breathing,False,Inflammatory Myofibroblastic Tumor (IMT),Claude,SEL,1.0000,1.0000
+RD-061,Lungs and Breathing,False,Inflammatory Myofibroblastic Tumor (IMT),Claude,RAND,0.0000,0.3333
+RD-062,Immune System,True,Disseminated Histoplasmosis (DH) in an immunocompetent patient,GPT,FULL,1.0000,1.0000
+RD-062,Immune System,True,Disseminated Histoplasmosis (DH) in an immunocompetent patient,GPT,SEL,1.0000,1.0000
+RD-062,Immune System,True,Disseminated Histoplasmosis (DH) in an immunocompetent patient,GPT,RAND,1.0000,1.0000
+RD-062,Immune System,True,Disseminated Histoplasmosis (DH) in an immunocompetent patient,Gemini,FULL,1.0000,1.0000
+RD-062,Immune System,True,Disseminated Histoplasmosis (DH) in an immunocompetent patient,Gemini,SEL,1.0000,1.0000
+RD-062,Immune System,True,Disseminated Histoplasmosis (DH) in an immunocompetent patient,Gemini,RAND,1.0000,1.0000
+RD-062,Immune System,True,Disseminated Histoplasmosis (DH) in an immunocompetent patient,Claude,FULL,1.0000,1.0000
+RD-062,Immune System,True,Disseminated Histoplasmosis (DH) in an immunocompetent patient,Claude,SEL,1.0000,1.0000
+RD-062,Immune System,True,Disseminated Histoplasmosis (DH) in an immunocompetent patient,Claude,RAND,1.0000,1.0000
+RD-063,Lungs and Breathing,False,Primary Pulmonary Diffuse Large B-Cell Lymphoma (PP-DLBCL),GPT,FULL,1.0000,1.0000
+RD-063,Lungs and Breathing,False,Primary Pulmonary Diffuse Large B-Cell Lymphoma (PP-DLBCL),GPT,SEL,1.0000,1.0000
+RD-063,Lungs and Breathing,False,Primary Pulmonary Diffuse Large B-Cell Lymphoma (PP-DLBCL),GPT,RAND,0.0000,0.0000
+RD-063,Lungs and Breathing,False,Primary Pulmonary Diffuse Large B-Cell Lymphoma (PP-DLBCL),Gemini,FULL,1.0000,1.0000
+RD-063,Lungs and Breathing,False,Primary Pulmonary Diffuse Large B-Cell Lymphoma (PP-DLBCL),Gemini,SEL,1.0000,1.0000
+RD-063,Lungs and Breathing,False,Primary Pulmonary Diffuse Large B-Cell Lymphoma (PP-DLBCL),Gemini,RAND,0.0000,0.0000
+RD-063,Lungs and Breathing,False,Primary Pulmonary Diffuse Large B-Cell Lymphoma (PP-DLBCL),Claude,FULL,0.0000,0.0000
+RD-063,Lungs and Breathing,False,Primary Pulmonary Diffuse Large B-Cell Lymphoma (PP-DLBCL),Claude,SEL,0.3333,0.3333
+RD-063,Lungs and Breathing,False,Primary Pulmonary Diffuse Large B-Cell Lymphoma (PP-DLBCL),Claude,RAND,0.0000,0.0000
+RD-064,Lungs and Breathing,False,Pulmonary hypertension secondary to marginal zone non-Hodgkin's lymphoma,GPT,FULL,0.3333,0.6667
+RD-064,Lungs and Breathing,False,Pulmonary hypertension secondary to marginal zone non-Hodgkin's lymphoma,GPT,SEL,0.0000,0.0000
+RD-064,Lungs and Breathing,False,Pulmonary hypertension secondary to marginal zone non-Hodgkin's lymphoma,GPT,RAND,0.0000,0.0000
+RD-064,Lungs and Breathing,False,Pulmonary hypertension secondary to marginal zone non-Hodgkin's lymphoma,Gemini,FULL,0.0000,0.6667
+RD-064,Lungs and Breathing,False,Pulmonary hypertension secondary to marginal zone non-Hodgkin's lymphoma,Gemini,SEL,0.0000,0.0000
+RD-064,Lungs and Breathing,False,Pulmonary hypertension secondary to marginal zone non-Hodgkin's lymphoma,Gemini,RAND,0.0000,0.0000
+RD-064,Lungs and Breathing,False,Pulmonary hypertension secondary to marginal zone non-Hodgkin's lymphoma,Claude,FULL,1.0000,1.0000
+RD-064,Lungs and Breathing,False,Pulmonary hypertension secondary to marginal zone non-Hodgkin's lymphoma,Claude,SEL,0.3333,0.3333
+RD-064,Lungs and Breathing,False,Pulmonary hypertension secondary to marginal zone non-Hodgkin's lymphoma,Claude,RAND,0.3333,0.3333
+RD-065,Lungs and Breathing,False,Infected intralobar pulmonary sequestration,GPT,FULL,1.0000,1.0000
+RD-065,Lungs and Breathing,False,Infected intralobar pulmonary sequestration,GPT,SEL,1.0000,1.0000
+RD-065,Lungs and Breathing,False,Infected intralobar pulmonary sequestration,GPT,RAND,0.0000,0.0000
+RD-065,Lungs and Breathing,False,Infected intralobar pulmonary sequestration,Gemini,FULL,1.0000,1.0000
+RD-065,Lungs and Breathing,False,Infected intralobar pulmonary sequestration,Gemini,SEL,1.0000,1.0000
+RD-065,Lungs and Breathing,False,Infected intralobar pulmonary sequestration,Gemini,RAND,0.0000,0.0000
+RD-065,Lungs and Breathing,False,Infected intralobar pulmonary sequestration,Claude,FULL,1.0000,1.0000
+RD-065,Lungs and Breathing,False,Infected intralobar pulmonary sequestration,Claude,SEL,1.0000,1.0000
+RD-065,Lungs and Breathing,False,Infected intralobar pulmonary sequestration,Claude,RAND,0.0000,0.0000
+RD-066,Kidneys and Urinary System,True,Infected urachal cyst (type C),GPT,FULL,1.0000,1.0000
+RD-066,Kidneys and Urinary System,True,Infected urachal cyst (type C),GPT,SEL,1.0000,1.0000
+RD-066,Kidneys and Urinary System,True,Infected urachal cyst (type C),GPT,RAND,0.3333,0.3333
+RD-066,Kidneys and Urinary System,True,Infected urachal cyst (type C),Gemini,FULL,1.0000,1.0000
+RD-066,Kidneys and Urinary System,True,Infected urachal cyst (type C),Gemini,SEL,1.0000,1.0000
+RD-066,Kidneys and Urinary System,True,Infected urachal cyst (type C),Gemini,RAND,0.3333,0.3333
+RD-066,Kidneys and Urinary System,True,Infected urachal cyst (type C),Claude,FULL,1.0000,1.0000
+RD-066,Kidneys and Urinary System,True,Infected urachal cyst (type C),Claude,SEL,1.0000,1.0000
+RD-066,Kidneys and Urinary System,True,Infected urachal cyst (type C),Claude,RAND,0.3333,0.3333
+RD-067,Lungs and Breathing,False,"Pulmonary sarcoidosis involving liver, spleen, and peripheral lymph nodes",GPT,FULL,0.6667,1.0000
+RD-067,Lungs and Breathing,False,"Pulmonary sarcoidosis involving liver, spleen, and peripheral lymph nodes",GPT,SEL,1.0000,1.0000
+RD-067,Lungs and Breathing,False,"Pulmonary sarcoidosis involving liver, spleen, and peripheral lymph nodes",GPT,RAND,1.0000,1.0000
+RD-067,Lungs and Breathing,False,"Pulmonary sarcoidosis involving liver, spleen, and peripheral lymph nodes",Gemini,FULL,0.3333,1.0000
+RD-067,Lungs and Breathing,False,"Pulmonary sarcoidosis involving liver, spleen, and peripheral lymph nodes",Gemini,SEL,0.6667,1.0000
+RD-067,Lungs and Breathing,False,"Pulmonary sarcoidosis involving liver, spleen, and peripheral lymph nodes",Gemini,RAND,1.0000,1.0000
+RD-067,Lungs and Breathing,False,"Pulmonary sarcoidosis involving liver, spleen, and peripheral lymph nodes",Claude,FULL,1.0000,1.0000
+RD-067,Lungs and Breathing,False,"Pulmonary sarcoidosis involving liver, spleen, and peripheral lymph nodes",Claude,SEL,1.0000,1.0000
+RD-067,Lungs and Breathing,False,"Pulmonary sarcoidosis involving liver, spleen, and peripheral lymph nodes",Claude,RAND,1.0000,1.0000
+RD-068,Lungs and Breathing,False,Hypersensitivity pneumonitis due to lentil aspiration,GPT,FULL,0.3333,0.6667
+RD-068,Lungs and Breathing,False,Hypersensitivity pneumonitis due to lentil aspiration,GPT,SEL,0.0000,0.0000
+RD-068,Lungs and Breathing,False,Hypersensitivity pneumonitis due to lentil aspiration,GPT,RAND,0.3333,0.3333
+RD-068,Lungs and Breathing,False,Hypersensitivity pneumonitis due to lentil aspiration,Gemini,FULL,0.0000,1.0000
+RD-068,Lungs and Breathing,False,Hypersensitivity pneumonitis due to lentil aspiration,Gemini,SEL,0.0000,0.0000
+RD-068,Lungs and Breathing,False,Hypersensitivity pneumonitis due to lentil aspiration,Gemini,RAND,0.0000,0.0000
+RD-068,Lungs and Breathing,False,Hypersensitivity pneumonitis due to lentil aspiration,Claude,FULL,0.6667,1.0000
+RD-068,Lungs and Breathing,False,Hypersensitivity pneumonitis due to lentil aspiration,Claude,SEL,0.0000,0.0000
+RD-068,Lungs and Breathing,False,Hypersensitivity pneumonitis due to lentil aspiration,Claude,RAND,0.3333,0.3333
+RD-069,Kidneys and Urinary System,True,Chronic Q fever with crescentic glomerulonephritis and non-cirrhotic portal hypertension,GPT,FULL,0.3333,0.3333
+RD-069,Kidneys and Urinary System,True,Chronic Q fever with crescentic glomerulonephritis and non-cirrhotic portal hypertension,GPT,SEL,0.3333,0.3333
+RD-069,Kidneys and Urinary System,True,Chronic Q fever with crescentic glomerulonephritis and non-cirrhotic portal hypertension,GPT,RAND,0.0000,0.0000
+RD-069,Kidneys and Urinary System,True,Chronic Q fever with crescentic glomerulonephritis and non-cirrhotic portal hypertension,Gemini,FULL,1.0000,1.0000
+RD-069,Kidneys and Urinary System,True,Chronic Q fever with crescentic glomerulonephritis and non-cirrhotic portal hypertension,Gemini,SEL,0.0000,0.3333
+RD-069,Kidneys and Urinary System,True,Chronic Q fever with crescentic glomerulonephritis and non-cirrhotic portal hypertension,Gemini,RAND,0.0000,0.0000
+RD-069,Kidneys and Urinary System,True,Chronic Q fever with crescentic glomerulonephritis and non-cirrhotic portal hypertension,Claude,FULL,1.0000,1.0000
+RD-069,Kidneys and Urinary System,True,Chronic Q fever with crescentic glomerulonephritis and non-cirrhotic portal hypertension,Claude,SEL,0.6667,1.0000
+RD-069,Kidneys and Urinary System,True,Chronic Q fever with crescentic glomerulonephritis and non-cirrhotic portal hypertension,Claude,RAND,0.0000,0.0000
+RD-070,Kidneys and Urinary System,True,Disseminated Ureaplasma urealyticum pyelonephritis with abscesses,GPT,FULL,1.0000,1.0000
+RD-070,Kidneys and Urinary System,True,Disseminated Ureaplasma urealyticum pyelonephritis with abscesses,GPT,SEL,1.0000,1.0000
+RD-070,Kidneys and Urinary System,True,Disseminated Ureaplasma urealyticum pyelonephritis with abscesses,GPT,RAND,0.0000,0.0000
+RD-070,Kidneys and Urinary System,True,Disseminated Ureaplasma urealyticum pyelonephritis with abscesses,Gemini,FULL,1.0000,1.0000
+RD-070,Kidneys and Urinary System,True,Disseminated Ureaplasma urealyticum pyelonephritis with abscesses,Gemini,SEL,0.3333,0.3333
+RD-070,Kidneys and Urinary System,True,Disseminated Ureaplasma urealyticum pyelonephritis with abscesses,Gemini,RAND,0.3333,0.3333
+RD-070,Kidneys and Urinary System,True,Disseminated Ureaplasma urealyticum pyelonephritis with abscesses,Claude,FULL,1.0000,1.0000
+RD-070,Kidneys and Urinary System,True,Disseminated Ureaplasma urealyticum pyelonephritis with abscesses,Claude,SEL,1.0000,1.0000
+RD-070,Kidneys and Urinary System,True,Disseminated Ureaplasma urealyticum pyelonephritis with abscesses,Claude,RAND,0.0000,0.0000
+RD-071,Male Reproductive System,False,Zinner Syndrome,GPT,FULL,1.0000,1.0000
+RD-071,Male Reproductive System,False,Zinner Syndrome,GPT,SEL,0.6667,1.0000
+RD-071,Male Reproductive System,False,Zinner Syndrome,GPT,RAND,1.0000,1.0000
+RD-071,Male Reproductive System,False,Zinner Syndrome,Gemini,FULL,1.0000,1.0000
+RD-071,Male Reproductive System,False,Zinner Syndrome,Gemini,SEL,1.0000,1.0000
+RD-071,Male Reproductive System,False,Zinner Syndrome,Gemini,RAND,1.0000,1.0000
+RD-071,Male Reproductive System,False,Zinner Syndrome,Claude,FULL,1.0000,1.0000
+RD-071,Male Reproductive System,False,Zinner Syndrome,Claude,SEL,0.6667,0.6667
+RD-071,Male Reproductive System,False,Zinner Syndrome,Claude,RAND,1.0000,1.0000
+RD-072,Male Reproductive System,False,"47,XXY Klinefelter Syndrome",GPT,FULL,1.0000,1.0000
+RD-072,Male Reproductive System,False,"47,XXY Klinefelter Syndrome",GPT,SEL,1.0000,1.0000
+RD-072,Male Reproductive System,False,"47,XXY Klinefelter Syndrome",GPT,RAND,0.3333,0.3333
+RD-072,Male Reproductive System,False,"47,XXY Klinefelter Syndrome",Gemini,FULL,1.0000,1.0000
+RD-072,Male Reproductive System,False,"47,XXY Klinefelter Syndrome",Gemini,SEL,1.0000,1.0000
+RD-072,Male Reproductive System,False,"47,XXY Klinefelter Syndrome",Gemini,RAND,0.3333,0.3333
+RD-072,Male Reproductive System,False,"47,XXY Klinefelter Syndrome",Claude,FULL,1.0000,1.0000
+RD-072,Male Reproductive System,False,"47,XXY Klinefelter Syndrome",Claude,SEL,1.0000,1.0000
+RD-072,Male Reproductive System,False,"47,XXY Klinefelter Syndrome",Claude,RAND,0.3333,0.3333
+RD-073,Male Reproductive System,False,Polyarteritis Nodosa (PAN),GPT,FULL,1.0000,1.0000
+RD-073,Male Reproductive System,False,Polyarteritis Nodosa (PAN),GPT,SEL,1.0000,1.0000
+RD-073,Male Reproductive System,False,Polyarteritis Nodosa (PAN),GPT,RAND,1.0000,1.0000
+RD-073,Male Reproductive System,False,Polyarteritis Nodosa (PAN),Gemini,FULL,1.0000,1.0000
+RD-073,Male Reproductive System,False,Polyarteritis Nodosa (PAN),Gemini,SEL,1.0000,1.0000
+RD-073,Male Reproductive System,False,Polyarteritis Nodosa (PAN),Gemini,RAND,1.0000,1.0000
+RD-073,Male Reproductive System,False,Polyarteritis Nodosa (PAN),Claude,FULL,1.0000,1.0000
+RD-073,Male Reproductive System,False,Polyarteritis Nodosa (PAN),Claude,SEL,1.0000,1.0000
+RD-073,Male Reproductive System,False,Polyarteritis Nodosa (PAN),Claude,RAND,1.0000,1.0000
+RD-074,Male Reproductive System,False,Solitary fibrous tumor of the prostate and low-grade acinar prostatic adenocarcinoma,GPT,FULL,0.0000,0.0000
+RD-074,Male Reproductive System,False,Solitary fibrous tumor of the prostate and low-grade acinar prostatic adenocarcinoma,GPT,SEL,0.0000,0.0000
+RD-074,Male Reproductive System,False,Solitary fibrous tumor of the prostate and low-grade acinar prostatic adenocarcinoma,GPT,RAND,0.0000,0.3333
+RD-074,Male Reproductive System,False,Solitary fibrous tumor of the prostate and low-grade acinar prostatic adenocarcinoma,Gemini,FULL,0.0000,0.0000
+RD-074,Male Reproductive System,False,Solitary fibrous tumor of the prostate and low-grade acinar prostatic adenocarcinoma,Gemini,SEL,0.0000,0.0000
+RD-074,Male Reproductive System,False,Solitary fibrous tumor of the prostate and low-grade acinar prostatic adenocarcinoma,Gemini,RAND,0.0000,0.0000
+RD-074,Male Reproductive System,False,Solitary fibrous tumor of the prostate and low-grade acinar prostatic adenocarcinoma,Claude,FULL,0.0000,0.0000
+RD-074,Male Reproductive System,False,Solitary fibrous tumor of the prostate and low-grade acinar prostatic adenocarcinoma,Claude,SEL,1.0000,1.0000
+RD-074,Male Reproductive System,False,Solitary fibrous tumor of the prostate and low-grade acinar prostatic adenocarcinoma,Claude,RAND,0.3333,0.3333
+RD-075,Lungs and Breathing,True,Primary Extraskeletal Ewing Sarcoma of the lung,GPT,FULL,1.0000,1.0000
+RD-075,Lungs and Breathing,True,Primary Extraskeletal Ewing Sarcoma of the lung,GPT,SEL,0.6667,0.6667
+RD-075,Lungs and Breathing,True,Primary Extraskeletal Ewing Sarcoma of the lung,GPT,RAND,0.3333,0.3333
+RD-075,Lungs and Breathing,True,Primary Extraskeletal Ewing Sarcoma of the lung,Gemini,FULL,1.0000,1.0000
+RD-075,Lungs and Breathing,True,Primary Extraskeletal Ewing Sarcoma of the lung,Gemini,SEL,1.0000,1.0000
+RD-075,Lungs and Breathing,True,Primary Extraskeletal Ewing Sarcoma of the lung,Gemini,RAND,0.3333,0.3333
+RD-075,Lungs and Breathing,True,Primary Extraskeletal Ewing Sarcoma of the lung,Claude,FULL,1.0000,1.0000
+RD-075,Lungs and Breathing,True,Primary Extraskeletal Ewing Sarcoma of the lung,Claude,SEL,1.0000,1.0000
+RD-075,Lungs and Breathing,True,Primary Extraskeletal Ewing Sarcoma of the lung,Claude,RAND,0.0000,0.0000
+RD-076,Male Reproductive System,False,Hematometrocolpos secondary to middle and distal vaginal atresia,GPT,FULL,0.3333,0.3333
+RD-076,Male Reproductive System,False,Hematometrocolpos secondary to middle and distal vaginal atresia,GPT,SEL,0.0000,0.0000
+RD-076,Male Reproductive System,False,Hematometrocolpos secondary to middle and distal vaginal atresia,GPT,RAND,0.0000,0.0000
+RD-076,Male Reproductive System,False,Hematometrocolpos secondary to middle and distal vaginal atresia,Gemini,FULL,0.0000,0.0000
+RD-076,Male Reproductive System,False,Hematometrocolpos secondary to middle and distal vaginal atresia,Gemini,SEL,0.0000,0.0000
+RD-076,Male Reproductive System,False,Hematometrocolpos secondary to middle and distal vaginal atresia,Gemini,RAND,0.0000,0.0000
+RD-076,Male Reproductive System,False,Hematometrocolpos secondary to middle and distal vaginal atresia,Claude,FULL,1.0000,1.0000
+RD-076,Male Reproductive System,False,Hematometrocolpos secondary to middle and distal vaginal atresia,Claude,SEL,0.0000,0.0000
+RD-076,Male Reproductive System,False,Hematometrocolpos secondary to middle and distal vaginal atresia,Claude,RAND,0.0000,0.0000
+RD-077,Male Reproductive System,False,Transverse Testicular Ectopia (Type 1),GPT,FULL,1.0000,1.0000
+RD-077,Male Reproductive System,False,Transverse Testicular Ectopia (Type 1),GPT,SEL,1.0000,1.0000
+RD-077,Male Reproductive System,False,Transverse Testicular Ectopia (Type 1),GPT,RAND,1.0000,1.0000
+RD-077,Male Reproductive System,False,Transverse Testicular Ectopia (Type 1),Gemini,FULL,1.0000,1.0000
+RD-077,Male Reproductive System,False,Transverse Testicular Ectopia (Type 1),Gemini,SEL,1.0000,1.0000
+RD-077,Male Reproductive System,False,Transverse Testicular Ectopia (Type 1),Gemini,RAND,1.0000,1.0000
+RD-077,Male Reproductive System,False,Transverse Testicular Ectopia (Type 1),Claude,FULL,1.0000,1.0000
+RD-077,Male Reproductive System,False,Transverse Testicular Ectopia (Type 1),Claude,SEL,1.0000,1.0000
+RD-077,Male Reproductive System,False,Transverse Testicular Ectopia (Type 1),Claude,RAND,1.0000,1.0000
+RD-078,Mouth and Teeth,False,Dentinogenesis Imperfecta Type II (DGI-II),GPT,FULL,1.0000,1.0000
+RD-078,Mouth and Teeth,False,Dentinogenesis Imperfecta Type II (DGI-II),GPT,SEL,1.0000,1.0000
+RD-078,Mouth and Teeth,False,Dentinogenesis Imperfecta Type II (DGI-II),GPT,RAND,1.0000,1.0000
+RD-078,Mouth and Teeth,False,Dentinogenesis Imperfecta Type II (DGI-II),Gemini,FULL,1.0000,1.0000
+RD-078,Mouth and Teeth,False,Dentinogenesis Imperfecta Type II (DGI-II),Gemini,SEL,1.0000,1.0000
+RD-078,Mouth and Teeth,False,Dentinogenesis Imperfecta Type II (DGI-II),Gemini,RAND,1.0000,1.0000
+RD-078,Mouth and Teeth,False,Dentinogenesis Imperfecta Type II (DGI-II),Claude,FULL,1.0000,1.0000
+RD-078,Mouth and Teeth,False,Dentinogenesis Imperfecta Type II (DGI-II),Claude,SEL,1.0000,1.0000
+RD-078,Mouth and Teeth,False,Dentinogenesis Imperfecta Type II (DGI-II),Claude,RAND,1.0000,1.0000
+RD-079,Mouth and Teeth,False,Moderately Advanced Local Oral Squamous Cell Carcinoma (T4aN0M0),GPT,FULL,1.0000,1.0000
+RD-079,Mouth and Teeth,False,Moderately Advanced Local Oral Squamous Cell Carcinoma (T4aN0M0),GPT,SEL,1.0000,1.0000
+RD-079,Mouth and Teeth,False,Moderately Advanced Local Oral Squamous Cell Carcinoma (T4aN0M0),GPT,RAND,1.0000,1.0000
+RD-079,Mouth and Teeth,False,Moderately Advanced Local Oral Squamous Cell Carcinoma (T4aN0M0),Gemini,FULL,1.0000,1.0000
+RD-079,Mouth and Teeth,False,Moderately Advanced Local Oral Squamous Cell Carcinoma (T4aN0M0),Gemini,SEL,1.0000,1.0000
+RD-079,Mouth and Teeth,False,Moderately Advanced Local Oral Squamous Cell Carcinoma (T4aN0M0),Gemini,RAND,0.6667,1.0000
+RD-079,Mouth and Teeth,False,Moderately Advanced Local Oral Squamous Cell Carcinoma (T4aN0M0),Claude,FULL,1.0000,1.0000
+RD-079,Mouth and Teeth,False,Moderately Advanced Local Oral Squamous Cell Carcinoma (T4aN0M0),Claude,SEL,1.0000,1.0000
+RD-079,Mouth and Teeth,False,Moderately Advanced Local Oral Squamous Cell Carcinoma (T4aN0M0),Claude,RAND,1.0000,1.0000
+RD-080,"Skin, Hair and Nails",False,Yellow Nail Syndrome (YNS) complicated by Nocardia cyriacigeorgica pulmonary infection,GPT,FULL,1.0000,1.0000
+RD-080,"Skin, Hair and Nails",False,Yellow Nail Syndrome (YNS) complicated by Nocardia cyriacigeorgica pulmonary infection,GPT,SEL,1.0000,1.0000
+RD-080,"Skin, Hair and Nails",False,Yellow Nail Syndrome (YNS) complicated by Nocardia cyriacigeorgica pulmonary infection,GPT,RAND,0.6667,0.6667
+RD-080,"Skin, Hair and Nails",False,Yellow Nail Syndrome (YNS) complicated by Nocardia cyriacigeorgica pulmonary infection,Gemini,FULL,1.0000,1.0000
+RD-080,"Skin, Hair and Nails",False,Yellow Nail Syndrome (YNS) complicated by Nocardia cyriacigeorgica pulmonary infection,Gemini,SEL,0.6667,0.6667
+RD-080,"Skin, Hair and Nails",False,Yellow Nail Syndrome (YNS) complicated by Nocardia cyriacigeorgica pulmonary infection,Gemini,RAND,0.6667,0.6667
+RD-080,"Skin, Hair and Nails",False,Yellow Nail Syndrome (YNS) complicated by Nocardia cyriacigeorgica pulmonary infection,Claude,FULL,0.6667,1.0000
+RD-080,"Skin, Hair and Nails",False,Yellow Nail Syndrome (YNS) complicated by Nocardia cyriacigeorgica pulmonary infection,Claude,SEL,0.0000,0.6667
+RD-080,"Skin, Hair and Nails",False,Yellow Nail Syndrome (YNS) complicated by Nocardia cyriacigeorgica pulmonary infection,Claude,RAND,0.6667,0.6667
+RD-081,Lungs and Breathing,True,Pulmonary mucormycosis,GPT,FULL,1.0000,1.0000
+RD-081,Lungs and Breathing,True,Pulmonary mucormycosis,GPT,SEL,1.0000,1.0000
+RD-081,Lungs and Breathing,True,Pulmonary mucormycosis,GPT,RAND,1.0000,1.0000
+RD-081,Lungs and Breathing,True,Pulmonary mucormycosis,Gemini,FULL,1.0000,1.0000
+RD-081,Lungs and Breathing,True,Pulmonary mucormycosis,Gemini,SEL,1.0000,1.0000
+RD-081,Lungs and Breathing,True,Pulmonary mucormycosis,Gemini,RAND,1.0000,1.0000
+RD-081,Lungs and Breathing,True,Pulmonary mucormycosis,Claude,FULL,1.0000,1.0000
+RD-081,Lungs and Breathing,True,Pulmonary mucormycosis,Claude,SEL,1.0000,1.0000
+RD-081,Lungs and Breathing,True,Pulmonary mucormycosis,Claude,RAND,1.0000,1.0000
+RD-082,Male Reproductive System,True,"Complete Androgen Insensitivity Syndrome (CAIS) due to a novel AR gene variant (c.2108C>A, p.Ser703Tyr)",GPT,FULL,0.6667,1.0000
+RD-082,Male Reproductive System,True,"Complete Androgen Insensitivity Syndrome (CAIS) due to a novel AR gene variant (c.2108C>A, p.Ser703Tyr)",GPT,SEL,1.0000,1.0000
+RD-082,Male Reproductive System,True,"Complete Androgen Insensitivity Syndrome (CAIS) due to a novel AR gene variant (c.2108C>A, p.Ser703Tyr)",GPT,RAND,1.0000,1.0000
+RD-082,Male Reproductive System,True,"Complete Androgen Insensitivity Syndrome (CAIS) due to a novel AR gene variant (c.2108C>A, p.Ser703Tyr)",Gemini,FULL,1.0000,1.0000
+RD-082,Male Reproductive System,True,"Complete Androgen Insensitivity Syndrome (CAIS) due to a novel AR gene variant (c.2108C>A, p.Ser703Tyr)",Gemini,SEL,1.0000,1.0000
+RD-082,Male Reproductive System,True,"Complete Androgen Insensitivity Syndrome (CAIS) due to a novel AR gene variant (c.2108C>A, p.Ser703Tyr)",Gemini,RAND,1.0000,1.0000
+RD-082,Male Reproductive System,True,"Complete Androgen Insensitivity Syndrome (CAIS) due to a novel AR gene variant (c.2108C>A, p.Ser703Tyr)",Claude,FULL,1.0000,1.0000
+RD-082,Male Reproductive System,True,"Complete Androgen Insensitivity Syndrome (CAIS) due to a novel AR gene variant (c.2108C>A, p.Ser703Tyr)",Claude,SEL,1.0000,1.0000
+RD-082,Male Reproductive System,True,"Complete Androgen Insensitivity Syndrome (CAIS) due to a novel AR gene variant (c.2108C>A, p.Ser703Tyr)",Claude,RAND,1.0000,1.0000
+RD-083,"Skin, Hair and Nails",False,Kabuki syndrome,GPT,FULL,1.0000,1.0000
+RD-083,"Skin, Hair and Nails",False,Kabuki syndrome,GPT,SEL,1.0000,1.0000
+RD-083,"Skin, Hair and Nails",False,Kabuki syndrome,GPT,RAND,0.0000,0.0000
+RD-083,"Skin, Hair and Nails",False,Kabuki syndrome,Gemini,FULL,1.0000,1.0000
+RD-083,"Skin, Hair and Nails",False,Kabuki syndrome,Gemini,SEL,0.0000,0.0000
+RD-083,"Skin, Hair and Nails",False,Kabuki syndrome,Gemini,RAND,0.0000,0.0000
+RD-083,"Skin, Hair and Nails",False,Kabuki syndrome,Claude,FULL,1.0000,1.0000
+RD-083,"Skin, Hair and Nails",False,Kabuki syndrome,Claude,SEL,1.0000,1.0000
+RD-083,"Skin, Hair and Nails",False,Kabuki syndrome,Claude,RAND,0.0000,0.0000
+RD-084,"Skin, Hair and Nails",False,Undifferentiated Pleomorphic Sarcoma (UPS) with associated Reactive Eccrine Syringofibroadenoma,GPT,FULL,0.0000,0.3333
+RD-084,"Skin, Hair and Nails",False,Undifferentiated Pleomorphic Sarcoma (UPS) with associated Reactive Eccrine Syringofibroadenoma,GPT,SEL,0.0000,0.0000
+RD-084,"Skin, Hair and Nails",False,Undifferentiated Pleomorphic Sarcoma (UPS) with associated Reactive Eccrine Syringofibroadenoma,GPT,RAND,0.0000,0.0000
+RD-084,"Skin, Hair and Nails",False,Undifferentiated Pleomorphic Sarcoma (UPS) with associated Reactive Eccrine Syringofibroadenoma,Gemini,FULL,0.6667,1.0000
+RD-084,"Skin, Hair and Nails",False,Undifferentiated Pleomorphic Sarcoma (UPS) with associated Reactive Eccrine Syringofibroadenoma,Gemini,SEL,0.0000,1.0000
+RD-084,"Skin, Hair and Nails",False,Undifferentiated Pleomorphic Sarcoma (UPS) with associated Reactive Eccrine Syringofibroadenoma,Gemini,RAND,0.0000,1.0000
+RD-084,"Skin, Hair and Nails",False,Undifferentiated Pleomorphic Sarcoma (UPS) with associated Reactive Eccrine Syringofibroadenoma,Claude,FULL,1.0000,1.0000
+RD-084,"Skin, Hair and Nails",False,Undifferentiated Pleomorphic Sarcoma (UPS) with associated Reactive Eccrine Syringofibroadenoma,Claude,SEL,1.0000,1.0000
+RD-084,"Skin, Hair and Nails",False,Undifferentiated Pleomorphic Sarcoma (UPS) with associated Reactive Eccrine Syringofibroadenoma,Claude,RAND,1.0000,1.0000
+RD-085,"Skin, Hair and Nails",False,Angiomatoid Fibrous Histiocytoma (AFH),GPT,FULL,0.0000,0.0000
+RD-085,"Skin, Hair and Nails",False,Angiomatoid Fibrous Histiocytoma (AFH),GPT,SEL,0.0000,0.0000
+RD-085,"Skin, Hair and Nails",False,Angiomatoid Fibrous Histiocytoma (AFH),GPT,RAND,0.0000,0.0000
+RD-085,"Skin, Hair and Nails",False,Angiomatoid Fibrous Histiocytoma (AFH),Gemini,FULL,0.0000,0.0000
+RD-085,"Skin, Hair and Nails",False,Angiomatoid Fibrous Histiocytoma (AFH),Gemini,SEL,0.0000,0.0000
+RD-085,"Skin, Hair and Nails",False,Angiomatoid Fibrous Histiocytoma (AFH),Gemini,RAND,0.0000,0.0000
+RD-085,"Skin, Hair and Nails",False,Angiomatoid Fibrous Histiocytoma (AFH),Claude,FULL,0.0000,0.0000
+RD-085,"Skin, Hair and Nails",False,Angiomatoid Fibrous Histiocytoma (AFH),Claude,SEL,0.0000,0.0000
+RD-085,"Skin, Hair and Nails",False,Angiomatoid Fibrous Histiocytoma (AFH),Claude,RAND,0.0000,0.0000
+RD-086,Male Reproductive System,True,BCG-induced granulomatous epididymo-orchitis,GPT,FULL,1.0000,1.0000
+RD-086,Male Reproductive System,True,BCG-induced granulomatous epididymo-orchitis,GPT,SEL,1.0000,1.0000
+RD-086,Male Reproductive System,True,BCG-induced granulomatous epididymo-orchitis,GPT,RAND,1.0000,1.0000
+RD-086,Male Reproductive System,True,BCG-induced granulomatous epididymo-orchitis,Gemini,FULL,1.0000,1.0000
+RD-086,Male Reproductive System,True,BCG-induced granulomatous epididymo-orchitis,Gemini,SEL,1.0000,1.0000
+RD-086,Male Reproductive System,True,BCG-induced granulomatous epididymo-orchitis,Gemini,RAND,1.0000,1.0000
+RD-086,Male Reproductive System,True,BCG-induced granulomatous epididymo-orchitis,Claude,FULL,1.0000,1.0000
+RD-086,Male Reproductive System,True,BCG-induced granulomatous epididymo-orchitis,Claude,SEL,1.0000,1.0000
+RD-086,Male Reproductive System,True,BCG-induced granulomatous epididymo-orchitis,Claude,RAND,1.0000,1.0000
+RD-087,"Skin, Hair and Nails",False,Myeloid leukemia cutis (aleukemic cutis),GPT,FULL,1.0000,1.0000
+RD-087,"Skin, Hair and Nails",False,Myeloid leukemia cutis (aleukemic cutis),GPT,SEL,0.0000,0.0000
+RD-087,"Skin, Hair and Nails",False,Myeloid leukemia cutis (aleukemic cutis),GPT,RAND,0.0000,0.0000
+RD-087,"Skin, Hair and Nails",False,Myeloid leukemia cutis (aleukemic cutis),Gemini,FULL,0.6667,1.0000
+RD-087,"Skin, Hair and Nails",False,Myeloid leukemia cutis (aleukemic cutis),Gemini,SEL,1.0000,1.0000
+RD-087,"Skin, Hair and Nails",False,Myeloid leukemia cutis (aleukemic cutis),Gemini,RAND,0.0000,0.0000
+RD-087,"Skin, Hair and Nails",False,Myeloid leukemia cutis (aleukemic cutis),Claude,FULL,1.0000,1.0000
+RD-087,"Skin, Hair and Nails",False,Myeloid leukemia cutis (aleukemic cutis),Claude,SEL,0.3333,0.3333
+RD-087,"Skin, Hair and Nails",False,Myeloid leukemia cutis (aleukemic cutis),Claude,RAND,0.3333,1.0000
+RD-088,"Skin, Hair and Nails",False,Lepromatous Leprosy with Lucio’s Phenomenon,GPT,FULL,1.0000,1.0000
+RD-088,"Skin, Hair and Nails",False,Lepromatous Leprosy with Lucio’s Phenomenon,GPT,SEL,1.0000,1.0000
+RD-088,"Skin, Hair and Nails",False,Lepromatous Leprosy with Lucio’s Phenomenon,GPT,RAND,1.0000,1.0000
+RD-088,"Skin, Hair and Nails",False,Lepromatous Leprosy with Lucio’s Phenomenon,Gemini,FULL,0.0000,1.0000
+RD-088,"Skin, Hair and Nails",False,Lepromatous Leprosy with Lucio’s Phenomenon,Gemini,SEL,0.0000,1.0000
+RD-088,"Skin, Hair and Nails",False,Lepromatous Leprosy with Lucio’s Phenomenon,Gemini,RAND,0.0000,1.0000
+RD-088,"Skin, Hair and Nails",False,Lepromatous Leprosy with Lucio’s Phenomenon,Claude,FULL,1.0000,1.0000
+RD-088,"Skin, Hair and Nails",False,Lepromatous Leprosy with Lucio’s Phenomenon,Claude,SEL,1.0000,1.0000
+RD-088,"Skin, Hair and Nails",False,Lepromatous Leprosy with Lucio’s Phenomenon,Claude,RAND,1.0000,1.0000
+RD-089,Unclassified,False,Hypertrophic Cardiomyopathy (HCM),GPT,FULL,1.0000,1.0000
+RD-089,Unclassified,False,Hypertrophic Cardiomyopathy (HCM),GPT,SEL,1.0000,1.0000
+RD-089,Unclassified,False,Hypertrophic Cardiomyopathy (HCM),GPT,RAND,0.6667,1.0000
+RD-089,Unclassified,False,Hypertrophic Cardiomyopathy (HCM),Gemini,FULL,1.0000,1.0000
+RD-089,Unclassified,False,Hypertrophic Cardiomyopathy (HCM),Gemini,SEL,1.0000,1.0000
+RD-089,Unclassified,False,Hypertrophic Cardiomyopathy (HCM),Gemini,RAND,1.0000,1.0000
+RD-089,Unclassified,False,Hypertrophic Cardiomyopathy (HCM),Claude,FULL,1.0000,1.0000
+RD-089,Unclassified,False,Hypertrophic Cardiomyopathy (HCM),Claude,SEL,1.0000,1.0000
+RD-089,Unclassified,False,Hypertrophic Cardiomyopathy (HCM),Claude,RAND,1.0000,1.0000
+RD-090,Mouth and Teeth,True,Idiopathic Gingival Fibromatosis (IGF),GPT,FULL,1.0000,1.0000
+RD-090,Mouth and Teeth,True,Idiopathic Gingival Fibromatosis (IGF),GPT,SEL,1.0000,1.0000
+RD-090,Mouth and Teeth,True,Idiopathic Gingival Fibromatosis (IGF),GPT,RAND,1.0000,1.0000
+RD-090,Mouth and Teeth,True,Idiopathic Gingival Fibromatosis (IGF),Gemini,FULL,1.0000,1.0000
+RD-090,Mouth and Teeth,True,Idiopathic Gingival Fibromatosis (IGF),Gemini,SEL,1.0000,1.0000
+RD-090,Mouth and Teeth,True,Idiopathic Gingival Fibromatosis (IGF),Gemini,RAND,1.0000,1.0000
+RD-090,Mouth and Teeth,True,Idiopathic Gingival Fibromatosis (IGF),Claude,FULL,1.0000,1.0000
+RD-090,Mouth and Teeth,True,Idiopathic Gingival Fibromatosis (IGF),Claude,SEL,1.0000,1.0000
+RD-090,Mouth and Teeth,True,Idiopathic Gingival Fibromatosis (IGF),Claude,RAND,0.6667,0.6667
+RD-091,Unclassified,False,"Low-grade uterine adenosarcoma (UA), stage IA (pT1aNxM0)",GPT,FULL,1.0000,1.0000
+RD-091,Unclassified,False,"Low-grade uterine adenosarcoma (UA), stage IA (pT1aNxM0)",GPT,SEL,0.6667,0.6667
+RD-091,Unclassified,False,"Low-grade uterine adenosarcoma (UA), stage IA (pT1aNxM0)",GPT,RAND,0.6667,0.6667
+RD-091,Unclassified,False,"Low-grade uterine adenosarcoma (UA), stage IA (pT1aNxM0)",Gemini,FULL,0.6667,0.6667
+RD-091,Unclassified,False,"Low-grade uterine adenosarcoma (UA), stage IA (pT1aNxM0)",Gemini,SEL,0.6667,0.6667
+RD-091,Unclassified,False,"Low-grade uterine adenosarcoma (UA), stage IA (pT1aNxM0)",Gemini,RAND,0.6667,1.0000
+RD-091,Unclassified,False,"Low-grade uterine adenosarcoma (UA), stage IA (pT1aNxM0)",Claude,FULL,1.0000,1.0000
+RD-091,Unclassified,False,"Low-grade uterine adenosarcoma (UA), stage IA (pT1aNxM0)",Claude,SEL,1.0000,1.0000
+RD-091,Unclassified,False,"Low-grade uterine adenosarcoma (UA), stage IA (pT1aNxM0)",Claude,RAND,0.6667,0.6667
+RD-092,Mouth and Teeth,True,Florid Cemento-Osseous Dysplasia with secondary osteomyelitis,GPT,FULL,1.0000,1.0000
+RD-092,Mouth and Teeth,True,Florid Cemento-Osseous Dysplasia with secondary osteomyelitis,GPT,SEL,1.0000,1.0000
+RD-092,Mouth and Teeth,True,Florid Cemento-Osseous Dysplasia with secondary osteomyelitis,GPT,RAND,0.3333,0.3333
+RD-092,Mouth and Teeth,True,Florid Cemento-Osseous Dysplasia with secondary osteomyelitis,Gemini,FULL,1.0000,1.0000
+RD-092,Mouth and Teeth,True,Florid Cemento-Osseous Dysplasia with secondary osteomyelitis,Gemini,SEL,1.0000,1.0000
+RD-092,Mouth and Teeth,True,Florid Cemento-Osseous Dysplasia with secondary osteomyelitis,Gemini,RAND,0.3333,0.6667
+RD-092,Mouth and Teeth,True,Florid Cemento-Osseous Dysplasia with secondary osteomyelitis,Claude,FULL,0.0000,1.0000
+RD-092,Mouth and Teeth,True,Florid Cemento-Osseous Dysplasia with secondary osteomyelitis,Claude,SEL,0.6667,0.6667
+RD-092,Mouth and Teeth,True,Florid Cemento-Osseous Dysplasia with secondary osteomyelitis,Claude,RAND,0.0000,0.6667
+RD-093,"Skin, Hair and Nails",True,Erdheim-Chester Disease (ECD),GPT,FULL,1.0000,1.0000
+RD-093,"Skin, Hair and Nails",True,Erdheim-Chester Disease (ECD),GPT,SEL,1.0000,1.0000
+RD-093,"Skin, Hair and Nails",True,Erdheim-Chester Disease (ECD),GPT,RAND,1.0000,1.0000
+RD-093,"Skin, Hair and Nails",True,Erdheim-Chester Disease (ECD),Gemini,FULL,1.0000,1.0000
+RD-093,"Skin, Hair and Nails",True,Erdheim-Chester Disease (ECD),Gemini,SEL,1.0000,1.0000
+RD-093,"Skin, Hair and Nails",True,Erdheim-Chester Disease (ECD),Gemini,RAND,1.0000,1.0000
+RD-093,"Skin, Hair and Nails",True,Erdheim-Chester Disease (ECD),Claude,FULL,1.0000,1.0000
+RD-093,"Skin, Hair and Nails",True,Erdheim-Chester Disease (ECD),Claude,SEL,1.0000,1.0000
+RD-093,"Skin, Hair and Nails",True,Erdheim-Chester Disease (ECD),Claude,RAND,1.0000,1.0000
+RD-094,Unclassified,False,Type I Truncus Arteriosus (TA) and Anomalous Left Coronary Artery from the Pulmonary Artery (ALCAPA),GPT,FULL,0.0000,0.0000
+RD-094,Unclassified,False,Type I Truncus Arteriosus (TA) and Anomalous Left Coronary Artery from the Pulmonary Artery (ALCAPA),GPT,SEL,0.0000,0.0000
+RD-094,Unclassified,False,Type I Truncus Arteriosus (TA) and Anomalous Left Coronary Artery from the Pulmonary Artery (ALCAPA),GPT,RAND,0.0000,0.0000
+RD-094,Unclassified,False,Type I Truncus Arteriosus (TA) and Anomalous Left Coronary Artery from the Pulmonary Artery (ALCAPA),Gemini,FULL,0.0000,0.0000
+RD-094,Unclassified,False,Type I Truncus Arteriosus (TA) and Anomalous Left Coronary Artery from the Pulmonary Artery (ALCAPA),Gemini,SEL,0.0000,0.0000
+RD-094,Unclassified,False,Type I Truncus Arteriosus (TA) and Anomalous Left Coronary Artery from the Pulmonary Artery (ALCAPA),Gemini,RAND,0.0000,0.0000
+RD-094,Unclassified,False,Type I Truncus Arteriosus (TA) and Anomalous Left Coronary Artery from the Pulmonary Artery (ALCAPA),Claude,FULL,1.0000,1.0000
+RD-094,Unclassified,False,Type I Truncus Arteriosus (TA) and Anomalous Left Coronary Artery from the Pulmonary Artery (ALCAPA),Claude,SEL,1.0000,1.0000
+RD-094,Unclassified,False,Type I Truncus Arteriosus (TA) and Anomalous Left Coronary Artery from the Pulmonary Artery (ALCAPA),Claude,RAND,0.0000,0.0000
+RD-095,Unclassified,False,Left Ventricular Diverticulum (LVD),GPT,FULL,1.0000,1.0000
+RD-095,Unclassified,False,Left Ventricular Diverticulum (LVD),GPT,SEL,0.0000,0.0000
+RD-095,Unclassified,False,Left Ventricular Diverticulum (LVD),GPT,RAND,0.3333,0.3333
+RD-095,Unclassified,False,Left Ventricular Diverticulum (LVD),Gemini,FULL,1.0000,1.0000
+RD-095,Unclassified,False,Left Ventricular Diverticulum (LVD),Gemini,SEL,1.0000,1.0000
+RD-095,Unclassified,False,Left Ventricular Diverticulum (LVD),Gemini,RAND,0.6667,0.6667
+RD-095,Unclassified,False,Left Ventricular Diverticulum (LVD),Claude,FULL,1.0000,1.0000
+RD-095,Unclassified,False,Left Ventricular Diverticulum (LVD),Claude,SEL,0.0000,1.0000
+RD-095,Unclassified,False,Left Ventricular Diverticulum (LVD),Claude,RAND,0.3333,0.3333
+RD-096,Unclassified,False,Solitary plasmacytoma of the breast,GPT,FULL,1.0000,1.0000
+RD-096,Unclassified,False,Solitary plasmacytoma of the breast,GPT,SEL,1.0000,1.0000
+RD-096,Unclassified,False,Solitary plasmacytoma of the breast,GPT,RAND,0.6667,0.6667
+RD-096,Unclassified,False,Solitary plasmacytoma of the breast,Gemini,FULL,1.0000,1.0000
+RD-096,Unclassified,False,Solitary plasmacytoma of the breast,Gemini,SEL,1.0000,1.0000
+RD-096,Unclassified,False,Solitary plasmacytoma of the breast,Gemini,RAND,0.3333,0.6667
+RD-096,Unclassified,False,Solitary plasmacytoma of the breast,Claude,FULL,1.0000,1.0000
+RD-096,Unclassified,False,Solitary plasmacytoma of the breast,Claude,SEL,1.0000,1.0000
+RD-096,Unclassified,False,Solitary plasmacytoma of the breast,Claude,RAND,0.6667,0.6667
+RD-097,Unclassified,False,Giant right coronary artery aneurysm,GPT,FULL,1.0000,1.0000
+RD-097,Unclassified,False,Giant right coronary artery aneurysm,GPT,SEL,0.3333,0.6667
+RD-097,Unclassified,False,Giant right coronary artery aneurysm,GPT,RAND,0.3333,0.3333
+RD-097,Unclassified,False,Giant right coronary artery aneurysm,Gemini,FULL,1.0000,1.0000
+RD-097,Unclassified,False,Giant right coronary artery aneurysm,Gemini,SEL,0.0000,1.0000
+RD-097,Unclassified,False,Giant right coronary artery aneurysm,Gemini,RAND,0.3333,0.3333
+RD-097,Unclassified,False,Giant right coronary artery aneurysm,Claude,FULL,1.0000,1.0000
+RD-097,Unclassified,False,Giant right coronary artery aneurysm,Claude,SEL,0.6667,1.0000
+RD-097,Unclassified,False,Giant right coronary artery aneurysm,Claude,RAND,0.3333,0.3333
+RD-098,Unclassified,False,Peripartum Cardiomyopathy (PPCM),GPT,FULL,1.0000,1.0000
+RD-098,Unclassified,False,Peripartum Cardiomyopathy (PPCM),GPT,SEL,1.0000,1.0000
+RD-098,Unclassified,False,Peripartum Cardiomyopathy (PPCM),GPT,RAND,0.6667,1.0000
+RD-098,Unclassified,False,Peripartum Cardiomyopathy (PPCM),Gemini,FULL,1.0000,1.0000
+RD-098,Unclassified,False,Peripartum Cardiomyopathy (PPCM),Gemini,SEL,1.0000,1.0000
+RD-098,Unclassified,False,Peripartum Cardiomyopathy (PPCM),Gemini,RAND,0.6667,1.0000
+RD-098,Unclassified,False,Peripartum Cardiomyopathy (PPCM),Claude,FULL,1.0000,1.0000
+RD-098,Unclassified,False,Peripartum Cardiomyopathy (PPCM),Claude,SEL,1.0000,1.0000
+RD-098,Unclassified,False,Peripartum Cardiomyopathy (PPCM),Claude,RAND,0.6667,1.0000
+RD-099,"Skin, Hair and Nails",True,Nodular-stage Kaposi sarcoma,GPT,FULL,1.0000,1.0000
+RD-099,"Skin, Hair and Nails",True,Nodular-stage Kaposi sarcoma,GPT,SEL,1.0000,1.0000
+RD-099,"Skin, Hair and Nails",True,Nodular-stage Kaposi sarcoma,GPT,RAND,1.0000,1.0000
+RD-099,"Skin, Hair and Nails",True,Nodular-stage Kaposi sarcoma,Gemini,FULL,1.0000,1.0000
+RD-099,"Skin, Hair and Nails",True,Nodular-stage Kaposi sarcoma,Gemini,SEL,1.0000,1.0000
+RD-099,"Skin, Hair and Nails",True,Nodular-stage Kaposi sarcoma,Gemini,RAND,1.0000,1.0000
+RD-099,"Skin, Hair and Nails",True,Nodular-stage Kaposi sarcoma,Claude,FULL,1.0000,1.0000
+RD-099,"Skin, Hair and Nails",True,Nodular-stage Kaposi sarcoma,Claude,SEL,1.0000,1.0000
+RD-099,"Skin, Hair and Nails",True,Nodular-stage Kaposi sarcoma,Claude,RAND,1.0000,1.0000
+RD-100,Unclassified,False,Haemophilus parainfluenzae aortic valve infective endocarditis,GPT,FULL,1.0000,1.0000
+RD-100,Unclassified,False,Haemophilus parainfluenzae aortic valve infective endocarditis,GPT,SEL,0.3333,0.3333
+RD-100,Unclassified,False,Haemophilus parainfluenzae aortic valve infective endocarditis,GPT,RAND,0.3333,0.3333
+RD-100,Unclassified,False,Haemophilus parainfluenzae aortic valve infective endocarditis,Gemini,FULL,1.0000,1.0000
+RD-100,Unclassified,False,Haemophilus parainfluenzae aortic valve infective endocarditis,Gemini,SEL,0.0000,0.0000
+RD-100,Unclassified,False,Haemophilus parainfluenzae aortic valve infective endocarditis,Gemini,RAND,0.3333,0.3333
+RD-100,Unclassified,False,Haemophilus parainfluenzae aortic valve infective endocarditis,Claude,FULL,1.0000,1.0000
+RD-100,Unclassified,False,Haemophilus parainfluenzae aortic valve infective endocarditis,Claude,SEL,1.0000,1.0000
+RD-100,Unclassified,False,Haemophilus parainfluenzae aortic valve infective endocarditis,Claude,RAND,0.3333,1.0000

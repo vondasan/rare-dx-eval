@@ -1,0 +1,26 @@
+Gemini [gemini:gemini-3.5-flash] arm=main search=False cases=100 conditions=['FULL', 'SEL', 'RAND'] repeats=3 jobs=900
+projected cost for 810 jobs: ~$16.05 (from measured tokens/job; prices in config)
+HUIT quota remaining this month: $297.16
+90 already done, 810 to run -> /Users/vedantsandhu/Desktop/Fall2026/BMIF202/final_Project/rare-dx-eval/results/raw/Gemini_main.jsonl
+  25/810 done  (est. $0.51 this run)
+  50/810 done  (est. $1.03 this run)
+  75/810 done  (est. $1.53 this run)
+  100/810 done  (est. $2.06 this run)
+  125/810 done  (est. $2.52 this run)
+  150/810 done  (est. $2.90 this run)
+  175/810 done  (est. $3.35 this run)
+  200/810 done  (est. $3.86 this run)
+  225/810 done  (est. $4.35 this run)
+  250/810 done  (est. $4.89 this run)
+  275/810 done  (est. $5.43 this run)
+  300/810 done  (est. $5.90 this run)
+  325/810 done  (est. $6.48 this run)
+  350/810 done  (est. $6.92 this run)
+  375/810 done  (est. $7.45 this run)
+  400/810 done  (est. $7.94 this run)
+  425/810 done  (est. $8.52 this run)
+  450/810 done  (est. $8.98 this run)
+  475/810 done  (est. $9.44 this run)
+  500/810 done  (est. $9.92 this run)
+  budget $10.00 reached after 504 jobs - stopping (re-run to resume)
+{'skipped': 90, 'ok': 504, 'failed': 0, 'est_cost_usd': 10.009688, 'stopped_on_budget': True}

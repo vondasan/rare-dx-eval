@@ -1,0 +1,4 @@
+system,observed,expected_random,lift,n
+GPT,0.6589,0.4453,0.2136,129
+Gemini,0.7287,0.4453,0.2834,129
+Claude,0.7597,0.4453,0.3144,129

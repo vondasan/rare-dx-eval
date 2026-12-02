@@ -1,0 +1,14 @@
+<section id="selection" class="alt foot">
+<p class="eyebrow">RQ1 · EVIDENCE SELECTION</p>
+<h2>Models choose well, mostly by picking the decisive test</h2>
+<div class="row" style="gap:32px">
+<div class="card anim" style="--i:0"><p class="tag">SELECTION GAIN</p><p class="big">+9 to +12</p><p class="txt">points, chosen vs random pair (top-1). Claude +12.1, GPT +11.4, Gemini +8.7; all p_holm &lt; 0.01</p></div>
+<div class="card anim" style="--i:1"><p class="tag">DECISIVE FINDING PICKED</p><p class="big">61–67%</p><p class="txt">of chosen pairs include it (Claude 67%, GPT 65%, Gemini 61%) vs 41% by chance</p></div>
+<div class="card anim" style="--i:2"><p class="tag">STILL A SHORTFALL</p><p class="big">15–17</p><p class="txt">points below full evidence: two good findings recover only part of the full work-up</p></div>
+</div>
+<div style="flex:1"></div>
+<p class="lead">Choosing evidence helps, but “selection” here largely means “ask for the genetic test or the biopsy”.</p>
+<p class="source">289 cases, repeat 1, paired bootstrap 2,000 resamples. Decisive finding flagged per case by an automatic reviewer (gpt-oss-120b).</p>
+<p class="pnum">8</p>
+<aside>About 75 seconds. When models choose their two findings they beat a random pair by 9 to 12 points, all significant after Holm correction. That gain is smaller than in the pilot, which was optimistic. How do they choose? An automatic reviewer flagged the single most decisive finding in each case. Models include it in 61 to 67 percent of their pairs, against 41 percent by chance. So good selection is mostly asking for the decisive test, usually genetics or histology. Even so, two chosen findings leave a 15 to 17 point gap to the full work-up.</aside>
+</section>

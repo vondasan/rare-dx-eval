@@ -1,0 +1,24 @@
+# Model-specific bias audit (2026-12-01)
+
+Where could this evaluation favour or penalise one model family? Status: **checked** (data in hand),
+**open** (needs a test), **disclosed** (cannot be removed; must be stated).
+
+| # | Source | Direction it could push | Evidence so far | Status / mitigation |
+|---|---|---|---|---|
+| 1 | **Judges are the contestants** (Claude, GPT, Gemini judge every answer) | Each family toward itself | Self-preference −3.2 to +1.4 pts. But under a strict rule (both *other* families must say Match) FULL top-1 is Claude 81.3 / GPT 81.0 / Gemini 74.0 vs panel 87.2 / 82.4 / 78.5: the Claude–GPT gap is judge-dependent | Checked; report strict-rule results next to panel results; human sample (sheet A) is the arbiter |
+| 2 | **Answer length / specificity** | Toward the most verbose model (Claude) | Median top-1 answer: Claude 10 words, GPT 4, Gemini 2. Every judge gives Match ~3× more often to long (≥ 8 words) than short (≤ 4) answers (pooled; confounded with condition). Compound answers ("X with Y secondary to Z") may hit compound gold labels | **Checked (scripts/14_core_dx.py, 15_bias_checks.py):** rule-shortening answers lowers FULL top-1 by 12.1 (Claude) vs 3.5 (GPT) and 1.7 (Gemini); Claude's lead over GPT and Gemini disappears (Claude − GPT −3.8, n.s.; strict + shortened −6.9). Model ranking with full evidence is scoring-dependent; human sample decides which scoring is right |
+| 3 | **gpt-oss-120b (OpenAI) built test items**: perturbations, decisive/confirmatory labels, counterfactuals + checks, post-cutoff structuring, 31 three-way tie-breaks | Toward GPT (shared developer, style, knowledge) | No sign so far: GPT was hurt *most* by paraphrase (−4.8), lost as much as others on decisive removal (−34.9 vs −33.6 / −27.0), dropped as much as others on re-structured cases (−5 vs −4 / −4); GPT's higher counterfactual switch rate (95% vs 88%) is the one GPT-favourable number | Disclosed + checked; human sheets B–D; optional re-generation of a sample with a different family (e.g. a Llama/Mistral model if the gateway offers one) |
+| 4 | **MedR-Bench was written by GPT-4o** (case summaries and gold labels) | Toward GPT wording | Tier-1 exact matches are few (148 of 11,7xx pairs), so wording mostly reaches the judges, not the auto-matcher | Disclosed; affects all comparisons on MedR-Bench equally in design, possibly not in effect |
+| 5 | **Model tiers are not equivalent** (Sonnet 5.5 vs gpt-5.4-mini vs gemini-3.5-flash) | Toward whichever is the "bigger" tier | Price per conversation differs ~5× (Claude cheapest, Gemini most expensive); vendors' tier naming is not comparable | Disclosed: results describe these three models, not the families; optional flagship subset |
+| 6 | **"Medium" effort means different things** across APIs; one run per case outside the core | Toward models with more internal reasoning at "medium"; single runs noisier for less consistent models (GPT κ 0.66) | Repeat-noise floor 0–7% | Disclosed; core repeats quantify noise |
+| 7 | **Prompt wording and instructions** (frozen prompts; SEQ "without unnecessary cost"; confidence wording) | Toward models whose reading of an instruction matches the designer's | GPT stops early in SEQ (2.2 tests) and commits more in hard mode: could be an instruction-interpretation difference, not ability | **Checked:** without prices/cost wording GPT's sequential top-1 rose 61% → 83% (decisive test ordered 35% → 73%) and the ranking reversed; confidence/overconfidence patterns were stable under rewording |
+| 8 | **The study was designed, coded and narrated by a Claude model** (Claude Code, Opus 5.5) | Toward Claude in framing and choices | Rubric, prompts, metrics and the deck text were drafted by Claude | Disclosed; humans own final framing; pre-specified analyses; report all models symmetrically |
+| 9 | **Training cutoffs differ** by model | Contamination could help one model more | Post-cutoff gap in history-only is similar for all three (−12.8 / −15.8 / −13.0) | Checked (similar); cutoffs unverified |
+| 10 | **Access route** (HUIT Bedrock / OpenAI proxy / Vertex proxy) | Hidden system prompts, safety filters | 0 refusals, 0 parse failures for all | Low risk; disclosed |
+| 11 | **Analysis choices** (Partial = miss; panel majority on splits; Holm families) | Toward precise vs broad answerers | Partial-as-match sensitivity exists for the main arm | Report both; human sample |
+
+## Recommended framing
+Lead with **condition effects shared by all models** (confirmatory test, post-cutoff history gap, calibration drop
+when evidence is thin): these are 15–60 points and robust to judge choice. Present **between-model differences**
+(≤ 10 points) as secondary, with judge-sensitivity and tier caveats, as behavioural profiles (how a model gathers
+evidence, when it commits) rather than a leaderboard.

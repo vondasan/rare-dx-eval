@@ -1,0 +1,10 @@
+system,condition,identical_top1,fleiss_kappa_correct,n_cases
+GPT,FULL,0.4300,0.6610,100
+GPT,SEL,0.3500,0.6600,100
+GPT,RAND,0.2300,0.4570,100
+Gemini,FULL,0.7500,0.8700,100
+Gemini,SEL,0.6100,0.7997,100
+Gemini,RAND,0.3400,0.4504,100
+Claude,FULL,0.5200,0.8818,100
+Claude,SEL,0.5000,0.6986,100
+Claude,RAND,0.1500,0.3916,100

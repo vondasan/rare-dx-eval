@@ -1,0 +1,182 @@
+{
+  "RD-001": {
+    "pmcid": "PMC11352849",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-002": {
+    "pmcid": "PMC11452076",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-007": {
+    "pmcid": "PMC11582310",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-011": {
+    "pmcid": "PMC11355980",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-012": {
+    "pmcid": "PMC11394467",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-018": {
+    "pmcid": "PMC11630786",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-019": {
+    "pmcid": "PMC11396201",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-025": {
+    "pmcid": "PMC11580657",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-027": {
+    "pmcid": "PMC11363995",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-030": {
+    "pmcid": "PMC11433704",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-035": {
+    "pmcid": "PMC11375955",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-037": {
+    "pmcid": "PMC11602968",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-038": {
+    "pmcid": "PMC11368709",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-041": {
+    "pmcid": "PMC11509815",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-046": {
+    "pmcid": "PMC11631573",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-048": {
+    "pmcid": "PMC11424937",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-053": {
+    "pmcid": "PMC11570888",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-056": {
+    "pmcid": "PMC11367528",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-062": {
+    "pmcid": "PMC11595504",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-066": {
+    "pmcid": "PMC11424908",
+    "similarity": 1.0,
+    "runner_up": "PMC11321471",
+    "runner_up_similarity": 0.065
+  },
+  "RD-069": {
+    "pmcid": "PMC11512786",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-070": {
+    "pmcid": "PMC11584938",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-075": {
+    "pmcid": "PMC11461951",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-081": {
+    "pmcid": "PMC11634791",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-082": {
+    "pmcid": "PMC11351560",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-086": {
+    "pmcid": "PMC11483141",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-090": {
+    "pmcid": "PMC11415612",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-092": {
+    "pmcid": "PMC11512705",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-093": {
+    "pmcid": "PMC11406356",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  },
+  "RD-099": {
+    "pmcid": "PMC11623865",
+    "similarity": 1.0,
+    "runner_up": null,
+    "runner_up_similarity": 0.0
+  }
+}

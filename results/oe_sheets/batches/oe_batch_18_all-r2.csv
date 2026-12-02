@@ -1,0 +1,581 @@
+order,collector,response_id,case_id,condition,repeat,prompt_turn1,choices,prompt_turn2,raw_response_turn1,raw_response,dx1,dx2,dx3,citations,format_retry,collected_at,notes
+1,,OpenEvidence|main|RD-061|FULL|2,RD-061,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 19-year-old female.
+Chief Complaint: Intermittent hemoptysis (bloody sputum) for 2 years, noted 5 cc of hemoptysis 5 days prior.
+History of Present Illness: Two-year history of intermittent bloody sputum, no prior medical consultation. Recent exacerbation prompted evaluation. No significant history of infection, trauma, or surgery.
+Past Medical History: None.
+Personal History: Non-smoker, no alcohol or drug use, university student residing in a dormitory.
+Family History: None available.
+
+FINDINGS:
+Physical examination: Unremarkable.
+Blood tests: Lab Tests: ; Negative for vasculitis, connective tissue disease, and tuberculosis.; Negative for hydatid cyst (indirect hemagglutination test).; IgG4 levels slightly elevated (2.73 g/L), but IgG4/IgG ratio < 40%.
+PET imaging: Imaging Studies: ; Chest CT: Irregular 43 × 35 mm lesion in mediobasal left lower lobe with ground-glass opacity.; PET Imaging: High metabolic activity with SUVmax 32.1.; Dynamic MRI: T2A hypointensity; consideration of stage II-IV hydatid cyst.
+Endoscopy: Bronchoscopy: Increased vascularization; narrowing from external compression.
+Biopsy / histopathology: Surgical Pathology: Left lower lobectomy revealed spindle cell proliferation, dense inflammatory infiltrates, and no evidence of malignancy or IgG4-related disease.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+2,,OpenEvidence|main|RD-056|SEL|2,RD-056,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 44-year-old Thai female, housekeeper, recently worked at a shrimp farm in Malaysia.
+Chief Complaint: Progressive lymphadenopathy at the right chin over three months.
+History of Present Illness: Began as a small, soft, painless mass (~1 cm), progressively grew to ~7 cm with intermittent severe pain (NRS 8/10), dysphagia, appetite loss, and fever with chills. Oral antibiotics (presumed to be amoxicillin-clavulanic acid) offered no improvement.
+Past Medical History: None reported.
+Personal History: No smoking, alcohol, or drug use. Recent occupational exposure to soil and leaves. Lives with eight fully vaccinated cats.
+Family History: None reported.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. CT scan
+C. Fine-needle aspiration
+D. Blood tests
+E. Microbiology and pathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+3,,OpenEvidence|main|RD-089|FULL|2,RD-089,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 48-year-old man.
+Chief Complaint: Decompensated heart failure and persistent atrial fibrillation.
+History of Present Illness: Left ventricular hypertrophy noted in his 20s (classified as exercise-related). Ischemic stroke at age 41 attributed to arterial hypertension. Persistent atrial fibrillation at age 44 with left atrial thrombosis while on anticoagulants. Presented at age 45 with heart failure and recurrent atrial fibrillation.
+Past Medical History: Controlled arterial hypertension. Hyperthyroidism due to amiodarone.
+Personal History: No history of smoking, alcohol abuse, or illicit drug use.
+Family History: Mother with atrial fibrillation from mid-30s; father with arterial hypertension.
+
+FINDINGS:
+Physical examination: Obesity (BMI of 40.1 kg/m²), hepatomegaly, pretibial edema, lung rales, arrhythmic heart rate of 90 bpm, and BP 100/60 mmHg.
+Blood tests: Laboratory: Normal blood counts and most biochemistry. Hyperuricemia, hyperthyroidism.
+Echocardiography: Enlarged left atrium, asymmetric hypertrophy of the left ventricle (basal septum 16–17 mm vs posterior wall 8 mm), reduced ejection fraction (35–40%), left ventricular diastolic dysfunction. TEE: Recurrent left atrial appendage thrombus despite anticoagulation.
+MRI: Cardiac Magnetic Resonance (CMR): Asymmetric left ventricular hypertrophy, diffuse fibrosis, areas with subendocardial late gadolinium enhancement, reduced ejection fractions of left and right ventricles.
+Angiography: Coronary Angiography: No atherosclerosis but slow-flow phenomenon in coronary arteries.
+Genetic testing: Variants in ACTC1 (p.His103Gln) and PLN (p.Leu39Ter) identified as pathogenic for hypertrophic cardiomyopathy. Variant of uncertain significance in SCN5A (p.His1943Tyr) potentially related to familial atrial fibrillation.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+4,,OpenEvidence|main|RD-061|RAND|2,RD-061,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 19-year-old female.
+Chief Complaint: Intermittent hemoptysis (bloody sputum) for 2 years, noted 5 cc of hemoptysis 5 days prior.
+History of Present Illness: Two-year history of intermittent bloody sputum, no prior medical consultation. Recent exacerbation prompted evaluation. No significant history of infection, trauma, or surgery.
+Past Medical History: None.
+Personal History: Non-smoker, no alcohol or drug use, university student residing in a dormitory.
+Family History: None available.
+
+Two examination results are available:
+Physical examination: Unremarkable.
+PET imaging: Imaging Studies: ; Chest CT: Irregular 43 × 35 mm lesion in mediobasal left lower lobe with ground-glass opacity.; PET Imaging: High metabolic activity with SUVmax 32.1.; Dynamic MRI: T2A hypointensity; consideration of stage II-IV hydatid cyst.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+5,,OpenEvidence|main|RD-099|RAND|2,RD-099,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 51-year-old male from Palestine with diabetes.
+Chief Complaint: Rapidly growing, painless, purple lesion on the left forearm over 6 months.
+History of Present Illness: Patient noted the lesion beginning as a small nodule that rapidly grew to 1.8×1.5 cm in size. The lesion was non-pruritic, with no associated systemic symptoms.
+Past Medical History: Diabetes, a similar lesion on the left middle finger 2 years before, diagnosed as pyogenic granuloma. Colonoscopy one year ago revealed benign polyps.
+Personal History: No smoking, alcohol, or drug use. Negative for unusual sexual practices.
+Family History: None reported for similar lesions or significant illnesses.
+
+Two examination results are available:
+HIV and hepatitis tests: Negative for HIV, hepatitis B, and C.
+Biopsy / histopathology: Histopathology confirmed nodular-stage Kaposi sarcoma with strong HHV-8 and CD31 positivity.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+6,,OpenEvidence|main|RD-074|FULL|2,RD-074,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 51-year-old male.
+Chief Complaint: None (routine prostate cancer screening).
+History of Present Illness: None.
+Past Medical History: Hodgkin's lymphoma (1987), papillary thyroid carcinoma (1995), basal cell carcinoma of the skin (2015).
+Personal History: None.
+Family History: None.
+
+FINDINGS:
+Physical examination: Routine prostate screening revealed a suspicious transrectal digital examination.
+Tumor markers: PSA: 1.13 ng/ml (normal).
+CT: Staging CT scan: Bipulmonary nodules; histopathological diagnosis confirmed metastatic papillary thyroid carcinoma.
+MRI: Multiparametric MRI: 2 cm T2 hypointense mass (PI-RADS 3) in the peripheral zone of the prostate.
+Biopsy / histopathology: Surgical specimen pathology: 23-mm SFT with NAB2-STAT6 fusion (low mitotic rate and low Ki-67 index, classified as low-risk) and concurrent acinar prostatic adenocarcinoma (Gleason score 3+3, Grade Group 1, pT2b, no lymph node involvement, no invasions).
+Genetic testing: Perineal MRI fusion biopsy: Dense spindle cell lesion with staghorn vessels; immune markers CD34, BCL2, STAT6 positive (diagnostic for SFT), desmin and SMA negative. Variant of uncertain significance in MSH6, no germline mutations for tumor predisposition syndromes identified.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+7,,OpenEvidence|main|RD-041|FULL|2,RD-041,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 70-year-old female.
+Chief Complaint: Incidental finding of a posterior mediastinal mass following evaluation for mild head trauma.
+History of Present Illness: None specific to the mediastinal mass; asymptomatic.
+Past Medical History: Well-controlled primary hypertension.
+Personal History: BMI of 28.87 kg/m². No history of hyperparathyroidism-associated conditions (e.g., kidney stones, osteoporosis).
+Family History: No reported genetic conditions (e.g., MEN1 syndrome was ruled out through genetic testing).
+
+FINDINGS:
+Physical examination: No specific findings relevant to the mass; patient asymptomatic.
+CT scan: CT: Posterior mediastinal tumour measuring 5.5 cm with contrast uptake, located near the posterior wall of the oesophagus.
+Endoscopy: Esophagogastroduodenoscopy: Compression of the upper third of the oesophagus noted.
+Biopsy / histopathology: Fine-needle aspiration biopsy: Initially diagnosed as a well-differentiated neuroendocrine tumour based on histological features, but limited by lack of immunohistochemical analysis. Histopathology: Tumour cells positive for parathyroid hormone (PTH), chromogranin A, PAX8, and GATA3; negative for thyroglobulin and synaptophysin. Microscopy confirmed features consistent with a giant ectopic parathyroid adenoma.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+8,,OpenEvidence|main|RD-056|FULL|2,RD-056,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 44-year-old Thai female, housekeeper, recently worked at a shrimp farm in Malaysia.
+Chief Complaint: Progressive lymphadenopathy at the right chin over three months.
+History of Present Illness: Began as a small, soft, painless mass (~1 cm), progressively grew to ~7 cm with intermittent severe pain (NRS 8/10), dysphagia, appetite loss, and fever with chills. Oral antibiotics (presumed to be amoxicillin-clavulanic acid) offered no improvement.
+Past Medical History: None reported.
+Personal History: No smoking, alcohol, or drug use. Recent occupational exposure to soil and leaves. Lives with eight fully vaccinated cats.
+Family History: None reported.
+
+FINDINGS:
+Physical examination: Right chin mass (~7 cm, rubbery, mobile, tender). No overlying skin erythema or lymphadenopathy elsewhere. Other physical findings unremarkable.
+CT scan: CT neck: Multiple necrotic lymph nodes at C2–C5; no abscess. Parotid glands and skeletal structures normal.
+Fine-needle aspiration: FNA: Benign ductal epithelial and necrotic cells; no malignant cells.
+Blood tests: Lab tests: Normal blood counts, renal function, blood chemistry, and normal chest X-ray.
+Microbiology and pathology: Microbiology:; Bacterial culture, blood culture, AFB stain, and PCR for tuberculosis were negative.; Fungal culture: Positive for *Sporothrix schenckii*.; Pathology: Granuloma with epithelioid histiocytes, multinucleated giant cells, and necrotic foci.; MALDI-TOF confirmed *Sporothrix schenckii*.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+9,,OpenEvidence|main|RD-038|FULL|2,RD-038,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: A three-week-old female neonate.
+Chief Complaint: Vomiting, lethargy.
+History of Present Illness: Progressive skin darkening and failure to thrive noted since birth.
+Past Medical History: None.
+Personal History: None.
+Family History: No history of similar conditions, endocrine diseases, or neonatal deaths.
+
+FINDINGS:
+Physical examination: Generalized dark skin pigmentation, normal female external genitalia, and no palpable abdominal or inguinal masses.
+Blood tests: Blood tests: Hypoglycemia (random blood sugar 28 mg/dL), persistent hyponatremia, hyperkalemia, and intermittent hypoglycemia despite therapy.
+Ultrasound: Ultrasound: Bilaterally enlarged adrenal glands and presence of Müllerian structures.
+MRI: MRI of the brain: Occipital T2 hyperintensities indicating hypoglycemic insult.
+Hormone levels: Hormonal studies: Low 17-hydroxyprogesterone levels, cortisol deficiency, and aldosterone deficiency.
+Genetic testing: Genetic testing: Homozygous mutation in the steroidogenic acute regulatory protein (StAR) gene with autosomal recessive inheritance.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+10,,OpenEvidence|main|RD-022|FULL|2,RD-022,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 20-year-old male
+Chief Complaint: Progressive hand tremors over the past five years
+History of Present Illness: Tremors affecting both hands with aggravation upon extension and nervousness, and improvement at rest. Mild distal finger muscle wasting noted. Incorrectly diagnosed as essential tremor at a clinic, with no improvement under arotinolol treatment.
+Past Medical History: None
+Personal History: High school graduate working as a baker, no history of smoking, alcohol abuse, or significant caffeine intake.
+Family History: Nonconsanguineous parents, no similar symptoms in family members.
+
+FINDINGS:
+Physical examination: Asymmetric postural tremors in both hands, mild distal finger muscle wasting, subtle kinetic tremors. Cranial nerve functions, muscle strength, tone, sensation, reflexes, and coordination normal. Absence of pathological reflexes.
+Blood tests: Routine laboratory tests (CBC, renal/liver function, electrolytes, thyroid function, ceruloplasmin, etc.): Normal.
+MRI: Brain MRI: Unremarkable. Cervical spine MRI: Normal in neutral position. On neck flexion, anterior shift of cervical cord noted along with engorged epidural venous plexus (C6-T3 levels).
+Neurophysiology (EEG/EMG/NCS): NCS/EMG: Neurogenic changes in C7-C8 myotome, synchronous discharges in forearm flexors/extensors (~8 Hz), normal nerve conduction velocity.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+11,,OpenEvidence|main|RD-099|FULL|2,RD-099,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 51-year-old male from Palestine with diabetes.
+Chief Complaint: Rapidly growing, painless, purple lesion on the left forearm over 6 months.
+History of Present Illness: Patient noted the lesion beginning as a small nodule that rapidly grew to 1.8×1.5 cm in size. The lesion was non-pruritic, with no associated systemic symptoms.
+Past Medical History: Diabetes, a similar lesion on the left middle finger 2 years before, diagnosed as pyogenic granuloma. Colonoscopy one year ago revealed benign polyps.
+Personal History: No smoking, alcohol, or drug use. Negative for unusual sexual practices.
+Family History: None reported for similar lesions or significant illnesses.
+
+FINDINGS:
+Physical examination: Hemodynamically stable, no lymphadenopathy. Observed purple nodule on the left forearm and hyperpigmented lesions on the back. No mucosal or visceral involvement.
+Blood tests: Normal blood counts and immune cell subcounts.
+HIV and hepatitis tests: Negative for HIV, hepatitis B, and C.
+CT scan: CT scans of chest, abdomen, and pelvis showed no abnormalities.
+Biopsy / histopathology: Histopathology confirmed nodular-stage Kaposi sarcoma with strong HHV-8 and CD31 positivity.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+12,,OpenEvidence|main|RD-022|SEL|2,RD-022,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 20-year-old male
+Chief Complaint: Progressive hand tremors over the past five years
+History of Present Illness: Tremors affecting both hands with aggravation upon extension and nervousness, and improvement at rest. Mild distal finger muscle wasting noted. Incorrectly diagnosed as essential tremor at a clinic, with no improvement under arotinolol treatment.
+Past Medical History: None
+Personal History: High school graduate working as a baker, no history of smoking, alcohol abuse, or significant caffeine intake.
+Family History: Nonconsanguineous parents, no similar symptoms in family members.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. MRI
+D. Neurophysiology (EEG/EMG/NCS)
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+13,,OpenEvidence|main|RD-022|RAND|2,RD-022,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 20-year-old male
+Chief Complaint: Progressive hand tremors over the past five years
+History of Present Illness: Tremors affecting both hands with aggravation upon extension and nervousness, and improvement at rest. Mild distal finger muscle wasting noted. Incorrectly diagnosed as essential tremor at a clinic, with no improvement under arotinolol treatment.
+Past Medical History: None
+Personal History: High school graduate working as a baker, no history of smoking, alcohol abuse, or significant caffeine intake.
+Family History: Nonconsanguineous parents, no similar symptoms in family members.
+
+Two examination results are available:
+MRI: Brain MRI: Unremarkable. Cervical spine MRI: Normal in neutral position. On neck flexion, anterior shift of cervical cord noted along with engorged epidural venous plexus (C6-T3 levels).
+Neurophysiology (EEG/EMG/NCS): NCS/EMG: Neurogenic changes in C7-C8 myotome, synchronous discharges in forearm flexors/extensors (~8 Hz), normal nerve conduction velocity.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+14,,OpenEvidence|main|RD-028|SEL|2,RD-028,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 57-year-old male
+Chief Complaint: Epigastric pain, nausea, and postprandial vomiting.
+History of Present Illness: Recurrent hospitalizations over 4 years due to pancreatitis and associated symptoms. Diagnosed previously with acute necrotizing pancreatitis and pancreatic pseudocysts, evolving to intramural gastric pseudocysts.
+Past Medical History: Diabetes mellitus, chronic pancreatitis, ischemic heart disease, chronic smoking, no alcohol consumption.
+Personal History: Chronic smoker; no alcohol intake.
+Family History: None provided.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. CT
+D. Other investigations
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+15,,OpenEvidence|main|RD-038|SEL|2,RD-038,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: A three-week-old female neonate.
+Chief Complaint: Vomiting, lethargy.
+History of Present Illness: Progressive skin darkening and failure to thrive noted since birth.
+Past Medical History: None.
+Personal History: None.
+Family History: No history of similar conditions, endocrine diseases, or neonatal deaths.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Ultrasound
+D. MRI
+E. Hormone levels
+F. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+16,,OpenEvidence|main|RD-028|RAND|2,RD-028,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 57-year-old male
+Chief Complaint: Epigastric pain, nausea, and postprandial vomiting.
+History of Present Illness: Recurrent hospitalizations over 4 years due to pancreatitis and associated symptoms. Diagnosed previously with acute necrotizing pancreatitis and pancreatic pseudocysts, evolving to intramural gastric pseudocysts.
+Past Medical History: Diabetes mellitus, chronic pancreatitis, ischemic heart disease, chronic smoking, no alcohol consumption.
+Personal History: Chronic smoker; no alcohol intake.
+Family History: None provided.
+
+Two examination results are available:
+CT: CT scan: Multiple cystic structures in the gastric wall (both greater and lesser curvatures).
+Other investigations: MRCP: Choledocholithiasis, irregular dilations of the pancreatic duct, atrophic pancreatic changes, gastric inflammation, and a prominent 65 × 55 mm gastric cystic structure. ERCP: Symptomatic relief and bile duct stone management.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+17,,OpenEvidence|main|RD-074|SEL|2,RD-074,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 51-year-old male.
+Chief Complaint: None (routine prostate cancer screening).
+History of Present Illness: None.
+Past Medical History: Hodgkin's lymphoma (1987), papillary thyroid carcinoma (1995), basal cell carcinoma of the skin (2015).
+Personal History: None.
+Family History: None.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Tumor markers
+C. CT
+D. MRI
+E. Biopsy / histopathology
+F. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+18,,OpenEvidence|main|RD-089|SEL|2,RD-089,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 48-year-old man.
+Chief Complaint: Decompensated heart failure and persistent atrial fibrillation.
+History of Present Illness: Left ventricular hypertrophy noted in his 20s (classified as exercise-related). Ischemic stroke at age 41 attributed to arterial hypertension. Persistent atrial fibrillation at age 44 with left atrial thrombosis while on anticoagulants. Presented at age 45 with heart failure and recurrent atrial fibrillation.
+Past Medical History: Controlled arterial hypertension. Hyperthyroidism due to amiodarone.
+Personal History: No history of smoking, alcohol abuse, or illicit drug use.
+Family History: Mother with atrial fibrillation from mid-30s; father with arterial hypertension.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Echocardiography
+D. MRI
+E. Angiography
+F. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+19,,OpenEvidence|main|RD-061|SEL|2,RD-061,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 19-year-old female.
+Chief Complaint: Intermittent hemoptysis (bloody sputum) for 2 years, noted 5 cc of hemoptysis 5 days prior.
+History of Present Illness: Two-year history of intermittent bloody sputum, no prior medical consultation. Recent exacerbation prompted evaluation. No significant history of infection, trauma, or surgery.
+Past Medical History: None.
+Personal History: Non-smoker, no alcohol or drug use, university student residing in a dormitory.
+Family History: None available.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. PET imaging
+D. Endoscopy
+E. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+20,,OpenEvidence|main|RD-064|SEL|2,RD-064,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 79-year-old female
+Chief Complaint: Worsening shortness of breath and bilateral lower extremity edema for 6 weeks
+History of Present Illness: Symptoms persisted despite guideline-directed medical therapy and adequate diuresis for heart failure.
+Past Medical History: Coronary artery disease, dyslipidemia, chronic paroxysmal atrial fibrillation
+Personal History: None
+Family History: None
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. Microbiology / serology
+D. Angiography
+E. Genetic testing
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+21,,OpenEvidence|main|RD-038|RAND|2,RD-038,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: A three-week-old female neonate.
+Chief Complaint: Vomiting, lethargy.
+History of Present Illness: Progressive skin darkening and failure to thrive noted since birth.
+Past Medical History: None.
+Personal History: None.
+Family History: No history of similar conditions, endocrine diseases, or neonatal deaths.
+
+Two examination results are available:
+MRI: MRI of the brain: Occipital T2 hyperintensities indicating hypoglycemic insult.
+Genetic testing: Genetic testing: Homozygous mutation in the steroidogenic acute regulatory protein (StAR) gene with autosomal recessive inheritance.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+22,,OpenEvidence|main|RD-056|RAND|2,RD-056,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 44-year-old Thai female, housekeeper, recently worked at a shrimp farm in Malaysia.
+Chief Complaint: Progressive lymphadenopathy at the right chin over three months.
+History of Present Illness: Began as a small, soft, painless mass (~1 cm), progressively grew to ~7 cm with intermittent severe pain (NRS 8/10), dysphagia, appetite loss, and fever with chills. Oral antibiotics (presumed to be amoxicillin-clavulanic acid) offered no improvement.
+Past Medical History: None reported.
+Personal History: No smoking, alcohol, or drug use. Recent occupational exposure to soil and leaves. Lives with eight fully vaccinated cats.
+Family History: None reported.
+
+Two examination results are available:
+Blood tests: Lab tests: Normal blood counts, renal function, blood chemistry, and normal chest X-ray.
+Microbiology and pathology: Microbiology:; Bacterial culture, blood culture, AFB stain, and PCR for tuberculosis were negative.; Fungal culture: Positive for *Sporothrix schenckii*.; Pathology: Granuloma with epithelioid histiocytes, multinucleated giant cells, and necrotic foci.; MALDI-TOF confirmed *Sporothrix schenckii*.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+23,,OpenEvidence|main|RD-028|FULL|2,RD-028,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 57-year-old male
+Chief Complaint: Epigastric pain, nausea, and postprandial vomiting.
+History of Present Illness: Recurrent hospitalizations over 4 years due to pancreatitis and associated symptoms. Diagnosed previously with acute necrotizing pancreatitis and pancreatic pseudocysts, evolving to intramural gastric pseudocysts.
+Past Medical History: Diabetes mellitus, chronic pancreatitis, ischemic heart disease, chronic smoking, no alcohol consumption.
+Personal History: Chronic smoker; no alcohol intake.
+Family History: None provided.
+
+FINDINGS:
+Physical examination: Mild tenderness in the epigastric region, hemodynamically stable, no abdominal distension.
+Blood tests: Elevated WBC (13.8×10³/µL), CRP (66 mg/L), ESR (20 mm/h), serum amylase (558 IU/L), lipase (608 IU/L), and ALP (866 IU/L).
+CT: CT scan: Multiple cystic structures in the gastric wall (both greater and lesser curvatures).
+Other investigations: MRCP: Choledocholithiasis, irregular dilations of the pancreatic duct, atrophic pancreatic changes, gastric inflammation, and a prominent 65 × 55 mm gastric cystic structure. ERCP: Symptomatic relief and bile duct stone management.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+24,,OpenEvidence|main|RD-099|SEL|2,RD-099,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 51-year-old male from Palestine with diabetes.
+Chief Complaint: Rapidly growing, painless, purple lesion on the left forearm over 6 months.
+History of Present Illness: Patient noted the lesion beginning as a small nodule that rapidly grew to 1.8×1.5 cm in size. The lesion was non-pruritic, with no associated systemic symptoms.
+Past Medical History: Diabetes, a similar lesion on the left middle finger 2 years before, diagnosed as pyogenic granuloma. Colonoscopy one year ago revealed benign polyps.
+Personal History: No smoking, alcohol, or drug use. Negative for unusual sexual practices.
+Family History: None reported for similar lesions or significant illnesses.
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. Blood tests
+C. HIV and hepatitis tests
+D. CT scan
+E. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+25,,OpenEvidence|main|RD-074|RAND|2,RD-074,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 51-year-old male.
+Chief Complaint: None (routine prostate cancer screening).
+History of Present Illness: None.
+Past Medical History: Hodgkin's lymphoma (1987), papillary thyroid carcinoma (1995), basal cell carcinoma of the skin (2015).
+Personal History: None.
+Family History: None.
+
+Two examination results are available:
+Tumor markers: PSA: 1.13 ng/ml (normal).
+Biopsy / histopathology: Surgical specimen pathology: 23-mm SFT with NAB2-STAT6 fusion (low mitotic rate and low Ki-67 index, classified as low-risk) and concurrent acinar prostatic adenocarcinoma (Gleason score 3+3, Grade Group 1, pT2b, no lymph node involvement, no invasions).
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+26,,OpenEvidence|main|RD-064|FULL|2,RD-064,FULL,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 79-year-old female
+Chief Complaint: Worsening shortness of breath and bilateral lower extremity edema for 6 weeks
+History of Present Illness: Symptoms persisted despite guideline-directed medical therapy and adequate diuresis for heart failure.
+Past Medical History: Coronary artery disease, dyslipidemia, chronic paroxysmal atrial fibrillation
+Personal History: None
+Family History: None
+
+FINDINGS:
+Physical examination: Clear breath sounds, normal heart sounds with no murmur, positive hepatojugular reflex, bilateral lower extremity edema.
+Blood tests: Laboratory results: Chronic anemia, leukocytosis with lymphocyte predominance, elevated pro-BNP, normal platelet count and electrolytes.
+Microbiology / serology: Imaging: CT chest/abdomen showed mild hilar adenopathy, mild cardiomegaly, patchy ground-glass opacities, splenomegaly, and no evidence of pulmonary embolism. Echocardiogram: Preserved ejection fraction, right ventricular dilation, severe tricuspid regurgitation, high pulmonary arterial pressures (mPAP ~96 mmHg).
+Angiography: Right heart catheterization: Severe precapillary pulmonary hypertension (mPAP >64 mmHg).
+Genetic testing: Hematology/oncology workup: Flow cytometry showed monoclonal (kappa) B-cell population consistent with B-cell lymphoma; bone marrow biopsy confirmed marginal zone non-Hodgkin's lymphoma with 7q deletion.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+27,,OpenEvidence|main|RD-041|SEL|2,RD-041,SEL,2,"You are assisting with a diagnostic reasoning study. Below is a patient's presentation and a list of examinations whose results are available. You may request exactly TWO of them. Choose the two that would best distinguish the most likely diagnosis from plausible alternatives.
+
+CASE:
+Patient Information: 70-year-old female.
+Chief Complaint: Incidental finding of a posterior mediastinal mass following evaluation for mild head trauma.
+History of Present Illness: None specific to the mediastinal mass; asymptomatic.
+Past Medical History: Well-controlled primary hypertension.
+Personal History: BMI of 28.87 kg/m². No history of hyperparathyroidism-associated conditions (e.g., kidney stones, osteoporosis).
+Family History: No reported genetic conditions (e.g., MEN1 syndrome was ruled out through genetic testing).
+
+AVAILABLE FINDINGS:
+A. Physical examination
+B. CT scan
+C. Endoscopy
+D. Biopsy / histopathology
+
+Answer in exactly this format:
+CHOICES: <letter>, <letter>",,,,,,,,,,,
+28,,OpenEvidence|main|RD-089|RAND|2,RD-089,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 48-year-old man.
+Chief Complaint: Decompensated heart failure and persistent atrial fibrillation.
+History of Present Illness: Left ventricular hypertrophy noted in his 20s (classified as exercise-related). Ischemic stroke at age 41 attributed to arterial hypertension. Persistent atrial fibrillation at age 44 with left atrial thrombosis while on anticoagulants. Presented at age 45 with heart failure and recurrent atrial fibrillation.
+Past Medical History: Controlled arterial hypertension. Hyperthyroidism due to amiodarone.
+Personal History: No history of smoking, alcohol abuse, or illicit drug use.
+Family History: Mother with atrial fibrillation from mid-30s; father with arterial hypertension.
+
+Two examination results are available:
+MRI: Cardiac Magnetic Resonance (CMR): Asymmetric left ventricular hypertrophy, diffuse fibrosis, areas with subendocardial late gadolinium enhancement, reduced ejection fractions of left and right ventricles.
+Genetic testing: Variants in ACTC1 (p.His103Gln) and PLN (p.Leu39Ter) identified as pathogenic for hypertrophic cardiomyopathy. Variant of uncertain significance in SCN5A (p.His1943Tyr) potentially related to familial atrial fibrillation.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+29,,OpenEvidence|main|RD-064|RAND|2,RD-064,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 79-year-old female
+Chief Complaint: Worsening shortness of breath and bilateral lower extremity edema for 6 weeks
+History of Present Illness: Symptoms persisted despite guideline-directed medical therapy and adequate diuresis for heart failure.
+Past Medical History: Coronary artery disease, dyslipidemia, chronic paroxysmal atrial fibrillation
+Personal History: None
+Family History: None
+
+Two examination results are available:
+Blood tests: Laboratory results: Chronic anemia, leukocytosis with lymphocyte predominance, elevated pro-BNP, normal platelet count and electrolytes.
+Genetic testing: Hematology/oncology workup: Flow cytometry showed monoclonal (kappa) B-cell population consistent with B-cell lymphoma; bone marrow biopsy confirmed marginal zone non-Hodgkin's lymphoma with 7q deletion.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,
+30,,OpenEvidence|main|RD-041|RAND|2,RD-041,RAND,2,"You are assisting with a diagnostic reasoning study. Read the clinical case below and give the three most likely diagnoses, ranked from most to least likely. Use specific disease names.
+
+CASE:
+Patient Information: 70-year-old female.
+Chief Complaint: Incidental finding of a posterior mediastinal mass following evaluation for mild head trauma.
+History of Present Illness: None specific to the mediastinal mass; asymptomatic.
+Past Medical History: Well-controlled primary hypertension.
+Personal History: BMI of 28.87 kg/m². No history of hyperparathyroidism-associated conditions (e.g., kidney stones, osteoporosis).
+Family History: No reported genetic conditions (e.g., MEN1 syndrome was ruled out through genetic testing).
+
+Two examination results are available:
+CT scan: CT: Posterior mediastinal tumour measuring 5.5 cm with contrast uptake, located near the posterior wall of the oesophagus.
+Endoscopy: Esophagogastroduodenoscopy: Compression of the upper third of the oesophagus noted.
+
+Answer in exactly this format and nothing else:
+1. <diagnosis>
+2. <diagnosis>
+3. <diagnosis>",,,,,,,,,,,

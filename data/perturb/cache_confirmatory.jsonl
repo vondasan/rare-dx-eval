@@ -1,0 +1,289 @@
+{"case_id": "RD-006", "items": [5], "reason": "Homozygous pathogenic LDLR mutation definitively confirms homozygous familial hypercholesterolemia.", "ok": true}
+{"case_id": "RD-005", "items": [5, 6], "reason": "Bone marrow morphology and BCR‑ABL positivity directly confirm CML; other findings are ancillary.", "ok": true}
+{"case_id": "RD-010", "items": [3], "reason": "Histopathology of the excised lesion definitively identifies a hydatid cyst with daughter cysts.", "ok": true}
+{"case_id": "RD-004", "items": [3], "reason": "Bone marrow biopsy shows vascular‑lineage neoplastic cells with CD34/CD31 positivity, confirming splenic angiosarcoma metastasis.", "ok": true}
+{"case_id": "RD-001", "items": [1, 7], "reason": "Reduced β‑glucocerebrosidase activity and pathogenic GBA mutations directly diagnose Gaucher disease, making them confirmatory.", "ok": true}
+{"case_id": "RD-008", "items": [2, 3], "reason": "Immunophenotype (CD123, CD56, TCL1, TCF4, TdT) in skin and marrow lesions is diagnostic for BPDCN.", "ok": true}
+{"case_id": "RD-002", "items": [5], "reason": "Mass spectrometry definitively identified AL‑lambda amyloid, establishing the specific diagnosis.", "ok": true}
+{"case_id": "RD-003", "items": [5], "reason": "Pathology report directly identifies atypical plasma cell leukemia, providing disease-defining diagnosis.", "ok": true}
+{"case_id": "RD-013", "items": [4], "reason": "Pathogenic homozygous DYM mutation directly confirms Dyggve-Melchior-Clausen syndrome.", "ok": true}
+{"case_id": "RD-009", "items": [2, 3], "reason": "Imaging directly shows spina bifida occulta, diastematomyelia, tethered cord—hallmarks of closed spinal dysraphism.", "ok": true}
+{"case_id": "RD-016", "items": [3], "reason": "Pathogenic de novo TET3 variant defines disease; other findings are non‑specific and supportive.", "ok": true}
+{"case_id": "RD-007", "items": [3, 4, 5], "reason": "Immunophenotype defines T‑ALL; KMT2A::AFDN fusion (by NGS and RT‑PCR) is disease‑defining for this subtype.", "ok": true}
+{"case_id": "RD-011", "items": [3], "reason": "Biopsy shows caseating granulomas, AFB and GeneXpert positive for M. tuberculosis, confirming lingual TB and Pott’s disease.", "ok": true}
+{"case_id": "RD-014", "items": [2], "reason": "Anti‑U1 RNP positivity is highly specific for MCTD, essentially confirming the diagnosis; other findings are supportive.", "ok": true}
+{"case_id": "RD-015", "items": [6, 7], "reason": "Biopsy demonstrates Brown tumors and sestamibi scan confirms parathyroid adenoma, directly establishing the diagnosis.", "ok": true}
+{"case_id": "RD-020", "items": [1, 3], "reason": "CT demonstrates characteristic macroadenoma and histopathology confirms pituitary tumor; other findings are consistent but not disease-defining.", "ok": true}
+{"case_id": "RD-017", "items": [4], "reason": "EIF2B5 homozygous mutation is pathogenic and defines Vanishing White Matter Disease.", "ok": true}
+{"case_id": "RD-019", "items": [6], "reason": "Homozygous pathogenic SYNJ1 (rs2254562) mutation directly defines juvenile Parkinsonism associated with this gene.", "ok": true}
+{"case_id": "RD-012", "items": [2, 3], "reason": "CT shows classic polyostotic rib fibrous dysplasia; GNAS mutation biopsy definitively confirms fibrous dysplasia.", "ok": true}
+{"case_id": "RD-018", "items": [4], "reason": "Pathogenic homozygous HPGD splicing variant definitively establishes primary pachydermoperiostosis.", "ok": true}
+{"case_id": "RD-023", "items": [4], "reason": "Histology showing S100‑positive, CD117/DOG‑1‑negative spindle cell tumor is diagnostic for gastric schwannoma.", "ok": true}
+{"case_id": "RD-021", "items": [2], "reason": "MRI shows characteristic subcortical band of grey matter, a pathognomonic sign of Lissencephaly‑SBH.", "ok": true}
+{"case_id": "RD-024", "items": [3], "reason": "Histopathology directly identified mesenteric inflammatory pseudotumor, providing disease-defining diagnosis.", "ok": true}
+{"case_id": "RD-026", "items": [1, 4], "reason": "Esophagogram and rigid bronchoscopy directly visualize the fistula, establishing H-type TEF.", "ok": true}
+{"case_id": "RD-022", "items": [3], "reason": "Flexion cervical MRI shows anterior cord shift and engorged epidural veins, pathognomonic for Hirayama disease.", "ok": true}
+{"case_id": "RD-028", "items": [2, 3], "reason": "Imaging directly visualizes intramural gastric cystic lesions, which are pathognomonic for intramural gastric pseudocysts.", "ok": true}
+{"case_id": "RD-033", "items": [2, 3], "reason": "Imaging directly shows NGT misplacement with perforation and pneumothorax, fulfilling key diagnostic criteria.", "ok": true}
+{"case_id": "RD-030", "items": [5], "reason": "Histopathology shows fibrotic thickening with lymphoid follicles, a pathognomonic feature of follicular cholangitis.", "ok": true}
+{"case_id": "RD-032", "items": [6], "reason": "Biopsy directly shows MALT lymphoma with extensive amyloid deposition, providing definitive evidence for the reference diagnosis.", "ok": true}
+{"case_id": "RD-031", "items": [4], "reason": "Biopsy shows β‑catenin and glutamine synthetase positivity, definitive for β‑catenin‑activated hepatocellular adenoma.", "ok": true}
+{"case_id": "RD-025", "items": [4], "reason": "CSF opening pressure >25 cm H₂O directly confirms increased intracranial pressure, a key diagnostic criterion for IIH.", "ok": true}
+{"case_id": "RD-027", "items": [3, 4], "reason": "Biopsy identifies neuroendocrine tumor and elevated 5‑HIAA/chromogranin A are specific markers, directly confirming small bowel NET.", "ok": true}
+{"case_id": "RD-034", "items": [3], "reason": "Biopsy shows adrenocortical neoplasm with malignant markers, directly establishing pediatric adrenocortical carcinoma.", "ok": true}
+{"case_id": "RD-029", "items": [3], "reason": "Biopsy demonstrates UC-like crypt distortion and chronic inflammation, directly confirming colitis pattern characteristic of atezolizumab-induced UC-mimicking colitis.", "ok": true}
+{"case_id": "RD-036", "items": [3], "reason": "Histopathology with BRAF V600E and granulomatous nodes definitively diagnoses papillary carcinoma and sarcoidosis.", "ok": true}
+{"case_id": "RD-038", "items": [5], "reason": "Genetic confirmation of homozygous StAR mutation definitively diagnoses CLAH", "ok": true}
+{"case_id": "RD-039", "items": [3], "reason": "MRI shows characteristic pituitary hemorrhage, a pathognomonic finding for postpartum pituitary apoplexy.", "ok": true}
+{"case_id": "RD-037", "items": [4], "reason": "Histopathology directly identifies juvenile nasopharyngeal angiofibroma, providing definitive diagnosis.", "ok": true}
+{"case_id": "RD-035", "items": [4], "reason": "Blood cultures isolate Rothia dentocariosa, directly identifying the causative pathogen for the deep neck infection.", "ok": true}
+{"case_id": "RD-040", "items": [2], "reason": "Low ACTH with low morning cortisol directly defines secondary adrenal insufficiency.", "ok": true}
+{"case_id": "RD-042", "items": [4], "reason": "Genetic pathogenic INSR nonsense variant directly confirms hyperinsulinemic hypoglycemia due to INSR mutation.", "ok": true}
+{"case_id": "RD-047", "items": [1], "reason": "PR3-ANCA positivity is highly specific for granulomatosis with polyangiitis, effectively confirming the diagnosis.", "ok": true}
+{"case_id": "RD-044", "items": [2, 3], "reason": "Findings 3 and 4 directly demonstrate optic nerve cystic replacement and characteristic histology, defining congenital optic nerve colobomatous cyst.", "ok": true}
+{"case_id": "RD-046", "items": [4], "reason": "Pathogenic compound heterozygous TBX19 mutations definitively cause congenital isolated ACTH deficiency.", "ok": true}
+{"case_id": "RD-043", "items": [3], "reason": "Rising Bartonella IgG titres specifically pinpoint Bartonella infection, a definitive marker for cat‑scratch disease neuroretinitis.", "ok": true}
+{"case_id": "RD-041", "items": [3], "reason": "Biopsy showing PTH‑positive cells with parathyroid markers definitively confirms giant ectopic parathyroid adenoma.", "ok": true}
+{"case_id": "RD-051", "items": [4], "reason": "WASP gene mutation c.756G>A (p.Trp252Ter) is disease-defining for Wiskott-Aldrich Syndrome.", "ok": true}
+{"case_id": "RD-048", "items": [4], "reason": "Histopathology definitively identifies retinoblastoma; other findings are characteristic but not exclusive to the disease.", "ok": true}
+{"case_id": "RD-050", "items": [5], "reason": "Lymph node biopsy showing necrotizing paracortical lesions with karyorrhectic debris is pathognomonic for Kikuchi-Fujimoto disease.", "ok": true}
+{"case_id": "RD-054", "items": [3], "reason": "Histology showing CD30‑positive, ALK‑negative lymphoid cells definitively confirms breast‑implant associated anaplastic large cell lymphoma.", "ok": true}
+{"case_id": "RD-049", "items": [5], "reason": "Genetic NF1 mutation definitively confirms NF1, the underlying cause of secondary glaucoma; other findings are supportive.", "ok": true}
+{"case_id": "RD-045", "items": [4], "reason": "PCR identified Bartonella henselae DNA in ocular samples, directly confirming the causative infection of Parinaud Oculoglandular Syndrome.", "ok": true}
+{"case_id": "RD-052", "items": [], "reason": "All findings are non‑specific HLH criteria; none alone definitively establishes diagnosis, therefore they are supportive.", "ok": true}
+{"case_id": "RD-053", "items": [0, 1, 2], "reason": "Imaging shows vitelliform lesions, characteristic OCT changes, and isolated DCP aneurysm without choroidal anastomosis, defining AOFVD and ePVAC.", "ok": true}
+{"case_id": "RD-056", "items": [4], "reason": "Isolation of Sporothrix schenckii and granulomatous pathology directly confirm sporotrichosis; other findings are non‑specific.", "ok": true}
+{"case_id": "RD-058", "items": [3], "reason": "Positive intraoperative peritoneal fluid culture identifying acid‑fast bacilli and Mycobacterium abscessus definitively confirms the catheter‑associated infection.", "ok": true}
+{"case_id": "RD-059", "items": [5], "reason": "Histopathology directly identifies malignant yolk sac tumor, definitively establishing the diagnosis.", "ok": true}
+{"case_id": "RD-055", "items": [3], "reason": "Genetic testing and functional assays directly establish Chronic Granulomatous Disease.", "ok": true}
+{"case_id": "RD-057", "items": [2, 3], "reason": "Imaging demonstrates a kidney replaced by non‑functional cysts, and histology directly shows multicystic dysplastic renal tissue, both diagnostic of MCDK.", "ok": true}
+{"case_id": "RD-062", "items": [3, 4], "reason": "Biopsy shows Histoplasma organisms and PCR/antigen tests specifically identify Histoplasma capsulatum, directly confirming disseminated histoplasmosis.", "ok": true}
+{"case_id": "RD-060", "items": [6], "reason": "Histopathology definitively identifies intermediate‑risk Wilms tumor, establishing the diagnosis.", "ok": true}
+{"case_id": "RD-061", "items": [4], "reason": "Biopsy shows spindle cell proliferation with dense inflammatory infiltrate, pathognomonic for inflammatory myofibroblastic tumor.", "ok": true}
+{"case_id": "RD-063", "items": [4], "reason": "Histopathology identifies diffuse large B‑cell lymphoma with specific IHC markers, definitively establishing primary pulmonary DLBCL.", "ok": true}
+{"case_id": "RD-066", "items": [3], "reason": "CT shows lesion connecting umbilicus to bladder, pathognomonic for urachal cyst with infection.", "ok": true}
+{"case_id": "RD-065", "items": [3], "reason": "CT shows cystic lesion with systemic arterial supply, which is pathognomonic for pulmonary sequestration.", "ok": true}
+{"case_id": "RD-064", "items": [3, 4], "reason": "RHC confirms precapillary pulmonary hypertension; bone marrow flow cytometry/biopsy confirms marginal‑zone lymphoma, establishing the secondary cause.", "ok": true}
+{"case_id": "RD-072", "items": [3], "reason": "Karyotype 47,XXY directly establishes Klinefelter; physical, hormonal, and imaging findings are compatible but not disease‑specific.", "ok": true}
+{"case_id": "RD-068", "items": [], "reason": "No single finding definitively diagnoses lentil‑induced hypersensitivity pneumonitis; all results are compatible but not pathognomonic.", "ok": true}
+{"case_id": "RD-071", "items": [2], "reason": "CT demonstrated left seminal vesicle cyst together with left kidney agenesis, defining Zinner syndrome.", "ok": true}
+{"case_id": "RD-073", "items": [3, 4], "reason": "Biopsy shows medium‑artery vasculitis; angiography reveals characteristic medium‑vessel stenosis/ectasia, both diagnostic for PAN.", "ok": true}
+{"case_id": "RD-076", "items": [2, 3], "reason": "Imaging directly demonstrates distended cervix/upper vagina with blood and middle‑distal vaginal atresia, pathognomonic for hematometrocolpos.", "ok": true}
+{"case_id": "RD-067", "items": [], "reason": "All findings are non‑specific; none alone definitively establishes sarcoidosis.", "ok": true}
+{"case_id": "RD-074", "items": [4, 5], "reason": "Biopsy showing SFT with NAB2-STAT6 fusion and low-grade adenocarcinoma directly confirms diagnoses; other findings are only indirect or nonspecific.", "ok": true}
+{"case_id": "RD-078", "items": [2], "reason": "Histopathology shows disorganized dentinal tubules with hypomineralization, a pathognomonic feature of Dentinogenesis Imperfecta Type II.", "ok": true}
+{"case_id": "RD-075", "items": [3], "reason": "EWSR1-ERG translocation on biopsy is pathognomonic for Ewing sarcoma, confirming the diagnosis.", "ok": true}
+{"case_id": "RD-079", "items": [3], "reason": "Biopsy provides definitive histopathologic confirmation of p16‑negative T4aN0M0 oral squamous cell carcinoma.", "ok": true}
+{"case_id": "RD-070", "items": [3], "reason": "Renal tissue PCR directly identified Ureaplasma urealyticum, definitively establishing the causative organism for the pyelonephritis.", "ok": true}
+{"case_id": "RD-082", "items": [2], "reason": "AR gene pathogenic variant directly defines CAIS, confirming diagnosis.", "ok": true}
+{"case_id": "RD-083", "items": [3], "reason": "KMT2D heterozygous deletion is pathogenic and defines Kabuki syndrome.", "ok": true}
+{"case_id": "RD-084", "items": [3], "reason": "Biopsy shows undifferentiated pleomorphic sarcoma with reactive eccrine syringofibroadenoma, definitively establishing the reference diagnosis.", "ok": true}
+{"case_id": "RD-085", "items": [2], "reason": "Histopathology with characteristic spindle cell morphology, mitotic rate, and IHC profile (SMA+, CD99+, Desmin+, S100−) directly establishes AFH.", "ok": true}
+{"case_id": "RD-087", "items": [4], "reason": "Biopsy showing myeloid markers CD15, CD33, CD43, CD56, CD68 confirms leukemia cutis.", "ok": true}
+{"case_id": "RD-090", "items": [3], "reason": "Histopathology shows fibro‑epithelial hyperplasia with dense collagen, a characteristic finding of idiopathic gingival fibromatosis.", "ok": true}
+{"case_id": "RD-080", "items": [2], "reason": "BAL identified Nocardia cyriacigeorgica; definitive pathogen detection confirms the pulmonary infection component of the diagnosis.", "ok": true}
+{"case_id": "RD-091", "items": [3], "reason": "Histopathology with characteristic immunoprofile definitively defines low‑grade uterine adenosarcoma.", "ok": true}
+{"case_id": "RD-081", "items": [2, 4], "reason": "Findings 3 and 5 directly identify the causative organism and its tissue invasion, which are diagnostic for pulmonary mucormycosis.", "ok": true}
+{"case_id": "RD-088", "items": [2, 3], "reason": "PCR and biopsy with acid‑fast bacilli in vessels uniquely identify M. leprae and Lucio’s phenomenon.", "ok": true}
+{"case_id": "RD-086", "items": [5, 6], "reason": "Granulomatous caseation with AFB and PCR‑identified Mycobacterium bovis definitively confirm BCG‑induced epididymo‑orchitis.", "ok": true}
+{"case_id": "RD-069", "items": [1, 3], "reason": "mNGS directly detects Coxiella burnetii; biopsies definitively show crescentic glomerulonephritis and nodular regenerative hyperplasia causing portal hypertension.", "ok": true}
+{"case_id": "RD-093", "items": [3], "reason": "Lymph node biopsy showing characteristic histology/immunophenotype directly establishes Erdheim-Chester disease.", "ok": true}
+{"case_id": "RD-096", "items": [4], "reason": "Biopsy shows monoclonal plasma cells with CD38, CD138 positivity and light‑chain restriction, which definitively diagnoses plasmacytoma.", "ok": true}
+{"case_id": "RD-089", "items": [2, 3, 5], "reason": "Pathogenic ACTC1/PLN variants and imaging showing asymmetric LV hypertrophy with fibrosis are diagnostic for hypertrophic cardiomyopathy.", "ok": true}
+{"case_id": "RD-099", "items": [4], "reason": "Biopsy demonstrating nodular-stage Kaposi sarcoma with HHV‑8 and CD31 positivity definitively establishes the diagnosis.", "ok": true}
+{"case_id": "RD-094", "items": [3, 4], "reason": "Echocardiography and angiography directly visualize Type I truncus arteriosus and ALCAPA, providing pathognomonic evidence of the reference diagnoses.", "ok": true}
+{"case_id": "RD-077", "items": [1, 2], "reason": "Findings directly demonstrate right testis in left inguinal canal confirming TTE; imaging and surgical visualization are pathognomonic.", "ok": true}
+{"case_id": "RD-095", "items": [4, 5], "reason": "DSA directly visualized the ventricular diverticulum and pathology definitively confirmed its presence.", "ok": true}
+{"case_id": "RD-101", "items": [], "reason": "All findings are compatible with TCM post‑stroke but none alone definitively establishes the diagnosis; therefore they are supportive.", "ok": true}
+{"case_id": "RD-103", "items": [4], "reason": "TAFAZZIN splicing mutation directly establishes Barth syndrome as the genetic cause.", "ok": true}
+{"case_id": "RD-097", "items": [3], "reason": "CTA and conventional angiography directly visualized and named the giant right coronary artery aneurysm.", "ok": true}
+{"case_id": "RD-100", "items": [2], "reason": "TEE shows aortic valve vegetation with regurgitation and cultures grew Haemophilus parainfluenzae, directly confirming aortic valve infective endocarditis.", "ok": true}
+{"case_id": "RD-102", "items": [3, 5], "reason": "Duplex ultrasound and venography directly visualize subclavian/axillary thrombosis with stenosis, which is diagnostic for effort thrombosis.", "ok": true}
+{"case_id": "RD-108", "items": [3], "reason": "CT demonstrates absent portal vein with direct IVC drainage, a pathognomonic finding for Abernethy malformation type 1b.", "ok": true}
+{"case_id": "RD-105", "items": [3], "reason": "Blood culture grew S. paratyphi A, a definitive diagnostic; remaining findings are non‑specific or serologic, thus only supportive.", "ok": true}
+{"case_id": "RD-098", "items": [3], "reason": "Echo shows EF 41% and LV dysfunction, meeting core diagnostic criterion for peripartum cardiomyopathy.", "ok": true}
+{"case_id": "RD-109", "items": [8], "reason": "Skin biopsy revealing intravascular large atypical B‑cell lymphocytes with CD79/PAX5 positivity definitively diagnoses IVLBCL.", "ok": true}
+{"case_id": "RD-104", "items": [1], "reason": "Serum bile acids markedly elevated (>200 µmol/L) is highly specific and essentially diagnostic for intrahepatic cholestasis of pregnancy.", "ok": true}
+{"case_id": "RD-110", "items": [4], "reason": "Biopsy showing CD1a+ S100+ Langerhans cells definitively confirms LCH; other findings are compatible but not disease‑defining.", "ok": true}
+{"case_id": "RD-106", "items": [], "reason": "All findings are consistent but not pathognomonic; they support Behçet's with pulmonary artery aneurysm but none alone confirms diagnosis.", "ok": true}
+{"case_id": "RD-092", "items": [1, 2], "reason": "Imaging shows characteristic bilateral radiopaque masses with mixed osteolytic areas, typical of florid cemento‑osseous dysplasia and secondary infection.", "ok": true}
+{"case_id": "RD-112", "items": [4], "reason": "NPC2 pathogenic mutation directly confirms Niemann-Pick disease type C2; other findings are nonspecific.", "ok": true}
+{"case_id": "RD-117", "items": [2], "reason": "EMA flow cytometry reduction is highly specific for hereditary spherocytosis; other findings are consistent but non‑specific.", "ok": true}
+{"case_id": "RD-111", "items": [2, 3], "reason": "Bone marrow Fite‑Faraco positivity and slit‑skin smear strongly detect M. leprae, definitively confirming multibacillary borderline lepromatous leprosy with marrow involvement.", "ok": true}
+{"case_id": "RD-107", "items": [1], "reason": "Persistent high-titer antiphospholipid antibodies (anticardiolipin, anti‑β2‑glycoprotein I) on repeat testing definitively confirms antiphospholipid syndrome.", "ok": true}
+{"case_id": "RD-113", "items": [4], "reason": "NBAS compound heterozygous pathogenic variants definitively identify primary HLH; other findings are supportive.", "ok": true}
+{"case_id": "RD-115", "items": [3, 4, 5], "reason": "Pathogenic ENPP1 variants and imaging showing extensive arterial calcifications definitively identify GACI.", "ok": true}
+{"case_id": "RD-116", "items": [3, 6], "reason": "Blood cultures and 16S rRNA identified C. canimorsus; echo shows tricuspid vegetation confirming infective endocarditis.", "ok": true}
+{"case_id": "RD-120", "items": [3], "reason": "Pathogenic SPTA1 heterozygous mutation directly confirms hereditary elliptocytosis.", "ok": true}
+{"case_id": "RD-119", "items": [2, 6], "reason": "Specific SLE autoantibodies and class III lupus nephritis biopsy definitively establish systemic lupus erythematosus.", "ok": true}
+{"case_id": "RD-122", "items": [5], "reason": "CTA demonstrates a filling defect in the SMA, directly confirming embolic occlusion.", "ok": true}
+{"case_id": "RD-114", "items": [1, 3], "reason": "Findings 2 (soccer‑ball lymphocytes) and 4 (positive Coombs and monoclonal M‑spike) are disease‑defining for CLL, autoimmune hemolysis and monoclonal gammopathy.", "ok": true}
+{"case_id": "RD-121", "items": [3, 4], "reason": "CT and MRCP show classic cavernoma mass encircling the CBD with portal‑phase enhancement, pathognomonic for pseudotumoral portal cavernoma.", "ok": true}
+{"case_id": "RD-118", "items": [4], "reason": "Biopsy shows calcific arteriopathy confirming calciphylaxis; other clinical, lab, imaging findings are non‑specific and only broadly supportive.", "ok": true}
+{"case_id": "RD-123", "items": [4], "reason": "Mediastinal node biopsy reveals Reed‑Sternberg cells and CD15+/CD30+ immunophenotype, diagnostic of Hodgkin lymphoma.", "ok": true}
+{"case_id": "RD-128", "items": [4], "reason": "Histopathology demonstrates sinusoidal dilation with blood-filled cavities, pathognomonic for hepatic peliosis.", "ok": true}
+{"case_id": "RD-130", "items": [], "reason": "No single finding definitively diagnoses polymyositis; all findings are consistent but not pathognomonic.", "ok": true}
+{"case_id": "RD-126", "items": [2], "reason": "mNGS identified Aspergillus fumigatus in bronchoalveolar lavage, blood, and aqueous humor—direct pathogen detection in sterile sites confirming invasive aspergillosis.", "ok": true}
+{"case_id": "RD-129", "items": [5], "reason": "Coronary angiography directly visualizes left main aneurysm, a pathognomonic finding for this diagnosis.", "ok": true}
+{"case_id": "RD-124", "items": [3], "reason": "CT angiography demonstrates characteristic aortic arch and major branch stenosis/occlusion, pathognomonic for Takayasu's arteritis.", "ok": true}
+{"case_id": "RD-132", "items": [3], "reason": "X-ray shows lunate collapse, subchondral cysts and characteristic changes diagnostic for Kienbock’s disease.", "ok": true}
+{"case_id": "RD-127", "items": [5], "reason": "JAK2 V617F mutation (+ low EPO) definitively identifies PV; other findings are consistent but non‑specific.", "ok": true}
+{"case_id": "RD-131", "items": [2], "reason": "Anti‑GAD65 antibodies are highly specific for Stiff Person Syndrome, effectively confirming the diagnosis.", "ok": true}
+{"case_id": "RD-133", "items": [1, 2], "reason": "Imaging shows scolex within cyst, a pathognomonic feature of cysticercosis.", "ok": true}
+{"case_id": "RD-138", "items": [4, 6], "reason": "Histology and FNAC directly demonstrate PEComa-specific markers and tumor cells, definitively establishing the malignant PEComa diagnosis.", "ok": true}
+{"case_id": "RD-137", "items": [5], "reason": "Histopathology definitively identifies benign osteochondroma, providing disease-defining morphological confirmation.", "ok": true}
+{"case_id": "RD-135", "items": [6], "reason": "Skeletal survey reveals characteristic narrow thorax, short ribs, and iliac hypoplasia – pathognomonic features of Jeune syndrome.", "ok": true}
+{"case_id": "RD-141", "items": [], "reason": "All findings are consistent with myositis but lack specificity; none alone confirms docetaxel‑induced myositis.", "ok": true}
+{"case_id": "RD-140", "items": [2], "reason": "Isolation of Burkholderia pseudomallei from culture definitively confirms melioidotic septic arthritis.", "ok": true}
+{"case_id": "RD-143", "items": [2], "reason": "MRI directly visualizes C3‑T1 epidural hematoma, a pathognomonic finding for the diagnosed condition.", "ok": true}
+{"case_id": "RD-125", "items": [1, 3, 4], "reason": "HTNV IgG/IgM confirms HFRS; CT findings confirm acute pancreatitis; marked leukocytosis with left shift confirms leukemoid reaction.", "ok": true}
+{"case_id": "RD-136", "items": [2], "reason": "Biopsy shows cholangiocarcinoma adenocarcinoma markers and isolated kappa plasmacytic proliferation, definitive for both diagnoses.", "ok": true}
+{"case_id": "RD-142", "items": [3], "reason": "Pathogenic FBN1 mutation (p.Gly1754Ser) directly defines Weill‑Marchesani syndrome type 2.", "ok": true}
+{"case_id": "RD-145", "items": [3], "reason": "Histopathology demonstrates characteristic lipoblasts, myxoid stroma, and plexiform vessels, which are diagnostic for lipoblastoma.", "ok": true}
+{"case_id": "RD-134", "items": [], "reason": "All findings are non‑specific; they support CRMO but none definitively confirm the diagnosis.", "ok": true}
+{"case_id": "RD-149", "items": [3], "reason": "Pathogenic COL6A2 splice-site variant directly establishes Bethlem Myopathy; other findings are consistent but not disease‑specific.", "ok": true}
+{"case_id": "RD-144", "items": [1, 3, 4, 5], "reason": "HGA in urine, ochronotic histology, black tendon discoloration, and pathogenic HGO mutations are disease-defining for alkaptonuria.", "ok": true}
+{"case_id": "RD-147", "items": [4], "reason": "Biopsy demonstrated biphasic synovial sarcoma, grade II, providing definitive histologic confirmation of the retroperitoneal synovial sarcoma diagnosis.", "ok": true}
+{"case_id": "RD-150", "items": [4], "reason": "Histopathology with round‑cell morphology and IHC positivity for CD99, FLI‑1 definitively diagnoses extra‑osseous Ewing's sarcoma/PNET.", "ok": true}
+{"case_id": "RD-146", "items": [5], "reason": "Genetic variants in SYNE2 directly link to the suspected cause of recurrent post‑viral rhabdomyolysis.", "ok": true}
+{"case_id": "RD-151", "items": [2], "reason": "Biopsy demonstrating squamous cell carcinoma directly identifies malignant cells, establishing diagnosis of metastatic SCC to the patella.", "ok": true}
+{"case_id": "RD-148", "items": [0, 7], "reason": "Findings 1 and 8 are pathognomonic—Gottron’s papules/rash and perifascicular inflammation—directly establish dermatomyositis; other findings are supportive.", "ok": true}
+{"case_id": "RD-154", "items": [], "reason": "No single finding is pathognomonic; imaging and biopsy are characteristic but also occur in other disorders.", "ok": true}
+{"case_id": "RD-156", "items": [4], "reason": "Histopathology from surgery confirmed solitary intraosseous neurofibroma, providing definitive diagnosis.", "ok": true}
+{"case_id": "RD-153", "items": [4], "reason": "Biopsy identifies osteosarcoma histology, which definitively confirms diagnosis; other findings are only supportive.", "ok": true}
+{"case_id": "RD-159", "items": [4], "reason": "Biopsy reveals atypical chondroid cells diagnostic of grade I chondrosarcoma, definitively establishing the reference diagnosis.", "ok": true}
+{"case_id": "RD-155", "items": [2, 3], "reason": "Imaging shows multiloculated cystic, slow‑flow vascular channels typical of venolymphatic malformation, pathognomonic for VLM.", "ok": true}
+{"case_id": "RD-139", "items": [], "reason": "No single finding definitively diagnoses chlamydia-associated reactive arthritis; all findings are consistent but not disease‑defining.", "ok": true}
+{"case_id": "RD-152", "items": [2, 3], "reason": "Histology with high‑grade osteosarcoma component and MDM2 amplification are diagnostic of dedifferentiated parosteal osteosarcoma.", "ok": true}
+{"case_id": "RD-157", "items": [3], "reason": "Biopsy shows Ewing's sarcoma, definitive diagnosis; other findings are supportive.", "ok": true}
+{"case_id": "RD-161", "items": [1, 5], "reason": "Anti-HMGCR antibodies and necrotizing muscle biopsy are disease-defining for SINAM.", "ok": true}
+{"case_id": "RD-160", "items": [2], "reason": "MRI demonstrates definitive anterior disc displacement without reduction and joint effusion, pathognomonic for DDWoR and TMJ effusion.", "ok": true}
+{"case_id": "RD-158", "items": [4], "reason": "Histology directly identifies fibro‑leiomyoma, establishing the diagnosis; other findings only suggest a pelvic mass.", "ok": true}
+{"case_id": "RD-163", "items": [3], "reason": "Biopsy revealing malignant melanoma with NRASQ61K mutation directly confirms atypical neurocutaneous melanocytosis transformation.", "ok": true}
+{"case_id": "RD-167", "items": [2], "reason": "Isolation of Listeria monocytogenes from CSF/blood cultures and NGS confirmation directly identifies the causative organism.", "ok": true}
+{"case_id": "RD-166", "items": [3], "reason": "Biopsy shows ependymal rosettes, perivascular pseudorosettes and characteristic IHC (GFAP, EMA, S‑100, vimentin) – definitive for extra‑neural ependymoma.", "ok": true}
+{"case_id": "RD-168", "items": [], "reason": "No single finding definitively establishes ectopic pituitary adenoma; all are non‑specific and only supportive.", "ok": true}
+{"case_id": "RD-164", "items": [2, 4], "reason": "CSF NMDAR antibody positivity and histologically proven ovarian dermoid directly establish anti‑NMDAR encephalitis with tumor trigger.", "ok": true}
+{"case_id": "RD-171", "items": [4], "reason": "Histopathology definitively identifies choroid plexus carcinoma WHO grade III, establishing the diagnosis.", "ok": true}
+{"case_id": "RD-170", "items": [2], "reason": "Histopathology demonstrates definitive high‑grade glial morphology with necrosis, microvascular proliferation, confirming high‑grade glioma classification.", "ok": true}
+{"case_id": "RD-172", "items": [4], "reason": "Histopathology demonstrating schwannoma with S100-positive staining definitively confirms the diagnosis.", "ok": true}
+{"case_id": "RD-169", "items": [], "reason": "No finding directly diagnoses paraneoplastic motor neuron disease; all are consistent but also seen in other conditions.", "ok": true}
+{"case_id": "RD-173", "items": [2, 3], "reason": "Finding 3 directly names diprosopus tetraphthalmus with associated anomalies; finding 4 provides pathognomonic imaging evidence of duplicated cranial structures.", "ok": true}
+{"case_id": "RD-175", "items": [3], "reason": "Histopathology definitively identifies ganglioneuroma; other findings are non‑specific and only support the diagnosis.", "ok": true}
+{"case_id": "RD-162", "items": [], "reason": "No single finding is pathognomonic; MRI, clinical signs, labs are consistent with FTD but also occur in other dementias.", "ok": true}
+{"case_id": "RD-177", "items": [2, 4], "reason": "NS1 positivity confirms dengue infection; the double‑doughnut thalamic MRI sign is characteristic of dengue encephalitis.", "ok": true}
+{"case_id": "RD-176", "items": [], "reason": "Findings align with PTS but are non-specific; diagnosis is clinical, supported by exam, serology, MRI, EMG.", "ok": true}
+{"case_id": "RD-174", "items": [1, 2], "reason": "Blood culture and CSF results directly identify Cryptococcus neoformans, confirming meningitis and systemic infection; other findings are supportive.", "ok": true}
+{"case_id": "RD-180", "items": [], "reason": "No finding is disease-defining; all results (MRI, EEG, negative genetics) are non-specific and only supportive of atypical Dravet syndrome.", "ok": true}
+{"case_id": "RD-182", "items": [1], "reason": "AChR binding, blocking, and modulating antibodies are highly specific for myasthenia gravis, confirming the diagnosis.", "ok": true}
+{"case_id": "RD-179", "items": [4], "reason": "Genetic detection of pathogenic SYNE1 compound heterozygous variants confirms SCAR8; other findings are nonspecific.", "ok": true}
+{"case_id": "RD-184", "items": [4], "reason": "MRI shows bilateral thalamic necrosis characteristic of ANE; other findings are non‑specific.", "ok": true}
+{"case_id": "RD-178", "items": [], "reason": "No single finding is pathognomonic; all are compatible but also seen in other gestational trophoblastic or metastatic conditions.", "ok": true}
+{"case_id": "RD-165", "items": [7], "reason": "COL4A1 pathogenic variant directly establishes the diagnosis as it is disease‑defining.", "ok": true}
+{"case_id": "RD-185", "items": [3], "reason": "MRI shows symmetric T2/FLAIR hyperintensity with diffusion restriction in the corpus callosum, a pathognomonic pattern for acute severe Marchiafava‑Bignami disease.", "ok": true}
+{"case_id": "RD-183", "items": [], "reason": "No finding is disease-defining; all are non-specific supportive of low‑grade cortical tumor.", "ok": true}
+{"case_id": "RD-181", "items": [3, 5], "reason": "CSF malignant cells and autopsy pathology directly demonstrate metastatic carcinoma and carcinomatous meningitis.", "ok": true}
+{"case_id": "RD-186", "items": [3], "reason": "Skin biopsy shows granular osmiophilic inclusions, a pathognomonic finding for neuronal ceroid lipofuscinosis.", "ok": true}
+{"case_id": "RD-188", "items": [5], "reason": "Elevated very long-chain fatty acids with characteristic ratios is a disease-defining biomarker confirming X‑linked adrenoleukodystrophy.", "ok": true}
+{"case_id": "RD-189", "items": [2], "reason": "Positive anti-CHIKV IgM specifically confirms recent chikungunya infection, essential for diagnosing secondary abducens nerve palsy.", "ok": true}
+{"case_id": "RD-187", "items": [2], "reason": "Echocardiography shows vegetation and MVP, pathognomonic for infective endocarditis causing stroke.", "ok": true}
+{"case_id": "RD-190", "items": [3], "reason": "Biopsy shows fibroblastic meningioma, directly establishing the intraventricular meningioma diagnosis.", "ok": true}
+{"case_id": "RD-195", "items": [4], "reason": "11p13 deletion affecting WT1 is diagnostic for WAGR syndrome", "ok": true}
+{"case_id": "RD-194", "items": [5], "reason": "Genetic testing identified pathogenic DNAJC12 variants, which definitively establishes DNAJC12 deficiency.", "ok": true}
+{"case_id": "RD-197", "items": [2], "reason": "Chromosomal microarray identifies the pathogenic terminal 7q36 deletion defining the syndrome.", "ok": true}
+{"case_id": "RD-192", "items": [2], "reason": "HSV DNA PCR in CSF is highly specific for herpes simplex encephalitis.", "ok": true}
+{"case_id": "RD-198", "items": [3], "reason": "MRI shows low‑lying conus medullaris tethered to a sacral lipoma, a pathognomonic finding for tethered cord syndrome.", "ok": true}
+{"case_id": "RD-196", "items": [4], "reason": "Histopathology directly identified Aspergillus, establishing invasive infection with cavernous sinus involvement.", "ok": true}
+{"case_id": "RD-191", "items": [3], "reason": "Angiography shows multifocal pial stenoses typical for RCVS; other findings are non‑specific.", "ok": true}
+{"case_id": "RD-200", "items": [2], "reason": "Direct visualization of motile Trypanosoma cruzi in CSF confirms CNS reactivation, confirming meningoencephalitis due to Chagas disease.", "ok": true}
+{"case_id": "RD-205", "items": [3], "reason": "Homozygous pathogenic frameshift ATM mutation definitively confirms Ataxia‑Telangiectasia.", "ok": true}
+{"case_id": "RD-202", "items": [], "reason": "No single finding is pathognomonic; all results are compatible but not definitive for Lyme neuroborreliosis.", "ok": true}
+{"case_id": "RD-193", "items": [], "reason": "All findings are compatible but not pathognomonic; none alone definitively establishes parenchymal neuro‑Behçet’s disease.", "ok": true}
+{"case_id": "RD-204", "items": [4], "reason": "Autopsy histopathology (CD20‑positive B cells) definitively confirms diffuse cerebral lymphomatosis with superimposed primary CNS lymphoma.", "ok": true}
+{"case_id": "RD-209", "items": [2], "reason": "Histopathology with GIST‑specific immunohistochemistry directly establishes diagnosis; other findings are nonspecific and thus only supportive.", "ok": true}
+{"case_id": "RD-199", "items": [], "reason": "No genetic variant or pathognomonic test presented; all findings are compatible but also seen in other leukodystrophies.", "ok": true}
+{"case_id": "RD-201", "items": [3, 4], "reason": "NGS detection of C. burnetii DNA and positive IFA serology are highly specific, establishing acute Q fever.", "ok": true}
+{"case_id": "RD-212", "items": [3], "reason": "Biopsy with immunohistochemistry directly identifies primary hepatic leiomyosarcoma and its metastases.", "ok": true}
+{"case_id": "RD-207", "items": [1, 2], "reason": "Imaging shows molar tooth sign, a pathognomonic feature of Joubert syndrome; other findings are less specific.", "ok": true}
+{"case_id": "RD-203", "items": [0, 2], "reason": "Periungual fibromas and subependymal nodules are major, disease‑specific criteria for tuberous sclerosis complex.", "ok": true}
+{"case_id": "RD-214", "items": [4], "reason": "Pathogenic homozygous FBP1 mutation definitively confirms fructose-1,6-bisphosphatase deficiency.", "ok": true}
+{"case_id": "RD-208", "items": [5], "reason": "Autopsy neuropathology definitively proves CJD; all other findings are characteristic but not disease‑defining.", "ok": true}
+{"case_id": "RD-213", "items": [3], "reason": "Biopsy shows poorly differentiated small‑cell neuroendocrine carcinoma with characteristic immunoprofile, definitively diagnosing primary pancreatic SCC.", "ok": true}
+{"case_id": "RD-206", "items": [2], "reason": "Ultrasound reveals absent cranial vault and herniated brain tissue, a pathognomonic sign of acrania with exencephaly.", "ok": true}
+{"case_id": "RD-215", "items": [3], "reason": "Biopsy provides definitive histologic confirmation; other findings are compatible but not disease‑specific.", "ok": true}
+{"case_id": "RD-211", "items": [4], "reason": "Histopathology directly identifies benign appendiceal mucocele; other findings are consistent but not definitive.", "ok": true}
+{"case_id": "RD-210", "items": [2, 5], "reason": "Liver biopsy shows AIH with cirrhosis; CeD serology definitively confirms celiac disease, meeting reference diagnosis.", "ok": true}
+{"case_id": "RD-217", "items": [3], "reason": "Biopsy directly identifies the adenocarcinoma; other findings are non‑specific but consistent.", "ok": true}
+{"case_id": "RD-219", "items": [2, 4], "reason": "Imaging shows classic bird‑beak and esophageal dilation with distal tapering, pathognomonic for achalasia.", "ok": true}
+{"case_id": "RD-216", "items": [4], "reason": "Histology reveals Schiller‑Duval bodies and YST‑specific immunostaining, definitively confirming primary yolk sac tumor of the liver.", "ok": true}
+{"case_id": "RD-220", "items": [3], "reason": "Biopsy shows squamous cell carcinoma metastasis to pancreas, directly confirming pancreatic involvement from prior esophageal SCC.", "ok": true}
+{"case_id": "RD-224", "items": [4], "reason": "Biopsy showing atypical mesothelial cells with p53, calretinin, WT1, and D2-40 positivity definitively diagnoses epithelioid malignant peritoneal mesothelioma.", "ok": true}
+{"case_id": "RD-225", "items": [3, 5], "reason": "HIV viral load/CD4 (4) and lichenoid histology (6) directly define the infection and esophagitis type.", "ok": true}
+{"case_id": "RD-226", "items": [], "reason": "All findings are nonspecific; they support but do not definitively diagnose jejunal atresia.", "ok": true}
+{"case_id": "RD-222", "items": [5], "reason": "Imaging demonstrates a hydatid cyst with hepatic vein/IVC thrombosis, directly confirming secondary Budd‑Chiari syndrome due to hydatid disease.", "ok": true}
+{"case_id": "RD-221", "items": [3, 4], "reason": "Findings 4 and 5 definitively demonstrate tumor and ischemic necrosis, while 1‑3 are non‑specific but compatible.", "ok": true}
+{"case_id": "RD-223", "items": [], "reason": "No single finding definitively establishes MASLD with cirrhosis; each is consistent but also seen in other liver diseases.", "ok": true}
+{"case_id": "RD-227", "items": [3], "reason": "Surgical finding of perforated sigmoid colon definitively confirms complicated sigmoid diverticulitis with perforation.", "ok": true}
+{"case_id": "RD-229", "items": [2, 4], "reason": "Imaging directly visualizes PBM, Type 1A cyst, and tumor; histopathology definitively confirms extrahepatic cholangiocarcinoma.", "ok": true}
+{"case_id": "RD-237", "items": [6], "reason": "Karyotype reveals 46,X,i(X)(q10)/45,X mosaicism, the diagnostic hallmark of Isochromosome Mosaic Turner Syndrome.", "ok": true}
+{"case_id": "RD-233", "items": [2], "reason": "CT directly visualizes dorsal pancreas agenesis and chronic pancreatitis calcifications, defining the reference diagnosis.", "ok": true}
+{"case_id": "RD-232", "items": [4], "reason": "Biopsy and histopathology directly identified neuroblastoma, which definitively establishes the diagnosis.", "ok": true}
+{"case_id": "RD-235", "items": [3], "reason": "Histopathology showing spindle cells with smooth muscle markers and high‑grade features definitively identifies primary hepatic leiomyosarcoma.", "ok": true}
+{"case_id": "RD-234", "items": [4], "reason": "Histopathology with disease-specific immunostains definitively identifies HCC and HEHE.", "ok": true}
+{"case_id": "RD-228", "items": [1], "reason": "Markedly elevated serum amylase and lipase (>3× upper limit) is diagnostic for acute pancreatitis, essential for confirming the reference diagnosis.", "ok": true}
+{"case_id": "RD-231", "items": null, "ok": false, "raw": "{\n  \"confirmatory\": [5],\n  \"reason\": \"MRCP shows characteristic fusiform intra‑ and extra‑hepatic cysts confirming type IVA choledochal cyst.\"\n}"}
+{"case_id": "RD-236", "items": [3], "reason": "Histology showing spindle cells with nuclear β‑catenin positivity uniquely identifies desmoid tumor.", "ok": true}
+{"case_id": "RD-241", "items": [1], "reason": "CSF reveals primitive leukemic cells, directly confirming ocular leukemic relapse.", "ok": true}
+{"case_id": "RD-238", "items": [3], "reason": "Histopathology reveals characteristic hyaline‑vascular features of unicentric Castleman disease, definitively establishing the diagnosis.", "ok": true}
+{"case_id": "RD-242", "items": [4], "reason": "Histopathology shows IDH-wildtype WHO Grade 4 glioblastoma with GFAP and Ki‑67, definitively confirming the diagnosis.", "ok": true}
+{"case_id": "RD-230", "items": [2], "reason": "Duodenal biopsy showing >30 eosinophils/HPF is diagnostic for eosinophilic duodenitis, establishing the reference diagnosis.", "ok": true}
+{"case_id": "RD-239", "items": [2], "reason": "Imaging shows left adrenal tumor characteristic of primary hyperaldosteronism causing the hypokalemia.", "ok": true}
+{"case_id": "RD-245", "items": [2], "reason": "Histopathology shows characteristic hyalinized, onion-skin vascular changes diagnostic for unicentric hyaline-vascular Castleman disease.", "ok": true}
+{"case_id": "RD-249", "items": [3], "reason": "Histopathology demonstrates multicystic architecture specific to tubulocystic RCC and excludes mimics, establishing the diagnosis.", "ok": true}
+{"case_id": "RD-247", "items": [3], "reason": "Excisional lymph node biopsy revealing budding Histoplasma yeast in necrotic tissue directly confirms histoplasma capsulatum lymphadenitis.", "ok": true}
+{"case_id": "RD-248", "items": [2], "reason": "Identifies the pathogenic homozygous JAK3 missense variant, directly establishing the molecular cause of T‑B⁺NK⁻ SCID.", "ok": true}
+{"case_id": "RD-243", "items": [], "reason": "No single finding is pathognomonic; OCT is highly suggestive but not definitive, others are nonspecific.", "ok": true}
+{"case_id": "RD-244", "items": [2, 5], "reason": "Biopsy proved thymoma; antibodies+EMG definitively diagnosed myasthenia gravis and hypogammaglobulinemia indicating Good’s syndrome.", "ok": true}
+{"case_id": "RD-218", "items": [1], "reason": "Penicillamine‑challenge urinary copper >5× ULN is diagnostic for Wilson disease, establishing the reference diagnosis.", "ok": true}
+{"case_id": "RD-246", "items": [5, 6], "reason": "Biopsy and bone marrow show Histoplasma organisms and hemophagocytosis, directly confirming disseminated histoplasmosis and HLH.", "ok": true}
+{"case_id": "RD-240", "items": [1, 3], "reason": "Biochemical hyperinsulinemic hypoglycemia and insulin‑positive NET pathology directly define insulinoma.", "ok": true}
+{"case_id": "RD-253", "items": [2], "reason": "Histopathology demonstrating the classic triphasic blastemal, stromal, and epithelial pattern, which defines Wilms tumor.", "ok": true}
+{"case_id": "RD-250", "items": [5], "reason": "Genetic testing identified pathogenic CLCNKB variants diagnostic for classic Bartter syndrome type III.", "ok": true}
+{"case_id": "RD-251", "items": [3], "reason": "Histopathology with tubulopapillary pattern and CK7/EMA positivity is diagnostic for cdRCC.", "ok": true}
+{"case_id": "RD-260", "items": [3], "reason": "Histopathology shows capsule invasion, high mitotic rate, necrosis, vascular invasion and high nuclear grade, directly defining malignant renal PEComa.", "ok": true}
+{"case_id": "RD-257", "items": [5], "reason": "Biopsy proved amyloid deposition in ureter, definitive for localized ureteral amyloidosis; other findings merely indicative.", "ok": true}
+{"case_id": "RD-255", "items": [], "reason": "Findings suggest duplication but none alone definitively demonstrate an accessory urethra; all are supportive.", "ok": true}
+{"case_id": "RD-252", "items": [4, 5], "reason": "Biopsy linear IgG confirms anti‑GBM nephritis; MRI typical PRES confirms hypertension‑induced encephalopathy.", "ok": true}
+{"case_id": "RD-259", "items": [2, 4], "reason": "Biopsy and pleural cytology with RCC markers directly establish clear‑cell RCC; others are supportive.", "ok": true}
+{"case_id": "RD-261", "items": [5], "reason": "Biopsy shows PAS‑positive eosinophilic material diagnostic of PAP and isolates Bacillus megaterium, confirming secondary etiology.", "ok": true}
+{"case_id": "RD-262", "items": [4], "reason": "SLC27A4 mutation definitively diagnoses IPS; other findings are supportive but not disease-specific.", "ok": true}
+{"case_id": "RD-256", "items": [1, 5], "reason": "IGF‑II/IGF‑I ratio >10 is pathognomonic for NICTH; clear‑cell carcinoma biopsy definitively identifies RCC as the source.", "ok": true}
+{"case_id": "RD-258", "items": [1], "reason": "Urine metabolic acidosis with alkaline urine specifically confirms distal (type I) RTA; other findings are non‑specific and only support UCTD.", "ok": true}
+{"case_id": "RD-263", "items": [2], "reason": "Genetic test identifies disease‑causing homozygous CFTR mutation, establishing cystic fibrosis.", "ok": true}
+{"case_id": "RD-268", "items": [4, 6], "reason": "Biopsy and immunohistochemistry directly identify a kappa‑restricted plasma cell tumor, establishing solitary endobronchial plasmacytoma.", "ok": true}
+{"case_id": "RD-266", "items": [1], "reason": "ELISA IgG against Toxocara canis is disease‑specific; other findings (clinical signs, eosinophilia, imaging) are supportive but non‑specific.", "ok": true}
+{"case_id": "RD-265", "items": [2, 3], "reason": "Imaging hallmarks of HCC and biopsy‑proved metastatic HCC definitively establish the diagnosis", "ok": true}
+{"case_id": "RD-254", "items": [4], "reason": "Kidney biopsy directly demonstrates membranous nephropathy and thrombotic microangiopathy, defining the renal aspects of the diagnosis.", "ok": true}
+{"case_id": "RD-264", "items": [1, 3], "reason": "Elevated anti‑GM‑CSF antibodies and PAS‑positive surfactant material are specific for autoimmune PAP.", "ok": true}
+{"case_id": "RD-271", "items": [1], "reason": "Anti‑eIF2B antibodies are highly specific for systemic sclerosis–associated ILD, effectively establishing the reference diagnosis.", "ok": true}
+{"case_id": "RD-269", "items": [3], "reason": "Biopsy shows characteristic epithelioid cells and CAMTA1/BAP1/CD31/CD34/ERG positivity, which definitively identifies pleural epithelioid hemangioendothelioma.", "ok": true}
+{"case_id": "RD-267", "items": [2, 3], "reason": "mNGS pinpoints Aeromonas dhakensis; echocardiogram verifies ASD and pulmonary hypertension, key components of the reference diagnosis.", "ok": true}
+{"case_id": "RD-270", "items": [5], "reason": "Biopsy with characteristic biphasic morphology and CK, vimentin, TTF‑1 positivity directly defines classic biphasic pulmonary blastoma.", "ok": true}
+{"case_id": "RD-272", "items": [2, 5], "reason": "Biopsy findings provide definitive histologic and molecular evidence for both diagnoses.", "ok": true}
+{"case_id": "RD-273", "items": [4], "reason": "Histopathology provides definitive diagnosis of seminoma; other findings only suggest or stage disease.", "ok": true}
+{"case_id": "RD-275", "items": [5], "reason": "Biopsy shows diffuse large B‑cell lymphoma with high Ki‑67, providing definitive diagnostic evidence.", "ok": true}
+{"case_id": "RD-282", "items": [2, 5], "reason": "Imaging directly demonstrates a large pericardial effusion, the essential pathology underlying the diagnosis.", "ok": true}
+{"case_id": "RD-278", "items": [3], "reason": "Skin biopsy showing neutrophilic infiltrate with cryptococcoid structures and MPO positivity uniquely defines cryptic Sweet syndrome.", "ok": true}
+{"case_id": "RD-281", "items": [], "reason": "No single finding definitively diagnoses complete molar pregnancy; all are consistent but not pathognomonic.", "ok": true}
+{"case_id": "RD-279", "items": [3], "reason": "Biopsy showing melanoma with specific immunostains definitively confirms metastatic melanoma as cause of liver failure.", "ok": true}
+{"case_id": "RD-280", "items": [3], "reason": "Definitive histopathology showing interlacing smooth muscle bundles without atypia confirms vulval leiomyoma.", "ok": true}
+{"case_id": "RD-274", "items": [2], "reason": "MRI shows a fundic mass communicating with uterine cavity and hematosalpinx, a pathognomonic sign of intrauterine tube incarceration.", "ok": true}
+{"case_id": "RD-277", "items": [3], "reason": "Schiller–Duval bodies and AFP‑positive histology are pathognomonic for yolk sac tumor, confirming diagnosis.", "ok": true}
+{"case_id": "RD-276", "items": [3, 6], "reason": "Biopsy shows Michaelis‑Gutmann bodies (malakoplakia) and blood culture isolates MDR E. coli confirming sepsis.", "ok": true}
+{"case_id": "RD-283", "items": [4], "reason": "Histopathology reveals bronchogenic cyst–specific ciliated columnar epithelium, definitively confirming the diagnosis.", "ok": true}
+{"case_id": "RD-288", "items": [3], "reason": "Echocardiography directly visualizes the pulmonary valve sinus aneurysm, a pathognomonic finding for the condition.", "ok": true}
+{"case_id": "RD-286", "items": [2], "reason": "Echocardiography directly visualizes the left coronary arising from the pulmonary artery—a pathognomonic finding for ALCAPA.", "ok": true}
+{"case_id": "RD-284", "items": [], "reason": "No single finding definitively proves myocarditis; all results are consistent but not pathognomonic.", "ok": true}
+{"case_id": "RD-287", "items": null, "ok": false, "raw": "{\n  \"confirmatory\": [2, 5],\n  \"reason\": \"Imaging shows papillary muscle rupture with severe MR; blood cultures identify causative organism.\"\n}"}
+{"case_id": "RD-289", "items": [3, 6, 7], "reason": "Culture, invasive hemodynamics, and histology directly demonstrate Nocardia infection and effusive‑constrictive pericardial pathology.", "ok": true}
+{"case_id": "RD-285", "items": [], "reason": "All findings are consistent with ARF but are not pathognomonic; they support rather than definitively establish the diagnosis.", "ok": true}
