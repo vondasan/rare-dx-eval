@@ -5,7 +5,7 @@
 *Scores are preliminary: 23% of answers split the LLM grader panel and are settled by majority vote until two human
 reviewers finish grading a 200-answer sample.*
 
-**Code and data:** [github.com/vondasan/rare-dx-eval](https://github.com/vondasan/rare-dx-eval) (private repository; contact the authors for access).
+**Code and data:** [github.com/vondasan/rare-dx-eval](https://github.com/vondasan/rare-dx-eval).
 
 ---
 
