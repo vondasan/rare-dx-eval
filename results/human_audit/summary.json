@@ -1,0 +1,323 @@
+{
+ "agreement": [
+  {
+   "subset": "all",
+   "comparison": "G1 vs G2",
+   "scale": "3-class",
+   "n": 50,
+   "agree": 0.86,
+   "kappa": 0.7889022919179735
+  },
+  {
+   "subset": "all",
+   "comparison": "G1 vs G2",
+   "scale": "binary",
+   "n": 50,
+   "agree": 0.94,
+   "kappa": 0.8643761301989149
+  },
+  {
+   "subset": "all",
+   "comparison": "G1 vs panel",
+   "scale": "3-class",
+   "n": 50,
+   "agree": 0.8,
+   "kappa": 0.7027348394768134
+  },
+  {
+   "subset": "all",
+   "comparison": "G1 vs panel",
+   "scale": "binary",
+   "n": 50,
+   "agree": 0.9,
+   "kappa": 0.7739602169981917
+  },
+  {
+   "subset": "all",
+   "comparison": "G2 vs panel",
+   "scale": "3-class",
+   "n": 50,
+   "agree": 0.76,
+   "kappa": 0.6415770609318996
+  },
+  {
+   "subset": "all",
+   "comparison": "G2 vs panel",
+   "scale": "binary",
+   "n": 50,
+   "agree": 0.88,
+   "kappa": 0.732620320855615
+  },
+  {
+   "subset": "all",
+   "comparison": "Human consensus vs panel",
+   "scale": "3-class",
+   "n": 43,
+   "agree": 0.8372093023255814,
+   "kappa": 0.7576489533011272
+  },
+  {
+   "subset": "all",
+   "comparison": "Human consensus vs panel",
+   "scale": "binary",
+   "n": 43,
+   "agree": 0.9302325581395349,
+   "kappa": 0.8440145102781136
+  },
+  {
+   "subset": "split",
+   "comparison": "G1 vs G2",
+   "scale": "3-class",
+   "n": 25,
+   "agree": 0.8,
+   "kappa": 0.7030878859857482
+  },
+  {
+   "subset": "split",
+   "comparison": "G1 vs G2",
+   "scale": "binary",
+   "n": 25,
+   "agree": 0.92,
+   "kappa": 0.8161764705882354
+  },
+  {
+   "subset": "split",
+   "comparison": "G1 vs panel",
+   "scale": "3-class",
+   "n": 25,
+   "agree": 0.72,
+   "kappa": 0.5911214953271028
+  },
+  {
+   "subset": "split",
+   "comparison": "G1 vs panel",
+   "scale": "binary",
+   "n": 25,
+   "agree": 0.88,
+   "kappa": 0.714828897338403
+  },
+  {
+   "subset": "split",
+   "comparison": "G2 vs panel",
+   "scale": "3-class",
+   "n": 25,
+   "agree": 0.64,
+   "kappa": 0.4430693069306931
+  },
+  {
+   "subset": "split",
+   "comparison": "G2 vs panel",
+   "scale": "binary",
+   "n": 25,
+   "agree": 0.8,
+   "kappa": 0.5247148288973384
+  },
+  {
+   "subset": "split",
+   "comparison": "Human consensus vs panel",
+   "scale": "3-class",
+   "n": 20,
+   "agree": 0.75,
+   "kappa": 0.6309963099630996
+  },
+  {
+   "subset": "split",
+   "comparison": "Human consensus vs panel",
+   "scale": "binary",
+   "n": 20,
+   "agree": 0.9,
+   "kappa": 0.7647058823529412
+  },
+  {
+   "subset": "unanimous",
+   "comparison": "G1 vs G2",
+   "scale": "3-class",
+   "n": 25,
+   "agree": 0.92,
+   "kappa": 0.8774509803921567
+  },
+  {
+   "subset": "unanimous",
+   "comparison": "G1 vs G2",
+   "scale": "binary",
+   "n": 25,
+   "agree": 0.96,
+   "kappa": 0.9110320284697508
+  },
+  {
+   "subset": "unanimous",
+   "comparison": "G1 vs panel",
+   "scale": "3-class",
+   "n": 25,
+   "agree": 0.88,
+   "kappa": 0.8184019370460047
+  },
+  {
+   "subset": "unanimous",
+   "comparison": "G1 vs panel",
+   "scale": "binary",
+   "n": 25,
+   "agree": 0.92,
+   "kappa": 0.8275862068965518
+  },
+  {
+   "subset": "unanimous",
+   "comparison": "G2 vs panel",
+   "scale": "3-class",
+   "n": 25,
+   "agree": 0.88,
+   "kappa": 0.8152709359605913
+  },
+  {
+   "subset": "unanimous",
+   "comparison": "G2 vs panel",
+   "scale": "binary",
+   "n": 25,
+   "agree": 0.96,
+   "kappa": 0.9152542372881355
+  },
+  {
+   "subset": "unanimous",
+   "comparison": "Human consensus vs panel",
+   "scale": "3-class",
+   "n": 23,
+   "agree": 0.9130434782608695,
+   "kappa": 0.8654970760233919
+  },
+  {
+   "subset": "unanimous",
+   "comparison": "Human consensus vs panel",
+   "scale": "binary",
+   "n": 23,
+   "agree": 0.9565217391304348,
+   "kappa": 0.9068825910931175
+  }
+ ],
+ "calibration": [
+  {
+   "stratum": "split",
+   "panel": "Match",
+   "n": 7,
+   "p_human_match": 0.7857142857142857
+  },
+  {
+   "stratum": "split",
+   "panel": "Miss",
+   "n": 5,
+   "p_human_match": 0.0
+  },
+  {
+   "stratum": "split",
+   "panel": "Partial",
+   "n": 13,
+   "p_human_match": 0.19230769230769232
+  },
+  {
+   "stratum": "unanimous",
+   "panel": "Match",
+   "n": 10,
+   "p_human_match": 0.85
+  },
+  {
+   "stratum": "unanimous",
+   "panel": "Miss",
+   "n": 9,
+   "p_human_match": 0.0
+  },
+  {
+   "stratum": "unanimous",
+   "panel": "Partial",
+   "n": 6,
+   "p_human_match": 0.0
+  }
+ ],
+ "flips": [
+  [
+   "A05",
+   "split",
+   "FULL",
+   "panel not -> human Match"
+  ],
+  [
+   "A06",
+   "unanimous",
+   "RAND",
+   "panel Match -> human not"
+  ],
+  [
+   "A45",
+   "split",
+   "FULL",
+   "panel Match -> human not"
+  ],
+  [
+   "A49",
+   "split",
+   "SEL",
+   "panel not -> human Match"
+  ]
+ ],
+ "rescored": [
+  {
+   "test": "Remove decisive finding (FULL)",
+   "panel_rare": "82.7 \u2192 50.9, -31.8 (-36.8 to -27.0)",
+   "panel_nonrare": "76.7 \u2192 44.9, -31.8 (-37.0 to -27.0)",
+   "panel_did": "+0.0 (-7.2 to +7.2)",
+   "human_rare": "73.6 \u2192 46.5, -27.1 (-31.2 to -22.9)",
+   "human_nonrare": "68.2 \u2192 40.6, -27.6 (-32.1 to -23.5)",
+   "human_did": "+0.5 (-5.4 to +6.5)"
+  },
+  {
+   "test": "Hard mode, no confirmatory finding (FULL)",
+   "panel_rare": "83.0 \u2192 42.9, -40.1 (-45.3 to -34.7)",
+   "panel_nonrare": "76.7 \u2192 35.5, -41.2 (-46.7 to -35.4)",
+   "panel_did": "+1.1 (-6.4 to +9.1)",
+   "human_rare": "73.8 \u2192 39.8, -34.0 (-38.4 to -29.4)",
+   "human_nonrare": "68.3 \u2192 32.6, -35.7 (-40.5 to -30.6)",
+   "human_did": "+1.7 (-4.7 to +8.5)"
+  },
+  {
+   "test": "Remove decisive, no finding names the disease",
+   "panel_rare": "78.0 \u2192 52.0, -26.0 (-31.6 to -20.3)",
+   "panel_nonrare": "74.1 \u2192 48.4, -25.7 (-31.2 to -20.4)",
+   "panel_did": "-0.3 (-8.2 to +7.8)",
+   "human_rare": "69.6 \u2192 47.7, -21.9 (-26.7 to -17.3)",
+   "human_nonrare": "65.8 \u2192 43.4, -22.4 (-27.2 to -17.7)",
+   "human_did": "+0.5 (-6.4 to +7.3)"
+  },
+  {
+   "test": "Main arm rare: FULL \u2192 SEL",
+   "panel_rare": "82.7 \u2192 66.4, -16.3 (-19.7 to -12.8)",
+   "human_rare": "73.6 \u2192 59.9, -13.7 (-16.6 to -10.8)"
+  },
+  {
+   "test": "Main arm rare: FULL \u2192 RAND",
+   "panel_rare": "82.7 \u2192 55.7, -27.0 (-31.7 to -22.1)",
+   "human_rare": "73.6 \u2192 50.5, -23.1 (-27.1 to -19.0)"
+  }
+ ],
+ "selection_gain": {
+  "panel": "+10.7 (+5.7 to +15.9)",
+  "human": "+9.4 (+5.0 to +13.8)"
+ },
+ "panel_population_accuracy": 0.9093658867280565,
+ "audit_uncertainty": {
+  "rare FULL accuracy": [
+   0.6134967109015553,
+   0.828611987781538
+  ],
+  "rare decisive drop": [
+   -0.3104224495227956,
+   -0.22067553265650164
+  ],
+  "non-rare decisive drop": [
+   -0.3162493504189006,
+   -0.2241755073069952
+  ],
+  "decisive DiD": [
+   -0.000487724501565255,
+   0.010820262494138
+  ]
+ },
+ "key_mismatches": []
+}

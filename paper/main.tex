@@ -26,19 +26,22 @@
 \maketitle
 
 \begin{abstract}
-Large language models (LLMs) score highly on diagnostic benchmarks, but most of that evidence comes from exam
-questions and common conditions. Rare-disease benchmarks are instead built from published case reports, which raises
-two questions: do models reason through these cases or remember them, and what does their accuracy rest on? We
-evaluated three general-purpose LLMs (GPT-5.4-mini, Gemini 3.5 Flash, Claude Sonnet 5.5) on 289 rare-disease case
-reports from MedR-Bench under four evidence conditions, and probed memory, generalization to newer cases and
-robustness. With the full case, first-choice accuracy was 79--87\%, falling to 21--28\% from the history alone. Models
-recognized no source article, followed counterfactual edits to a new diagnosis in 88--95\% of cases, and solved
-reports published after their training as often as older ones when test results were shown. Yet removing the single
-decisive finding cut accuracy by 27--35 points, and removing every confirmatory test left 41--46\%, erasing the benefit
-of choosing which tests to see. On 289 non-rare cases from the same source the drop was identical (31.8 points in
-both sets; difference 0.0, 95\% CI $-7.2$ to $+7.2$). Differences between models were small and reversed under
-alternative grading. Case-report benchmarks therefore mainly measure whether a model can read the confirmatory test it
-is handed, for rare and non-rare diseases alike.
+Large language models (LLMs) score highly on diagnostic benchmarks. Rare-disease benchmarks are built from published
+case reports, so a high score could reflect memory rather than reasoning, and it is unclear what the score rests on.
+We tested three general-purpose LLMs (GPT-5.4-mini, Gemini 3.5 Flash, Claude Sonnet 5.5) on 289 rare-disease case
+reports from MedR-Bench, varying how much evidence they saw and probing memory, newer cases and robustness. With the
+full case, the first-choice diagnosis was correct in 79--87\% of cases (21--28\% from the history alone). We found
+little sign of memorization: no model recognized a source article, models followed counterfactual edits to a new
+diagnosis in 88--95\% of cases, and they solved reports published after their training as often as older ones. But
+accuracy rested on one finding. Removing the single decisive test result cut accuracy by 27--35 points, while
+removing a random other finding cost 0--2; removing every confirmatory test left 41--46\% and erased the benefit of
+letting models choose which tests to see. The drop was the same in 289 non-rare cases from the same source (31.8
+points in both; difference 0.0, 95\% CI $-7.2$ to $+7.2$), and 23 points where the underlying disease was common. It
+was not explained by findings that name the disease, by atypical presentations, or by grading (re-scored to match a
+blinded human reviewer, both drops were 23 points). Only a third of reduced cases still pointed to the diagnosis; in
+those, models lost 5--9 points. Without the test, models fell back on more common look-alike diseases. Case-report
+benchmarks therefore mainly measure whether a model can read the confirmatory test it is handed, because the rest of a
+published report seldom determines the diagnosis, for rare and non-rare diseases alike.
 \end{abstract}
 
 \section{Introduction}
@@ -59,9 +62,9 @@ is specific to rare diseases by running the identical suite on non-rare cases fr
 
 \textbf{Contributions.} (i) A layered evaluation that separates evidence use, memory and robustness for rare-disease
 diagnosis across three model families. (ii) A post-cutoff control matched in construction to the pre-cutoff set.
-(iii) Evidence that accuracy hinges on a single confirmatory finding, quantified by a ``hard mode''. (iv) A same-source
-non-rare control showing this dependence is not specific to rare disease. (v) A sensitivity analysis showing that
-model rankings, unlike these shared effects, are fragile.
+(iii) Evidence, with random-removal and solvability controls, that accuracy hinges on a single confirmatory finding.
+(iv) A same-source non-rare control showing this is not specific to rare disease. (v) Evidence that model rankings,
+unlike these shared effects, are fragile.
 
 \section{Related Work}
 \para{Benchmarks.} Multiple-choice medical QA is near saturation, and open-ended versions of the same diagnoses roughly
@@ -81,7 +84,7 @@ panels reduce single-judge bias \cite{verga2024}, which matters because LLM judg
 \centering
 \includegraphics[width=0.82\textwidth]{../docs/figures/fig1_pipeline.pdf}
 \caption{Study pipeline. Three case sets pass the same screen and an identical evaluation suite for all three models,
-followed by three-tier grading and case-level statistics. Dashed: pending (human review) or descriptive.}
+followed by three-tier grading and case-level statistics.}
 \label{fig:pipeline}
 \end{figure*}
 
@@ -95,8 +98,7 @@ screen (310 eligible), from which we drew 289 \textbf{non-rare} cases matched on
 means not Orphanet-listed: these are still published, often unusual, presentations. For a \textbf{post-cutoff} control
 we structured 100 rare-disease case reports published September--November 2026 (Europe PMC open access) with
 gpt-oss-120b, and re-structured 107 of our 2024 cases from their original articles with the same pipeline, so the two
-sets differ only in publication date. We assume, without confirmation, that all models' training data precede
-September 2026.
+sets differ only in publication date.
 
 \para{Evidence conditions.} Each model gave three ranked diagnoses under four conditions: \textbf{FULL} (all
 findings); \textbf{SEL} (the model picks two tests from the list, then receives their results); \textbf{RAND} (two
@@ -107,17 +109,35 @@ isolates the value of the model's choice.
 report. Perturbations of the full case were generated by gpt-oss-120b (an OpenAI open-weight model, not tested here):
 reordering, number-preserving paraphrase (230/289 passed a check), and two distractors (should not change the answer);
 40 counterfactuals editing one or two findings so a related disease becomes correct; removal of the single
-\emph{decisive} finding flagged by the same model as reviewer; and \textbf{hard mode}, removing every confirmatory
-finding (disease-defining variant, diagnostic histology, specific antibody, pathognomonic image) and re-running FULL,
-SEL and RAND on cases with $\geq$3 findings left (261 rare, 246 non-rare). The non-rare set received the identical
-conditions, decisive-finding removal and hard mode.
+\emph{decisive} finding (the one result that most directly establishes the diagnosis), flagged by the same model as
+reviewer; and \textbf{hard mode}, removing every \emph{confirmatory} finding (any disease-defining variant, diagnostic
+histology, specific antibody or pathognomonic image) and re-running FULL, SEL and RAND on cases with $\geq$3 findings
+left (261 rare, 246 non-rare). The non-rare set received the identical conditions, decisive-finding removal and hard
+mode.
+
+\para{Post-hoc checks.} After review we added seven analyses, all but (5) of existing outputs. (1) \emph{Answer key}: a finding
+``names the disease'' if its text contains the published diagnosis, its core term or an Orphanet synonym (112 rare, 83 non-rare cases); we
+stratified both removal tests by this flag and dropped cases in which a naming finding or the history still named the
+disease after removal. (2) \emph{Atypical presentation}: a keyword flag on the source-article title (``unusual'',
+``atypical'', ``first report'', ``rare presentation'', ``masquerading'' and similar; 66 rare, 75 non-rare). (3)
+\emph{Test mix}: non-rare drops re-weighted to the rare mix of decisive-test types. (4) \emph{Failure modes}: gpt-oss-120b,
+blinded to the model, coded each wrong first choice (2,178 answers) as same disease family, a more common look-alike, a
+less common look-alike, a non-specific category or unrelated, and judged whether the case as shown still held enough
+information to reach the diagnosis. (5) \emph{Random removal}: one finding other than the decisive one, chosen at
+random per case, removed and re-run. (6) \emph{Prevalence}: gpt-oss-120b, blinded to case set, classed each diagnosis
+as described and its underlying disease by population prevalence. (7) \emph{Solvability}: the same model, shown the
+reference diagnosis, judged whether each case version still let an experienced clinician name it (yes / partly / no).
 
 \para{Models, grading and statistics.} GPT-5.4-mini, Gemini 3.5 Flash and Claude Sonnet 5.5 were queried through
 Harvard's API gateway with ``medium'' reasoning, no web search and a fresh conversation per prompt (about 28,500
 conversations). Each distinct (case, answer) pair was graded once: exact synonym matches automatically (350), the
 remaining 28,112 by a blinded panel of all three models (Match / Partial / Miss; Partial counts as wrong). Graders
 agreed well (Cohen's $\kappa$ 0.71--0.78) with little self-preference ($-2.7$ to $+1.7$ points); the 23\% of split
-answers use the majority vote pending a 200-answer human sample. The unit of inference is the case: paired case
+answers use the majority vote. One blinded human reviewer graded 100 first-choice answers drawn from both case sets
+and all arms (50 panel splits, 50 unanimous). The reviewer agreed with the panel on Match vs not for 87\% ($\kappa$
+0.68) and was stricter, mostly grading answers missing a specific detail as Partial (Appendix Table~\ref{tab:agree}). To test whether grading drives the results, we re-scored every judged answer as
+the share of reviewer Match grades among audited answers with the same panel verdict and split status, and recomputed
+the main contrasts (\emph{human-calibrated} scoring). The unit of inference is the case: paired case
 bootstrap (2,000 resamples) for within-case contrasts, unpaired bootstrap between case sets, Holm correction within
 families. For rare vs non-rare, the statistic is the difference between within-case drops (DiD). Sensitivity checks
 used a strict rule (correct only if both \emph{other}-family graders agree), organ-system reweighting, and rule-based
@@ -132,7 +152,7 @@ shortening of answers to their core diagnosis.
 \end{figure*}
 
 \para{Accuracy falls as evidence is withheld; models choose better than chance.} With the full case, first-choice
-accuracy on rare cases was 82\%, 79\% and 87\% for GPT, Gemini and Claude (top-3: 85--92\%), falling to 61--72\% (SEL),
+accuracy on rare cases was 82\%, 79\% and 87\% for GPT, Gemini and Claude, falling to 61--72\% (SEL),
 53--60\% (RAND) and 21--28\% (HIST; Fig.~\ref{fig:acc}). Choosing two tests beat two random tests by $+11.4$ (95\% CI
 5.2--17.3), $+8.7$ (2.8--14.9) and $+12.1$ points (6.2--18.3; all $p_\text{Holm}\leq0.007$); the chosen pair contained
 the decisive finding 61--67\% of the time vs 41\% by chance.
@@ -169,10 +189,10 @@ shaded: decisive-finding removal and hard mode. (B) Outcomes in 40 counterfactua
 
 \para{Robust to surface edits, responsive to evidence, dependent on one finding.} Reordering, paraphrase and
 distractors changed accuracy by $-4.8$ to $+0.3$ points, none significant after correction; correctness flipped in
-3.5--9.7\% of cases, comparable to two identical runs (0--7\%), and the decoy condition was named in only 2--4\%
-(Fig.~\ref{fig:pert}A). In counterfactual cases, models switched to the new correct diagnosis 88--95\% of the time
+3.5--9.7\% of cases, comparable to two identical runs (0--7\%; Fig.~\ref{fig:pert}A). In counterfactual cases, models switched to the new correct diagnosis 88--95\% of the time
 (Fig.~\ref{fig:pert}B). Removing the single decisive finding, however, cut accuracy by 34.9, 27.0 and 33.6 points (all
-$p_\text{Holm}<0.001$). In hard mode, accuracy fell to 41\%, 41\% and 46\%, barely above two random supporting findings
+$p_\text{Holm}<0.001$), whereas removing one other finding at random changed it by only $-2.1$ points on average
+(non-rare $+0.5$; Appendix Table~\ref{tab:controls}). In hard mode, accuracy fell to 41\%, 41\% and 46\%, barely above two random supporting findings
 (37--40\%), and the selection gain vanished ($+0.4$ to $+1.1$, all $p>0.6$; Table~\ref{tab:hard}).
 
 \begin{table}[t]
@@ -200,29 +220,54 @@ Original case (with confirmatory) & 83\% & 79\% & 87\%\\\bottomrule
 (Fig.~\ref{fig:acc}) and a similar selection gain ($+10.4$ to $+12.5$). Removing the decisive finding cost exactly as
 much: averaged over models, accuracy fell from 82.7\% to 50.9\% (rare) and from 76.7\% to 44.9\% (non-rare), a drop of
 31.8 points in both (DiD 0.0, 95\% CI $-7.2$ to $+7.2$; Fig.~\ref{fig:dec}). Per-model differences ($-5.2$ to $+4.2$)
-were not significant, and results held under the strict rule and organ-system reweighting. Hard mode also matched
+were not significant, and results held under the strict rule, organ-system reweighting and human-calibrated scoring,
+which lowers all accuracies by about 17 points and shrinks both drops to 23 points (DiD $+0.1$, $-4.9$ to $+5.3$;
+Appendix Table~\ref{tab:posthoc}). Hard mode also matched
 (pooled DiD $+1.1$, $-6.4$ to $+9.1$), with the selection gain vanishing in both sets. The drop depended on the
 \emph{type} of decisive test rather than rarity: about 40 points for biopsy or pathology results in both sets, and
-roughly 17--26 for imaging, laboratory and other findings (Fig.~\ref{fig:dec}C). Rare cases were, if anything, easier
-(+6.0 points, 0.6--11.6), but only when the diagnosis was a single named disease (89.5\% vs 78.1\%); compound diagnoses
-scored alike (73.7\% vs 74.4\%; Appendix Table~A2).
+roughly 17--26 for imaging, laboratory and other findings (Fig.~\ref{fig:dec}C). Rare cases were slightly easier
+(+6.0 points, 0.6--11.6; see below).
+
+\para{Not just reading an answer key, and not just atypical cases.} When a finding named the disease, removing the
+decisive finding cost more (41 vs 26 points in rare cases, 47 vs 26 in non-rare; Appendix Table~A6), and when another
+naming finding remained, accuracy barely moved ($-16$ and $-3$ points). But in the 177 rare and 206 non-rare cases in
+which no finding ever named the disease, the drop was still 26.0 vs 25.7 points (DiD $-0.3$, $-8.2$ to $+7.8$), hard
+mode still cost 32 vs 34 points, and the selection gain in hard mode stayed near zero ($+0.8$ and $0.0$). Excluding
+residual leaks, re-weighting to the rare decisive-test mix (DiD $+1.4$, $-5.9$ to $+9.0$) and keeping only cases with
+typical titles (DiD $-4.2$, $-12.6$ to $+3.7$) left the result unchanged. Atypical non-rare reports did lose more than
+typical ones ($-41$ vs $-29$ points, $p=0.014$), which is why we restrict the claim to case reports.
+
+\para{Without the test, models fall back on common look-alikes.} With the full case, most wrong first choices were
+near misses in the same disease family (72\% rare, 66\% non-rare). After the decisive finding was removed, the share
+of near misses fell to 39\% in both sets, and a more common look-alike disease became the most frequent error (39\%
+rare, 46\% non-rare; difference $-7.9$, $-16.9$ to $+0.8$; hard mode 44\% vs 52\%). In rare cases the replacement was
+more often another uncommon disease (20\% vs 12\%). The coder judged that 38--49\% of
+reduced cases no longer contained enough information to reach the published diagnosis (Appendix Table~A7).
+Non-rare cases therefore end lower (44.9\% vs 50.9\%) because they start lower, not because they lose more: the drop
+is identical, and the 6-point head start of rare cases comes from single named diseases (Appendix Table~A2). When
+models missed a non-rare case they also missed further, usually toward a more common disease that fits the remaining
+findings.
+
+\para{Most ``non-rare'' cases are rare presentations; common diseases lose less.} A blinded rater classed 270 of 289
+non-rare diagnoses as rare or very rare as described (281 in the rare set); what differed was the underlying disease,
+common in 97 non-rare vs 36 rare cases. In those 97 cases the drop was smaller but still large ($-22.7$, $-30.6$ to
+$-15.5$, vs $-36.5$ for the other non-rare cases), so base rates may partly stand in for the missing test when the
+disease is common.
+
+\para{Most of the drop is information the reduced case no longer contains.} The rater judged 81--89\% of original
+cases and 84\% of randomly reduced cases solvable, but only 31--34\% after decisive removal and 17--21\% in hard mode
+(Appendix Table~\ref{tab:controls}). Where the reduced case still pointed to the diagnosis, removing the decisive
+finding cost 9.1 (rare) and 4.8 points (non-rare); where it did not, 79 and 59. Models largely track what the case
+still determines, and in most published reports only the confirmatory test determines it.
 
 \para{Model differences are fragile.} Condition effects (15--60 points) were consistent across models, while
 between-model gaps ($\leq$10 points) were not. Claude led GPT by 4.8 points under the panel, but the lead vanished under
 the strict rule ($+0.3$) and reversed when answers were shortened to their core diagnosis ($-3.8$), because Claude's
-answers were longer (median 10 vs 4 and 2 words; Appendix Fig.~A3). Two differences held under every check: GPT and
-Gemini overstated confidence by 23--32 points when evidence was thin while Claude stayed within 3--12
-(Fig.~\ref{fig:conf}B), and Gemini solved 5--7 points more cases from the history alone than GPT.
+answers were longer (median 10 vs 4 and 2 words; Appendix Fig.~A3). One difference held under every check: GPT and
+Gemini overstated confidence by 23--32 points when evidence was thin, Claude by 3--12 (Fig.~\ref{fig:conf}B).
 
-\begin{figure*}[t]
-\centering
-\includegraphics[width=0.86\textwidth]{../docs/figures/fig7_confidence_pr_reliability.pdf}
-\caption{Stated confidence (rare cases). (A) Precision-recall curves for detecting correct answers from stated
-probability (AP); bars at the right edge mark base accuracy. (B) Reliability diagrams with 10-bin ECE.}
-\label{fig:conf}
-\end{figure*}
 
-\para{Confidence is least reliable when evidence is thin.} Stated confidence separated right from wrong answers: with full evidence, average precision (AP) for detecting a correct first choice was 0.96, 0.86 and 0.98 for GPT, Gemini and Claude, falling to 0.63--0.75 in hard mode and 0.46--0.58 from the history alone (Fig.~\ref{fig:conf}A). Calibration diverged in the same settings (Fig.~\ref{fig:conf}B), and in hard mode GPT committed to a diagnosis in 54\% of cases against 21\% (Gemini) and 27\% (Claude). In a sequential variant with priced tests, accuracy again depended on ordering the decisive finding (79--82\% when ordered, 41--59\% when not); removing prices and cost wording raised GPT's core accuracy from 61\% to 83\%, so this setting also reflects how a model reads a cost instruction.
+\para{Confidence is least reliable when evidence is thin.} Stated confidence separated right from wrong answers: with full evidence, average precision (AP) for detecting a correct first choice was 0.96, 0.86 and 0.98 for GPT, Gemini and Claude, falling to 0.63--0.75 in hard mode and 0.46--0.58 from the history alone (Fig.~\ref{fig:conf}A). Calibration diverged in the same settings (Fig.~\ref{fig:conf}B), and in hard mode GPT committed to a diagnosis in 54\% of cases against 21\% (Gemini) and 27\% (Claude). With priced sequential testing, accuracy again depended on ordering the decisive finding (79--82\% vs 41--59\%).
 
 \section{Discussion}
 \para{What case-report accuracy measures.} Three models from different developers reason from the evidence rather
@@ -231,31 +276,47 @@ on 41--46\% and their ability to choose evidence no longer helps. Clinically thi
 or biopsy often \emph{is} the diagnosis, but it means case-report benchmarks test the final read-out of a work-up more
 than the reasoning that leads to ordering the right test.
 
+\para{What is and is not obvious.} That tests improve diagnosis is expected, and the solvability ratings suggest
+models mostly lose what the reduced case no longer contains rather than failing to reason. Less obvious is what this
+means for benchmarks. In two thirds of published cases nothing but the confirmatory test singles out the diagnosis, so
+a case-report score mostly measures reading that test. The effect is specific to that finding (a random one costs
+0--2 points) and survives when no finding names the disease. The models' real skill at choosing tests disappears once
+the confirmatory test is off the list, so it amounts to recognizing which listed test will settle the case. What
+remains is a fall-back to common look-alikes, an error a case-report benchmark never exposes because the report always
+includes the test that ruled them out.
+
 \para{Not specific to rare disease.} The identical drop in non-rare cases, with a CI excluding rare-specific effects
 larger than about 7 points, indicates that the dependence comes from how case reports are written: a report is built
 around the test that settled the case. What differs is \emph{which} test settles it (genetic in 49 vs 18 cases).
 ``Rare'' also did not mean ``hard'': many rare diseases are named syndromes with one telltale finding, whereas non-rare
-conditions reach journals mainly when they present atypically, leaving more look-alikes. Rare-disease benchmarks from
-case reports may therefore overstate how well models handle rarity itself.
+conditions reach journals mainly when they present unusually and have more common look-alikes, which models chose once
+the test was gone. Our non-rare cases were themselves mostly rare presentations, and when the underlying disease was common the drop
+was about a quarter smaller. Rare-disease benchmarks from case reports may therefore overstate how well models handle
+rarity itself.
 
-\para{Recommendations.} Beside headline accuracy, diagnostic benchmarks should report accuracy with the confirmatory
-test removed, a construction-matched post-cutoff comparison, a same-source control for the property of interest,
-calibration when evidence is withheld, and the sensitivity of any model ranking to grading choices.
+\para{Recommendations.} Diagnostic benchmarks should also report accuracy without the confirmatory test, a
+construction-matched post-cutoff comparison, a same-source control, calibration when evidence is withheld, and how
+model rankings shift with grading choices.
 
-\para{Limitations.} Grading is provisional (23\% panel splits; human review pending); LLM graders are not clinicians.
-Perturbations, decisive and confirmatory labels and post-cutoff cases were produced by one OpenAI model, and
-MedR-Bench itself by GPT-4o; we found no GPT advantage on these items. We tested one mid-tier model per developer with
-non-equivalent ``medium'' reasoning settings. Training cutoffs are assumed. The study was designed and coded with an
-AI coding assistant from one of the evaluated developers.
+\para{Limitations.} Grading relies on an LLM panel. The human audit used one reviewer and 100 answers; under that stricter
+reviewer accuracy is about 17 points lower, and per-set calibration makes the rare drop 4--6 points smaller. Solvability and prevalence were rated by one model that saw the reference diagnosis, without clinician review.
+Perturbations, decisive and confirmatory labels and post-cutoff cases were produced by one OpenAI model and not checked
+by hand, and MedR-Bench itself by GPT-4o; we found no GPT advantage on these items. We tested one mid-tier model per developer with
+non-equivalent ``medium'' reasoning settings. Training cutoffs are assumed. There is no physician baseline, so we
+cannot say whether clinicians lose as much without the confirmatory test; physician comparisons exist for curated case
+series \cite{mcduff2025} and sequential diagnosis \cite{nori2025}. ``Non-rare'' cases are published reports and mostly rare presentations, so the control separates Orphanet listing
+more than disease frequency; the title flag is only a keyword proxy. The post-hoc analyses
+were added after review, and failure modes were coded by the same OpenAI model and checked only against the panel's
+Partial vs Miss verdicts (88\% agreement). The
+study was designed and coded with an AI coding assistant from one of the evaluated developers.
 
-\para{Future work.} Without the decisive finding, models still solved about half of their previously correct cases.
-What do they anchor on? In rare diseases, once a genetic result is removed, do they rely on the phenotype in the
-history, supportive laboratory or imaging findings, or typical demographics; in non-rare conditions, on base rates?
-Leave-one-finding-out ablations and comparisons of stated rationales with ablation effects could answer this.
+\para{Future work.} Leave-one-finding-out ablations, compared with stated rationales, could show what models anchor
+on once the confirmatory test is gone: phenotype, supportive findings, demographics or base rates.
 
-\para{Conclusion.} LLM accuracy on rare-disease case reports is high and mostly genuine reasoning, but it largely
-reflects reading the confirmatory test the report supplies, and this holds equally for non-rare diseases. Benchmarks
-should be designed to test the diagnostic work-up, not only its final step.
+\para{Conclusion.} LLM accuracy on rare-disease case reports is high and not explained by memorized articles, but it
+largely reflects reading the confirmatory test the report supplies, and this holds equally for non-rare diseases. A
+model that solves 85\% of such cases solves fewer than half once every confirmatory test is withheld. Benchmarks should therefore
+test the diagnostic work-up, not only its final step.
 
 \small
 \setlength{\bibsep}{0pt}
@@ -358,14 +419,110 @@ finding (filled); lighter bars are non-rare (rare $n=261$, non-rare $n=246$).}
 shortened to the core diagnosis, and both.}
 \end{figure}
 
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.86\linewidth]{../docs/figures/fig7_confidence_pr_reliability.pdf}
+\caption{Stated confidence (rare cases). (A) Precision-recall curves for detecting correct answers from stated
+probability (AP); bars at the right edge mark base accuracy. (B) Reliability diagrams with 10-bin ECE.}
+\label{fig:conf}
+\end{figure}
+
 \begin{table}[h]
 \centering\small
-\caption{Agreement between LLM graders (28,112 answers). Self-preference: Claude $-1.5$, GPT $-2.7$, Gemini $+1.7$ points.}
-\begin{tabular}{lcc}\toprule
-Graders & Agreement & Cohen $\kappa$\\\midrule
-Claude vs GPT & 86.8\% & 0.78\\
-Claude vs Gemini & 85.4\% & 0.77\\
-GPT vs Gemini & 81.9\% & 0.71\\\bottomrule
+\caption{Grader agreement on Match / Partial / Miss. LLM graders: 28,112 answers; self-preference Claude $-1.5$, GPT
+$-2.7$, Gemini $+1.7$ points. Human audit: one blinded reviewer, 100 first-choice answers from both case sets and all
+arms (50 panel splits, 50 unanimous), compared with the verdict used in the analysis. On Match vs not: 87\%, $\kappa$
+0.68; of 13 disagreements, 10 were panel Match / reviewer Partial, 1 panel Match / reviewer Miss, 2 panel Partial /
+reviewer Match.}\label{tab:agree}
+\begin{tabular}{lccc}\toprule
+Graders & $n$ & Agreement & Cohen $\kappa$\\\midrule
+Claude vs GPT & 28,112 & 86.8\% & 0.78\\
+Claude vs Gemini & 28,112 & 85.4\% & 0.77\\
+GPT vs Gemini & 28,112 & 81.9\% & 0.71\\\midrule
+Reviewer vs panel, all & 100 & 79\% & 0.68\\
+\quad rare / non-rare cases & 52 / 48 & 77 / 81\% & 0.65 / 0.70\\
+\quad panel split / unanimous & 50 / 50 & 74 / 84\% & 0.58 / 0.75\\
+\quad full / reduced case shown & 56 / 44 & 75 / 84\% & 0.62 / 0.75\\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{Post-hoc checks: drop in first-choice accuracy (points; mean of three models) and DiD = rare drop $-$ non-rare drop (95\% CI, unpaired bootstrap). Human-calibrated: each judged answer scored as P(reviewer Match $\mid$ panel verdict, split), from 100 audited answers; CIs omit audit sampling error (resampling the audit moves the pooled DiD by at most 1 point). ``Per set'': calibration cells split by case set (about 8 answers each).}\label{tab:posthoc}
+\begin{tabular}{llccc}\toprule
+Test & Cases & Rare: $n$, drop & Non-rare: $n$, drop & DiD\\\midrule
+Remove decisive & All (paper) & 289, $-31.8$ & 289, $-31.8$ & $+0.0$ ($-7.2$, $+7.2$)\\
+ & A finding names the disease & 112, $-41.1$ & 83, $-47.0$ & $+5.9$ ($-7.0$, $+18.0$)\\
+ & \quad removed finding was the naming one & 97, $-45.0$ & 71, $-54.5$ & \\
+ & \quad another naming finding remains & 15, $-15.6$ & 12, $-2.8$ & \\
+ & No finding names the disease & 177, $-26.0$ & 206, $-25.7$ & $-0.3$ ($-8.2$, $+7.8$)\\
+ & No naming finding left after removal & 259, $-33.5$ & 272, $-32.6$ & $-0.9$ ($-8.5$, $+6.4$)\\
+ & Typical title & 223, $-32.7$ & 214, $-28.5$ & $-4.2$ ($-12.6$, $+3.7$)\\
+ & Atypical title & 66, $-28.8$ & 75, $-41.3$ & $+12.5$ ($-0.5$, $+26.9$)\\
+ & Re-weighted to rare decisive-test mix & 289, $-31.8$ & 289, $-33.2$ & $+1.4$ ($-5.9$, $+9.0$)\\
+ & Human-calibrated scoring & 289, $-23.0$ & 289, $-23.1$ & $+0.1$ ($-4.9$, $+5.3$)\\
+ & \quad per set & 289, $-22.4$ & 289, $-26.9$ & $+4.5$ ($-1.0$, $+9.9$)\\
+ & \quad no finding names the disease & 177, $-18.6$ & 206, $-17.8$ & $-0.8$ ($-6.8$, $+4.7$)\\
+Hard mode & All (paper) & 261, $-40.1$ & 246, $-41.2$ & $+1.1$ ($-6.4$, $+9.1$)\\
+ & A finding names the disease & 97, $-54.0$ & 73, $-57.5$ & $+3.6$ ($-9.7$, $+15.9$)\\
+ & No finding names the disease & 164, $-31.9$ & 173, $-34.3$ & $+2.4$ ($-6.5$, $+11.2$)\\
+ & History does not name the disease & 256, $-40.5$ & 244, $-41.4$ & $+0.9$ ($-6.6$, $+8.6$)\\
+ & Typical title & 203, $-40.7$ & 180, $-36.7$ & $-4.1$ ($-13.3$, $+4.3$)\\
+ & Atypical title & 58, $-37.9$ & 66, $-53.5$ & $+15.6$ ($+1.1$, $+30.0$)\\
+ & Human-calibrated scoring & 261, $-29.2$ & 246, $-30.0$ & $+0.8$ ($-4.8$, $+6.7$)\\
+ & \quad per set & 261, $-28.1$ & 246, $-34.4$ & $+6.3$ ($+0.4$, $+12.4$)\\\midrule
+\multicolumn{5}{p{0.85\linewidth}}{Selection gain (SEL $-$ RAND) in hard mode: names the disease $+0.3$ / $-1.4$; does not $+0.8$ / $0.0$ (rare / non-rare; original lists $+6.2$ to $+17.9$).}\\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{Failure modes of wrong first choices (share of wrong answers, three models pooled; coded by gpt-oss-120b, blinded to model). Difference = rare $-$ non-rare (95\% CI, case bootstrap).}
+\begin{tabular}{llccc}\toprule
+Case shown & Code & Rare & Non-rare & Difference\\\midrule
+Full case (150 / 202 wrong) & Same disease family (near miss) & 72\% & 66\% & $+6.2$ ($-7.7$, $+19.2$)\\
+ & More common look-alike & 17\% & 22\% & $-4.9$ ($-16.1$, $+6.6$)\\
+ & Less common look-alike & 10\% & 7\% & $+3.1$ ($-3.9$, $+10.6$)\\
+ & Unrelated or non-specific & 1\% & 5\% & $-4.3$ ($-8.5$, $-0.8$)\\
+ & Not enough information shown & 2\% & 6\% & $-4.4$ ($-10.5$, $+0.9$)\\
+Decisive removed (425 / 478) & Same disease family & 40\% & 39\% & $+0.2$ ($-8.2$, $+8.9$)\\
+ & More common look-alike & 39\% & 46\% & $-7.9$ ($-16.9$, $+0.8$)\\
+ & Less common look-alike & 20\% & 12\% & $+7.6$ ($+1.2$, $+14.2$)\\
+ & Not enough information shown & 38\% & 43\% & $-5.0$ ($-14.3$, $+3.6$)\\
+Hard mode (447 / 476) & Same disease family & 35\% & 32\% & $+3.0$ ($-5.3$, $+11.1$)\\
+ & More common look-alike & 44\% & 52\% & $-7.6$ ($-16.0$, $+1.2$)\\
+ & Less common look-alike & 20\% & 15\% & $+5.0$ ($-1.6$, $+11.7$)\\
+ & Not enough information shown & 41\% & 49\% & $-8.0$ ($-16.9$, $+0.9$)\\\bottomrule
+\end{tabular}
+\end{table}
+The coder's ``same family'' label agreed with the judge panel's Partial vs Miss majority on 88\% of 2,174 answers.
+Unrelated and non-specific answers were under 2.5\% after removal in both sets.
+
+\begin{table}[h]
+\centering\small
+\caption{Controls added after review. Top: change in first-choice accuracy (points; 95\% CI, paired case bootstrap) on
+the same 289 cases per set. Middle: gpt-oss-120b solvability rating of each case version (shown the reference
+diagnosis). Bottom: decisive removal restricted to cases whose original was rated solvable, by rating of the reduced
+case; and by prevalence of the underlying disease (rated blind to set).}\label{tab:controls}
+\begin{tabular}{llcc}\toprule
+ & & Rare & Non-rare\\\midrule
+Remove random other finding & Mean of 3 & $-2.1$ ($-3.8$, $-0.3$) & $+0.5$ ($-1.4$, $+2.4$)\\
+ & GPT / Gemini / Claude & $-2.8$ / $-0.7$ / $-2.8$ & $+3.1$ / $-0.3$ / $-1.4$\\
+Remove decisive finding & Mean of 3 & $-31.8$ ($-36.8$, $-27.0$) & $-31.8$ ($-37.0$, $-27.0$)\\
+Decisive $-$ random & Mean of 3 & $-29.8$ ($-34.7$, $-24.8$) & $-32.3$ ($-37.7$, $-27.1$)\\\midrule
+Rated solvable: yes / partly / no & Original case & 81 / 18 / 1\% & 89 / 10 / 2\%\\
+ & Random finding removed & 84 / 16 / 1\% & 84 / 15 / 1\%\\
+ & Decisive finding removed & 34 / 48 / 18\% & 31 / 51 / 18\%\\
+ & Hard mode & 21 / 58 / 21\% & 17 / 54 / 28\%\\\midrule
+Decisive removal, reduced case & still solvable & 95, $-9.1$ ($-13.7$, $-4.9$) & 90, $-4.8$ ($-10.0$, $-0.4$)\\
+ \quad rated ($n$, drop) & partly & 104, $-38.5$ ($-46.8$, $-29.5$) & 127, $-43.8$ ($-52.0$, $-36.0$)\\
+ & not solvable & 36, $-78.7$ ($-89.8$, $-67.6$) & 39, $-59.0$ ($-71.8$, $-45.3$)\\
+Hard mode, reduced case & still solvable & 52, $-7.7$ ($-14.7$, $-1.9$) & 42, $-15.1$ ($-24.6$, $-5.6$)\\
+ & partly & 119, $-45.9$ & 116, $-41.7$\\
+ & not solvable & 39, $-79.5$ & 55, $-66.7$\\\midrule
+Decisive removal by underlying & common or very common & 36, $-25.9$ ($-38.9$, $-13.9$) & 97, $-22.7$ ($-30.6$, $-15.5$)\\
+ \quad disease ($n$, drop) & uncommon or rarer & 253, $-32.7$ ($-37.9$, $-27.8$) & 192, $-36.5$ ($-43.6$, $-30.4$)\\\midrule
+\multicolumn{4}{p{0.92\linewidth}}{Diagnosis as described rated rare or very rare: 283 / 289 rare, 270 / 289 non-rare. Rated atypical presentation: 129 rare, 134 non-rare (agrees with the title flag for 54\% of cases).}\\\bottomrule
 \end{tabular}
 \end{table}
 

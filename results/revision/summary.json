@@ -1,0 +1,465 @@
+{
+ "f4_giveaway": [
+  {
+   "test": "Remove decisive finding",
+   "stratum": "finding names the disease",
+   "n_rare": 112,
+   "orig_rare": 0.9017857142857143,
+   "pert_rare": 0.49107142857142855,
+   "drop_rare": -0.41071428571428575,
+   "drop_rare_lo": -0.49404761904761896,
+   "drop_rare_hi": -0.33333333333333326,
+   "n_nonrare": 83,
+   "orig_nonrare": 0.8313253012048193,
+   "pert_nonrare": 0.36144578313253006,
+   "drop_nonrare": -0.4698795180722892,
+   "drop_nonrare_lo": -0.5702811244979922,
+   "drop_nonrare_hi": -0.3734939759036144,
+   "did": 0.05916523235800347,
+   "did_lo": -0.06981855995410242,
+   "did_hi": 0.18012496414228335,
+   "did_p": 0.358
+  },
+  {
+   "test": "Remove decisive finding",
+   "stratum": "no finding names the disease",
+   "n_rare": 177,
+   "orig_rare": 0.7796610169491526,
+   "pert_rare": 0.519774011299435,
+   "drop_rare": -0.25988700564971756,
+   "drop_rare_lo": -0.316431261770245,
+   "drop_rare_hi": -0.2033898305084746,
+   "n_nonrare": 206,
+   "orig_nonrare": 0.7411003236245954,
+   "pert_nonrare": 0.4838187702265373,
+   "drop_nonrare": -0.25728155339805814,
+   "drop_nonrare_lo": -0.3122977346278316,
+   "drop_nonrare_hi": -0.20388349514563103,
+   "did": -0.0026054522516594236,
+   "did_lo": -0.08173692245808406,
+   "did_hi": 0.07750237690380836,
+   "did_p": 0.966
+  },
+  {
+   "test": "Remove decisive finding",
+   "stratum": "rare: names \u2212 does not name (difference in drop)",
+   "did": -0.1508272800645682,
+   "did_lo": -0.24683086158192105,
+   "did_hi": -0.05163606403013191,
+   "did_p": 0.002
+  },
+  {
+   "test": "Remove decisive finding",
+   "stratum": "nonrare: names \u2212 does not name (difference in drop)",
+   "did": -0.2125979646742311,
+   "did_lo": -0.32690129449838173,
+   "did_hi": -0.10008236830818443,
+   "did_p": 0.0
+  },
+  {
+   "test": "Hard mode",
+   "stratum": "finding names the disease",
+   "n_rare": 97,
+   "orig_rare": 0.9106529209621993,
+   "pert_rare": 0.3711340206185567,
+   "drop_rare": -0.5395189003436426,
+   "drop_rare_lo": -0.6219931271477663,
+   "drop_rare_hi": -0.4604810996563574,
+   "n_nonrare": 73,
+   "orig_nonrare": 0.821917808219178,
+   "pert_nonrare": 0.2465753424657534,
+   "drop_nonrare": -0.5753424657534246,
+   "drop_nonrare_lo": -0.6621004566210047,
+   "drop_nonrare_hi": -0.4748858447488584,
+   "did": 0.03582356540978204,
+   "did_lo": -0.09687897189662464,
+   "did_hi": 0.15918890928776516,
+   "did_p": 0.582
+  },
+  {
+   "test": "Hard mode",
+   "stratum": "no finding names the disease",
+   "n_rare": 164,
+   "orig_rare": 0.7825203252032519,
+   "pert_rare": 0.4634146341463415,
+   "drop_rare": -0.3191056910569104,
+   "drop_rare_lo": -0.38821138211382106,
+   "drop_rare_hi": -0.2520325203252033,
+   "n_nonrare": 173,
+   "orig_nonrare": 0.74373795761079,
+   "pert_nonrare": 0.4007707129094412,
+   "drop_nonrare": -0.34296724470134876,
+   "drop_nonrare_lo": -0.4104046242774566,
+   "drop_nonrare_hi": -0.27745664739884396,
+   "did": 0.02386155364443837,
+   "did_lo": -0.06485472766577377,
+   "did_hi": 0.11238809389538965,
+   "did_p": 0.59
+  },
+  {
+   "test": "Hard mode",
+   "stratum": "rare: names \u2212 does not name (difference in drop)",
+   "did": -0.2204132092867322,
+   "did_lo": -0.3249601877462074,
+   "did_hi": -0.11368808146844361,
+   "did_p": 0.0
+  },
+  {
+   "test": "Hard mode",
+   "stratum": "nonrare: names \u2212 does not name (difference in drop)",
+   "did": -0.23237522105207586,
+   "did_lo": -0.3440546889434372,
+   "did_hi": -0.10836764589437003,
+   "did_p": 0.0
+  }
+ ],
+ "f4_decisive_threeway": [
+  {
+   "set": "rare",
+   "group": "removed finding named the disease",
+   "n": 97,
+   "orig": 0.9243986254295532,
+   "pert": 0.4742268041237113,
+   "drop": -0.4501718213058419,
+   "lo": -0.5395189003436427,
+   "hi": -0.36426116838487976
+  },
+  {
+   "set": "nonrare",
+   "group": "removed finding named the disease",
+   "n": 71,
+   "orig": 0.8262910798122065,
+   "pert": 0.28169014084507044,
+   "drop": -0.544600938967136,
+   "lo": -0.6478873239436621,
+   "hi": -0.43661971830985913
+  },
+  {
+   "set": "rare",
+   "group": "another naming finding remains",
+   "n": 15,
+   "orig": 0.7555555555555554,
+   "pert": 0.6,
+   "drop": -0.15555555555555545,
+   "lo": -0.311111111111111,
+   "hi": -0.0444444444444444
+  },
+  {
+   "set": "nonrare",
+   "group": "another naming finding remains",
+   "n": 12,
+   "orig": 0.8611111111111112,
+   "pert": 0.8333333333333334,
+   "drop": -0.02777777777777779,
+   "lo": -0.08333333333333337,
+   "hi": 0.0
+  },
+  {
+   "set": "rare",
+   "group": "no naming finding before or after",
+   "n": 177,
+   "orig": 0.7796610169491526,
+   "pert": 0.519774011299435,
+   "drop": -0.25988700564971756,
+   "lo": -0.316431261770245,
+   "hi": -0.2033898305084746
+  },
+  {
+   "set": "nonrare",
+   "group": "no naming finding before or after",
+   "n": 206,
+   "orig": 0.7411003236245954,
+   "pert": 0.4838187702265373,
+   "drop": -0.25728155339805814,
+   "lo": -0.3122977346278316,
+   "hi": -0.20388349514563103
+  }
+ ],
+ "f4_selection_gain": [
+  {
+   "stratum": "finding names the disease",
+   "set": "rare",
+   "menu": "original",
+   "n": 112,
+   "gain": 0.17857142857142858,
+   "lo": 0.08928571428571429,
+   "hi": 0.2708333333333333
+  },
+  {
+   "stratum": "finding names the disease",
+   "set": "rare",
+   "menu": "hard mode",
+   "n": 97,
+   "gain": 0.0034364261168384896,
+   "lo": -0.05154639175257732,
+   "hi": 0.05506872852233631
+  },
+  {
+   "stratum": "finding names the disease",
+   "set": "nonrare",
+   "menu": "original",
+   "n": 83,
+   "gain": 0.15261044176706828,
+   "lo": 0.052208835341365445,
+   "hi": 0.2610441767068273
+  },
+  {
+   "stratum": "finding names the disease",
+   "set": "nonrare",
+   "menu": "hard mode",
+   "n": 73,
+   "gain": -0.013698630136986299,
+   "lo": -0.0776255707762557,
+   "hi": 0.045662100456621
+  },
+  {
+   "stratum": "no finding names the disease",
+   "set": "rare",
+   "menu": "original",
+   "n": 177,
+   "gain": 0.062146892655367235,
+   "lo": 0.0037193973634651618,
+   "hi": 0.12429378531073447
+  },
+  {
+   "stratum": "no finding names the disease",
+   "set": "rare",
+   "menu": "hard mode",
+   "n": 164,
+   "gain": 0.008130081300813009,
+   "lo": -0.03048780487804878,
+   "hi": 0.05081300813008129
+  },
+  {
+   "stratum": "no finding names the disease",
+   "set": "nonrare",
+   "menu": "original",
+   "n": 206,
+   "gain": 0.09870550161812297,
+   "lo": 0.03883495145631067,
+   "hi": 0.15372168284789642
+  },
+  {
+   "stratum": "no finding names the disease",
+   "set": "nonrare",
+   "menu": "hard mode",
+   "n": 173,
+   "gain": 1.2834948261562503e-18,
+   "lo": -0.046242774566473986,
+   "hi": 0.048169556840077066
+  }
+ ],
+ "leakage": [
+  {
+   "test": "Remove decisive finding",
+   "subset": "all cases",
+   "did": 1.1102230246251565e-16,
+   "did_lo": -0.0715109573241059,
+   "did_hi": 0.071510957324106,
+   "n_rare": 289,
+   "pert_rare": 0.5086505190311419,
+   "drop_rare": -0.31833910034602075,
+   "n_nonrare": 289,
+   "pert_nonrare": 0.44867358708189153,
+   "drop_nonrare": -0.31833910034602086
+  },
+  {
+   "test": "Remove decisive finding",
+   "subset": "no naming finding left after removal",
+   "did": -0.008639942463471884,
+   "did_lo": -0.08524159663865526,
+   "did_hi": 0.06360743621773031,
+   "n_rare": 259,
+   "pert_rare": 0.49163449163449163,
+   "drop_rare": -0.33462033462033464,
+   "n_nonrare": 272,
+   "pert_nonrare": 0.43259803921568624,
+   "drop_nonrare": -0.32598039215686275
+  },
+  {
+   "test": "Hard mode",
+   "subset": "all cases",
+   "did": 0.010902407874653297,
+   "did_lo": -0.0637950503068248,
+   "did_hi": 0.09060095629691928,
+   "n_rare": 261,
+   "pert_rare": 0.42911877394636017,
+   "drop_rare": -0.401021711366539,
+   "n_nonrare": 246,
+   "pert_nonrare": 0.3550135501355014,
+   "drop_nonrare": -0.4119241192411923
+  },
+  {
+   "test": "Hard mode",
+   "subset": "history does not name the disease",
+   "did": 0.008986509562841583,
+   "did_lo": -0.06624082137978143,
+   "did_hi": 0.08589053961748629,
+   "n_rare": 256,
+   "pert_rare": 0.42447916666666663,
+   "drop_rare": -0.40494791666666663,
+   "n_nonrare": 244,
+   "pert_nonrare": 0.35109289617486333,
+   "drop_nonrare": -0.4139344262295082
+  },
+  {
+   "test": "Hard mode",
+   "subset": "never had a naming finding",
+   "did": 0.020041889354326325,
+   "did_lo": -0.07387422360248459,
+   "did_hi": 0.11124542587510214,
+   "n_rare": 161,
+   "pert_rare": 0.45548654244306425,
+   "drop_rare": -0.3229813664596272,
+   "n_nonrare": 172,
+   "pert_nonrare": 0.3992248062015503,
+   "drop_nonrare": -0.34302325581395354
+  }
+ ],
+ "f2_atypical": [
+  {
+   "test": "Full case accuracy",
+   "group": "typical (no flag)",
+   "n_rare": 223,
+   "est_rare": 0.8236173393124067,
+   "lo_rare": 0.7817638266068759,
+   "hi_rare": 0.8639760837070254,
+   "n_nonrare": 214,
+   "est_nonrare": 0.749221183800623,
+   "lo_nonrare": 0.6962616822429907,
+   "hi_nonrare": 0.7975077881619937,
+   "diff": 0.07439615551178369,
+   "diff_lo": 0.01022973331656962,
+   "diff_hi": 0.1379475573809425
+  },
+  {
+   "test": "Full case accuracy",
+   "group": "atypical (title flag)",
+   "n_rare": 66,
+   "est_rare": 0.8383838383838383,
+   "lo_rare": 0.7676767676767676,
+   "hi_rare": 0.904040404040404,
+   "n_nonrare": 75,
+   "est_nonrare": 0.8177777777777778,
+   "lo_nonrare": 0.7466666666666667,
+   "hi_nonrare": 0.8844444444444444,
+   "diff": 0.020606060606060517,
+   "diff_lo": -0.07557070707070722,
+   "diff_hi": 0.11030808080808072
+  },
+  {
+   "test": "Remove decisive finding",
+   "group": "typical (no flag)",
+   "n_rare": 223,
+   "est_rare": -0.3273542600896862,
+   "lo_rare": -0.38565022421524653,
+   "hi_rare": -0.27055306427503745,
+   "n_nonrare": 214,
+   "est_nonrare": -0.28504672897196254,
+   "lo_nonrare": -0.34423676012461063,
+   "hi_nonrare": -0.2273753894080997,
+   "diff": -0.042307531117723673,
+   "diff_lo": -0.1259289915203331,
+   "diff_hi": 0.03695028847631395
+  },
+  {
+   "test": "Remove decisive finding",
+   "group": "atypical (title flag)",
+   "n_rare": 66,
+   "est_rare": -0.28787878787878785,
+   "lo_rare": -0.3939393939393938,
+   "hi_rare": -0.18686868686868685,
+   "n_nonrare": 75,
+   "est_nonrare": -0.41333333333333333,
+   "lo_nonrare": -0.5066666666666666,
+   "hi_nonrare": -0.31555555555555564,
+   "diff": 0.12545454545454549,
+   "diff_lo": -0.005252525252525344,
+   "diff_hi": 0.26852020202020177
+  },
+  {
+   "test": "Hard mode",
+   "group": "typical (no flag)",
+   "n_rare": 203,
+   "est_rare": -0.4072249589490969,
+   "lo_rare": -0.46309523809523817,
+   "hi_rare": -0.35135467980295576,
+   "n_nonrare": 180,
+   "est_nonrare": -0.3666666666666667,
+   "lo_nonrare": -0.429675925925926,
+   "hi_nonrare": -0.3018055555555557,
+   "diff": -0.040558292282430186,
+   "diff_lo": -0.13267492245940535,
+   "diff_hi": 0.04329593139937966
+  },
+  {
+   "test": "Hard mode",
+   "group": "atypical (title flag)",
+   "n_rare": 58,
+   "est_rare": -0.3793103448275863,
+   "lo_rare": -0.4886494252873564,
+   "hi_rare": -0.2701149425287356,
+   "n_nonrare": 66,
+   "est_nonrare": -0.5353535353535354,
+   "lo_nonrare": -0.6313131313131313,
+   "hi_nonrare": -0.4444444444444445,
+   "diff": 0.15604319052594906,
+   "diff_lo": 0.010797631487286739,
+   "diff_hi": 0.29989550679205845
+  },
+  {
+   "test": "Remove decisive finding",
+   "group": "rare: atypical \u2212 typical (difference in drop)",
+   "diff": 0.039475472210898366,
+   "diff_lo": -0.0798483716084614,
+   "diff_hi": 0.15280722018390164,
+   "p": 0.514
+  },
+  {
+   "test": "Remove decisive finding",
+   "group": "nonrare: atypical \u2212 typical (difference in drop)",
+   "diff": -0.1282866043613708,
+   "diff_lo": -0.2374859813084114,
+   "diff_hi": -0.021338525441329404,
+   "p": 0.014
+  },
+  {
+   "test": "Hard mode",
+   "group": "rare: atypical \u2212 typical (difference in drop)",
+   "diff": 0.027914614121510584,
+   "diff_lo": -0.09361658456486054,
+   "diff_hi": 0.1518883415435141,
+   "p": 0.654
+  },
+  {
+   "test": "Hard mode",
+   "group": "nonrare: atypical \u2212 typical (difference in drop)",
+   "diff": -0.16868686868686866,
+   "diff_lo": -0.2755934343434343,
+   "diff_hi": -0.05285353535353542,
+   "p": 0.003
+  }
+ ],
+ "reweight_test_type": {
+  "drop_rare": -0.31833910034602075,
+  "drop_nonrare": -0.31833910034602086,
+  "drop_nonrare_w": -0.33198436518063257,
+  "did_w": 0.013645264834611814,
+  "did_w_lo": -0.05894785958310906,
+  "did_w_hi": 0.08999424407070765,
+  "mix_rare": {
+   "laboratory": 40,
+   "pathology/biopsy": 112,
+   "other": 41,
+   "genetic": 49,
+   "imaging": 47
+  },
+  "mix_nonrare": {
+   "pathology/biopsy": 127,
+   "laboratory": 25,
+   "other": 58,
+   "imaging": 61,
+   "genetic": 18
+  }
+ }
+}

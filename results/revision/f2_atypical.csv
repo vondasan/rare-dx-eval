@@ -1,0 +1,11 @@
+test,group,n_rare,est_rare,lo_rare,hi_rare,n_nonrare,est_nonrare,lo_nonrare,hi_nonrare,diff,diff_lo,diff_hi,p
+Full case accuracy,typical (no flag),223,0.8236,0.7818,0.8640,214,0.7492,0.6963,0.7975,0.0744,0.0102,0.1379,
+Full case accuracy,atypical (title flag),66,0.8384,0.7677,0.9040,75,0.8178,0.7467,0.8844,0.0206,-0.0756,0.1103,
+Remove decisive finding,typical (no flag),223,-0.3274,-0.3857,-0.2706,214,-0.2850,-0.3442,-0.2274,-0.0423,-0.1259,0.0370,
+Remove decisive finding,atypical (title flag),66,-0.2879,-0.3939,-0.1869,75,-0.4133,-0.5067,-0.3156,0.1255,-0.0053,0.2685,
+Hard mode,typical (no flag),203,-0.4072,-0.4631,-0.3514,180,-0.3667,-0.4297,-0.3018,-0.0406,-0.1327,0.0433,
+Hard mode,atypical (title flag),58,-0.3793,-0.4886,-0.2701,66,-0.5354,-0.6313,-0.4444,0.1560,0.0108,0.2999,
+Remove decisive finding,rare: atypical − typical (difference in drop),,,,,,,,,0.0395,-0.0798,0.1528,0.5140
+Remove decisive finding,nonrare: atypical − typical (difference in drop),,,,,,,,,-0.1283,-0.2375,-0.0213,0.0140
+Hard mode,rare: atypical − typical (difference in drop),,,,,,,,,0.0279,-0.0936,0.1519,0.6540
+Hard mode,nonrare: atypical − typical (difference in drop),,,,,,,,,-0.1687,-0.2756,-0.0529,0.0030

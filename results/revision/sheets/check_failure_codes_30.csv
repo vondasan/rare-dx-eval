@@ -1,0 +1,362 @@
+item,reference_diagnosis,given_answer,case_shown,your code,notes
+F01,Tubulocystic renal cell carcinoma (RCC),Renal cell carcinoma,"Patient Information: 35-year-old male.
+Chief Complaint: Abdominal pain with no associated urinary symptoms.
+History of Present Illness: Nonspecific abdominal pain diagnosed via imaging as a renal cyst.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+Findings:
+1. Physical examination: Abdominal and genital examinations were unremarkable.
+2. Blood tests: Laboratory Results: Normal.
+3. MRI: Imaging:; CT scan: Right kidney lesion appeared homogenous, hypodense without enhancement, classified as Bosniak class 1 (22 × 27 × 18.6 mm).; Ultrasound: Hyperechoic lesion in the left lower pole parenchyma (26 × 18 × 27 mm).; MRI: Parenchymal lesion in the right kidney lower pole (25 × 19.6 × 22 mm) with internal nodular enhancement, classified as Bosniak class 4.",,
+F02,Benign paratesticular inflammatory pseudotumor,Inflammatory myofibroblastic tumor of the spermatic cord,"Patient Information: 52-year-old male
+Chief Complaint: Left testicular pain and swelling, backache, leg stiffness
+History of Present Illness: Presented initially with severe left testicular pain, initially diagnosed as epididymitis. - Treated for epididymo-orchitis but later developed a painful mass in the left hemiscrotum. - Complained of backache and leg stiffness in subsequent weeks.
+Past Medical History: Hypertension and poorly controlled type 2 diabetes mellitus
+Personal History: None
+Family History: None
+
+Findings:
+1. Physical examination: Painful mass in the left hemiscrotum; no chest abnormalities.
+2. Blood tests: Elevated LDH levels.
+3. Ultrasound: Scrotal ultrasonography: Enlarged heterogeneous spermatic cord with hypervascularity.
+4. MRI: Left extratesticular ill-defined serpiginous mass at the opening of the inguinal canal.
+5. PET imaging: PET scan: Increased uptake in areas of the left scrotal mass, suggestive of malignancy.
+6. Biopsy / histopathology: Histopathology: Proliferation of spindle-shaped myofibroblastic-like cells with chronic inflammatory cell infiltrate; no malignant features detected (e.g., no atypical cells or necrosis).",,
+F03,Benign Sertoli cell tumor,Testicular epidermoid cyst,"Patient Information: 55-year-old male.
+Chief Complaint: Scrotal pain and palpable mass.
+History of Present Illness: Patient reported left scrotal subsiding pain and palpable, painful testicular mass. No urinary tract symptoms, history of infertility, undescended testis, or prior testicular trauma.
+Past Medical History: Ischemic heart disease.
+Personal History: Not specified.
+Family History: Not specified.
+
+Findings:
+1. Physical examination: No gynecomastia or lymphadenopathy. Palpable, painful para-testicular mass (10 × 5 mm) in the tail of the left epididymis; no pathological findings in the left testis. Palpable, hard, painful mass (10 × 10 mm) in the lower pole of the right testis.
+2. Tumor markers: Serum tumor markers: AFP and B-HCG normal; LDH slightly elevated at 209 U/L.
+3. Ultrasound: Scrotal ultrasound: Hypoechoic 9 × 5 mm mass in the left epididymis suggestive of spermatocele; hyperechoic, well-demarcated 9 × 11 mm mass in the right testis with testicular microlithiasis.",,
+F04,Atezolizumab-induced UC-mimicking colitis,Immune checkpoint inhibitor-induced colitis,"Patient Information: 56-year-old South Korean male.
+Chief Complaint: Abdominal pain, diarrhea, and rectal bleeding after immunotherapy.
+History of Present Illness: Symptoms developed after two cycles of atezolizumab/bevacizumab chemotherapy for Stage IV hepatocellular carcinoma (HCC).
+Past Medical History: Chronic hepatitis B; liver mass with regional lymph node and lung metastases diagnosed as advanced HCC (BCLC stage C, mUICC Stage IVB).
+Personal History: No specific personal history noted.
+Family History: None reported.
+
+Findings:
+1. Physical examination: Rebound tenderness and general abdominal tenderness on examination.
+2. Blood tests: Laboratory findings: CRP 10.21 mg/dL, procalcitonin 1.2 ng/mL, elevated inflammatory markers, negative infectious stool cultures and PCR.
+3. CT: Initial abdominal CT: 8.3-cm hepatic mass with metastases; mucosal thickening indicative of enterocolitis seen on follow-up CT.
+4. Biopsy / histopathology: Sigmoidoscopy: UC-like findings including continuous ulcers, mucosal erythema, friability, and mucopurulent exudate along the rectum and colon with biopsy showing chronic inflammation and crypt distortion.
+5. Other investigations: Fecal calprotectin elevated to 911.81 mg/kg.",,
+F05,Adult ileo-ileal intussusception caused by an inflammatory fibroid polyp,Inflammatory fibroid polyp,"Patient Information: 35-year-old woman.
+Chief Complaint: Lower abdominal pain, constipation, fever, and vomiting.
+History of Present Illness: 3-day history of lower abdominal pain and constipation, 2-day fever, and six episodes of vomiting. No prior similar symptoms or significant past medical or surgical history.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+Findings:
+1. Physical examination: Localized tenderness on deep palpation of the hypogastrium, no rebound tenderness, and normal vitals and hydration status.
+2. Blood tests: Blood Work: Normal blood counts, renal, and liver function tests.
+3. Ultrasound: Dilated small bowel loops with to-and-fro peristalsis.
+4. CT: CT Scan: Ileo-ileal intussusception identified with proximal bowel dilation, air-fluid levels, and a collapsed distal bowel loop.
+5. Biopsy / histopathology: Histopathology: Submucosal tumor composed of spindle-shaped cells in a fibromyxoid background with eosinophilic infiltrate, suggestive of an inflammatory fibroid polyp.",,
+F06,"Chronic graft-versus-host disease (GVHD) with nephrotic syndrome (membranous nephropathy), renal thrombotic microangiopathy, and non-cirrhotic portal hypertensive ascites",Chronic graft-versus-host disease–associated membranous nephropathy,"Patient Information: 45-year-old male, history of allogeneic hematopoietic stem cell transplantation (HSCT) for Epstein-Barr virus-associated hemophagocytic lymphohistiocytosis.
+Chief Complaint: Refractory ascites and nephrotic syndrome.
+History of Present Illness: Received HSCT in July 2020. - Developed acute skin and gastrointestinal GVHD one month post-HSCT, treated successfully with methylprednisolone, cyclosporine, and ruxolitinib. - Persistent mild liver dysfunction, splenomegaly, and normocytic anemia during early post-HSCT period. - Four months post-HSCT: New-onset hypertension, abdominal distention, proteinuria, and progressive ascites. Ascites was refractory to anti-tuberculosis treatment and required drainage. - Progressive nephrotic syndrome and kidney function decline over two years.
+Past Medical History: Epstein-Barr virus-associated hemophagocytic lymphohistiocytosis, treated with HSCT.
+Personal History: None reported.
+Family History: None reported.
+
+Findings:
+1. Physical examination: Ascites, hypertension (well-controlled with valsartan), splenomegaly. Blood pressure 135/85 mmHg.
+2. Blood tests: Normocytic anemia, elevated liver enzymes (ALP, GGT, AST), elevated inflammatory cytokines (IL-6, TNF-alpha), positive Coombs' test for autoimmune hemolytic anemia.
+3. Autoantibodies / immunology: Negative for infections, autoantibody markers of specific connective tissue diseases, and anti-phospholipase A2 receptor (PLA2R) antibodies.
+4. Body fluid analysis: Imaging: ",,
+F07,Adult nephroblastoma (Wilms' tumor),Clear cell renal cell carcinoma,"Patient Information: 48-year-old male
+Chief Complaint: Persistent left abdominal pain
+History of Present Illness: Six-month history of progressively worsening left abdominal pain, with associated unintentional weight loss and increasing fatigue.
+Past Medical History: None noted (non-contributory)
+Personal History: None provided
+Family History: None mentioned
+
+Findings:
+1. Physical examination: No specific physical abnormalities beyond the chief complaint of abdominal pain.
+2. CT: Imaging: CT scan revealed a large (12 cm), heterogeneous mass in the left kidney with solid and cystic components, irregular borders, enlarged regional peri-hilar and left aortic lymph nodes (1.2 cm), and suspected local extension into perinephric fat. No distant metastases identified.
+3. Surgical / operative findings: Pre-operative laboratory tests: Mild anemia (Hb 10.5 g/dL) without other hematologic or metabolic abnormalities. Renal and liver function tests were normal.",,
+F08,Pleural marginal zone lymphoma (PMZL) and poorly differentiated primary lung adenocarcinoma,Lung cancer,"Patient Information: 88-year-old female, non-smoker.
+Chief Complaint: Shortness of breath, hypoxia, and nonproductive cough.
+History of Present Illness: Presented with recurrent bilateral pleural effusions and symptoms suggestive of decompensated heart failure.
+Past Medical History: Heart failure with reduced ejection fraction, chronic kidney disease, diabetes, recurrent bilateral pleural effusions, and well-controlled hypertension.
+Personal History: None significant.
+Family History: Not mentioned.
+
+Findings:
+1. Physical examination: Blood pressure reading of 195/100 mmHg. Presence of pleural effusions and opacity on imaging studies.
+2. Blood tests: Thoracentesis: Lymphocytic predominance in cell count and significant presence of Aspergillus.
+3. X-ray: Chest X-ray: Left lower lobe opacity and moderate left-sided pleural effusion.
+4. CT: Chest CT: Narrowing of the central lobe bronchus, left lower lobe mass, bilateral pleural effusions.",,
+F09,Ectopic adrenocortical adenoma,Adrenal cyst,"Patient Information: 27-year-old female
+Chief Complaint: Severe right iliac pain, nausea, vomiting, and high fever (40°C)
+History of Present Illness: Acute presentation of abdominal pain with associated gastrointestinal symptoms and fever.
+Past Medical History: None reported
+Personal History: Regular menses, no use of medications, and no obstetric or gynecological history of note
+Family History: Not mentioned
+
+Findings:
+1. Physical examination: Tender and immobile mass located in the right hypochondrium - Positive McBurney's, Rovsing's, and Murphy's signs - No signs of steroid excess (e.g., acne, striations, central obesity).
+2. Ultrasound: Ultrasound showed normal gallbladder but inconclusive on the nature of the abdominal mass.
+3. CT: CT scan revealed a hyper-dense, well-defined cyst (12 × 10 cm) in the right hypochondrium adhered to the head of the pancreas.
+4. Genetic testing: Laboratory results showed hemoglobin 9.4 g/dL (improved to 12 g/dL after transfusion), neutrophils 73.1%, CRP 58 mg/dL, low albumin (2.6 g/dL), and prolonged PT (98 sec). Adrenal hormones and ACTH were normal.",,
+F10,Tubulocystic renal cell carcinoma (RCC),Cystic nephroma,"Patient Information: 35-year-old male.
+Chief Complaint: Abdominal pain with no associated urinary symptoms.
+History of Present Illness: Nonspecific abdominal pain diagnosed via imaging as a renal cyst.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+Findings:
+1. Physical examination: Abdominal and genital examinations were unremarkable.
+2. Blood tests: Laboratory Results: Normal.
+3. MRI: Imaging:; CT scan: Right kidney lesion appeared homogenous, hypodense without enhancement, classified as Bosniak class 1 (22 × 27 × 18.6 mm).; Ultrasound: Hyperechoic lesion in the left lower pole parenchyma (26 × 18 × 27 mm).; MRI: Parenchymal lesion in the right kidney lower pole (25 × 19.6 × 22 mm) with internal nodular enhancement, classified as Bosniak class 4.
+4. Biopsy / histopathology: Histopathology: Tumor with multicystic architecture surrounded by fibrotic hypocellular stroma. Features of MEST, AMLEC, ACD-RCC, and oncocytoma were excluded based on microscopic architecture and clinical context.",,
+F11,Adult-Onset Foveomacular Vitelliform Dystrophy (AOFVD) with Exudative Perifoveal Vascular Anomalous Complex (ePVAC),Perifoveal exudative vascular anomalous complex,"Patient Information: 71-year-old male.
+Chief Complaint: Blurry vision in the left eye (LE) for the past three months.
+History of Present Illness: None specified beyond the current complaint.
+Past Medical History: Unremarkable.
+Personal History: No prior or ongoing treatments.
+Family History: None provided.
+
+Findings:
+1. Eye examination: Visual Acuity: 20/25 (right eye), 20/32 (left eye). Intraocular Pressure: 14 mmHg (both eyes). Anterior Segment: Unremarkable. Fundus Examination Findings:; Right Eye (RE): Two perifoveal elevated yellow lesions with hyperpigmentation and druplets.; Left Eye (LE): Translucent macular reflex, early extrafoveal epiretinal membrane, and focal vitreomacular adhesion. An elevated yellowish foveal lesion surrounded by druplets and an aneurysmal vessel dilatation supertemporal to the fovea were observed.
+2. Optical coherence tomography: Optical Coherence Tomography (OCT): Hyperreflective subretinal material with irregular retinal pigment epithelium (RPE) thickening in both eyes; round hyperreflective lesion at the outer plexiform-inner nuclear layer in the LE, surrounded by intraretinal cysts.
+3. Angiography: Fluorescein Angiography (FA): Well-defined hyperfluorescent lesion in LE with mild late-phase leakage. OCT Angiography: Isolated aneurysmal dilation in the deep capillary plexus (DCP) and avascular slab; associated perilesional retinal capillary rarefaction. No evidence of choriocapillaris or retinal-choroidal anastomosis. Indocyanine Green Angi",,
+F12,"Deep neck cellulitis, myositis, and reactive lymphadenitis secondary to *Rothia dentocariosa*",Acute cervical pyomyositis,"Patient Information: 35-year-old female.
+Chief Complaint: Left anterior and lateral neck pain with reduced range of motion, fever, chills, sinus congestion, and headache for one day.
+History of Present Illness: Symptoms developed one day prior to presentation. A brief bout of fishing in a nearby river and a self-resolving upper respiratory infection with mild congestion and throat erythema (no fever) was reported a week prior.
+Past Medical History: None.
+Personal History: Denies smoking, alcohol, or drug use. No history of deep vein thrombosis, oral contraceptive use, or prior neck disease. Immunizations are up to date.
+Family History: None.
+
+Findings:
+1. Physical examination: Edema in the left anterior and lateral neck with tenderness and reduced cervical range of motion. Pain with active and passive motion. No tonsillar exudates.
+2. Blood tests: Labs: Mild leukocytosis (18,000/mm³).
+3. Imaging: Imaging: MRI revealed edema extending into the left paravertebral and supraclavicular soft tissues without abscess formation. CT showed cellulitis and myositis.
+4. Echocardiography: Echocardiography: No valvular vegetation (endocarditis ruled out).",,
+F13,1. Esophageal leiomyoma (first episode) 2. Coronary artery disease (second episode),Coronary artery disease,"Patient Information: A 48-year-old female - Non-smoker, non-drinker, employed in factory work - History of anxiety, essential hypertension, obesity, dyslipidemia, and elevated homocysteine levels
+Chief Complaint: Chest pain with coronary characteristics
+History of Present Illness: First presentation: Chest pain with a ""claw-like"" character radiating to the left hand, occurring at rest and with effort, associated with dyspnea, tachycardia, sweating, nausea, headache, and anxiety. - The first episode was ultimately attributed to an esophageal leiomyoma, discovered incidentally during coronary angiography and subsequently surgically removed. - Second presentation (about a year later): Recurrence of similar chest pain, proven to have coronary artery origin (stenosis in the LCX and OM).
+Past Medical History: Essential hypertension (onset at age 38) - No significant family history of cardiovascular events
+Personal History: No smoking, alcohol use, or occupational hazards. Patient has three children from three pregnancies.
+Family History: None noted for cardiovascular events.
+
+Findings:
+1. Physical examination: Blood pressure: 150/90 mmHg (right arm), 140/100 mmHg (left arm); heart rate: 80 bpm - Sinus rhythm with no ECG changes suggestive of ischemia - Normal Transthoracic echocardiography findings except for mild degenerative mitral regurgitation.
+2. Blood tests: Laboratory: Elevated cholesterol, LDL, homocysteine, and slightly raised TSH; normal troponins, serum creatinine, and C",,
+F14,Congenital pulmonary sinus aneurysm,Pulmonary valve aneurysm,"Patient Information: A full-term newborn male.
+Chief Complaint: Asymptomatic lesion noted during prenatal evaluation.
+History of Present Illness: None.
+Past Medical History: None.
+Personal History: Full-term birth at 39 weeks and 2 days with no complications during pregnancy.
+Family History: No congenital disorders.
+
+Findings:
+1. Physical examination: Normal vital signs, no dysmorphic features, regular heart sounds without murmurs, and no respiratory distress.
+2. Urine tests: Prenatal Imaging: Mass identified on the pulmonary root during pregnancy at 25 weeks gestation.
+3. Electrocardiogram: Electrocardiography: Sinus rhythm with intermediate axis.
+4. Echocardiography: ; Situs solitus, levocardia, and normal atrioventricular and ventriculoarterial connections.; Aneurysm of anterior and right cusps of the pulmonary valve, measuring 6–8 mm.; No pulmonary valve stenosis or right ventricular outflow tract obstruction.; Mild pulmonary regurgitation was noted.; The pulmonary trunk and branches were normal in size.; Follow-up imaging at 3 and 6 months showed no changes in the aneurysm or significant progression.",,
+F15,Ectopic adrenocortical adenoma,Adrenal cyst,"Patient Information: 27-year-old female
+Chief Complaint: Severe right iliac pain, nausea, vomiting, and high fever (40°C)
+History of Present Illness: Acute presentation of abdominal pain with associated gastrointestinal symptoms and fever.
+Past Medical History: None reported
+Personal History: Regular menses, no use of medications, and no obstetric or gynecological history of note
+Family History: Not mentioned
+
+Findings:
+1. Physical examination: Tender and immobile mass located in the right hypochondrium - Positive McBurney's, Rovsing's, and Murphy's signs - No signs of steroid excess (e.g., acne, striations, central obesity).
+2. Ultrasound: Ultrasound showed normal gallbladder but inconclusive on the nature of the abdominal mass.
+3. CT: CT scan revealed a hyper-dense, well-defined cyst (12 × 10 cm) in the right hypochondrium adhered to the head of the pancreas.
+4. Genetic testing: Laboratory results showed hemoglobin 9.4 g/dL (improved to 12 g/dL after transfusion), neutrophils 73.1%, CRP 58 mg/dL, low albumin (2.6 g/dL), and prolonged PT (98 sec). Adrenal hormones and ACTH were normal.",,
+F16,Hematometrocolpos secondary to middle and distal vaginal atresia,Vaginal atresia,"Patient Information: Female, 12 years old.
+Chief Complaint: Severe acute pelvic pain.
+History of Present Illness: Absence of menarche; not associated with vomiting, diarrhea, or fever.
+Past Medical History: Unremarkable.
+Personal History: None provided.
+Family History: None provided.
+
+Findings:
+1. Physical examination: Pelvic pain with lower abdominal and right flank tenderness. Vital signs within normal limits.
+2. Blood tests: Laboratory investigations: Normal, with minor white blood cell increase, mild neutrophilia, and slight decrease in hematocrit.
+3. Ultrasound: Abdominal ultrasound: Normal ovaries; distension of the cervix and upper vagina with fluid-blood level, consistent with hemorrhage at different stages.
+4. MRI: Pelvic MRI: Marked distension of cervix and upper vagina with hyperintense fluid-blood levels on T1 and T2 imaging. Middle and distal vaginal atresia (thread-like appearance). Normal uterus with arcuate variant and well-visualized ovaries without abnormalities. No free fluid in the Douglas pouch.",,
+F17,Stage IVB MMRd (MSI-H) endometrioid endometrial adenocarcinoma with ovarian metastasis,High-grade serous ovarian carcinoma,"Patient Information: 48-year-old premenopausal woman.
+Chief Complaint: Abdominal discomfort, dyspareunia, pelvic bloating, pressure, and abnormal uterine bleeding.
+History of Present Illness: Gastrointestinal workup in August 2023 revealed a large pelvic mass. CT imaging showed a 16.1 x 13.4 cm adnexal mass with mild hydronephrosis, ascites, omental induration, and pelvic sidewall lesions.
+Past Medical History: None mentioned.
+Personal History: None mentioned.
+Family History: No germline mutations in MMR genes (negative for Lynch syndrome).
+
+Findings:
+1. Physical examination: Palpable large posterior cul-de-sac mass with limited mobility.
+2. Blood tests: Lab Workup: CA-125 of 5,240 U/mL, CA 19-9 of 2,426 U/mL.
+3. CT: Imaging: CT abdomen/pelvis.",,
+F18,HSV-2-associated conjunctival phlyctenule and nodular scleritis,Staphylococcal hypersensitivity-related phlyctenular keratoconjunctivitis with secondary nodular scleritis,"Patient Information: 66-year-old female.
+Chief Complaint: Pain, redness, and a foreign body sensation in the left eye for 2 days.
+History of Present Illness: Symptoms initially improved with tobramycin-dexamethasone (prescribed for presumed epidemic keratoconjunctivitis), but 3 weeks later, she developed conjunctival phlyctenule with significant redness and pain. Subsequent development of nodular scleritis was noted.
+Past Medical History: Positive HSV-2 IgG; no other significant history noted.
+Personal History: Not discussed.
+Family History: None provided.
+
+Findings:
+1. Physical examination: Initial exam: Mild chemosis, diffuse conjunctival injection, mild mucoid discharge, follicular reaction in the left palpebral conjunctiva. - Follow-ups: Development of a conjunctival phlyctenule (elevated lesion) and subsequent nodular scleritis.
+2. Blood tests: Blood tests for systemic and infectious conditions: Negative except for HSV-2 IgG positive.
+3. Microbiology / serology: Conjunctival swabs: Negative for HSV-2, HSV-1, and adenovirus.
+4. Eye examination: Imaging: Anterior segment OCT and UBM confirmed conjunctival phlyctenule and later nodular scleritis.",,
+F19,SYNE1-associated autosomal recessive spinocerebellar ataxia (SCAR8),Marinesco-Sjögren syndrome,"Patient Information: 15-year-old male from a non-consanguineous Russian family.
+Chief Complaint: Difficulty maintaining balance while walking, coordination impairment, hand tremors, and muscle wasting.
+History of Present Illness: Delayed motor development with progressive symptoms starting at age 10, including ataxia, balance issues, hand tremors, and muscle weakness.
+Past Medical History: Partial cataracts noted in childhood, but cardiovascular and respiratory systems normal.
+Personal History: None reported.
+Family History: Healthy older brother; parents are non-consanguineous.
+
+Findings:
+1. Physical examination: Atrophy of forearm, hand, and gastrocnemius muscles. - Weakness of finger extensors/flexors (3/5 strength). - Hyperactive deep tendon reflexes, pathological reflexes, and generalized hyperesthesia. - Postural tremors, truncal and limb ataxia, pes cavus, and ankle-tendon retraction.
+2. Blood tests: Laboratory: Creatine kinase (CK) elevated (1600-2300 U/L).
+3. MRI: Cerebellar atrophy and neurogenic muscle patterns.
+4. Neurophysiology (EEG/EMG/NCS): Electromyography (EMG): Axonal involvement with neurogenic changes.",,
+F20,Malignant Sacrococcygeal Yolk Sac Tumor (Stage 3),Sacrococcygeal teratoma,"Patient Information: 8-month-old female
+Chief Complaint: Progressive abdominal distension and urinary retention for 3 weeks
+History of Present Illness: Poor weight gain since birth; delayed developmental milestones; urinary retention; no bowel irregularities or vomiting
+Past Medical History: None
+Personal History: Malnourished; started nutritional therapy (Plumpy Nuts)
+Family History: None
+
+Findings:
+1. Physical examination: Cachexia, afebrile, mild abdominal distension, normal external genitalia, perineal bulge displacing anal verge anteriorly, weak lower limbs, sacral scoliosis.
+2. Blood tests: Labs: Elevated AFP (1000 IU/mL); normal β-hCG; mild hyponatremia (128.9 mmol/L); elevated AST (44.6 U/L); normal ALT; anemia (Hb 10.6 g/dL); thrombocytopenia (platelet count 110×10⁹/L).
+3. Tumor markers: Follow-up: Progressive rise in AFP and advancing tumor dimensions prompted imaging and second-line chemotherapy. MRI showed presacral mass with infiltration.
+4. CT: Imaging: Abdominal-pelvic ultrasound and CT scan showed a pelvic mass originating from the sacrococcygeal region, causing compression of nearby structures, with no distant metastasis.
+5. MRI: Post-surgical MRI: Residual tumor measuring ~2.75 × 2.3 × 2.72 cm.",,
+F21,Early-onset Fahr's disease (Primary Familial Brain Calcification),Hashimoto encephalopathy,"Patient Information: 16-year-old male from a low socioeconomic background with a history of poor academic performance and frequent headaches.
+Chief Complaint: Initial presentation with headache, fever, red eyes, generalized weakness, dark yellow urine, and poor appetite.
+History of Present Illness: Progressed over months to include neurological symptoms such as agitation, slurred speech, seizures, vertigo, and reduced sleep. Later developed spasticity, chorea, rigidity, and cognitive decline.
+Past Medical History: Anemic throughout the illness; subclinical hypothyroidism.
+Personal History: Poor educational performance and frequent headaches; no significant family neurological or psychiatric history.
+Family History: No relevant familial neurological or psychiatric history.
+
+Findings:
+1. Physical examination: Restless, reduced ability to speak, spasticity, chorea, rigidity, episodes of convulsions.
+2. Blood tests: Hematologic tests showed low hemoglobin (10.5 g/dL), elevated ESR (30 mm), reduced RBC count, and elevated CRP (58.9 mg/L).
+3. Endocrine tests: Metabolic panel revealed elevated TSH levels (13.92 µIU/ml), likely indicating subclinical hypothyroidism.
+4. Neurophysiology (EEG/EMG/NCS): EEG confirmed generalized tonic-clonic seizures.
+5. Other investigations: Montreal Cognitive Assessment (MoCA): 22/30 score. Copper and calcium metabolism tests ruled out Wilson's disease and pseudohypoparathyroidism.",,
+F22,Non-islet cell tumor hypoglycaemia (NICTH) secondary to renal cell carcinoma (RCC),Clear cell renal cell carcinoma of the right kidney,"Patient Information: 65-year-old male.
+Chief Complaint: Burning micturition, diffuse abdominal pain, and diminished responsiveness.
+History of Present Illness: Recurrent episodes of hypoglycaemia since November 2022, culminating in current hospitalization for decreased responsiveness, fatigue, and vomiting. Hypoglycaemia persisted despite cessation of antidiabetic agents for four months.
+Past Medical History: Type 2 diabetes mellitus (T2DM, 5 years), Parkinson's disease (5 years), coronary artery disease with angioplasty (10 years prior), and prior pulmonary tuberculosis (treated 20 years ago).
+Personal History: None.
+Family History: None.
+
+Findings:
+1. Physical examination: Patient was drowsy and pale with suprapubic tenderness. Vital signs stable.
+2. Endocrine tests: Hypoglycaemia episodes with low-normal fasting C-peptide and insulin levels; normal serum cortisol.
+3. MRI: Imaging: CT abdomen findings indicated an enlarged right kidney with minimal perinephric fat stranding and collections (abscess suspected). MRI revealed a lesion suggestive of renal mass.
+4. PET imaging: PET-CT confirmed renal mass obstructing ureter.
+5. Biopsy / histopathology: Ultrasound-guided biopsy confirmed clear cell carcinoma of the kidney.",,
+F23,Diffuse cerebral lymphomatosis with superimposed primary CNS lymphoma,Intravascular large B-cell lymphoma,"Patient Information: 66-year-old woman.
+Chief Complaint: Subacute cognitive decline and weakness.
+History of Present Illness: Progressive weakness, falls, and brain fog for two weeks; recurrent hospitalizations due to worsening confusion, weakness, hallucinations, and aphasia over a span of four months. CSF showed pleocytosis and IL-10 elevation. Declined despite treatment and succumbed to disease.
+Past Medical History: Unremarkable.
+Personal History: None noted.
+Family History: None noted.
+
+Findings:
+1. Physical examination: Initial mild bilateral lower extremity weakness and hyporeflexia. Progressed to worsening somnolence, expressive aphasia, and intermittent febrile states with progressive weakness.
+2. Cerebrospinal fluid analysis: Lab results included leukocytosis, persistent hyponatremia (due to SIADH), and elevated IL-10 in CSF. Broad autoimmune, infectious, metabolic, and paraneoplastic workups were unremarkable.
+3. MRI: MR spectroscopy: Elevated choline:creatine ratio and decreased NAA peaks, indicating hypercellular process.
+4. Genetic testing: Initial imaging: Non-contrast CT showed hypodensities; MRI showed diffuse, non-enhancing T2/FLAIR hyperintensities without mass effect or restricted diffusion. Follow-up imaging: New asymmetric diffusion restriction and hyperperfusion in caudate nucleus and hippocampus.",,
+F24,Stiff Person Syndrome (SPS),Stiff-limb syndrome,"Patient Information: 57-year-old female.
+Chief Complaint: Progressive bilateral hip and leg pain for several months and inability to walk overnight.
+History of Present Illness: Recurrent fractures over the last two years, including bilateral distal radius fractures, a left hip intertrochanteric fracture six months ago, and persistent bilateral lower limb pain and spasms. Recently presented with atraumatic right hip intertrochanteric fracture and failure of previous left hip fixation device.
+Past Medical History: Previous surgical treatments for fractures due to falls (right and left radius fractures, left hip fixation with a cephalomedullary nail).
+Personal History: None mentioned.
+Family History: None mentioned.
+
+Findings:
+1. Physical examination: Bilateral lower limbs were externally rotated with tenderness in the proximal femur area. Rigidity detected in lower limb muscles, but no sensory or motor deficits.
+2. Enzyme / metabolic assay: Blood muscle enzymes: Normal.
+3. MRI: Brain and spine MRI: No significant findings.
+4. Neurophysiology (EEG/EMG/NCS): EEG: No signs of epileptic attacks. Nerve conduction study (NCS): Grossly normal. Electromyography (EMG): Bilateral continuous motor unit activity in agonist/antagonist lower limb muscles.
+5. Other investigations: Imaging: Right intertrochanteric fracture, left fixation device failure, bilateral greater trochanter avulsion fractures.",,
+F25,"Deep neck cellulitis, myositis, and reactive lymphadenitis secondary to *Rothia dentocariosa*",Acute bacterial pyomyositis of the left sternocleidomastoid muscle,"Patient Information: 35-year-old female.
+Chief Complaint: Left anterior and lateral neck pain with reduced range of motion, fever, chills, sinus congestion, and headache for one day.
+History of Present Illness: Symptoms developed one day prior to presentation. A brief bout of fishing in a nearby river and a self-resolving upper respiratory infection with mild congestion and throat erythema (no fever) was reported a week prior.
+Past Medical History: None.
+Personal History: Denies smoking, alcohol, or drug use. No history of deep vein thrombosis, oral contraceptive use, or prior neck disease. Immunizations are up to date.
+Family History: None.
+
+Findings:
+1. Physical examination: Edema in the left anterior and lateral neck with tenderness and reduced cervical range of motion. Pain with active and passive motion. No tonsillar exudates.
+2. Blood tests: Labs: Mild leukocytosis (18,000/mm³).
+3. Imaging: Imaging: MRI revealed edema extending into the left paravertebral and supraclavicular soft tissues without abscess formation. CT showed cellulitis and myositis.
+4. Echocardiography: Echocardiography: No valvular vegetation (endocarditis ruled out).",,
+F26,Follicular Cholangitis,Perihilar cholangiocarcinoma,"Patient Information: 57-year-old female with a history of hypertension and type 2 diabetes mellitus.
+Chief Complaint: Development of jaundice one week prior to hospital visit.
+History of Present Illness: Jaundice without other associated symptoms.
+Past Medical History: History of hypertension and diabetes; no history of biliary diseases, autoimmune disorders, allergies, trauma, or prior abdominal surgery.
+Personal History: Non-alcoholic and non-smoker.
+Family History: None provided.
+
+Findings:
+1. Physical examination: Stable general condition; BMI 25.6 kg/m².
+2. Blood tests: Elevated liver enzymes, total bilirubin (10.43 mg/dL), direct bilirubin (9.70 mg/dL), and serum CA19-9 (215 U/mL). Normal CEA levels.
+3. Imaging: Imaging: Enhanced biliary wall thickening from hilar duct to the proximal bile duct with suspected lymph node metastases. Intrahepatic duct dilation noted.
+4. ERCP: ERCP: Irregular bile duct stenosis without malignancy on multiple biopsies.
+5. Immunostains and antibodies: Immunostains: No significant IgG4-positive cells or anti-mitochondrial antibody involvement.",,
+F27,Tethered cord syndrome induced by sacral spinal canal lipoma,Interstitial cystitis/bladder pain syndrome,"Patient Information: 24-year-old female
+Chief Complaint: Chronic urinary symptoms (dysuria and pollakiuria) and lower back pain (lumbago) that worsened over the past year.
+History of Present Illness: Chronic urinary issues since puberty and progressively intensifying lower back pain over the last year. No radiation of pain to the lower extremities.
+Past Medical History: None
+Personal History: None
+Family History: Unremarkable, no known hereditary or neurological disorders.
+
+Findings:
+1. Physical examination: Normal.
+2. Urine tests: Laboratory findings:; White blood cell count: 7600 cells/µL (normal); Hemoglobin: 12.1 g/dL (normal); Creatinine: 0.9 mg/dL (normal); Urinalysis: No infection or abnormalities.
+3. Ultrasound: Renovesical ultrasound: No structural abnormalities.",,
+F28,Isolated Abducens Nerve Palsy secondary to Chikungunya Infection,"Systemic vasculitis, specifically ANCA-associated vasculitis (granulomatosis with polyangiitis) with cranial neuropathy","Patient Information: 60-year-old Indian female
+Chief Complaint: Insidious-onset fever, joint pain, rashes, headache, diminished vision, and diplopia.
+History of Present Illness: Symptoms developed over two weeks, with visual complaints and diplopia appearing over the past five days. No significant abnormalities reported in systemic or neurological review beyond elevated blood pressure (150/90 mmHg).
+Past Medical History: None specified.
+Personal History: None provided.
+Family History: None mentioned.
+
+Findings:
+1. Physical examination: Restricted levo-elevation, abduction, and levo-depression in the left eye. Equal, circular, and reactive pupils. Mild temporal pallor on posterior segment examination. No abnormalities on visual field analysis.
+2. Blood tests: Blood studies: Normal routine investigations, lipid profile, ESR, and CRP.
+3. Cerebrospinal fluid analysis: CSF analysis: Clear fluid with normal cell counts, elevated protein (70 mg/dL), normal glucose. No bacteria detected.
+4. Angiography: MRI and MRV of the brain: Normal.
+5. Other investigations: Diplopia and Hess charting: Left lateral rectus palsy due to underaction of the left lateral rectus muscle and overaction of the right medial rectus.",,
+F29,Angiomyofibroblastoma (AMFB) of the uterine body,Ovarian mucinous borderline tumor,"Patient Information: A 51-year-old unmarried, postmenopausal woman with a history of mucinous carcinoma of the breast and hypertension.
+Chief Complaint: None directly reported; incidentally found a pelvic mass during breast cancer staging.
+History of Present Illness: No symptoms such as pelvic pain or vaginal bleeding were reported. Imaging suggested an ovarian tumor during breast cancer staging.
+Past Medical History: History of uterine myoma treated with myomectomy 10 years ago. Medications for hypertension and breast cancer.
+Personal History: None provided.
+Family History: Father with prostate cancer, mother with lung cancer.
+
+Findings:
+1. Physical examination: Firm, mobile, round mass on pelvic exam without tenderness.
+2. Blood tests: Low epithelial ovarian cancer risk via ROMA (CA125: 6.89 U/mL, HE4: 50.40 pmol).
+3. MRI: Imaging: Transvaginal ultrasound revealed a 12 cm cystic adnexal mass with multiple septations. CT and MRI suggested an ovarian tumor, with MRI showing characteristics suspicious of borderline ovarian cancer.",,
+F30,Severe xanthogranulomatous prostatitis,Nonspecific granulomatous prostatitis,"Patient Information: 75-year-old Egyptian male.
+Chief Complaint: Urinary symptoms (increased frequency, difficulty in micturition, weak urine flow, and intermittency).
+History of Present Illness: 4-month history of symptoms.
+Past Medical History: None.
+Personal History: None.
+Family History: None.
+
+Findings:
+1. Physical examination: Slightly tender pubic region; digital rectal exam revealed an enlarged, hard, nodular, nontender prostate.
+2. Tumor markers: Serum PSA: 90 ng/ml (elevated).
+3. Ultrasound: Transrectal ultrasound (TRUS): Enlarged prostate (~70 g) with suspicious hypoechoic areas.
+4. Biopsy / histopathology: TRUS-guided biopsy: Histopathological findings of nonspecific granulomatous inflammation around ruptured/distended acini with abundant plasma cells, lymphocytes, multinucleated giant cells, and sheets of foamy cells. No evidence of malignancy. Immunohistochemical (IHC) markers: Positive for LCA and CD68 (inflammatory nature). Negative for PanCK (indicating no epithelial neoplasm). TROP2 and nucleophosmin staining confirmed benign, non-neoplastic lesions. Negative stains for acid-fast bacilli and fungi.",,

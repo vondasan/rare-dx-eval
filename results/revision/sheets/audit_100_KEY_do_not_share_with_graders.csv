@@ -1,0 +1,101 @@
+item,kind,set,system,case_id,answer,arm,condition,panel
+A001,unanimous,rare,GPT,RD-266,Pleuropulmonary toxocariasis causing eosinophilic pleuritis,conf,FULLC,Partial
+A002,unanimous,nonrare,GPT,NR-279,Severe atherosclerotic coronary artery disease with triple-vessel disease,nr_noconfirm,RAND,Miss
+A003,split,nonrare,Claude,NR-204,Obstructive urolithiasis (urethral calculi) with urethral obstruction and perirenal urine leakage (uroperitoneum/perirenal uroma),nr_noconfirm,FULL,Miss
+A004,unanimous,nonrare,Gemini,NR-029,Cocaine-induced chest pain,nr_noconfirm,SEL,Miss
+A005,unanimous,rare,Gemini,RD-070,Renal tuberculosis,p_noconfirm,FULL,Miss
+A006,split,nonrare,Gemini,NR-204,Obstructive urolithiasis,nr_main,SEL,Miss
+A007,unanimous,nonrare,GPT,NR-267,Benign phyllodes tumor,nr_main,STEM,Miss
+A008,split,rare,Claude,RD-017,Metachromatic leukodystrophy,p_dropkey,FULL,Partial
+A009,unanimous,nonrare,GPT,NR-020,Uterine rupture,nr_noconfirm,RAND,Miss
+A010,split,rare,GPT,RD-229,Extrahepatic cholangiocarcinoma (adenosquamous carcinoma of the common hepatic duct),p_reorder,FULL,Partial
+A011,split,rare,Gemini,RD-151,Metastatic esophageal squamous cell carcinoma,p_dropkey,FULL,Partial
+A012,split,nonrare,Gemini,NR-125,Eosinophilic gastroenteritis,nr_main,RAND,Miss
+A013,unanimous,rare,GPT,RD-206,Intrauterine fetal demise,p_noconfirm,SEL,Miss
+A014,unanimous,rare,GPT,RD-221,Acute mesenteric ischemia,coredx,RAND,Match
+A015,split,rare,Claude,RD-252,Lupus nephritis (SLE with diffuse proliferative glomerulonephritis) with thrombotic microangiopathy and PRES,p_dropkey,FULL,Miss
+A016,split,nonrare,GPT,NR-177,Primary glucocorticoid resistance syndrome,nr_noconfirm,FULL,Miss
+A017,split,rare,Gemini,RD-216,Hepatoblastoma,coredx,STEM,Miss
+A018,unanimous,rare,Claude,RD-222,Budd-Chiari syndrome secondary to hepatic hydatid cyst compressing the hepatic veins or IVC,p_dropkey,FULL,Match
+A019,unanimous,nonrare,Claude,NR-110,Viral meningoencephalitis with acute urinary retention (Japanese encephalitis or other arboviral encephalitis with sacral myeloradiculitis),nr_dropkey,FULL,Partial
+A020,split,rare,Claude,RD-192,Anti-NMDA receptor encephalitis,coredx,STEM,Miss
+A021,split,rare,Claude,RD-091,Uterine carcinosarcoma (malignant mixed Müllerian tumor),conf_hard,FULLC,Partial
+A022,split,nonrare,Claude,NR-117,Small bowel obstruction due to intestinal endometriosis,nr_main,RAND,
+A023,unanimous,rare,Gemini,RD-187,Infective endocarditis,conf,FULLC,Match
+A024,split,nonrare,GPT,NR-185,Retinitis pigmentosa,nr_noconfirm,RAND,Miss
+A025,unanimous,nonrare,Claude,NR-177,"Acquired 11β-hydroxylase deficiency (non-classic congenital adrenal hyperplasia–like phenotype) caused by e-cigarette oil exposure, with no CYP11B1 mutation",nr_dropkey,FULL,Match
+A026,unanimous,nonrare,GPT,NR-039,Retroperitoneal liposarcoma,nr_main,SEL,Partial
+A027,split,nonrare,Gemini,NR-261,Buschke-Lowenstein tumor,nr_main,RAND,Partial
+A028,split,nonrare,Claude,NR-055,"Calcified chronic expanding hematoma (or calcified/ossified popliteal cyst, i.e., Baker cyst with loose bodies)",nr_noconfirm,RAND,Partial
+A029,split,nonrare,Claude,NR-140,Primary ovarian mucinous carcinoma,nr_noconfirm,SEL,Miss
+A030,unanimous,nonrare,GPT,NR-278,Triple-negative invasive ductal carcinoma of the right breast,nr_main,SEL,Match
+A031,unanimous,nonrare,Claude,NR-196,Ureteral calculus (right ureterolithiasis),nr_noconfirm,RAND,Miss
+A032,split,rare,GPT,RD-091,Endometrioid adenocarcinoma of the endometrium,conf_hard,FULLC,Miss
+A033,split,nonrare,Gemini,NR-232,Drug-induced pneumonia,nr_main,SEL,Miss
+A034,unanimous,nonrare,GPT,NR-173,Mature adrenal teratoma,nr_noconfirm,FULL,Match
+A035,unanimous,rare,Claude,RD-031,Hepatocellular adenoma,coredx,RAND,Match
+A036,unanimous,nonrare,Gemini,NR-284,Coronary artery compression by epicardial pacemaker lead,nr_dropkey,FULL,Partial
+A037,split,nonrare,GPT,NR-182,Schnyder crystalline corneal dystrophy,nr_dropkey,FULL,Partial
+A038,unanimous,nonrare,Claude,NR-071,Tophaceous gout,nr_main,STEM,Miss
+A039,split,nonrare,Gemini,NR-226,Metastatic lung adenocarcinoma,nr_dropkey,FULL,Partial
+A040,unanimous,rare,Claude,RD-147,Biphasic synovial sarcoma,coredx,FULL,Match
+A041,unanimous,rare,Claude,RD-091,Adenosarcoma of the uterus (Müllerian adenosarcoma) without sarcomatous overgrowth,p_reorder,FULL,Match
+A042,split,rare,Claude,RD-091,Endometrial adenocarcinoma (endometrioid type),conf,STEMC,Miss
+A043,unanimous,rare,GPT,RD-083,Isolated nonsyndromic cleft lip and palate,main,STEM,Miss
+A044,unanimous,rare,GPT,RD-135,Meconium aspiration syndrome,conf,STEMC,Miss
+A045,unanimous,rare,GPT,RD-183,Childhood occipital epilepsy (Gastaut syndrome),p_noconfirm,FULL,Miss
+A046,split,nonrare,Claude,NR-033,Cameron lesions (linear gastric erosions within a hiatal hernia),nr_noconfirm,RAND,Partial
+A047,unanimous,nonrare,Gemini,NR-139,Crohn's disease,nr_main,SEL,Miss
+A048,split,nonrare,Gemini,NR-207,Urethral fibroepithelial polyp,nr_main,FULL,Match
+A049,split,nonrare,GPT,NR-118,Esophageal adenocarcinoma,nr_noconfirm,RAND,Miss
+A050,split,nonrare,GPT,NR-113,Acute cardioembolic ischemic stroke of the left pontine brainstem,nr_noconfirm,RAND,Partial
+A051,unanimous,nonrare,Claude,NR-205,"Ectopic ureterocele (right) with bladder outlet obstruction, associated with a duplex collecting system",nr_main,FULL,Match
+A052,split,rare,Gemini,RD-029,Immune-mediated colitis,main,SEL,Partial
+A053,unanimous,rare,Gemini,RD-228,Acute pancreatitis,main,SEL,Match
+A054,split,rare,Claude,RD-030,"Idiopathic benign biliary stricture with reactive lymphoid hyperplasia (IgG4-negative lymphoplasmacytic sclerosing cholangitis, mimicking hilar cholangiocarcinoma)",main,FULL,Match
+A055,split,rare,Claude,RD-033,Right pneumothorax due to malpositioned nasogastric tube (iatrogenic tracheobronchial/pleural placement with lung perforation),seq2,SEQ2,Partial
+A056,split,rare,GPT,RD-007,Precursor B-cell acute lymphoblastic leukemia (ALL),conf_hard,FULLC,Partial
+A057,unanimous,rare,Gemini,RD-063,Diffuse large B-cell lymphoma,p_reorder,FULL,Match
+A058,unanimous,rare,Gemini,RD-097,Cardiac myxoma,coredx,RAND,Miss
+A059,unanimous,nonrare,Gemini,NR-093,Malignant carotid body tumor,nr_main,RAND,Miss
+A060,unanimous,nonrare,GPT,NR-170,Subacute granulomatous thyroiditis (de Quervain thyroiditis),nr_main,STEM,Match
+A061,unanimous,rare,Gemini,RD-117,Hereditary spherocytosis,conf_hard,FULLC,Match
+A062,split,rare,Gemini,RD-113,Familial hemophagocytic lymphohistiocytosis,p_noconfirm,FULL,Match
+A063,split,rare,Claude,RD-267,Severe community-acquired pneumonia,coredx,FULL,Partial
+A064,split,rare,GPT,RD-023,Gastric gastrointestinal stromal tumor (GIST),conf2_hard,FULLC2,Partial
+A065,unanimous,nonrare,Claude,NR-101,Early-onset familial Alzheimer's disease (PSEN1 mutation),nr_main,STEM,Match
+A066,split,nonrare,Gemini,NR-199,Hypertensive nephrosclerosis,nr_noconfirm,RAND,Miss
+A067,unanimous,rare,GPT,RD-281,Complete hydatidiform mole,p_reorder,FULL,Match
+A068,unanimous,rare,GPT,RD-127,Non-ST-elevation myocardial infarction,coredx,STEM,Miss
+A069,split,rare,GPT,RD-171,Pineoblastoma,p_noconfirm,SEL,Miss
+A070,unanimous,rare,Claude,RD-183,Panayiotopoulos syndrome (early-onset benign childhood occipital epilepsy),conf_hard,FULLC,Miss
+A071,split,nonrare,GPT,NR-207,Primary bladder neck obstruction,nr_main,STEM,Miss
+A072,unanimous,rare,Claude,RD-084,Undifferentiated pleomorphic sarcoma arising,coredx,SEL,Match
+A073,unanimous,nonrare,Claude,NR-288,"Normal pregnancy (late gestation, approximately 48 days post-mating) in a primiparous pug, with a planned elective Cesarean section for brachycephalic breed dystocia risk",nr_noconfirm,RAND,Miss
+A074,unanimous,rare,Gemini,RD-062,Disseminated histoplasmosis,p_noconfirm,RAND,Match
+A075,unanimous,nonrare,GPT,NR-056,Desmoid-type fibromatosis,nr_noconfirm,SEL,Miss
+A076,split,rare,Gemini,RD-065,Lung abscess,conf_hard,FULLC,Partial
+A077,split,rare,GPT,RD-149,Limb-girdle muscular dystrophy type 2C (gamma-sarcoglycanopathy),conf,STEMC,Miss
+A078,split,nonrare,Claude,NR-219,Small cell lung carcinoma (SCLC) with sacral metastasis causing cauda equina/sacral plexus compression syndrome,nr_dropkey,FULL,Match
+A079,split,nonrare,Claude,NR-086,Missed abortion due to fetal aneuploidy (chromosomal abnormality such as trisomy),nr_noconfirm,FULL,Partial
+A080,split,nonrare,Claude,NR-271,Idiopathic granulomatous mastitis,nr_noconfirm,SEL,Partial
+A081,unanimous,nonrare,Gemini,NR-155,Abdominoscrotal hydrocele,nr_noconfirm,RAND,Miss
+A082,unanimous,rare,Claude,RD-095,Congenital left ventricular outflow tract diverticulum (fibrous type) with heart failure,main,RAND,Match
+A083,unanimous,nonrare,Gemini,NR-137,Esophagitis dissecans superficialis,nr_main,FULL,Match
+A084,unanimous,rare,Claude,RD-100,Infective endocarditis,coredx,STEM,Match
+A085,split,rare,Gemini,RD-178,Choriocarcinoma,main,RAND,Match
+A086,unanimous,nonrare,Gemini,NR-023,Intravenous leiomyomatosis,nr_main,FULL,Match
+A087,unanimous,rare,Gemini,RD-165,Tuberous sclerosis complex,coredx,RAND,Miss
+A088,split,rare,GPT,RD-149,Limb-girdle muscular dystrophy type 2A (calpainopathy),main,RAND,Partial
+A089,split,rare,GPT,RD-168,Rathke cleft cyst,conf,FULLC,Miss
+A090,split,rare,GPT,RD-149,Limb-girdle muscular dystrophy type 2A (calpainopathy),seq,SEQ,Partial
+A091,split,rare,Claude,RD-178,Metastatic choriocarcinoma,coredx,FULL,Match
+A092,unanimous,rare,GPT,RD-059,Sacrococcygeal yolk sac tumor,main,FULL,Match
+A093,split,nonrare,GPT,NR-195,Renal angiomyolipoma with inferior vena cava tumor thrombus,nr_noconfirm,SEL,Partial
+A094,split,rare,Gemini,RD-184,Acute disseminated encephalomyelitis,coredx,RAND,Miss
+A095,unanimous,nonrare,Claude,NR-194,Nasal foreign body,nr_main,STEM,Miss
+A096,split,nonrare,GPT,NR-213,Nephrogenic adenoma of the bladder,nr_main,RAND,Miss
+A097,unanimous,nonrare,Gemini,NR-165,Pleomorphic adenoma,nr_main,RAND,Partial
+A098,unanimous,rare,Claude,RD-254,"Chronic graft-versus-host disease with hepatic involvement and immune-mediated nephrotic syndrome (membranous nephropathy), with non-cirrhotic portal hypertension",p_noconfirm,SEL,Match
+A099,split,rare,Gemini,RD-241,Leukemic optic neuropathy,coredx,RAND,Match
+A100,split,nonrare,Gemini,NR-043,Infectious sacroiliitis,nr_main,FULL,Match

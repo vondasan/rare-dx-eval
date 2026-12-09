@@ -1,0 +1,579 @@
+case_id,set,gold,title_atypical,class,base_disease_class,typical,reason
+RD-001,rare,Gaucher Disease Type 3,0,very_rare,rare,yes,Joint arthropathy and oculomotor apraxia are classic for Gaucher disease type 3.
+RD-002,rare,AL-lambda (light-chain) amyloidosis,0,very_rare,very_rare,yes,"AL amyloidosis incidence ~8/million; neuropathy, cardiac, GI, liver involvement are classic features."
+RD-003,rare,Atypical plasma cell leukemia,1,very_rare,very_rare,yes,"Plasma cell leukemia occurs <1/100,000; presentation with bruising and leukocytosis is characteristic."
+RD-004,rare,Splenic Angiosarcoma with Bone Marrow Metastases,0,very_rare,very_rare,no,"Incidence <1/100,000; bone marrow metastasis is atypical for splenic angiosarcoma."
+RD-005,rare,Chronic Myeloid Leukemia (CML) with paraneoplastic digital ischemia and gangrene,1,very_rare,rare,no,Paraneoplastic digital ischemia/gangrene is an extremely uncommon manifestation of CML.
+RD-006,rare,Homozygous familial hypercholesterolemia (HoFH),0,very_rare,very_rare,yes,"Prevalence ~1:300,000; childhood xanthomas and early cardiac events are classic HoFH presentation."
+RD-007,rare,T-cell acute lymphoblastic leukemia (T-ALL) with KMT2A::AFDN fusion,1,very_rare,rare,no,KMT2A::AFDN fusion is exceptionally uncommon; T‑ALL in a 9‑yr‑old is typical but fusion not.
+RD-008,rare,Blastic plasmacytoid dendritic cell neoplasm (BPDCN),0,very_rare,very_rare,no,"BPDCN is a rare hematologic malignancy; skin lesions typical but occurs in older adults, pediatric case atypical."
+RD-009,rare,Closed spinal dysraphism with associated anomalies,0,rare,rare,no,"Prevalence ≈1/2,000–1/5,000; fever presentation atypical for closed spinal dysraphism."
+RD-010,rare,Intramuscular hydatid cyst,1,very_rare,rare,no,"Cystic echinococcosis is rare; muscle involvement occurs in ~2‑3% of cases, atypical site."
+RD-011,rare,Lingual Tuberculosis secondary to Pott’s Disease in the absence of pulmonary tuberculosis,0,very_rare,common,no,Oral TB and Pott disease without pulmonary TB are exceedingly uncommon presentations of tuberculosis.
+RD-012,rare,Massive polyostotic intrathoracic fibrous dysplasia originating from the ribs,0,very_rare,rare,no,Massive rib FD causing intrathoracic mass in elderly is extremely uncommon.
+RD-013,rare,Dyggve-Melchior-Clausen Syndrome (DMC Syndrome),0,very_rare,very_rare,yes,DMC is a rare autosomal recessive skeletal dysplasia; presentation fits typical growth and cognitive delay.
+RD-014,rare,Mixed connective tissue disease (MCTD),0,rare,rare,yes,"MCTD prevalence ~2‑4/100,000; presentation with Raynaud, sclerodactyly and multisystem overlap is classic."
+RD-015,rare,Brown Tumors secondary to hyperparathyroidism due to parathyroid adenoma,1,rare,common,no,"PHPT ~1/1000 (common); brown tumors ~1/20,000 (rare); hip tumor presentation atypical"
+RD-016,rare,TET3-related Beck–Fahrner Syndrome (TET3-BEFAHRS),0,very_rare,very_rare,yes,"TET3-BEFAHRS reported in <30 families; prevalence ≈<1/100,000; case matches common neurological and growth features."
+RD-017,rare,Vanishing White Matter Disease (VWMD),0,rare,rare,yes,"VWMD incidence ≈1‑100,000; triggers (fever) cause acute neurological decline—typical presentation."
+RD-018,rare,Primary Pachydermoperiostosis (PDP) due to HPGD mutation,1,very_rare,very_rare,yes,"Classic adolescent onset clubbing, skin thickening, hyperhidrosis; matches typical PDP phenotype."
+RD-019,rare,Juvenile Parkinsonism (JP) associated with a novel homozygous mutation (rs2254562) in the SYNJ1 gene,0,very_rare,very_rare,yes,"Extremely rare, <1/100,000; SYNJ1 early-onset PD also ultra-rare; presentation matches known phenotype."
+RD-020,rare,Pituitary macroadenoma,0,rare,common,no,"Nasal obstruction is atypical; macroadenomas usually present with visual, hormonal, or headache symptoms."
+RD-021,rare,Lissencephaly with subcortical band heterotopia (LIS/SBH spectrum),0,very_rare,very_rare,yes,Extremely low prevalence (~1/100k‑200k births); developmental delay and seizures are classic features.
+RD-022,rare,Hirayama disease presenting as postural tremor,1,very_rare,very_rare,no,Hirayama disease is rare; tremor presentation is atypical.
+RD-023,rare,Gastric schwannoma,1,very_rare,rare,yes,"Gastric schwannoma is extremely uncommon; presents with vague abdominal pain, nausea, typical for this tumor."
+RD-024,rare,Mesenteric inflammatory pseudotumor,0,very_rare,very_rare,yes,Mesenteric inflammatory pseudotumor is an exceedingly rare entity; abdominal pain is its usual presentation.
+RD-025,rare,Idiopathic intracranial hypertension (IIH),0,rare,rare,yes,"Typical woman with chronic headaches, visual loss, papilledema signs; aligns with classic IIH presentation."
+RD-026,rare,H-type Tracheoesophageal Fistula (TEF),0,rare,rare,yes,"H‑type TEF occurs ~1/50‑70k births; overall TEF ~1/3k. Presentation with coughing, feeding difficulty, early respiratory distress is classic."
+RD-027,rare,Small bowel neuroendocrine tumor (NET) causing ileal obstruction,1,very_rare,very_rare,no,"Small bowel NET incidence <1/100,000; obstruction is an uncommon presentation."
+RD-028,rare,Recurrent intramural gastric pseudocysts,0,very_rare,rare,no,Intramural gastric pseudocyst extremely uncommon; pancreatic pseudocyst itself is rare.
+RD-029,rare,Atezolizumab-induced UC-mimicking colitis,0,very_rare,common,yes,Drug‑induced colitis from atezolizumab is exceedingly rare in the general population but matches known irAE presentation.
+RD-030,rare,Follicular Cholangitis,1,very_rare,very_rare,yes,Follicular cholangitis is exceptionally rare; presents with painless jaundice mimicking cholangiocarcinoma.
+RD-031,rare,Hepatocellular adenoma with β-catenin mutation pathway activation,1,rare,rare,no,"Older female, no oral‑contraceptive use; β‑catenin HCA usually seen in younger OCs users or men."
+RD-032,rare,Parotid gland MALT lymphoma with extensive amyloid deposition,0,very_rare,rare,no,Parotid MALT lymphoma is rare; amyloid deposition makes it extremely rare; presentation not typical.
+RD-033,rare,"Misplacement of nasogastric tube with oropharyngeal perforation, recurrent pneumothorax, and empyema",1,very_rare,rare,no,"Extremely rare combination; NGT misplacement complications occur <0.01%, empyema after pneumothorax even rarer."
+RD-034,rare,Pediatric Adrenocortical Carcinoma (ACC),0,very_rare,very_rare,no,"Pediatric ACC is extremely rare; hypervirilization is typical, but acute seizure‑like presentation is atypical."
+RD-035,rare,"Deep neck cellulitis, myositis, and reactive lymphadenitis secondary to *Rothia dentocariosa*",0,very_rare,rare,no,"Deep neck cellulitis is rare; Rothia dentocariosa cause is exceedingly uncommon, making this presentation atypical."
+RD-036,rare,Papillary Thyroid Carcinoma and Sarcoidosis,0,very_rare,common,yes,"Papillary thyroid carcinoma common (~1 in 135); sarcoidosis rare (~1 in 2,000); co-occurrence extremely rare."
+RD-037,rare,Juvenile nasopharyngeal angiofibroma (JNA),0,very_rare,very_rare,yes,"JNA occurs ~1 per 1,000,000; adolescent male with epistaxis is classic presentation."
+RD-038,rare,Congenital Lipoid Adrenal Hyperplasia (CLAH),0,very_rare,rare,yes,"Incidence ~1 / 1,000,000 live births; presents with neonatal adrenal crisis and hyperpigmentation."
+RD-039,rare,Postpartum pituitary apoplexy,1,very_rare,very_rare,no,Presentation lacks classic headache/visual loss; postpartum apoplexy is exceedingly rare and usually presents differently.
+RD-040,rare,Isolated secondary adrenal insufficiency (SAI),0,very_rare,rare,yes,"Isolated ACTH deficiency is extremely uncommon; presentation matches classic fatigue, nausea, and weakness."
+RD-041,rare,Giant ectopic parathyroid adenoma,0,very_rare,uncommon,no,"Ectopic giant adenomas are extremely rare (<1/100k) and usually symptomatic, not incidental."
+RD-042,rare,Hyperinsulinemic hypoglycemia secondary to heterozygous INSR nonsense mutation,0,very_rare,rare,yes,"Very rare genetic insulin resistance; incidence <1/100,000; base hyperinsulinemic hypoglycemia is rare."
+RD-043,rare,Bartonella neuroretinitis (cat-scratch disease),0,very_rare,rare,yes,"Bartonella neuroretinitis occurs in <1/100,000; CSD ~1/10,000‑20,000; presentation classic."
+RD-044,rare,Congenital right optic nerve colobomatous cyst associated with microphthalmos,0,very_rare,very_rare,yes,"Incidence ~1 per 20,000–100,000 births; both entity and base disease are very rare; presentation matches typical."
+RD-045,rare,Parinaud Oculoglandular Syndrome secondary to Cat-Scratch Disease,0,very_rare,rare,yes,Classic unilateral conjunctivitis with preauricular nodes after cat exposure.
+RD-046,rare,Congenital isolated adrenocorticotropic hormone deficiency (CIAD),0,very_rare,very_rare,yes,CIAD is extremely rare (<1/100 000) and neonatal hypoglycemia with poor feeding is classic presentation.
+RD-047,rare,Granulomatosis with polyangiitis (GPA) with isolated ocular involvement,0,very_rare,rare,no,GPA ~3/100k (rare); isolated ocular form <1/100k (very_rare); ocular‑only presentation atypical.
+RD-048,rare,Retinoblastoma,1,rare,rare,yes,"Incidence ~1/15,000 live births; leukocoria in a child is classic presentation."
+RD-049,rare,NF1-associated secondary glaucoma with corneal leukoma,1,very_rare,rare,yes,"NF1 prevalence ~1/2500; glaucoma occurs in <1% → ~1/250,000; presentation matches typical NF1 ocular complication."
+RD-050,rare,Kikuchi-Fujimoto Disease (KFD),1,very_rare,very_rare,no,KFD usually affects young women with cervical lymphadenopathy; elderly male with pleural effusion is atypical.
+RD-051,rare,Wiskott-Aldrich Syndrome (WAS),0,very_rare,very_rare,yes,"WAS prevalence ≈1–5 per million males; presentation matches classic triad (thrombocytopenia, infections, eczema)."
+RD-052,rare,Secondary Hemophagocytic Lymphohistiocytosis (HLH),0,rare,rare,no,"Fever present but missing classic cytopenias, splenomegaly; pulmonary focus less common in HLH."
+RD-053,rare,Adult-Onset Foveomacular Vitelliform Dystrophy (AOFVD) with Exudative Perifoveal Vascular Anomalous Complex (ePVAC),0,very_rare,rare,no,"AOFVD is rare; ePVAC is exceptionally uncommon, making this combined presentation atypical."
+RD-054,rare,Breast Implant-Associated Anaplastic Large Cell Lymphoma (BIA-ALCL),0,rare,very_rare,yes,"Incidence ~1/3,000‑30,000 implants; ALCL overall <1/100,000. Unilateral late seroma years after textured implants is typical."
+RD-055,rare,Neonatal Chronic Granulomatous Disease (CGD),0,very_rare,very_rare,no,"CGD incidence ~1/200,000; neonatal skin granulomas are uncommon presentation."
+RD-056,rare,Lymphadenopathic sporotrichosis,1,very_rare,very_rare,yes,Sporotrichosis is extremely uncommon; lymphadenopathic form is a classic lymphocutaneous presentation.
+RD-057,rare,Unilateral Multicystic Dysplastic Kidney (MCDK),0,rare,rare,no,"MCDK is congenital, generally diagnosed in infancy; adult flank pain presentation is uncommon."
+RD-058,rare,Peritoneal dialysis catheter-associated infection due to Mycobacterium abscessus,0,very_rare,rare,yes,NTM PD peritonitis is extremely uncommon; presentation matches typical refractory peritonitis pattern.
+RD-059,rare,Malignant Sacrococcygeal Yolk Sac Tumor (Stage 3),1,very_rare,rare,yes,Incidence ~1 per 150k births; yolk sac tumors ~1 per 50-100k; age and symptoms typical.
+RD-060,rare,Intermediate-risk Wilms tumor,0,rare,rare,yes,"Wilms tumor incidence ~1/10,000; intermediate-risk subset similar rarity; child with flank pain fits typical presentation."
+RD-061,rare,Inflammatory Myofibroblastic Tumor (IMT),0,very_rare,very_rare,yes,"IMT incidence <1/100,000; lung involvement causing hemoptysis common in young adults."
+RD-062,rare,Disseminated Histoplasmosis (DH) in an immunocompetent patient,0,very_rare,uncommon,no,Disseminated histoplasmosis in immunocompetent individuals is exceedingly rare; typical DH occurs in immunocompromised hosts.
+RD-063,rare,Primary Pulmonary Diffuse Large B-Cell Lymphoma (PP-DLBCL),0,very_rare,rare,no,Primary pulmonary DLBCL is exceedingly uncommon; skin changes are not a typical presentation.
+RD-064,rare,Pulmonary hypertension secondary to marginal zone non-Hodgkin's lymphoma,0,very_rare,rare,no,Pulmonary hypertension from marginal zone lymphoma is exceptionally uncommon; marginal zone NHL itself is rare.
+RD-065,rare,Infected intralobar pulmonary sequestration,1,very_rare,rare,yes,"Pulmonary sequestration prevalence ~1/10,000; infection adds rarity; presentation fits usual infected intralobar pattern."
+RD-066,rare,Infected urachal cyst (type C),0,rare,rare,yes,Urachal cysts occur ~1/5‑10k; infected forms rarer; abdominal mass with fever and drainage is classic.
+RD-067,rare,"Pulmonary sarcoidosis involving liver, spleen, and peripheral lymph nodes",0,very_rare,rare,no,"Sarcoidosis prevalence ~1/5,000 (rare); multi‑organ involvement ~5% → ~1/100,000 (very_rare); presentation atypical."
+RD-068,rare,Hypersensitivity pneumonitis due to lentil aspiration,0,very_rare,rare,no,"HP overall rare; lentil aspiration cause virtually unreported, thus extremely rare."
+RD-069,rare,Chronic Q fever with crescentic glomerulonephritis and non-cirrhotic portal hypertension,0,very_rare,very_rare,no,Chronic Q fever is extremely rare; renal GN and portal hypertension are atypical manifestations.
+RD-070,rare,Disseminated Ureaplasma urealyticum pyelonephritis with abscesses,0,very_rare,rare,no,"Disseminated Ureaplasma pyelonephritis with abscesses is extremely uncommon, especially in immunocompromised adults."
+RD-071,rare,Zinner Syndrome,0,very_rare,common,yes,"Zinner syndrome extremely rare (<1/100,000); renal agenesis relatively common (~1/1,000); infertility typical presentation."
+RD-072,rare,"47,XXY Klinefelter Syndrome",0,common,common,no,Incidence ~1/600 males → common; ambiguous genitalia is atypical presentation.
+RD-073,rare,Polyarteritis Nodosa (PAN),0,rare,rare,no,"PAN prevalence ~1‑30,000 (rare). CNS involvement atypical, though other features match typical presentation."
+RD-074,rare,Solitary fibrous tumor of the prostate and low-grade acinar prostatic adenocarcinoma,0,very_rare,very_common,no,Prostate SFT extremely rare; combined with common adenocarcinoma makes presentation atypical.
+RD-075,rare,Primary Extraskeletal Ewing Sarcoma of the lung,0,very_rare,very_rare,no,Ewing sarcoma is ~1/million; pulmonary primary in a 43‑year‑old is exceptionally uncommon.
+RD-076,rare,Hematometrocolpos secondary to middle and distal vaginal atresia,0,very_rare,rare,yes,Transverse vaginal atresia ~1/30k; hematometrocolpos occurrence makes it <1/100k; presentation typical for obstruction.
+RD-077,rare,Transverse Testicular Ectopia (Type 1),0,very_rare,very_rare,yes,Classic unilateral inguinal mass with contralateral empty scrotum in infancy.
+RD-078,rare,Dentinogenesis Imperfecta Type II (DGI-II),1,very_rare,very_rare,yes,DGI-II is extremely rare; presentation matches classic signs.
+RD-079,rare,Moderately Advanced Local Oral Squamous Cell Carcinoma (T4aN0M0),0,rare,rare,yes,"Incidence ≈1/25,000; advanced T4a OSCC with dysphagia fits common presentation in smokers/alcohol users."
+RD-080,rare,Yellow Nail Syndrome (YNS) complicated by Nocardia cyriacigeorgica pulmonary infection,0,very_rare,very_rare,no,"YNS rare; Nocardia infection is unusual complication, not typical presentation."
+RD-081,rare,Pulmonary mucormycosis,0,very_rare,very_rare,yes,"Pulmonary mucormycosis is extremely rare; presentation with DKA, cough, hemoptysis is classic."
+RD-082,rare,"Complete Androgen Insensitivity Syndrome (CAIS) due to a novel AR gene variant (c.2108C>A, p.Ser703Tyr)",0,rare,rare,yes,CAIS occurs ~1/20k–1/100k births; neonatal gonadal mass in labia is classic presentation.
+RD-083,rare,Kabuki syndrome,0,rare,rare,yes,"Kabuki prevalence ~1/30‑50k; cleft palate is common, development normal for age."
+RD-084,rare,Undifferentiated Pleomorphic Sarcoma (UPS) with associated Reactive Eccrine Syringofibroadenoma,0,very_rare,very_rare,no,"UPS incidence ~0.1/100,000; combined with rare ESFA makes it very rare; palm location atypical."
+RD-085,rare,Angiomatoid Fibrous Histiocytoma (AFH),0,very_rare,very_rare,yes,"Incidence <1/100,000; rare soft‑tissue sarcoma, typical painless, circumscribed mass in youth."
+RD-086,rare,BCG-induced granulomatous epididymo-orchitis,1,very_rare,very_rare,yes,Occurs months after intravesical BCG; unilateral painless swelling; reported but extremely uncommon.
+RD-087,rare,Myeloid leukemia cutis (aleukemic cutis),0,very_rare,rare,no,"Aleukemic cutis is extremely rare (<1/100,000); skin lesions without known leukemia uncommon presentation."
+RD-088,rare,Lepromatous Leprosy with Lucio’s Phenomenon,0,very_rare,very_rare,yes,Lepromatous leprosy is rare; Lucio’s phenomenon presents with necrotic purpuric lesions as described.
+RD-089,rare,Hypertrophic Cardiomyopathy (HCM),0,common,common,yes,HCM prevalence ≈1/500; atrial fibrillation and heart failure are frequent complications in middle‑aged patients.
+RD-090,rare,Idiopathic Gingival Fibromatosis (IGF),0,very_rare,very_rare,yes,IGF is a rare hereditary disorder; onset with tooth eruption and progressive gingival overgrowth is classic.
+RD-091,rare,"Low-grade uterine adenosarcoma (UA), stage IA (pT1aNxM0)",0,very_rare,very_rare,yes,"Uterine adenosarcoma incidence ~1 per 500,000 women; postmenopausal bleeding is classic presentation."
+RD-092,rare,Florid Cemento-Osseous Dysplasia with secondary osteomyelitis,1,very_rare,rare,yes,Florid cemento‑osseous dysplasia occurs in <0.1% (rare); adding secondary osteomyelitis yields <0.01% (very_rare); presentation typical.
+RD-093,rare,Erdheim-Chester Disease (ECD),0,very_rare,very_rare,yes,"ECD is extremely rare (<1/100,000) and often presents with bone pain, dyspnea, and retroperitoneal/abdominal involvement."
+RD-094,rare,Type I Truncus Arteriosus (TA) and Anomalous Left Coronary Artery from the Pulmonary Artery (ALCAPA),0,very_rare,rare,no,"Each defect is rare; together they're far below 1 in 100,000 prevalence."
+RD-095,rare,Left Ventricular Diverticulum (LVD),0,very_rare,very_rare,yes,"LVD is extremely rare (<1/100,000); heart‑failure signs are a typical presentation when symptomatic."
+RD-096,rare,Solitary plasmacytoma of the breast,0,very_rare,very_rare,no,"Breast plasmacytoma extremely infrequent; extramedullary plasmacytoma <0.1/100k, breast site atypical."
+RD-097,rare,Giant right coronary artery aneurysm,0,very_rare,common,no,Giant CAA extremely rare (<1/100k); coronary aneurysm common (~0.3%); syncope without chest pain is atypical.
+RD-098,rare,Peripartum Cardiomyopathy (PPCM),0,rare,rare,no,"Incidence ≈1 per 10,000 births; case lacks classic heart‑failure signs, making it an atypical presentation."
+RD-099,rare,Nodular-stage Kaposi sarcoma,1,very_rare,very_rare,no,Forearm nodular KS in 51‑yr‑old HIV‑negative male is atypical location and younger age
+RD-100,rare,Haemophilus parainfluenzae aortic valve infective endocarditis,1,very_rare,rare,no,H. parainfluenzae IE is extremely uncommon; presentation lacks classic fever/murmur typical of subacute endocarditis.
+RD-101,rare,Takotsubo cardiomyopathy (TCM) secondary to ischemic stroke affecting the insular cortex,0,very_rare,rare,no,"TCM incidence ~1/10,000; stroke‑triggered cases far rarer; presentation differs from classic chest‑pain syndrome."
+RD-102,rare,Paget-Schroetter Syndrome (Effort Thrombosis),0,very_rare,common,yes,Effort-related upper‑extremity DVT is extremely uncommon (<1/100k); DVT overall common; presentation matches typical profile.
+RD-103,rare,Barth Syndrome (BTHS) caused by a novel TAFAZZIN (c.778-30_778del) mutation,0,very_rare,very_rare,yes,"Barth syndrome prevalence ≈1/300,000–1/1,000,000; early cardiomyopathy presentation is characteristic."
+RD-104,rare,Intrahepatic cholestasis of pregnancy (ICP) with postoperative atypical eclampsia,0,very_rare,common,no,"ICP common (≈0.5% pregnancies); combined with postoperative eclampsia is exceedingly rare (<1/100,000)."
+RD-105,rare,"Co-infections of dengue, leptospirosis, and Salmonella paratyphi A",0,very_rare,very_common,no,Triple co-infection is extremely rare; dengue alone is very common.
+RD-106,rare,Behçet's disease with pulmonary artery aneurysm,0,very_rare,rare,yes,Behçet's PAA extremely rare; hemoptysis is classic presentation of this complication.
+RD-107,rare,Antiphospholipid syndrome,0,rare,rare,yes,"APS prevalence ~1‑2 per 2000, classified rare; case shows classic pregnancy loss and valvular involvement."
+RD-108,rare,Abernethy malformation (Type 1b),0,very_rare,very_rare,no,"Abernethy malformation is extremely rare (<1/100,000); adult GI symptoms atypical for type 1b presentation."
+RD-109,rare,Intravascular large B-cell lymphoma (IVLBCL) with pulmonary involvement,0,very_rare,rare,no,"IVLBCL incidence ~0.1/million; overall very rare; DLBCL incidence ~1/10,000 → rare; pulmonary involvement atypical."
+RD-110,rare,Multisystem Langerhans Cell Histiocytosis (MS-LCH) with risk organ involvement,0,very_rare,very_rare,yes,"Incidence ~1‑2 per million; multisystem with risk‑organ involvement is rarer, but presentation matches classic LCH features."
+RD-111,rare,Multibacillary borderline lepromatous leprosy with bone marrow involvement,1,very_rare,rare,no,"Leprosy ~1‑2/100,000; bone marrow involvement extremely uncommon; CNS/pancytopenia presentation atypical."
+RD-112,rare,Niemann-Pick disease type C2,0,very_rare,very_rare,yes,"NPC2 is ultra‑rare (<1/100 000); infantile jaundice, hepatosplenomegaly, neuro‑developmental delay are classic features."
+RD-113,rare,Primary Hemophagocytic Lymphohistiocytosis (HLH) associated with NBAS gene variants,0,very_rare,rare,yes,"NBAS‑related HLH is extremely rare; presentation matches classic HLH fever, neuro signs."
+RD-114,rare,Chronic Lymphocytic Leukemia (CLL) with Monoclonal Gammopathy and Autoimmune Hemolysis,0,very_rare,rare,no,"Combination of CLL with MG and AIHA occurs in <0.001% population, atypical presentation."
+RD-115,rare,Generalized Arterial Calcification of Infancy (GACI),0,very_rare,very_rare,yes,"GACI is ultra‑rare (<1:100,000) and case shows classic prenatal hydrops and early arterial calcifications."
+RD-116,rare,Capnocytophaga canimorsus tricuspid valve infective endocarditis,0,very_rare,rare,no,C. canimorsus endocarditis on tricuspid valve is exceedingly rare; presentation atypical.
+RD-117,rare,Hereditary Spherocytosis (HS) complicated by cholecystolithiasis and splenomegaly,0,rare,rare,yes,HS commonly causes splenomegaly and pigment gallstones; jaundice and abdominal pain fit classic presentation.
+RD-118,rare,Calciphylaxis,1,very_rare,very_rare,no,Calciphylaxis prevalence ≈1‑10 per million; very_rare. Underlying disease also very_rare. Presentation atypical (no renal disease).
+RD-119,rare,Systemic Lupus Erythematosus (SLE),1,rare,rare,no,"Older male, lacking classic SLE features; neuropsychiatric presentation is uncommon"
+RD-120,rare,Hereditary Elliptocytosis due to SPTA1 mutation,0,rare,rare,no,HE is usually mild; severe neonatal jaundice is uncommon presentation.
+RD-121,rare,Pseudotumoral portal cavernoma secondary to portal vein thrombosis,0,very_rare,rare,no,Extremely uncommon; only occasional case reports. Base PVT is rare in general population. Presentation atypical.
+RD-122,rare,Acute Superior Mesenteric Artery Embolism (SMAE),0,rare,common,yes,"Incidence ~1‑5/100,000; AF‐related embolism common; classic acute abdominal pain in elderly."
+RD-123,rare,"Advanced Hodgkin's lymphoma with hypercalcemia (paraneoplastic syndrome), spinal involvement, and systemic dissemination",1,very_rare,uncommon,no,"Hodgkin lymphoma ~1/1000; hypercalcemia + spinal spread extremely uncommon, making combined entity very rare; presentation atypical."
+RD-124,rare,Takayasu's arteritis (Type IIb),0,rare,rare,no,"Takayasu is rare (<1/100k); presentation usually systemic/vascular signs, not isolated chest pain."
+RD-125,rare,Hemorrhagic Fever with Renal Syndrome (HFRS) with complications of acute pancreatitis and leukemoid reaction,0,very_rare,rare,no,"HFRS incidence <1/100,000; pancreatitis & leukemoid reaction are extremely uncommon complications."
+RD-126,rare,Disseminated invasive aspergillosis (IA) involving lungs and right eye,0,very_rare,rare,no,"Disseminated IA with ocular spread <1/100,000; IA itself ~1/100,000; atypical in healthy adult."
+RD-127,rare,Polycythemia Vera (PV),0,rare,rare,no,"PV prevalence ~1‑2 per 2,000; chest pain not typical presentation."
+RD-128,rare,Hepatic peliosis in a newborn,0,very_rare,very_rare,no,"Hepatic peliosis is extremely rare, especially in neonates; incidence far below 1/100,000."
+RD-129,rare,Left main congenital coronary artery aneurysm,1,very_rare,common,no,"Left‑main congenital aneurysm extremely rare; usual presentation asymptomatic or ischemic, not exertional wheeze."
+RD-130,rare,Post-COVID Polymyositis,0,very_rare,rare,no,Post‑COVID polymyositis is extremely uncommon; polymyositis itself is rare.
+RD-131,rare,Stiff Person Syndrome (SPS),0,very_rare,very_rare,yes,"Progressive stiffness, painful spasms, falls and fractures match classic SPS presentation."
+RD-132,rare,Kienbock's disease (avascular necrosis of the lunate),0,very_rare,very_rare,yes,"Incidence ≈0.5/100,000; presents with insidious wrist pain in 20‑40 yr age range."
+RD-133,rare,Intramuscular cysticercosis,1,rare,rare,yes,"Intramuscular cysticercosis is an uncommon site of cysticercosis, overall a rare condition, presentation fits typical pattern."
+RD-134,rare,Chronic recurrent multifocal osteomyelitis (CRMO),0,very_rare,very_rare,no,Prevalence ~1‑2 per million; adult onset and post‑epidural trigger are atypical for CRMO.
+RD-135,rare,Jeune Syndrome,1,rare,rare,yes,Prevalence≈1/100 000; classic neonatal respiratory distress from thoracic dystrophy.
+RD-136,rare,1. Locally advanced intrahepatic cholangiocarcinoma. 2. Solitary bone plasmacytoma of T11 vertebra,0,rare,rare,no,Back pain presentation atypical for intrahepatic cholangiocarcinoma.
+RD-137,rare,Benign osteochondroma,0,common,common,yes,"Solitary osteochondroma is the most common benign bone tumor; prevalence ≈1/500‑1/1000, painless mass near growth plate."
+RD-138,rare,Malignant perivascular epithelioid cell tumor (PEComa),0,very_rare,very_rare,no,Malignant PEComa is extremely rare; submandibular presentation is atypical.
+RD-139,rare,Chlamydia trachomatis-associated reactive arthritis (ReA),0,rare,common,no,"Reactive arthritis post‑chlamydia ~1/10,000; chlamydia infection ~1%; older male with atypical joints."
+RD-140,rare,Burkholderia pseudomallei-induced shoulder septic arthritis (melioidosis),1,very_rare,rare,no,"Melioidosis rarely causes shoulder septic arthritis; common presentations are pneumonia, skin abscesses, or septicemia."
+RD-141,rare,Acute Docetaxel-Induced Myositis,0,very_rare,rare,yes,Docetaxel‑induced myositis is exceptionally rare; proximal weakness/pain soon after chemotherapy fits typical pattern.
+RD-142,rare,Weill-Marchesani Syndrome Type 2 (WMS Type 2),0,very_rare,very_rare,yes,"WMS2 extremely rare (<1/100,000) and case shows classic short stature, joint stiffness, microspherophakia/lens dislocation."
+RD-143,rare,Cervical spinal epidural hematoma (C3-T1),0,very_rare,very_rare,no,"Incidence ~0.1/100,000; cervical location rarer; presentation atypical due to pregnancy/post‑op and headache."
+RD-144,rare,Alkaptonuria presenting with bilateral spontaneous Achilles tendon ruptures,0,very_rare,very_rare,no,"Alkaptonuria is ~1/250k; Achilles ruptures are an uncommon complication, bilateral spontaneous rupture is atypical."
+RD-145,rare,Lipoblastoma,0,very_rare,very_rare,yes,Lipoblastoma is a rare pediatric soft‑tissue tumor; presentation as painless limb mass in a toddler is classic.
+RD-146,rare,Recurrent post-viral rhabdomyolysis likely associated with variants in the SYNE2 gene,0,very_rare,rare,yes,SYNE2‑related recurrent post‑viral rhabdomyolysis reported in few families; presentation matches described phenotype.
+RD-147,rare,"Retroperitoneal synovial sarcoma, grade II",0,very_rare,very_rare,no,"Synovial sarcoma ~1/200,000/year; retroperitoneal site is atypical for this young adult."
+RD-148,rare,Dermatomyositis,1,rare,rare,yes,"Dermatomyositis prevalence ≈1/100,000; patient shows classic proximal weakness and heliotrope/Gottron rash."
+RD-149,rare,"Bethlem Myopathy (COL6A2 splice site variant c.1817-3C>G, autosomal recessive)",0,very_rare,very_rare,yes,Prevalence approx 1 in 100‑200k; childhood proximal weakness with Gower's sign fits typical Bethlem phenotype.
+RD-150,rare,Extraosseous Ewing's Sarcoma/Primitive Neuroectodermal Tumor (EES/PNET),0,very_rare,very_rare,yes,EES/PNET is a rare soft‑tissue sarcoma; thigh mass in middle‑aged adult matches common presentation.
+RD-151,rare,Metastatic patellar lesion secondary to esophageal squamous cell carcinoma (ESCC),0,very_rare,rare,no,Patellar metastasis from ESCC is exceedingly uncommon; esophageal cancer itself is rare.
+RD-152,rare,Dedifferentiated parosteal osteosarcoma,0,very_rare,very_rare,yes,"Extremely rare subtype of osteosarcoma; incidence ≈ <1/100,000; presentation matches typical age and site."
+RD-153,rare,Distal femur osteosarcoma,0,very_rare,very_rare,yes,Incidence ~3/million; distal femur is common site; pain/night symptoms typical despite younger age.
+RD-154,rare,SAPHO syndrome,0,rare,rare,yes,Chest wall pain and pustular skin lesions are classic SAPHO features
+RD-155,rare,Venolymphatic malformation (VLM) of the right knee,1,rare,rare,yes,"VLMs are rare; knee swelling/pain is a recognized, though less common, presentation."
+RD-156,rare,Solitary intraosseous neurofibroma of the mandible,0,very_rare,rare,yes,"Only few cases reported worldwide; presents as painless, slow‑growing mandibular swelling, matching usual description."
+RD-157,rare,Ewing’s Sarcoma of the coracoid process with metastases,1,very_rare,very_rare,no,"Ewing sarcoma incidence ~1 per million; coracoid location extremely uncommon, not typical presentation."
+RD-158,rare,Primary intraperitoneal pelvic fibro-leiomyoma,1,very_rare,common,no,Leiomyomas are common in women; intraperitoneal pelvic fibro‑leiomyoma in an older male is exceedingly rare.
+RD-159,rare,Chondrosarcoma grade I,0,very_rare,very_rare,no,"Incidence ~1/200,000; grade I even rarer; spinal presentation atypical."
+RD-160,rare,TMJ effusion secondary to anterior disc displacement without reduction (DDWoR) and osteoarthrosis,0,uncommon,common,yes,"Prevalence of combined TMJ effusion+DDWoR+osteoarthrosis ≈0.1‑0.5%, underlying DDWoR ~2‑3%."
+RD-161,rare,Statin-Induced Necrotizing Autoimmune Myopathy (SINAM),0,very_rare,very_rare,yes,"Extremely low prevalence; presentation matches classic proximal weakness, pain, statin exposure, elevated CK."
+RD-162,rare,Language-Predominant Frontotemporal Dementia,0,rare,rare,yes,"Prevalence ≈5‑10/100,000 (≈1/20,000); falls in rare range; presentation matches typical language‑predominant FTD."
+RD-163,rare,Atypical neurocutaneous melanocytosis with malignant melanoma transformation,0,very_rare,very_rare,yes,NCM is rare; malignant transformation even rarer; neurologic deficits with large nevi are typical.
+RD-164,rare,Anti-NMDAR encephalitis secondary to an ovarian dermoid cyst,0,very_rare,very_rare,yes,Anti‑NMDAR encephalitis is rare; ovarian teratoma link and acute psychiatric symptoms are classic presentation.
+RD-165,rare,COL4A1-related disorder,1,rare,rare,yes,COL4A1 disorders are rare (~1:50‑100k) and seizures/developmental delay are common presentations.
+RD-166,rare,Extra-neural grade III ependymoma of the right thigh,0,very_rare,very_rare,no,Extra‑neural thigh ependymoma is exceptionally reported; ependymomas usually arise in CNS.
+RD-167,rare,Listeria monocytogenes meningitis,0,very_rare,very_rare,yes,Listeria meningitis incidence ≈0.1/100k; presentation matches classic symptoms in immunocompromised host.
+RD-168,rare,Nonsecreting suprasellar ectopic pituitary adenoma,0,very_rare,common,yes,Ectopic suprasellar adenoma extremely rare; visual loss typical for suprasellar mass.
+RD-169,rare,Paraneoplastic motor neuron disease,0,very_rare,rare,yes,Paraneoplastic motor neuron disease is exceedingly rare; presentation matches known progressive weakness and autonomic features.
+RD-170,rare,"High-Grade Glioma, Not Elsewhere Classified (HGG NEC)",0,rare,rare,yes,"Incidence ~5/100,000; elderly patients often present with acute neurological changes like altered mental status."
+RD-171,rare,Choroid plexus carcinoma of the third ventricle (WHO grade III) causing obstructive hydrocephalus,0,very_rare,very_rare,yes,CPC is extremely rare; hydrocephalus and progressive neuro signs are classic presentation.
+RD-172,rare,D6-D7 intradural extramedullary spinal schwannoma,0,very_rare,very_rare,yes,Spinal schwannomas are rare (<1/100k); presentation matches typical symptoms.
+RD-173,rare,"Diprosopus tetrophthalmus with acrania, spinal bifida, and bilateral club foot",0,very_rare,very_rare,no,"Extreme combination of diprosopus, tetraphthalmus, acrania, spina bifida, club foot is exceedingly rare and atypical."
+RD-174,rare,Cryptococcal meningitis with cryptococcal pneumonia,0,very_rare,very_rare,yes,"Cryptococcal meningitis (± pneumonia) is extremely rare in general population, occurring mainly in advanced HIV."
+RD-175,rare,Presacral ganglioneuroma,1,very_rare,very_rare,yes,Presacral ganglioneuroma is extremely rare; back pain/radiculopathy is a common presenting feature.
+RD-176,rare,Post-Dengue Parsonage-Turner Syndrome (PTS),0,very_rare,rare,yes,PTS after dengue is extremely uncommon; presentation matches classic PTS pain‑weakness‑atrophy pattern.
+RD-177,rare,Dengue encephalitis with mixed movement disorders,0,very_rare,common,no,Dengue encephalitis with movement disorders occurs in <0.001% of infections; dengue itself is common but neurologic complication is very rare.
+RD-178,rare,Gestational choriocarcinoma with multiple lung metastases and cerebral venous thrombosis,0,very_rare,rare,no,Gestational choriocarcinoma ~1/40k pregnancies (rare); with lung mets and CVT far rarer (<1/100k); presentation atypical.
+RD-179,rare,SYNE1-associated autosomal recessive spinocerebellar ataxia (SCAR8),0,very_rare,very_rare,yes,Extremely few cases reported globally; childhood progressive cerebellar ataxia matches typical presentation.
+RD-180,rare,Atypical Dravet Syndrome (DS),1,rare,rare,yes,"Prevalence ~1‑20,000; presentation matches classic/dravet features despite atypical variant."
+RD-181,rare,Metastatic brain tumors and carcinomatous meningitis secondary to lung large cell carcinoma,1,very_rare,rare,yes,Extremely low population frequency; brain mets/leptomeningeal spread are typical symptoms.
+RD-182,rare,Very-late-onset myasthenia gravis induced by post-COVID-19 condition,0,very_rare,rare,yes,Post‑COVID MG is extremely uncommon; symptoms match classic MG presentation.
+RD-183,rare,Grade I temporo-occipital ganglioglioma,1,very_rare,very_rare,yes,"Gangliogliomas are rare (<1/100,000); seizures are common presenting symptom, temporal region typical."
+RD-184,rare,Acute necrotizing encephalopathy (ANE),0,very_rare,very_rare,yes,"Incidence ≈0.3‑0.5 per 100,000; infant post‑viral seizures with rapid encephalopathy is classic presentation."
+RD-185,rare,Acute and severe Marchiafava-Bignami Disease (Type A),0,very_rare,very_rare,yes,"MBD is <1/100,000; acute Type A shows rapid confusion, stupor, gait and urinary issues as described."
+RD-186,rare,Adult-Onset Neuronal Ceroid Lipofuscinosis (NCL) due to a homozygous CLN5 variant,1,very_rare,very_rare,no,"Adult-onset CLN5 NCL is extremely rare; typical symptoms include vision loss and seizures, not isolated dystonia."
+RD-187,rare,Infective endocarditis due to mitral valve prolapse leading to acute ischemic stroke,0,rare,rare,yes,"Infective endocarditis incidence ~3‑10/100k; stroke emboli occur in ~30%; overall <1/2,000."
+RD-188,rare,Cerebral Adrenoleukodystrophy (X-linked),1,rare,rare,yes,"Prevalence ~1/15,000‑20,000; cerebral form common in affected boys; presentation matches classic phenotype."
+RD-189,rare,Isolated Abducens Nerve Palsy secondary to Chikungunya Infection,0,very_rare,common,no,Chikungunya common; isolated abducens palsy as a complication is exceptionally rare and atypical.
+RD-190,rare,Right-sided trigone intraventricular meningioma,0,very_rare,very_common,yes,Intraventricular meningiomas are <0.01% of population; meningiomas overall affect ~2%.
+RD-191,rare,Reversible cerebral vasoconstriction syndrome (RCVS) secondary to chronic cocaine use,0,very_rare,rare,yes,"Typical thunderclap headache, seizure, visual loss; cocaine known trigger of RCVS."
+RD-192,rare,Herpes Simplex Encephalitis,1,very_rare,very_common,yes,"Incidence ~1‑2/million/year; fits classic fever, headache, neuropsychiatric changes of HSE."
+RD-193,rare,Parenchymal neuro-Behçet's disease (definite form),0,rare,rare,yes,"Behçet's ~1/5k, neuro involvement ~5‑10%; overall ~1/70k → rare; presentation matches typical neuro‑Behçet signs."
+RD-194,rare,DNAJC12 Deficiency,0,very_rare,very_rare,yes,"DNAJC12 deficiency is extremely rare (<1/100,000); newborn screen HPA is classic presentation."
+RD-195,rare,"WAGR syndrome (Wilms tumor, Aniridia, Genitourinary anomalies, and Retardation syndrome)",0,very_rare,rare,yes,WAGR occurs ~1 / 500 000‑1 / 1 000 000 births; Wilms tumor ~1 / 10 000; case matches classic features.
+RD-196,rare,Invasive Rhino-Orbital-Cerebral Aspergillosis with Cavernous Sinus Thrombosis (CST),0,very_rare,rare,yes,"Incidence <1 per 100,000; combined entity even rarer. Invasive aspergillosis itself is rare."
+RD-197,rare,Terminal 7q Deletion Syndrome,0,very_rare,very_rare,no,"Prevalence <1/100,000; syndrome extremely rare; case lacks characteristic features."
+RD-198,rare,Tethered cord syndrome induced by sacral spinal canal lipoma,0,very_rare,rare,yes,TCS is rare; sacral lipoma cause even rarer; urinary dysfunction and back pain are classic symptoms.
+RD-199,rare,Leukoencephalopathy with Vanishing White Matter (VWM),0,rare,rare,yes,"VWM prevalence ≈1/80,000‑1/250,000; childhood progressive ataxia is a classic presentation."
+RD-200,rare,Reactivation of chronic Chagas disease with meningoencephalitis and untreated HIV/AIDS,0,very_rare,uncommon,yes,Chagas reactivation with CNS disease in HIV is extremely rare; chronic Chagas prevalence ~1/1300.
+RD-201,rare,Acute Q fever caused by *Coxiella burnetii*,0,very_rare,very_rare,yes,"Acute Q fever presents with high fever, severe headache, nausea; exposure via environment is typical."
+RD-202,rare,Lyme neuroborreliosis,0,rare,uncommon,no,"Lyme neuroborreliosis is rare (<1/2000); facial palsy common, severe dysphagia atypical."
+RD-203,rare,Tuberous Sclerosis Complex (TSC),1,rare,rare,yes,"Periungual fibromas and seizures are classic TSC features; prevalence ~1:6,000‑10,000"
+RD-204,rare,Diffuse cerebral lymphomatosis with superimposed primary CNS lymphoma,0,very_rare,very_rare,yes,"Diffuse cerebral lymphomatosis is an extremely rare PCNSL variant, typically presenting with subacute cognitive decline and weakness."
+RD-205,rare,Ataxia-Telangiectasia (A-T),0,rare,rare,yes,"Incidence ~1/40,000–100,000; classic neurodegeneration, telangiectasias, immunodeficiency, early mortality."
+RD-206,rare,Acrania with exencephaly and spinal myeloschisis,0,very_rare,very_rare,yes,Extremely rare lethal neural‑tube defect; presentation matches classic prenatal findings.
+RD-207,rare,Joubert Syndrome (pure form),0,rare,rare,no,"Severe encephalocele, hip dislocation, and shunted hydrocephalus are atypical for pure Joubert syndrome."
+RD-208,rare,Sporadic Creutzfeldt–Jakob Disease (sCJD),0,very_rare,very_rare,yes,"Incidence ≈1 case/million/year; rapid dementia, ataxia in 60s matches classic sCJD presentation."
+RD-209,rare,Gastrointestinal Stromal Tumor (GIST),1,rare,rare,yes,"Incidence ~10‑15 per million/year (~1/100,000), placing GIST in the rare category."
+RD-210,rare,Seronegative Autoimmune Hepatitis with Cirrhotic Evolution associated with Celiac Disease (CeD) and Obesity,0,very_rare,rare,no,"AIH is rare; seronegative, cirrhotic, celiac and obesity combo is extremely uncommon."
+RD-211,rare,Benign appendiceal mucocele,0,uncommon,uncommon,yes,Occurs ~0.3‑0.7% of appendectomies (≈1/1000‑1/2000); older patients with RLQ mass and pain are classic.
+RD-212,rare,Primary hepatic leiomyosarcoma with hepatic and adrenal metastases,0,very_rare,rare,yes,PHL extremely rare (<1/100k); leiomyosarcoma overall ~1/100k; abdominal pain is common presentation.
+RD-213,rare,Primary small cell carcinoma of the pancreas (SCCP),1,very_rare,rare,no,Pancreatic small‑cell carcinoma is extremely uncommon; epistaxis is not a usual presenting symptom.
+RD-214,rare,"Fructose-1,6-Bisphosphatase Deficiency (FBP1 deficiency)",1,very_rare,very_rare,yes,"FBP1 deficiency incidence ~1:300,000‑600,000; presents in infancy with hypoglycemia, vomiting, failure to thrive."
+RD-215,rare,Hepatoblastoma with metastatic pulmonary involvement,0,very_rare,very_rare,yes,"Incidence ~1‑2 per million children; lung mets in ~20‑30%; overall <1/100,000."
+RD-216,rare,Primary yolk sac tumor (YST) of the liver,0,very_rare,very_rare,no,"Primary liver yolk sac tumors are reported only as isolated case reports; incidence far <1/100,000."
+RD-217,rare,Moderately differentiated adenocarcinoma of the appendix,1,very_rare,common,yes,"Appendiceal adenocarcinoma incidence <1/100,000; adenocarcinoma overall common; presentation with obstruction, anemia, weight loss is classic."
+RD-218,rare,Wilson's Disease (WD),0,rare,rare,yes,"Prevalence ~1/30,000–1/100,000; neurological symptoms in 30s are common presentation."
+RD-219,rare,Achalasia,0,rare,rare,yes,"Achalasia prevalence ≈1‑10/100,000; classic progressive dysphagia to solids/liquids with weight loss fits typical presentation."
+RD-220,rare,Metachronous pancreatic metastasis of esophageal squamous cell carcinoma,0,very_rare,rare,no,"ESCC incidence ≈1/20,000; pancreatic metastasis from ESCC is exceedingly rare (<1/100,000)."
+RD-221,rare,Acute mesenteric ischemia due to mesenteric venous thrombosis compounded by a hypercoagulable state from metastatic neuroendocrine tumor and Salmonella-associated inflammation,0,very_rare,common,no,"Combination of MVT, neuroendocrine tumor hypercoagulability, and Salmonella is exceptionally uncommon."
+RD-222,rare,Secondary Budd-Chiari Syndrome (BCS) caused by a hepatic hydatid cyst,1,very_rare,rare,yes,BCS symptoms are classic; hydatid‑cyst cause is exceptionally uncommon.
+RD-223,rare,Metabolic dysfunction-associated steatotic liver disease (MASLD) with cirrhosis,1,common,very_common,yes,MASLD ~30% prevalence; cirrhosis ~1‑2% overall → common; asymptomatic varices typical for NAFLD cirrhosis.
+RD-224,rare,Malignant peritoneal mesothelioma (epithelioid subtype),1,very_rare,rare,yes,"Elderly male, occupational exposure, abdominal pain and ascites fit classic peritoneal epithelioid mesothelioma."
+RD-225,rare,HIV infection (category C3) with lichenoid esophagitis,0,very_rare,common,no,"HIV prevalence ~0.1% (common); lichenoid esophagitis in HIV is extremely uncommon, not typical presentation."
+RD-226,rare,Jejunal Atresia,0,rare,rare,yes,"Incidence ~1/5,000 live births; prenatal bowel dilation is typical presentation."
+RD-227,rare,Complicated sigmoid diverticulitis with perforation and postoperative anastomotic leakage,0,very_rare,common,no,Complicated perforated sigmoid diverticulitis with anastomotic leak is extremely rare; presentation atypical (RLQ pain).
+RD-228,rare,Eclampsia-induced acute pancreatitis,1,very_rare,rare,no,"Eclampsia common; pancreatitis as its complication is exceptionally rare, not a typical presentation."
+RD-229,rare,Pancreaticobiliary maljunction with Type 1A choledochal cyst and extrahepatic cholangiocarcinoma,0,very_rare,rare,yes,combined anomaly extremely uncommon; painless jaundice typical for cholangiocarcinoma presentation
+RD-230,rare,Eosinophilic Duodenitis (EOD) causing Iron Deficiency Anemia (IDA),1,very_rare,very_rare,yes,"EOD prevalence ≈1‑10/100,000; rare; anemia is a known manifestation."
+RD-231,rare,Type IVA Choledochal Cyst,0,rare,rare,yes,"Incidence ~1/13,000‑150,000; presents with pain, jaundice, abdominal mass."
+RD-232,rare,Adult-onset pancreatic neuroblastoma,0,very_rare,rare,no,Adult pancreatic neuroblastoma extremely rare; neuroblastoma rare overall; presentation atypical.
+RD-233,rare,Partial agenesis of the dorsal pancreas with features of chronic pancreatitis,0,very_rare,uncommon,yes,Dorsal pancreas agenesis is extremely rare; chronic pancreatitis is uncommon; abdominal pain fits typical presentation.
+RD-234,rare,Synchronous hepatocellular carcinoma (HCC) and hepatic epithelioid hemangioendothelioma (HEHE),0,very_rare,rare,no,Both HCC and HEHE are rare; simultaneous occurrence is exceedingly uncommon and not a usual presentation.
+RD-235,rare,Primary hepatic leiomyosarcoma (PHLS),0,very_rare,rare,yes,PHLS is extremely rare; leiomyosarcoma incidence ~1/100k; abdominal distension common presentation in older adults.
+RD-236,rare,Desmoid tumors (deep fibromatosis) with cystic and keloidal patterns,1,very_rare,very_rare,no,Desmoid tumors ~5/million/year; cystic/keloidal pattern is atypical and inguinal presentation uncommon.
+RD-237,rare,Isochromosome Mosaic Turner Syndrome (IMTS) with Hypogonadotropic Hypogonadism and Multiple Meningiomas,0,very_rare,rare,no,Isochromosome mosaic Turner is rare; hypogonadotropic hypogonadism and multiple meningiomas are atypical.
+RD-238,rare,Unicentric hyaline vascular type Castleman disease,0,very_rare,very_rare,no,Incidence ~2‑4 per million; adrenal location unusual for unicentric hyaline‑vascular Castleman disease.
+RD-239,rare,Acute quadriparesis due to severe hypokalemia caused by primary hyperaldosteronism (left adrenal tumor),0,very_rare,common,no,PA common; acute quadriparesis from hypokalemia extremely rare presentation.
+RD-240,rare,Benign insulinoma,0,rare,rare,yes,"Classic fasting hypoglycemia episodes; insulinoma incidence ~1‑4/million/year, prevalence ~1/100,000."
+RD-241,rare,Isolated ocular relapse of leukemia with progression to leukemic infiltrative optic neuropathy,1,very_rare,rare,no,Leukemic optic nerve infiltration is exceptionally uncommon; ocular relapses rarely present as isolated optic neuropathy.
+RD-242,rare,"Optic nerve glioblastoma, IDH-wildtype, WHO Grade 4",0,very_rare,rare,no,Optic nerve GBM extremely uncommon; glioblastoma itself rare; presentation atypical for GBM.
+RD-243,rare,Chronic central serous chorioretinopathy (CSCR),0,rare,rare,no,Chronic CSCR prevalence ~1/3000; rarity fits; patient’s age and acute onset are atypical.
+RD-244,rare,Thymoma associated with myasthenia gravis and Good's syndrome,0,very_rare,very_rare,yes,Thymoma with MG and Good's syndrome is extremely rare; presentation aligns with classic triad.
+RD-245,rare,"Unicentric Castleman Disease (UCD), vascular hyaline type",0,rare,rare,no,Unicentric Castleman disease is rare; presentation with anasarca/renal disease is atypical.
+RD-246,rare,Disseminated histoplasmosis with secondary hemophagocytic lymphohistiocytosis (HLH),0,very_rare,rare,no,"Combined entity extremely rare; disseminated histoplasmosis occasional, HLH secondary very uncommon; presentation atypical for region."
+RD-247,rare,Focal necrotizing Histoplasma capsulatum cervical lymphadenitis without evidence of disseminated disease,0,very_rare,uncommon,no,"Isolated cervical lymphadenitis is an atypical, exceedingly rare manifestation of histoplasmosis."
+RD-248,rare,T-B+NK- Severe Combined Immunodeficiency (SCID) caused by a novel JAK3 homozygous missense variant (c.1202T>C; p.Leu401Pro),0,very_rare,very_rare,yes,"SCID incidence ~1/100,000; JAK3 subtype rarer; presentation matches classic early severe infections."
+RD-249,rare,Tubulocystic renal cell carcinoma (RCC),0,very_rare,common,yes,"Tubulocystic RCC ~1% of RCCs; incidence <1/100,000. RCC overall is common; presentation fits typical incidental renal mass."
+RD-250,rare,Classic Bartter Syndrome Type III,1,very_rare,very_rare,yes,"Infancy polyuria, polydipsia, growth failure are classic features of Bartter syndrome type III."
+RD-251,rare,Collecting duct renal cell carcinoma (cdRCC),0,rare,common,yes,"Collecting duct RCC is <1% of RCC (~1 in 20,000); RCC prevalence ~1 in 500; presentation matches typical symptoms."
+RD-252,rare,Advanced anti-glomerular basement membrane (anti-GBM) nephritis with chronic kidney disease stage 5 (CKD5) and associated hypertension-induced posterior reversible encephalopathy syndrome (PRES),0,very_rare,very_rare,yes,"Rapidly progressive anti‑GBM GN with CKD5 and hypertensive PRES matches classic presentation, though overall incidence is extremely low."
+RD-253,rare,Adult nephroblastoma (Wilms' tumor),0,very_rare,rare,no,"Adult Wilms tumor is <1/100,000; overall Wilms tumor ~1/10,000; adult presentation atypical."
+RD-254,rare,"Chronic graft-versus-host disease (GVHD) with nephrotic syndrome (membranous nephropathy), renal thrombotic microangiopathy, and non-cirrhotic portal hypertensive ascites",1,very_rare,rare,no,"Combination of chronic GVHD with renal membranous nephropathy, TMA, and portal hypertensive ascites is exceedingly rare."
+RD-255,rare,Female urethral duplication with prepubic accessory urethra,0,very_rare,very_rare,yes,Urethral duplication in females is extremely uncommon; prepubic opening is a recognized presentation.
+RD-256,rare,Non-islet cell tumor hypoglycaemia (NICTH) secondary to renal cell carcinoma (RCC),0,very_rare,rare,yes,"NICTH linked to RCC is extremely rare (<1/100,000); RCC alone is rare (~1/4,000). Presentation with hypoglycemia is typical."
+RD-257,rare,Localized ureteral amyloidosis,0,very_rare,very_rare,no,"Very rare; localized ureteral amyloidosis <1/100,000. Underlying amyloidosis also very rare. Presentation atypical."
+RD-258,rare,Undifferentiated connective tissue disease (UCTD) with secondary type I RTA induced by camrelizumab,0,very_rare,common,no,"UCTD common; drug‑induced RTA extremely rare, not typical presentation."
+RD-259,rare,Stage IV renal cell carcinoma (clear cell type),1,rare,common,yes,"Stage IV RCC prevalence ≈1/14,000 (rare); RCC overall ~1/200 (common); cough/dyspnea typical for lung mets."
+RD-260,rare,Malignant Renal PEComa,0,very_rare,common,no,"Malignant renal PEComa <1/100,000; AML ~0.2% prevalence; fever/chills not typical presentation."
+RD-261,rare,Pulmonary Alveolar Proteinosis (PAP) secondary to Bacillus megaterium infection,1,very_rare,very_rare,no,PAP incidence ~0.2‑0.4/100k; secondary to B. megaterium is exceptionally rare; presentation atypical.
+RD-262,rare,Ichthyosis Prematurity Syndrome (IPS),0,very_rare,very_rare,yes,"Prevalence <1/100,000; presentation with prematurity, respiratory distress, vernix-like desquamation is characteristic."
+RD-263,rare,Cystic Fibrosis (CF) due to c.1029del (p.Cys343Ter) mutation on Exon 8 of the CFTR gene,0,very_rare,rare,yes,CF prevalence rare; specific mutation extremely uncommon; presentation matches classic infant CF signs.
+RD-264,rare,Autoimmune Pulmonary Alveolar Proteinosis (PAP),1,very_rare,very_rare,yes,"Prevalence ~1‑3 per million; far <1/100,000. Presentation matches classic autoimmune PAP features."
+RD-265,rare,Hepatocellular carcinoma (BCLC stage C) with mediastinal lymph node metastases,1,rare,rare,yes,"HCC incidence ~6/100k/year; stage C with mediastinal nodes is a subset, both rare; presentation typical."
+RD-266,rare,Eosinophilic pneumonia caused by Toxocara canis (Löffler’s syndrome) in a patient with Kartagener syndrome,0,very_rare,rare,no,"Both conditions rare; combined occurrence <1/100,000; presentation atypical for Löffler's syndrome."
+RD-267,rare,"Severe pneumonia caused by Aeromonas dhakensis infection with complications of septic shock, ARDS, pre-existing severe atrial septal defect, and pulmonary hypertension",0,very_rare,very_rare,no,Aeromonas dhakensis pneumonia with shock/ARDS is extremely rare; ASD adds atypical complexity.
+RD-268,rare,Solitary endobronchial plasmacytoma,0,very_rare,very_rare,yes,"Extremely rare (<1/100,000); solitary plasmacytoma also very rare; cough/SOB matches typical airway obstruction."
+RD-269,rare,Pleural epithelioid hemangioendothelioma (pEHE) with SIADH,0,very_rare,very_rare,no,Pleural EHE is extremely uncommon; SIADH as a paraneoplastic feature is atypical.
+RD-270,rare,Classic biphasic pulmonary blastoma (CBPB),0,very_rare,very_rare,no,CBPB occurs in middle‑aged adults; teenage presentation is atypical.
+RD-271,rare,ILD associated with anti-eIF2B antibodies-positive systemic sclerosis,0,very_rare,rare,no,Anti‑eIF2B SSc with ILD is extremely uncommon; patient’s age/gender atypical.
+RD-272,rare,Pleural marginal zone lymphoma (PMZL) and poorly differentiated primary lung adenocarcinoma,1,very_rare,very_rare,no,"Both cancers together are extremely rare; lung adenocarcinoma common, pleural MZL very rare; presentation atypical."
+RD-273,rare,Testicular seminoma (stage pT2),1,very_rare,very_rare,no,"Incidence ≈0.5 per 100 000 men; seminoma rare, presentation with severe pain atypical."
+RD-274,rare,Intrauterine fallopian tube incarceration with Asherman syndrome and bilateral tubal pathology secondary to uterine perforation after vacuum aspiration,0,very_rare,uncommon,no,"Combination of tube incarceration, Asherman and bilateral tubal damage after curettage is extremely uncommon."
+RD-275,rare,Diffuse large B-cell lymphoma of the testis,1,very_rare,rare,yes,Testicular DLBCL ≈0.3/100k (very rare); DLBCL overall ≈7/100k (rare); older man with scrotal mass is typical.
+RD-276,rare,Prostatic malakoplakia with multidrug-resistant Escherichia coli sepsis,0,very_rare,very_rare,yes,Prostatic malakoplakia itself is extremely rare; urinary retention and infection are classic presenting features.
+RD-277,rare,"Pure yolk sac ovarian tumor (YST), stage Ia",0,very_rare,very_rare,yes,"Yolk sac ovarian tumors occur ~0.1/100,000 women; presentation fits typical age and symptoms."
+RD-278,rare,Cryptococcoid Sweet syndrome (cSS),0,very_rare,very_rare,yes,Cryptococcoid Sweet syndrome reported in <100 cases; fits immunosuppressed patient with necrotic hemorrhagic lesions.
+RD-279,rare,Acute liver failure secondary to metastatic melanoma,1,very_rare,rare,no,"ALF from melanoma metastases is exceedingly uncommon, far rarer than 1/100,000; melanoma itself is rare."
+RD-280,rare,Vulval Leiomyoma,0,very_rare,very_common,yes,Vulval leiomyoma is an extremely rare extra‑uterine site; presentation as painless vulvar mass is classic.
+RD-281,rare,Complete molar pregnancy,0,rare,rare,yes,"Incidence ~1/1000 pregnancies (~1/10 000 women), fitting rare category; presentation matches classic symptoms."
+RD-282,rare,Pericardial effusion causing dysphagia and subsequent cardiac tamponade,0,very_rare,rare,no,Pericardial effusion with tamponade is rare; dysphagia from compression is an atypical presentation.
+RD-283,rare,Bronchogenic cyst in the interatrial septum,0,very_rare,very_rare,no,"Intracardiac bronchogenic cysts are exceptionally rare; usual cysts occur in mediastinum, not causing AV block."
+RD-284,rare,Myocarditis with cardiogenic shock secondary to HHV-6 and Chlamydia pneumoniae,0,very_rare,rare,no,Myocarditis rare; cardiogenic shock and HHV‑6/C. pneumoniae cause extremely uncommon presentation.
+RD-285,rare,Acute rheumatic fever with cardiac complications,0,rare,rare,no,"Incidence ≈1‑3/100,000 children; cardiac involvement in ~30%; overall rare; GI symptoms atypical."
+RD-286,rare,ALCAPA (Anomalous Left Coronary Artery from the Pulmonary Artery),0,very_rare,very_rare,yes,"Adult ALCAPA often presents with exertional dyspnea/chest discomfort, matching this case."
+RD-287,rare,Papillary muscle rupture with acute severe mitral regurgitation secondary to *Streptococcus lutetiensis* infective endocarditis,0,very_rare,rare,no,Streptococcus lutetiensis IE is rare; papillary muscle rupture from IE is exceptionally uncommon.
+RD-288,rare,Congenital pulmonary sinus aneurysm,0,very_rare,very_rare,no,"Congenital pulmonary sinus aneurysm is extremely rare; usually symptomatic, not prenatally detected."
+RD-289,rare,Effusive constrictive pericarditis due to *Nocardia beijingensis*,0,very_rare,very_rare,no,"Nocardiosis is extremely uncommon; pericardial involvement, especially effusive‑constrictive, is atypical."
+NR-001,nonrare,Hemorrhagic splenic infarction,1,very_rare,very_rare,no,Hemorrhagic splenic infarction is extremely uncommon; presentation here is atypical for acute infarction.
+NR-002,nonrare,Burkholderia thailandensis infection (melioidosis) with cardiac and mediastinal involvement,0,very_rare,very_rare,no,B. thailandensis infection is extremely rare; cardiac/mediastinal melioidosis is an uncommon manifestation.
+NR-003,nonrare,Acute primary mesenteric venous thrombosis (MVT),0,very_rare,very_rare,yes,"Acute primary MVT incidence ≈2‑3/100,000 yr; presentation matches classic abdominal pain/nausea."
+NR-004,nonrare,Single Coronary Artery (SCA) - Lipton-Yamanaka LI subtype,0,rare,rare,no,"SCA incidence ≈1/2,000–1/10,000; most patients asymptomatic, chest pain uncommon."
+NR-005,nonrare,Propofol-induced perioperative anaphylactic shock,0,rare,common,yes,"Propofol anaphylaxis ~1/10,000‑1/200,000 (rare); anaphylaxis overall ~0.5% (common); presentation fits typical pattern."
+NR-006,nonrare,Mycotic abdominal aortic aneurysm (AAA) caused by Campylobacter fetus,1,very_rare,very_rare,no,"Mycotic AAA from C. fetus is exceptionally uncommon; presentation often includes fever, not just isolated pain."
+NR-007,nonrare,Non-O1/non-O139 Vibrio cholerae bacteremia,0,very_rare,rare,no,Non-O1/non-O139 V. cholerae bacteremia extremely uncommon; not typical presentation.
+NR-008,nonrare,Pseudoaneurysm of the superior gluteal artery,0,very_rare,rare,no,Superior gluteal artery pseudoaneurysm extremely rare; overall pseudoaneurysm rare; presentation atypical for this lesion.
+NR-009,nonrare,"Carotid Body Tumor (Paraganglioma), Shamblin type II",0,rare,rare,yes,Classic slowly enlarging neck mass with dysphagia/hoarseness; age slightly younger but presentation matches.
+NR-010,nonrare,Congenital left-sided IVC with hemiazygos continuation,0,rare,common,no,Anomaly occurs ~0.02% of people; left-sided IVC alone ~0.3%; abdominal pain is atypical.
+NR-011,nonrare,Aortic graft infection due to Mycobacterium bovis,1,very_rare,rare,yes,"Mycobacterial aortic graft infection, especially M. bovis, is reported only in isolated case series."
+NR-012,nonrare,Spontaneous splenic rupture secondary to splenic hamartoma,0,very_rare,very_rare,no,"Both splenic hamartoma and its spontaneous rupture are extremely uncommon, <1/100,000."
+NR-013,nonrare,Intraperitoneal chronic expanding hematoma,1,very_rare,rare,yes,Intraperitoneal chronic expanding hematoma extremely rare; presentation fits typical post‑traumatic pattern.
+NR-014,nonrare,Hepatic epithelioid hemangioendothelioma (HEHE),0,very_rare,very_rare,yes,HEHE is an extremely rare liver tumor; abdominal pain is a common presenting symptom.
+NR-015,nonrare,Hemolytic disease of the fetus and newborn (HDFN) caused by anti-Fya antibodies,0,rare,rare,no,Anti-Fya HDFN is uncommon; case lacks typical alloimmunization and fetal anemia signs.
+NR-016,nonrare,Left common femoral vein saccular aneurysm,0,very_rare,very_rare,yes,Femoral vein saccular aneurysms are extremely uncommon; presentation as inguinal mass with DVT-like swelling is typical.
+NR-017,nonrare,Biermer’s disease (pernicious anemia) with secondary megaloblastic anemia and bilateral macular hemorrhages,1,rare,common,no,"Pernicious anemia common; bilateral macular hemorrhages are an uncommon complication, atypical presentation."
+NR-018,nonrare,Symptomatic right ICA atherosclerotic stenosis (80%) and right ECA entrapment due to elongated GHHB,0,very_rare,very_common,no,ICA atherosclerosis common; symptomatic 80% stenosis rare plus ECA entrapment extremely rare.
+NR-019,nonrare,Febuxostat-induced agranulocytosis,0,very_rare,very_rare,no,"Only isolated case reports; incidence estimated far below 1 per 100,000."
+NR-020,nonrare,Intraplacental choriocarcinoma (IC) with associated massive fetomaternal hemorrhage (FMH),0,very_rare,very_rare,no,Intraplacental choriocarcinoma is exceedingly rare; massive FMH is an unusual presentation.
+NR-021,nonrare,1. Congenital portal vein anomaly (three main portal veins). 2. Chronic incomplete gastric volvulus,0,very_rare,very_rare,no,Both conditions are extremely uncommon; combined presentation is atypical for either disorder.
+NR-022,nonrare,Lipton Type RII-A single coronary artery anomaly,0,rare,rare,no,Extremely uncommon congenital coronary anomaly; presentation in elderly with palpitations is atypical.
+NR-023,nonrare,Intravenous Leiomyomatosis (IVL) involving the uterine wall and left ovarian vein,0,rare,very_common,no,IVL is extremely rare; uterine fibroids are very common; presentation lacks typical IVL symptoms.
+NR-024,nonrare,Spontaneously recanalized coronary thrombus (SRCT),0,rare,common,yes,SRCT is an uncommon post‑MI angiographic finding; occurs in typical ACS presentation.
+NR-025,nonrare,Combined peptic ulcer disease and ruptured gastroduodenal artery aneurysm,0,very_rare,very_common,no,Gastroduodenal artery aneurysm rupture is extremely rare; not a typical ulcer complication
+NR-026,nonrare,Diamond–Blackfan anemia,0,very_rare,very_rare,yes,"Incidence ~1‑2 / 100,000 live births; infant anemia with macrocytosis fits classic presentation."
+NR-027,nonrare,"Stage 1B, Grade 2 Endometrioid Adenocarcinoma of the Endometrium",0,rare,rare,no,Endometrial cancer overall rare; specific stage/grade rarer. Patient younger than usual presentation.
+NR-028,nonrare,Lemierre's syndrome,0,very_rare,common,yes,Incidence ~1 per million; pharyngitis common; presentation matches classic Lemierre's syndrome.
+NR-029,nonrare,False-positive troponin I due to heterophile antibody interference,1,very_rare,very_rare,no,"Heterophile‑antibody false‑positive troponin I is documented only in isolated case reports, <1/100,000."
+NR-030,nonrare,Acquired uterine arteriovenous malformation (AVM),0,rare,rare,yes,Acquired uterine AVM is rare (<1/2000) and presents with post‑procedure heavy bleeding.
+NR-031,nonrare,Refractory immune thrombocytopenic purpura (ITP) triggered by SARS-CoV-2 infection,0,very_rare,rare,no,COVID‑associated refractory ITP is exceptionally uncommon; severe bleeding presentation is atypical for usual ITP.
+NR-032,nonrare,Acquired uterine arteriovenous malformation (AVM) associated with trophoblastic retention,0,very_rare,rare,yes,"Acquired uterine AVM is rare; with retained trophoblast even rarer (<1/100,000). Bleeding post‑miscarriage is classic."
+NR-033,nonrare,Symptomatic anemia due to Cameron lesions,0,rare,rare,yes,Cameron lesions cause occult bleeding; prevalence low (<0.05%); presentation with IDA and melena is classic.
+NR-034,nonrare,Intraperitoneal hemorrhage due to torsion of an accessory spleen,0,very_rare,common,yes,Accessory spleen common; torsion with hemorrhage extremely rare; acute LUQ pain typical of torsion.
+NR-035,nonrare,Stanford Type A Aortic Dissection,1,very_rare,very_rare,no,Type A dissections usually present with acute chest/back pain; isolated neuro deficits are atypical.
+NR-036,nonrare,Mycotic aortic aneurysm secondary to spondylodiscitis,0,very_rare,very_rare,no,Extremely uncommon combo; presentation differs from usual mycotic aneurysm signs.
+NR-037,nonrare,Disseminated Gonococcal Infection (DGI),1,rare,common,yes,"DGI occurs in ~1% of gonorrhea cases; gonorrhea common, DGI rare; presentation matches classic triad."
+NR-038,nonrare,Intra-articular osteochondroma,0,rare,common,no,"Intra‑articular location and age 55 are atypical for osteochondroma, which usually occurs in young adults."
+NR-039,nonrare,Synchronous retroperitoneal liposarcoma and gastric adenocarcinoma,0,very_rare,very_rare,no,Both cancers are rare; simultaneous occurrence is extremely uncommon
+NR-040,nonrare,Isolated anterolateral proximal tibiofibular joint dislocation,0,very_rare,rare,yes,"Proximal tibiofibular dislocation is extremely uncommon; isolated anterolateral type even rarer (<1/100,000)."
+NR-041,nonrare,Extensive spinal emphysematous osteomyelitis caused by Escherichia coli,0,very_rare,rare,yes,"Spinal emphysematous osteomyelitis is extremely rare; presentation with fever, back pain in diabetics is typical."
+NR-042,nonrare,Extra-digital glomus tumor of the right thigh,0,very_rare,very_rare,no,Glomus tumors are extremely uncommon; extra‑digital thigh location is atypical.
+NR-043,nonrare,Serratia marcescens-induced septic sacroiliitis,0,very_rare,very_rare,yes,"Classic back/leg pain, IVDU risk; Serratia cause extremely rare."
+NR-044,nonrare,Carpal Boss,0,uncommon,uncommon,yes,"Carpal boss symptomatic prevalence ~0.1% (≈1/1,000); fits uncommon range; presentation matches classic symptoms."
+NR-045,nonrare,Brodie’s abscess of the humeral paddle,0,very_rare,rare,no,Brodie's abscess uncommon; humeral location atypical for subacute osteomyelitis in children.
+NR-046,nonrare,Synovial hemangioma (cavernous type) of the left knee,0,very_rare,very_rare,yes,"Synovial hemangioma is extremely rare (<1/100,000); chronic knee effusion in children is classic presentation."
+NR-047,nonrare,Medial clavicular physeal separation,1,very_rare,common,yes,Physeal separation of medial clavicle is extremely uncommon; clavicle fractures are common; mechanism fits typical presentation.
+NR-048,nonrare,Gouty long head of biceps tendinitis,0,very_rare,common,no,Gout commonly affects joints; involvement of biceps tendon is exceedingly rare; case not typical for gout presentation.
+NR-049,nonrare,Myositis ossificans circumscripta,0,rare,rare,yes,Typical post‑traumatic thigh lesion in adolescent; condition overall is rare.
+NR-050,nonrare,STK11 adnexal tumor,0,very_rare,rare,no,STK11‑related adnexal tumors are exceedingly uncommon; Peutz‑Jeghers syndrome is rare; hepatic presentation atypical.
+NR-051,nonrare,Posterior Ring Apophyseal Fracture (PRAF) associated with Lumbar Disc Herniation (LDH),0,very_rare,common,yes,"PRAF with LDH is exceedingly rare; LDH itself affects ~1% of people, adolescent post‑trauma presentation is classic."
+NR-052,nonrare,Thyrotoxic Myopathy and Graves’ Disease,0,uncommon,common,no,"Combined thyrotoxic myopathy occurs in ~10% of Graves; overall ~1/2,000, thus uncommon; Graves alone common; presentation atypical for age."
+NR-053,nonrare,Solitary neurofibroma of the left hand,1,very_rare,very_rare,yes,Solitary neurofibroma is extremely uncommon; hand location with gradual growth and sensory symptoms is typical.
+NR-054,nonrare,"Primary Intraosseous Meningioma (PIOM), WHO Grade 1",0,very_rare,common,no,"Intraosseous meningioma is extremely rare; presentation usually skull mass, not transient stroke‑like symptoms."
+NR-055,nonrare,Pseudotumor,0,rare,rare,yes,"Painless, slowly enlarging mass typical; knee pseudotumor overall uncommon."
+NR-056,nonrare,Subcutaneous anterior abdominal wall myositis ossificans,0,very_rare,very_rare,no,Myositis ossificans is rare; abdominal wall location without trauma is atypical.
+NR-057,nonrare,Perirectal angioleiomyoma,0,very_rare,rare,no,"Extremely uncommon location; angioleiomyoma rare; typical lesions are painful extremity nodules, not painless perirectal mass."
+NR-058,nonrare,Multifocal Epithelioid Hemangioma of Bone,0,very_rare,very_rare,no,Multifocal bone epithelioid hemangioma is extremely uncommon; usual presentation is solitary cutaneous lesions.
+NR-059,nonrare,Hashimoto's thyroiditis,1,very_common,very_common,no,"Hashimoto's typically presents with thyroid symptoms, not isolated finger tendon issues."
+NR-060,nonrare,Bilateral radial head subluxation (RHS),0,rare,common,no,"Bilateral RHS is much rarer than unilateral; incidence ≈1/5,000, not a typical presentation."
+NR-061,nonrare,Lithopedion,1,very_rare,uncommon,no,"Lithopedion extremely rare; presentation often incidental, not acute pain/bleeding."
+NR-062,nonrare,Hereditary myotonia caused by CLCN1 gene mutation,0,rare,rare,yes,"Hereditary CLCN1 myotonia is a rare disorder (~1‑100,000); early‑onset stiffness after movement is classic presentation."
+NR-063,nonrare,Solid Grade III primary adenoid cystic carcinoma (ACC) of the right 4th rib,0,very_rare,very_rare,no,ACC is ≈1‑5 per million; primary rib location exceedingly unusual; presentation atypical.
+NR-064,nonrare,Spinal epidural abscess (SEA),1,very_rare,very_rare,no,"Typical SEA presents with back pain, fever, neurological deficits; this case lacks those symptoms."
+NR-065,nonrare,Bilateral C1/2 synovial cysts causing cervicogenic headache,0,very_rare,rare,no,Bilateral C1/2 synovial cysts are extremely uncommon; cervical cysts rarely cause cervicogenic headache.
+NR-066,nonrare,Atypical insufficiency fracture of the proximal right tibia,1,very_rare,very_common,no,Atypical tibial insufficiency fractures are exceedingly rare; osteoporosis is common in elderly women.
+NR-067,nonrare,Tuberculous spondylitis with paravertebral abscess formation,0,very_rare,very_rare,yes,Spinal TB often presents with chronic back pain and paravertebral abscess causing neurologic deficits.
+NR-068,nonrare,Malignant transformation of hereditary multiple exostoses (Chondrosarcoma),1,very_rare,rare,no,"Malignant change in HME occurs in ~1–5% of ~1/50,000 carriers → ~1/2–5 million; child pain atypical."
+NR-069,nonrare,Intermediate-type synovial hemangioma of the right knee,0,very_rare,very_rare,yes,Synovial hemangioma is an exceedingly rare benign tumor; knee pain/swelling in teens is the usual presentation.
+NR-070,nonrare,Cavernous hemangioma of the right 9th rib,1,very_rare,rare,yes,"Rib cavernous hemangioma extremely rare; painless, slow‑growing chest wall mass matches classic presentation."
+NR-071,nonrare,Mycobacterium avium intracellulare (MAI) extensor tenosynovitis,1,very_rare,very_rare,yes,MAI tenosynovitis is an extremely rare opportunistic infection; presentation matches typical chronic painless swelling.
+NR-072,nonrare,Enchondroma Protuberans (EP),0,very_rare,common,yes,Enchondroma common; protruding variant extremely rare; presentation matches typical hand enchondroma.
+NR-073,nonrare,Metallosis,1,very_rare,rare,yes,"Metallosis occurs in <1/100,000 people; AVN is rare; progressive hip pain and instability fit typical presentation."
+NR-074,nonrare,Fibroadipose vascular anomaly (FAVA),0,very_rare,very_rare,yes,"FAVA is a newly described, extremely rare vascular anomaly; presentation fits classic pediatric painful limb mass."
+NR-075,nonrare,Tuberculous Tenosynovitis of the Wrist,0,very_rare,common,yes,TB tenosynovitis of wrist is extremely rare; TB itself is common; presentation fits classic pattern.
+NR-076,nonrare,Malignant solitary fibrous tumor (SFT) within the joint cavity of the left knee,0,very_rare,very_rare,no,Malignant SFT incidence ≈1 / 2‑3 million; intra‑articular location is exceptionally uncommon.
+NR-077,nonrare,Peripheral trabecular osteoma,0,very_rare,very_rare,yes,"Peripheral osteoma is an extremely rare benign bone tumor; presentation fits classic painless, slow‑growing lesion."
+NR-078,nonrare,Neisseria sicca vertebral osteomyelitis,0,very_rare,very_rare,no,Neisseria sicca invasive infections are exceptionally rare; vertebral osteomyelitis from this organism is not typical.
+NR-079,nonrare,Muscle cysticercosis,0,rare,uncommon,yes,Muscle cysticercosis is an uncommon manifestation of cysticercosis; forearm pain/swelling fits typical presentation.
+NR-080,nonrare,Anaerobic brain abscess caused by *Paraclostridium tenue*,0,very_rare,very_rare,yes,"Brain abscess incidence <1/100,000; fever/headache are common presenting features."
+NR-081,nonrare,Lumbosacral plexopathy secondary to ischemic injury,0,very_rare,uncommon,no,Ischemic lumbosacral plexopathy is extremely rare; plexopathy alone is uncommon; presentation atypical.
+NR-082,nonrare,Acute Organic Solvent Toxic Encephalopathy (AOSTE),0,very_rare,uncommon,yes,Acute solvent encephalopathy is extremely rare; chronic solvent encephalopathy is uncommon; presentation fits classic acute neurotoxicity.
+NR-083,nonrare,Metastatic adenocarcinoma of the lung with cerebral metastases,0,rare,uncommon,yes,"Brain mets occur in ~10‑15% of lung adenocarcinoma; overall ~1/10,000, fits rare; presentation matches typical symptoms."
+NR-084,nonrare,Isolated right choroid plexus infarction,0,very_rare,common,no,Choroid plexus infarcts are exceedingly rare; typical signs differ from focal motor deficits.
+NR-085,nonrare,Bilateral traumatic carotid-cavernous fistulas (CCFs),0,very_rare,rare,no,Bilateral traumatic CCF extremely uncommon; base CCF already rare; presentation atypical.
+NR-086,nonrare,Trisomy 22-associated missed abortion,0,rare,rare,yes,Trisomy 22 is an uncommon chromosomal cause of early miscarriage; presentation fits typical missed abortion.
+NR-087,nonrare,Artery of Percheron (AOP) infarction presenting with internuclear ophthalmoplegia (INO),1,rare,rare,no,"AOP infarcts are <0.5% of strokes (~1‑5/100k), classifying as rare; INO is uncommon presentation."
+NR-088,nonrare,Borden III dural arteriovenous fistula (dAVF),1,very_rare,very_rare,yes,Borden III dAVF is extremely rare (<1/100 000) and often presents with focal deficits/hemorrhage.
+NR-089,nonrare,Cortical laminar necrosis (CLN) secondary to Streptococcus pneumoniae meningitis,1,very_rare,rare,no,Cortical laminar necrosis is an extremely uncommon complication of pneumococcal meningitis.
+NR-090,nonrare,Adult-onset fulminant subacute sclerosing panencephalitis (SSPE),0,very_rare,very_rare,no,"Adult-onset fulminant SSPE is exceedingly rare; overall SSPE incidence <1/100,000, adult cases <1%."
+NR-091,nonrare,"Recurrent syncope with multifactorial etiology including vagal-mediated sinus pauses, chronic marijuana use, and disrupted sleep patterns",1,uncommon,very_common,no,Vasovagal syncope is very common; the multifactorial recurrent form is less frequent and presentation atypical.
+NR-092,nonrare,Tumefactive Dilated Perivascular Space (TPVS),0,rare,common,no,"TPVS is an unusual, large perivascular space; overall prevalence <0.1%, not typical presentation with lung cancer."
+NR-093,nonrare,Malignant peripheral nerve sheath tumor (MPNST) with lung metastases,1,very_rare,very_rare,no,"MPNST rare; neck presentation and age without NF1 are atypical, though lung mets common in advanced disease."
+NR-094,nonrare,Ruptured anterior midline skull base epidermoid cyst with subsequent chemical meningitis and MRSA wound infection,0,very_rare,very_rare,no,"Intracranial epidermoid cysts <1/100,000; rupture, chemical meningitis, MRSA infection are exceedingly rare, atypical"
+NR-095,nonrare,Mixed aerobic and anaerobic bacterial meningitis,0,very_rare,rare,no,Polymicrobial meningitis is extremely uncommon; presentation deviates from classic bacterial meningitis signs.
+NR-096,nonrare,Capnocytophaga canimorsus meningitis,0,very_rare,very_rare,no,"Capnocytophaga meningitis is extremely uncommon; usually follows bites in immunocompromised hosts, not healthy licking exposure."
+NR-097,nonrare,Wernicke's encephalopathy,0,rare,rare,yes,Rare disease (<1/2000); Wernicke's encephalopathy itself rare; presentation matches classic triad with risk factor.
+NR-098,nonrare,"Tuberculous meningitis with secondary cerebral infarction and hemorrhagic transformation, complicated by vasculitis",0,very_rare,very_rare,yes,TB meningitis rare; complications add rarity; presentation matches known TB meningitis with vasculitic infarcts.
+NR-099,nonrare,Postoperative Posterior Reversible Encephalopathy Syndrome (PRES),0,rare,rare,no,Postoperative PRES is uncommon; presentation differs from classic acute hypertension‑related PRES.
+NR-100,nonrare,Early-onset Fahr's disease (Primary Familial Brain Calcification),1,very_rare,very_rare,no,Fahr's disease is extremely rare; early‑onset with systemic symptoms is atypical.
+NR-101,nonrare,Early-Onset Alzheimer’s Disease (EOAD),0,rare,common,no,EOAD is <0.05% prevalence; onset at 33 is atypically early
+NR-102,nonrare,Right thalamic infarct (acute ischemic stroke),1,uncommon,common,yes,Thalamic strokes are ~5% of ischemic strokes; contralateral sensory loss and ataxia are typical features.
+NR-103,nonrare,"1,2-dichloroethane (DCE)-induced toxic encephalopathy",0,very_rare,very_rare,yes,DCE encephalopathy is extremely uncommon; symptoms match classic acute neurotoxicity presentation.
+NR-104,nonrare,"Ruptured anterior communicating artery (ACom) aneurysm with subarachnoid, subdural, and intraparenchymal hemorrhage",1,rare,very_common,yes,Sudden severe headache and rapid coma are classic for ruptured ACom aneurysm.
+NR-105,nonrare,Rathke's cleft cyst with apoplexy,1,very_rare,common,yes,RCC common incidental lesion; apoplexy extremely rare; presentation aligns with typical apoplexy symptoms.
+NR-106,nonrare,Tuberculous meningitis with disseminated tuberculosis,0,very_rare,common,yes,"TBM incidence ~1/77k; disseminated TB adds rarity, making combined entity <1/100k."
+NR-107,nonrare,Primary Intracranial Malignant Melanoma (PIMM),0,very_rare,very_common,yes,Primary intracranial melanoma is extremely rare; melanoma itself is common; seizures are typical presentation.
+NR-108,nonrare,Diffuse Glioneuronal Tumor with Oligodendroglioma-Like Features and Nuclear Clusters (DGONC),1,very_rare,rare,yes,DGONC is an extremely rare pediatric brain tumor; seizures are the usual presenting symptom.
+NR-109,nonrare,Early neurological deterioration (END) secondary to severe stenosis of the right internal carotid artery,0,uncommon,common,yes,"Severe ICA stenosis ~1% pop.; END occurs in subset, overall <0.5% prevalence."
+NR-110,nonrare,Meningitis Retention Syndrome (MRS),1,very_rare,rare,yes,MRS is an extremely rare meningitis complication; presentation fits classic features.
+NR-111,nonrare,Malignant peripheral nerve sheath tumor (MPNST),0,very_rare,very_rare,yes,MPNST is rare (<1/100k); pain/neurologic deficit after radiation is a typical presentation.
+NR-112,nonrare,Streptococcus intermedius meningitis and ventriculitis,0,very_rare,very_rare,yes,S. intermedius meningitis/ventriculitis is exceedingly rare; presentation matches classic meningitis symptoms.
+NR-113,nonrare,WEBINO (Wall Eye Bilateral Internuclear Ophthalmoplegia) due to left midbrain ischemic infarction,1,very_rare,common,yes,"WEBINO is an extremely uncommon stroke manifestation, though stroke itself is common."
+NR-114,nonrare,Adult ileo-ileal intussusception caused by an inflammatory fibroid polyp,0,very_rare,rare,yes,Adult intussusception ~1/million/year; inflammatory fibroid polyp is rare; their combination makes the condition extremely rare.
+NR-115,nonrare,Lemmel Syndrome,0,rare,common,yes,Lemmel syndrome is a rare complication of common periampullary duodenal diverticulum; presentation matches typical obstructive jaundice.
+NR-116,nonrare,Appendiceal intussusception due to endometriosis with acute appendicitis,1,very_rare,very_common,no,Appendiceal intussusception from endometriosis is exceedingly rare; presentation mimicking acute appendicitis is atypical.
+NR-117,nonrare,Appendico-ileal knot causing small bowel obstruction,1,very_rare,common,yes,Extremely rare cause; presents with classic small‑bowel obstruction symptoms
+NR-118,nonrare,Primary malignant melanoma of the esophagus (PMME),0,very_rare,rare,yes,Extremely low incidence (~0.5/million) → very_rare; cutaneous melanoma ~20/100k → rare; dysphagia common presentation.
+NR-119,nonrare,Partial gastric outlet obstruction secondary to epigastric hernia,1,very_rare,common,no,"Epigastric hernia common; obstruction from it is extremely rare, presentation atypical."
+NR-120,nonrare,Colouterine fistula due to sigmoid diverticulitis,0,very_rare,very_common,yes,Colouterine fistula from diverticulitis is extremely rare; diverticulitis itself is very common; presentation fits typical symptoms.
+NR-121,nonrare,Ruptured appendiceal diverticulum,0,rare,common,no,Appendiceal diverticulum ~0.5% prevalence; rupture is extremely uncommon; chronic pain is atypical presentation.
+NR-122,nonrare,Retroperitoneal textiloma,1,very_rare,rare,yes,Retained surgical sponge is rare; chronic pain and recurrent infection are characteristic presentations.
+NR-123,nonrare,Spontaneous Bacterial Peritonitis (SBP) caused by *Achromobacter xylosidans*,0,very_rare,rare,no,Achromobacter SBP is exceedingly uncommon; pathogen rarity makes presentation atypical
+NR-124,nonrare,Alcohol-related liver cirrhosis with porta hepatis compressive mass,1,very_rare,common,no,Alcoholic cirrhosis common; portal mass extremely rare; mass not typical presentation.
+NR-125,nonrare,Gallibacterium anatis-induced diarrhea with intestinal infection and hypereosinophilia,0,very_rare,very_rare,no,"Human Gallibacterium anatis infection is sporadic, <1/100,000, gastrointestinal presentation is atypical."
+NR-126,nonrare,Herpes Simplex Virus (HSV) Esophagitis,0,very_rare,very_common,no,HSV esophagitis mainly affects immunocompromised patients; presentation in an immunocompetent elderly woman is atypical.
+NR-127,nonrare,Pancreatic metastasis from lung adenocarcinoma,1,very_rare,uncommon,no,Pancreatic metastasis from lung adenocarcinoma is extremely uncommon; usual lung metastases sites differ.
+NR-128,nonrare,Mediastinal extension of pancreatic pseudocyst,0,very_rare,rare,no,Mediastinal extension of pseudocyst is exceptionally rare; pancreatic pseudocysts themselves are uncommon.
+NR-129,nonrare,Perforated appendicitis with left-sided scrotal abscess and patent process vaginalis,1,very_rare,common,no,"Appendicitis common; perforation rare; scrotal abscess via patent processus vaginalis extremely rare, presentation atypical."
+NR-130,nonrare,Wandering spleen with torsion and infarction,0,very_rare,rare,yes,Wandering spleen is rare; torsion with infarction rarer; acute severe abdominal pain is classic presentation.
+NR-131,nonrare,Mechanical intestinal obstruction due to suture ligation during OVH,1,rare,common,yes,"Iatrogenic obstruction post‑OVH occurs <0.05%, typical signs appear within 2‑3 days."
+NR-132,nonrare,Emphysematous hepatitis (EH),0,very_rare,common,yes,Only handful of case reports; gas‑forming hepatic infection in diabetics is extremely rare.
+NR-133,nonrare,Caroli disease,0,very_rare,very_rare,yes,"Caroli disease prevalence ~1/1,000,000; RUQ pain in young adult is classic presentation."
+NR-134,nonrare,"Ectopic pancreatic tissue (EPT) in the gallbladder, associated with chronic cholecystitis and gallstones",0,very_rare,common,no,Ectopic pancreas in gallbladder is extremely rare; gallstones are common but this combination is not typical.
+NR-135,nonrare,Heterotopic pancreas,0,common,common,yes,Incidental prevalence ~0.5‑1% (≈1/200); abdominal pain/vomiting post‑meal is a usual symptom.
+NR-136,nonrare,Ileocolonic Crohn’s disease with Avoidant and Restrictive Food Intake Disorder (ARFID) resulting in Failure to Thrive (FTT),0,rare,common,no,Crohn’s common; ARFID less common; their combination causing FTT is uncommon.
+NR-137,nonrare,Apixaban-induced esophagitis dissecans superficialis (EDS),0,rare,rare,yes,"Drug‑induced EDS is extremely uncommon; symptoms match classic dysphagia, odynophagia, and bleeding presentation."
+NR-138,nonrare,Gangrenous Meckel's Diverticulum with axial torsion and small bowel obstruction,1,very_rare,very_common,no,Torsion with gangrene is extremely rare; Meckel's diverticulum itself common.
+NR-139,nonrare,Invasive rectal adenocarcinoma,0,common,very_common,no,"Presentation with weakness/falls atypical; usual signs are rectal bleeding, change in bowel habits."
+NR-140,nonrare,Appendiceal goblet cell adenocarcinoma (GCA) with ovarian metastasis,1,very_rare,very_rare,no,"Goblet cell adenocarcinoma of appendix occurs <1/100,000; ovarian metastasis rarer; ovarian presentation is atypical."
+NR-141,nonrare,Fungal peritonitis caused by Neosartorya hiratsukae,1,very_rare,very_rare,yes,Extremely rare mold; overall fungal peritonitis also extremely rare; presentation matches typical PD fungal peritonitis.
+NR-142,nonrare,Gastric Hamartomatous Inverted Polyp (GHIP),0,very_rare,very_rare,yes,"Extremely few reported cases; usually asymptomatic, incidentally discovered in middle‑aged adults."
+NR-143,nonrare,Incidental duodenal lipoma,0,rare,very_common,yes,Duodenal lipoma is an uncommon incidental finding; lipoma itself is a very common benign tumor.
+NR-144,nonrare,Congenital band adhesions causing small bowel obstruction,0,very_rare,very_rare,no,"Congenital bands are extremely rare, usually present in children; adult case is atypical."
+NR-145,nonrare,Jejunal diverticulitis,0,very_rare,common,yes,Jejunal diverticulitis extremely rare; diverticulosis ~0.5‑2% prevalence; recurrent pain fits typical presentation.
+NR-146,nonrare,Low-grade appendiceal mucinous neoplasm (LAMN) with perforation and acellular mucin,0,very_rare,very_rare,yes,"LAMN is extremely uncommon; presents like appendicitis with RLQ pain, perforation is a known complication."
+NR-147,nonrare,"Mucinous adenocarcinoma of the appendix (MAA), pT3N0M0",1,very_rare,very_rare,yes,Appendiceal mucinous adenocarcinoma is extremely rare; presents commonly with right iliac fossa pain mimicking appendicitis.
+NR-148,nonrare,Strangulated left paraduodenal hernia,0,rare,rare,yes,"Paraduodenal hernias are uncommon; strangulation presents with acute pain, vomiting, matching typical features."
+NR-149,nonrare,Tuberculous spondylitis (Pott’s disease) with secondary iliopsoas abscess,1,rare,rare,yes,"Spinal TB ≈1/40,000 incidence; psoas abscess is known complication; back/abdominal pain with groin mass fits classic presentation."
+NR-150,nonrare,Gallbladder MiNEN with liver metastasis and CHD adenocarcinoma in the setting of APBJ,0,very_rare,rare,yes,"RUQ pain, weight loss, nausea and abnormal LFTs are classic for gallbladder cancer presentation"
+NR-151,nonrare,Stump appendicitis,0,rare,common,yes,"≈0.2% of post‑appendectomy patients → ~1 in 5,000 people; acute appendicitis itself is common."
+NR-152,nonrare,Undifferentiated spindle cell sarcoma,0,very_rare,very_rare,no,"Very rare soft tissue sarcoma (<1/100,000); case atypical location and age."
+NR-153,nonrare,De Garengeot's hernia complicated by appendicitis,0,very_rare,common,yes,Femoral hernia common; appendicitis within it extremely rare; presentation matches typical De Garengeot's hernia.
+NR-154,nonrare,Simple hepatic cyst,0,very_common,very_common,yes,"Simple hepatic cysts occur in ~2‑5% of adults; incidental, asymptomatic presentation is typical."
+NR-155,nonrare,Omental cystic lymphangioma,1,very_rare,rare,yes,Omental lymphangioma ~1/200k; overall lymphangioma ~1/12k; presentation matches typical abdominal mass.
+NR-156,nonrare,"Primary Hepatic Neuroendocrine Tumor (PHNET), Grade II",0,very_rare,rare,yes,"PHNET is extremely uncommon (<1/100,000); NETs overall are rare (~1/15,000); symptoms match typical presentation."
+NR-157,nonrare,"Hepatic angiomyolipoma (HAML), myomatous subtype",0,very_rare,common,yes,"Typical upper‑right pain; hepatic AML presents incidentally, often asymptomatic."
+NR-158,nonrare,Basal Cell Adenoma,0,very_rare,very_rare,yes,"Benign salivary tumor, <1/100,000 prevalence; age, sex, location typical."
+NR-159,nonrare,Acute Bacterial Epiglottitis,0,very_rare,very_rare,yes,Acute bacterial epiglottitis is extremely rare post‑Hib vaccine; presentation matches classic features.
+NR-160,nonrare,Nasopharyngeal desmoid tumor,1,very_rare,very_rare,no,"Nasopharyngeal desmoid tumors are extremely rare (<1/100,000); desmoid tumors overall also very rare; location atypical."
+NR-161,nonrare,Bilateral recurrent laryngeal nerve paralysis,0,very_rare,rare,no,Bilateral RLN paralysis is exceptionally rare; presentation after esophageal botox is atypical.
+NR-162,nonrare,Ortner's syndrome (cardiovocal syndrome) secondary to pulmonary hypertension caused by chronic obstructive pulmonary disease (COPD),0,very_rare,very_common,yes,Ortner's syndrome is extremely rare; COPD is very common; hoarseness from recurrent laryngeal palsy fits classic presentation.
+NR-163,nonrare,Mammary analogue secretory carcinoma (MASC) of the minor salivary gland,0,very_rare,very_rare,no,MASC is an extremely rare salivary tumor; pain and cheek location are less typical than painless palate masses.
+NR-164,nonrare,Thyroglossal duct cyst (TGDC),1,common,common,no,"TGDC usually midline in children; this elderly patient has lateral, longstanding mass."
+NR-165,nonrare,Myoepithelioma of the right parotid gland,1,very_rare,very_rare,yes,"Myoepithelioma accounts for ~1% of salivary tumors; incidence far <1/100,000; presentation matches typical parotid mass."
+NR-166,nonrare,Peritonsillar abscess caused by hypervirulent *Klebsiella pneumoniae*,0,very_rare,rare,no,"PTA common presentation, but hypervirulent K. pneumoniae etiology is extremely uncommon."
+NR-167,nonrare,Metastatic Follicular Thyroid Carcinoma,0,very_rare,rare,yes,FTC slowly enlarges; bone metastasis (chest wall) is a known typical presentation.
+NR-168,nonrare,Cystic oncocytic pheochromocytoma,0,very_rare,rare,no,Extremely uncommon variant; overall pheochromocytoma is rare; presentation atypical.
+NR-169,nonrare,Anastomosing hemangioma (AH),0,very_rare,very_rare,yes,"Anastomosing hemangioma is an exceedingly rare vascular tumor, <1/100,000; incidental finding in older adults is typical."
+NR-170,nonrare,Subacute Thyroiditis,1,rare,rare,yes,Painful thyroid with systemic symptoms aligns with classic subacute thyroiditis presentation.
+NR-171,nonrare,Stage IVB MMRd (MSI-H) endometrioid endometrial adenocarcinoma with ovarian metastasis,0,very_rare,very_common,yes,"Advanced endometrial cancer often presents with bleeding, pelvic mass, ascites; fits typical presentation."
+NR-172,nonrare,Papillary thyroid carcinoma with fibromatosis/fasciitis-like/desmoid-type stroma (PTC-F/FL/DTS),0,very_rare,common,no,Variant extremely rare; painful thyroid lump is atypical for PTC‑F/FL/DTS.
+NR-173,nonrare,Primary mature adrenal teratoma,0,very_rare,rare,yes,"Primary adrenal mature teratoma is exceedingly uncommon; only isolated case reports, presenting as abdominal mass in infants."
+NR-174,nonrare,Functional dysphagia due to hypercalcemia from a parathyroid adenoma,0,very_rare,common,no,Dysphagia from hypercalcemia is an exceedingly uncommon manifestation of primary hyperparathyroidism.
+NR-175,nonrare,Lateral-aortic functional paraganglioma,0,very_rare,very_rare,yes,"Functional paraganglioma causes hypertensive crises; extremely low prevalence, especially at lateral-aortic site."
+NR-176,nonrare,Lateral neck ectopic papillary thyroid carcinoma,0,very_rare,common,no,Ectopic lateral neck papillary carcinoma is exceedingly rare; papillary thyroid carcinoma is relatively common.
+NR-177,nonrare,Acquired 11β-hydroxylase deficiency,1,very_rare,very_rare,no,Acquired 11β‑hydroxylase deficiency extremely rare; congenital form ~1/200k; adult presentation atypical.
+NR-178,nonrare,Ectopic adrenocortical adenoma,0,very_rare,very_common,no,Ectopic adrenal adenomas are extremely rare; adrenal adenomas occur in ~3% of adults; presentation atypical.
+NR-179,nonrare,Mature adrenal teratoma,0,very_rare,rare,yes,Adrenal mature teratoma is extremely uncommon; neonates present as incidental adrenal mass.
+NR-180,nonrare,"Primary Hyperparathyroidism due to left extrathyroid parathyroid adenoma, minimally invasive follicular thyroid carcinoma, and subsequent development of papillary thyroid carcinoma",0,very_rare,uncommon,yes,PHPT is common; concurrent FTC and later PTC together are exceedingly rare.
+NR-181,nonrare,Bilateral syphilitic uveitis,0,very_rare,rare,yes,"Bilateral uveitis with visual symptoms is a recognized, though uncommon, manifestation of ocular syphilis."
+NR-182,nonrare,Dystrophia Adiposa Corneae,0,very_rare,very_rare,yes,Extremely uncommon corneal lipid dystrophy; presentation matches classic bilateral peripheral lipid deposition.
+NR-183,nonrare,Ophthalmic artery occlusion,0,very_rare,rare,no,Usually older with vascular risk factors; young postoperative patient is atypical.
+NR-184,nonrare,Surgically-Induced Necrotizing Scleritis (SINS),0,very_rare,rare,yes,SINS is an extremely rare post‑surgical complication; necrotizing scleritis itself is rare.
+NR-185,nonrare,Non-paraneoplastic Autoimmune Retinopathy (npAIR),0,very_rare,very_rare,yes,"Typical bilateral painless vision loss, nyctalopia, photopsia, peripheral field loss over 1 year."
+NR-186,nonrare,HSV-2-associated conjunctival phlyctenule and nodular scleritis,0,very_rare,very_common,no,"HSV-2 common, but conjunctival phlyctenule with nodular scleritis is exceedingly rare and atypical."
+NR-187,nonrare,Orbital granular cell tumor (GCT),0,very_rare,rare,yes,Orbital GCT extremely uncommon; presentation with slow proptosis is classic.
+NR-188,nonrare,Congenital medial rectus muscle hypoplasia/absence,1,very_rare,very_rare,yes,Congenital medial rectus agenesis is extremely uncommon; presents with early large‑angle exotropia and limited adduction.
+NR-189,nonrare,HLA-B35-Associated Optic Neuritis,0,very_rare,rare,yes,Optic neuritis is common in young women; HLA‑B35 link is exceptionally uncommon.
+NR-190,nonrare,"BIA-ALCL, Stage IA",0,rare,rare,yes,"≈1 in 30,000 textured‑implant patients; unilateral seroma is typical presentation."
+NR-191,nonrare,Cystic lymphangioma of the omental bursa,0,very_rare,rare,no,"Omental cystic lymphangioma is extremely uncommon; lymphangiomas usually present in children, neck region."
+NR-192,nonrare,HHV8-associated Multicentric Castleman Disease (MCD),1,very_rare,very_rare,yes,"Rare disease; HIV+ patient with B symptoms, pulmonary involvement matches typical HHV8‑MCD presentation."
+NR-193,nonrare,Intra-abdominal cystic lymphatic malformations (CLM),0,very_rare,uncommon,no,"Intra‑abdominal CLM is extremely uncommon, usually pediatric; adult right‑upper‑quadrant pain is atypical."
+NR-194,nonrare,"Primary nasosinusal B-cell lymphoma, Stage IE",1,very_rare,rare,yes,"Primary sinonasal B‑cell lymphoma occurs <1/100,000; nasal obstruction is a classic presentation."
+NR-195,nonrare,Epithelioid angiomyolipoma (EAML) with vascular invasion,1,very_rare,common,yes,EAML with invasion is extremely uncommon; AML overall is common; presentation fits typical age/sex
+NR-196,nonrare,Ovarian Vein Syndrome (OVS),0,very_rare,rare,yes,OVS is extremely uncommon; presentation with hematuria and dysuria fits typical urinary‑tract symptoms.
+NR-197,nonrare,Fibronectin Glomerulopathy (FNG),0,very_rare,very_rare,yes,Fibronectin glomerulopathy is a rare inherited kidney disease; nephrotic-range proteinuria with edema is characteristic.
+NR-198,nonrare,Right retrocaval ureter (Type 1) with hydronephrosis,0,uncommon,uncommon,yes,Incidence ~1/1500 live births; classic flank pain/hematuria with hydronephrosis.
+NR-199,nonrare,Severe bilateral renal artery fibromuscular dysplasia leading to chronic kidney disease,0,very_rare,rare,no,"Bilateral severe renal FMD causing CKD is extremely uncommon; typical FMD presents with hypertension, not end‑stage renal disease"
+NR-200,nonrare,Urachal adenocarcinoma with liver metastasis,1,very_rare,very_rare,no,Incidence ~1 per 5 million; liver metastasis uncommon presentation.
+NR-201,nonrare,Focal xanthogranulomatous pyelonephritis (XGPN),1,very_rare,very_rare,no,"XGPN incidence <1/100,000; focal form equally rare; presentation deviates from typical stone history, female predominance."
+NR-202,nonrare,Bladder herniation into the scrotal sac (scrotal cystocele) with intrascrotal bladder perforation,0,very_rare,rare,no,"Scrotal bladder hernia is rare; perforation within scrotum is exceptionally uncommon, not a usual presentation."
+NR-203,nonrare,IgA nephropathy secondary to chronic Hepatitis C virus (HCV) infection,1,very_rare,rare,no,"IgA nephropathy is rare; secondary to HCV is exceedingly uncommon, thus very_rare; presentation not typical."
+NR-204,nonrare,Periurethral abscess with urethral obstruction,0,very_rare,very_rare,no,Periurethral abscess causing obstruction is exceptionally uncommon; presentation differs from usual pain/swelling.
+NR-205,nonrare,Giant ectopic ureterocele,1,rare,rare,no,"Ureterocele prevalence ~1/4,000; ectopic giant form far rarer; adult presentation with retention is atypical."
+NR-206,nonrare,Renal jejunal fistula with tuberculosis and parasitic infestation (Ascaris worm),0,very_rare,common,no,Renal–jejunal fistula with TB and Ascaris is exceedingly uncommon; TB alone is relatively common.
+NR-207,nonrare,Urethral obstruction caused by a fibroepithelial polyp (FEP),0,very_rare,very_rare,yes,"Urethral fibroepithelial polyps are exceedingly rare, estimated <1/100,000; obstruction is typical presentation."
+NR-208,nonrare,Urinary tract infection due to Vagococcus fluvialis with obstructive nephropathy and grade III hydronephrosis secondary to urolithiasis,0,very_rare,very_common,no,"UTI common, but Vagococcus fluvialis UTI with obstructive nephropathy is exceptionally rare; presentation not typical."
+NR-209,nonrare,Bladder Leiomyoma,1,very_rare,common,yes,Bladder leiomyoma is extremely rare; obstructive urinary symptoms like difficulty urinating are typical.
+NR-210,nonrare,High-grade invasive renal pelvic urothelial carcinoma with squamous and sarcomatoid differentiation,0,very_rare,rare,yes,Renal pelvic urothelial carcinoma is rare; high‑grade with squamous/sarcomatoid features is extremely rare but presentation is typical.
+NR-211,nonrare,Urethral clear cell adenocarcinoma,0,very_rare,very_rare,yes,"Extremely rare malignancy (<1/100,000); urethral carcinoma prevalence similarly very rare; symptoms match typical presentation."
+NR-212,nonrare,Neuro-renal syndrome associated with TRIM8 mutation,0,very_rare,very_rare,yes,"TRIM8-related neuro-renal syndrome reported in <20 families; prevalence <1/100,000."
+NR-213,nonrare,Polypoid cystitis,1,rare,very_common,yes,"Polypoid cystitis is an uncommon reactive bladder lesion, typically following catheter/irritation, prevalence <0.05%"
+NR-214,nonrare,Page kidney due to perinephric hematoma,0,very_rare,rare,yes,Page kidney from post‑biopsy hematoma is exceptionally uncommon; presentation fits classic hypertension and AKI after compression.
+NR-215,nonrare,Metastatic pulmonary adenocarcinoma with EGFR L858R mutation,0,rare,common,yes,EGFR L858R metastatic adenocarcinoma ~1‑2/100k; lung adenocarcinoma common; presentation typical.
+NR-216,nonrare,Primary pulmonary carcinoma with metastatic involvement of the breasts and adrenal gland,0,very_rare,very_common,no,"Lung cancer common, but breast metastasis from lung (plus adrenal) is exceedingly rare and atypical."
+NR-217,nonrare,Human Bocavirus (HBoV) infection,0,common,common,yes,Typical preschool respiratory infection; HBoV common cause of mild ARI in children.
+NR-218,nonrare,Spontaneous pneumomediastinum (SPM) and ankylosing spondylitis (AS),0,very_rare,common,no,"SPM rare; AS ~0.1%; combined presentation uncommon, not typical for either condition."
+NR-219,nonrare,Cauda Equina Syndrome secondary to leptomeningeal metastasis of Stage IVB neuroendocrine carcinoma of the lung,1,very_rare,rare,no,"CES symptoms typical, but cause (leptomeningeal mets from lung NET) extremely uncommon"
+NR-220,nonrare,Adenoid Cystic Carcinoma (ACC) of the trachea invading the thyroid gland,1,very_rare,very_rare,no,ACC of trachea is extremely rare; thyroid invasion atypical; presentation without airway symptoms is atypical.
+NR-221,nonrare,Right lower lobe collapse secondary to phrenic nerve palsy from iatrogenic injury during mitral valve replacement surgery,0,rare,common,no,Phrenic nerve palsy occurs ~1% after MVR; resulting right lower lobe collapse is far less common.
+NR-222,nonrare,Giant bullous emphysema with reactive pneumocytes and lung adenocarcinoma,0,very_rare,rare,no,Giant bullous emphysema with concurrent adenocarcinoma is extremely uncommon.
+NR-223,nonrare,Delayed traumatic diaphragmatic hernia with bowel herniation,1,very_rare,very_rare,yes,"Delayed traumatic diaphragmatic hernia occurs in <0.01% of population; presentation with left‑sided pain, vomiting years after trauma is typical."
+NR-224,nonrare,Pulmonary sparganosis,0,very_rare,very_rare,no,"Sparganosis is extremely rare; lung involvement is uncommon, most cases present subcutaneously."
+NR-225,nonrare,Malignant Pleural Mesothelioma (high-grade epithelioid subtype),0,very_rare,very_rare,yes,"Mesothelioma is rare (<1/100,000) and presents with asbestos exposure, chest pain, dyspnea, weight loss."
+NR-226,nonrare,Duodenal metastasis from primary lung adenocarcinoma,0,very_rare,common,no,Duodenal spread from lung adenocarcinoma occurs in <0.01% of cases; overall lung adenocarcinoma is common.
+NR-227,nonrare,"Retrotracheal left pulmonary artery (left pulmonary artery sling), type IA",0,rare,rare,yes,Incidence ≈1‑30 000 live births; presents in early infancy with stridor and feeding difficulty.
+NR-228,nonrare,Cavitary pulmonary rheumatoid nodules induced by leflunomide,0,very_rare,common,no,Extremely rare drug‑induced pulmonary nodules; RA prevalence is common.
+NR-229,nonrare,Tracheal schwannoma,0,very_rare,very_rare,yes,Tracheal schwannoma is exceedingly rare; symptoms match typical airway obstruction presentation.
+NR-230,nonrare,Extracapsular silicone implant rupture with pulmonary and lymphatic silicone deposition,0,very_rare,rare,yes,Extremely rare complication of implant rupture; rupture itself is rare in general population; presentation matches known syndrome.
+NR-231,nonrare,Cavitating intrapulmonary solitary fibrous tumor (SFT),0,very_rare,very_rare,no,Intrapulmonary cavitating SFT is exceedingly uncommon; cavitation makes presentation atypical.
+NR-232,nonrare,Acute eosinophilic pneumonia (AEP) induced by acetylene inhalation,0,very_rare,rare,yes,AEP is rare; acetylene trigger makes it extremely rare; symptoms match typical AEP presentation.
+NR-233,nonrare,Localized Tracheobronchial Amyloidosis,0,very_rare,very_rare,yes,"Airway amyloidosis is extremely rare (<1/100,000) and presents with chronic cough, dyspnea, wheeze."
+NR-234,nonrare,Sarcomatoid carcinoma of the pancreas with epithelial–mesenchymal transition (EMT),1,very_rare,rare,no,"Sarcomatoid pancreatic carcinoma is an extremely rare subtype; incidence <1/100,000; pancreatic cancer itself is rare."
+NR-235,nonrare,Recurrence of ER+ pulmonary adenocarcinoma,0,rare,uncommon,yes,"Recurrence of lung adenocarcinoma is uncommon overall, rare in general population, and nodule recurrence is typical."
+NR-236,nonrare,Gastrointestinal metastases from NSCLC,0,very_rare,common,no,GI mets from NSCLC occur in <0.1% of patients; obstruction presentation is uncommon.
+NR-237,nonrare,Chlamydia psittaci pneumonia,0,very_rare,very_rare,yes,"Psittacosis is a rare zoonotic pneumonia; presentation with fever, cough, bird exposure fits classic presentation."
+NR-238,nonrare,Mycobacterium gordonae pulmonary disease,0,very_rare,rare,no,M. gordonae pulmonary disease is exceedingly rare; NTM lung disease is rare; presentation atypical.
+NR-239,nonrare,Hematosalpinx with tubal torsion,1,very_rare,very_rare,no,Isolated tubal torsion with hematosalpinx is exceedingly rare; presentation often acute pain without fever.
+NR-240,nonrare,Spontaneous heterotopic pregnancy,0,rare,common,yes,"Incidence ~1/30,000 pregnancies; ectopic pregnancy ~1%; presentation aligns with typical heterotopic symptoms."
+NR-241,nonrare,Tubular ectasia of the epididymis,0,very_common,very_common,yes,"Common in men >40; presents as painless, cystic epididymal swelling; prevalence approx 5%"
+NR-242,nonrare,Metastatic prostate adenocarcinoma,0,common,very_common,no,"Metastatic prostate cancer affects ~0.1% of population (≈1 in 1,000); base disease ~2% (≈1 in 50); presentation unusual."
+NR-243,nonrare,Benign Sertoli cell tumor,0,very_rare,very_rare,no,"Extremely rare (<1/100,000) testicular tumor; typically presents as a painless mass, not painful."
+NR-244,nonrare,Prostatic solitary fibrous tumor (CD34-negative) and prostatic adenocarcinoma (Gleason 3+4 pT2N0R0),0,very_rare,common,no,Prostatic SFT is exceptionally rare; co-occurrence with adenocarcinoma is atypical.
+NR-245,nonrare,Primary ovarian leiomyosarcoma (LMS),0,very_rare,rare,yes,Extremely rare ovarian site; symptoms match typical presentation of ovarian sarcoma.
+NR-246,nonrare,Scrotal Cellular Angiofibroma (CAF),0,very_rare,very_rare,no,"Cellular angiofibroma is extremely rare (<1/100,000) and usually presents as a painless scrotal mass, not pain."
+NR-247,nonrare,Complete hydatidiform mole coexisting with twin live fetuses in a triplet pregnancy; postpartum invasive mole with lung metastases,0,very_rare,common,no,Complete mole with coexisting twins/triplets and metastatic invasive mole is exceedingly uncommon.
+NR-248,nonrare,Iatrogenic remote rupture of a mature ovarian teratoma (dermoid cyst),0,very_rare,rare,no,Mature teratoma rare; rupture especially iatrogenic extremely rare; presentation in older woman atypical.
+NR-249,nonrare,Mature cystic teratoma,1,rare,rare,yes,"Incidence ~1/5,000 women; presentation with pelvic heaviness/urinary pressure is typical."
+NR-250,nonrare,Benign paratesticular inflammatory pseudotumor,0,very_rare,very_rare,yes,"Rare benign paratesticular lesion; presents as a post‑inflammatory scrotal mass, often after epididymitis"
+NR-251,nonrare,Severe xanthogranulomatous prostatitis,1,very_rare,very_common,yes,Xanthogranulomatous prostatitis is extremely rare; prostatitis commonly causes urinary irritative/obstructive symptoms.
+NR-252,nonrare,Stromal Tumors of Uncertain Malignant Potential (STUMP) of the prostate,0,very_rare,very_rare,no,STUMP is extremely rare; presentation with PSA 150 ng/mL is atypical for this tumor.
+NR-253,nonrare,Calcifying Odontogenic Cyst (COC) associated with Complex Odontoma,0,very_rare,rare,yes,"COC is rare (<1% jaw cysts); association with odontoma rarer. Young female, painless mandibular lesion fits typical profile."
+NR-254,nonrare,Pleomorphic adenoma,0,rare,rare,yes,"Most minor‑salivary gland pleomorphic adenomas present as slow, painless palatal mass in middle‑aged adults"
+NR-255,nonrare,Primordial Odontogenic Tumor (POT) co-existing with a Dentigerous Cyst,0,very_rare,very_rare,yes,"POT is extremely rare; presentation fits classic age, location, and painless mandibular swelling."
+NR-256,nonrare,Monkeypox presenting as periorbital cellulitis,1,very_rare,very_rare,no,"Monkeypox incidence <1/100,000; periorbital cellulitis presentation exceedingly uncommon."
+NR-257,nonrare,Diffuse distal acquired trichorrhexis nodosa (TN),0,rare,rare,yes,Acquired TN from chemical/mechanical trauma; matches typical diffuse distal pattern.
+NR-258,nonrare,Metastatic male breast cancer (HER2-positive),1,very_rare,common,no,"Male breast cancer is rare; HER2+ metastatic subset far rarer; presentation usually breast mass, not axillary skin lesion."
+NR-259,nonrare,Silicone granuloma formation,0,rare,rare,yes,"Silicone granulomas occur in <1% of implant recipients, making them rare in the general population."
+NR-260,nonrare,Decidualized scar endometriosis,0,rare,very_common,yes,Scar incisional endometriosis occurs ~0.1‑0.4% after C‑section; decellularization makes it rarer than common endometriosis.
+NR-261,nonrare,Perineal verrucous carcinoma (VC) associated with giant condyloma acuminata (GCA),0,very_rare,very_rare,yes,Extremely rare malignancy; presentation matches classic slow-growing exophytic perianal tumor in immunosuppressed patients.
+NR-262,nonrare,Metastatic pancreatic adenocarcinoma presenting as Sister Mary Joseph's nodule,0,very_rare,very_common,no,SMJ nodule from pancreatic cancer extremely rare; pancreatic cancer itself has ~1.5% lifetime risk.
+NR-263,nonrare,Metastatic malignant melanoma (spindle-cell variant),1,rare,very_common,yes,Metastatic melanoma from foot primary often presents as inguinal node mass; spindle-cell subtype is uncommon.
+NR-264,nonrare,Severe hidradenitis suppurativa (Hurley stage III) with secondary IgG4 elevation due to chronic inflammation,0,very_rare,common,no,Severe HS is uncommon; IgG4 elevation and jaw swelling are atypical manifestations.
+NR-265,nonrare,Systemic Chromobacterium violaceum infection,0,very_rare,very_rare,yes,"Extremely rare (<200 cases reported); classic fever, skin lesion, water exposure match typical presentation."
+NR-266,nonrare,Breast abscess,1,rare,rare,no,"Overall breast abscess prevalence <1/2,000; non‑lactating, painless presentation is atypical."
+NR-267,nonrare,Benign breast hemangioma without atypia,0,very_rare,common,yes,"Breast hemangiomas are exceedingly rare; hemangiomas overall are common, presentation matches typical features."
+NR-268,nonrare,Subcutaneous Cutaneotrichosporon debeurmannianum infection,1,very_rare,very_rare,yes,Chronic subcutaneous infection after trauma is a classic presentation of this rare fungus.
+NR-269,nonrare,Unilateral virginal breast hypertrophy,0,very_rare,very_rare,yes,"Extremely rare; only few case reports; incidence ~1/100k–1/1,000,000."
+NR-270,nonrare,Left breast epidermoid cyst,0,rare,common,yes,"painless, slow-growing cyst; presentation fits epidermoid cyst despite breast location."
+NR-271,nonrare,Isolated eosinophilic mastitis,1,very_rare,common,yes,Isolated eosinophilic mastitis is extremely uncommon; presentation matches described case.
+NR-272,nonrare,Late-onset eruptive clear cell syringoma,0,very_rare,common,no,Late‑onset eruptive clear‑cell variant is exceptionally uncommon; typical syringomas occur earlier and are not eruptive.
+NR-273,nonrare,1. Esophageal leiomyoma (first episode) 2. Coronary artery disease (second episode),0,common,common,yes,"CAD causing angina typical; esophageal leiomyoma rare incidental finding, but CAD dominates prevalence."
+NR-274,nonrare,Acute Type A Aortic Dissection,1,rare,rare,yes,Incidence ~3/100k/yr; hypertension risk; sudden chest pain fits classic type A presentation.
+NR-275,nonrare,Bilateral ovarian lymphangioma,0,very_rare,rare,no,"Ovarian lymphangioma, especially bilateral in elderly, is exceedingly rare; lymphangioma overall is rare."
+NR-276,nonrare,Angiomyofibroblastoma (AMFB) of the uterine body,1,very_rare,very_rare,no,"Angiomyofibroblastoma is exceedingly rare (<1/100,000), uterine location extremely atypical, patient older than usual."
+NR-277,nonrare,Catheter-induced cardiac tamponade secondary to endovascular injury,0,very_rare,rare,yes,Incidence <0.01% of catheters → very_rare; cardiac tamponade overall ~2/100k → rare; presentation fits typical course.
+NR-278,nonrare,Invasive ductal carcinoma with high-grade ductal carcinoma in situ and chronic breast inflammation,0,common,very_common,yes,IDC is common; high‑grade DCIS often co‑exists; chronic inflammation occasionally seen.
+NR-279,nonrare,Papillary fibroelastoma of the aortic valve,0,very_rare,very_rare,yes,"Papillary fibroelastoma incidence ~1/100,000; embolic MI is a recognized typical manifestation."
+NR-280,nonrare,Intramural uterine leiomyoma,0,very_common,very_common,no,"Fibroids common; heavy bleeding/pain typical, but occurrence at age 16 is atypical."
+NR-281,nonrare,Type I Oblique Vaginal Septum Syndrome (Imperforate Type),0,rare,rare,yes,Very low prevalence; presentation with obstructed menses is classic.
+NR-282,nonrare,Breast hamartoma,0,rare,rare,yes,"Breast hamartoma occurs ~1 in 5,000 women; middle‑aged women present with long‑standing painless mobile mass."
+NR-283,nonrare,Fulminant myocarditis associated with human rhinovirus A66 infection,0,very_rare,rare,yes,Fulminant myocarditis is extremely rare; myocarditis incidence ~1‑10/100k; presentation matches typical fulminant course.
+NR-284,nonrare,Cardiac strangulation from epicardial pacemaker lead,0,very_rare,common,no,Epicardial lead strangulation is an extremely rare complication; pacemaker implantation is relatively common.
+NR-285,nonrare,Double Superior Vena Cava (DSVC),0,common,common,no,"Incidence ~0.2% (≈1/500); usually asymptomatic incidental finding, not presenting with sleepiness."
+NR-286,nonrare,High-grade serous carcinoma of the fallopian tube,1,very_rare,rare,no,Fallopian tube HGSC incidence ~0.5/100k; ovarian serous carcinoma is rare; supraclavicular node presentation uncommon.
+NR-287,nonrare,Concurrent left ventricular pseudoaneurysm and ventricular septal rupture,0,very_rare,common,no,Both complications are rare post‑MI; their simultaneous occurrence is exceedingly uncommon.
+NR-288,nonrare,Placental chorioadenoma,0,rare,rare,yes,"Incidence ~1/5,000‑10,000 pregnancies; asymptomatic incidental finding is common presentation."
+NR-289,nonrare,Benign Para-ovarian Cyst,0,very_common,very_common,no,"Para‑ovarian cysts occur in ~5–20% of women; asymptomatic or lower abdominal pain, upper‑quadrant pain atypical."

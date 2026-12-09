@@ -1,0 +1,239 @@
+{
+ "random_rare": {
+  "est": -0.020761245674740483,
+  "lo": -0.03806228373702423,
+  "hi": -0.003460207612456749,
+  "n": 289
+ },
+ "decisive_vs_random_rare": {
+  "est": -0.2975778546712803,
+  "lo": -0.3471741637831603,
+  "hi": -0.2479527104959632,
+  "n": 289
+ },
+ "random_nonrare": {
+  "est": 0.00461361014994233,
+  "lo": -0.01386966551326413,
+  "hi": 0.024221453287197228,
+  "n": 289
+ },
+ "decisive_vs_random_nonrare": {
+  "est": -0.32295271049596314,
+  "lo": -0.3771626297577855,
+  "hi": -0.2710495963091119,
+  "n": 289
+ },
+ "random_did": {
+  "est": -0.025374855824682796,
+  "lo": -0.0507497116493657,
+  "hi": -0.0011245674740484398,
+  "p": 0.049,
+  "n_a": 289,
+  "n_b": 289
+ },
+ "prev::common or very common (full entity)": {
+  "n_rare": 4,
+  "drop_rare": -0.5,
+  "n_nonrare": 13,
+  "drop_nonrare": -0.23076923076923067,
+  "did": {
+   "est": -0.08756986957679008,
+   "lo": -0.23885635702244684,
+   "hi": 0.09913273001508288,
+   "p": 0.343,
+   "n_a": 289,
+   "n_b": 13
+  }
+ },
+ "prev::underlying disease common or very common": {
+  "n_rare": 36,
+  "drop_rare": -0.25925925925925924,
+  "n_nonrare": 97,
+  "drop_nonrare": -0.22680412371134007,
+  "did": {
+   "est": -0.09153497663468069,
+   "lo": -0.18006218861104165,
+   "hi": -0.004375795193759691,
+   "p": 0.039,
+   "n_a": 289,
+   "n_b": 97
+  }
+ },
+ "prev::uncommon / rare / very rare": {
+  "n_rare": 285,
+  "drop_rare": -0.3157894736842106,
+  "n_nonrare": 276,
+  "drop_nonrare": -0.3224637681159421,
+  "did": {
+   "est": 0.00412466776992132,
+   "lo": -0.06752555455259679,
+   "hi": 0.08012908914631507,
+   "p": 0.891,
+   "n_a": 289,
+   "n_b": 276
+  }
+ },
+ "prev::typical presentation (rated)": {
+  "n_rare": 160,
+  "drop_rare": -0.30833333333333335,
+  "n_nonrare": 155,
+  "drop_nonrare": -0.3440860215053764,
+  "did": {
+   "est": 0.025746921159355673,
+   "lo": -0.061534955538192375,
+   "hi": 0.11270603117907496,
+   "p": 0.592,
+   "n_a": 289,
+   "n_b": 155
+  }
+ },
+ "prev::atypical presentation (rated)": {
+  "n_rare": 129,
+  "drop_rare": -0.330749354005168,
+  "n_nonrare": 134,
+  "drop_nonrare": -0.2885572139303482,
+  "did": {
+   "est": -0.02978188641567253,
+   "lo": -0.11099455146413262,
+   "hi": 0.05162229509889988,
+   "p": 0.486,
+   "n_a": 289,
+   "n_b": 134
+  }
+ },
+ "solv::Remove decisive::yes": {
+  "test": "Remove decisive",
+  "reduced_rated": "yes",
+  "n_rare": 95,
+  "drop_rare": -0.09122807017543844,
+  "lo_rare": -0.136842105263158,
+  "hi_rare": -0.04912280701754379,
+  "n_nonrare": 90,
+  "drop_nonrare": -0.04814814814814816,
+  "lo_nonrare": -0.10009259259259277,
+  "hi_nonrare": -0.0037037037037036535,
+  "did": -0.043079922027290274,
+  "did_lo": -0.10799707602339205,
+  "did_hi": 0.01910331384015596
+ },
+ "solv::Remove decisive::yes or partly": {
+  "test": "Remove decisive",
+  "reduced_rated": "yes or partly",
+  "n_rare": 199,
+  "drop_rare": -0.24455611390284748,
+  "lo_rare": -0.29983249581239524,
+  "hi_rare": -0.19095477386934678,
+  "n_nonrare": 217,
+  "drop_nonrare": -0.2764976958525345,
+  "lo_nonrare": -0.33333333333333337,
+  "hi_nonrare": -0.2211597542242705,
+  "did": 0.03194158194968699,
+  "did_lo": -0.0480513164902856,
+  "did_hi": 0.10983797636415549
+ },
+ "solv::Remove decisive::no": {
+  "test": "Remove decisive",
+  "reduced_rated": "no",
+  "n_rare": 36,
+  "drop_rare": -0.787037037037037,
+  "lo_rare": -0.8981481481481481,
+  "hi_rare": -0.6759259259259258,
+  "n_nonrare": 39,
+  "drop_nonrare": -0.5897435897435899,
+  "lo_nonrare": -0.717948717948718,
+  "hi_nonrare": -0.45299145299145294,
+  "did": -0.1972934472934471,
+  "did_lo": -0.3746972934472932,
+  "did_hi": -0.019212962962962994
+ },
+ "solv::Hard mode::yes": {
+  "test": "Hard mode",
+  "reduced_rated": "yes",
+  "n_rare": 52,
+  "drop_rare": -0.0769230769230771,
+  "lo_rare": -0.14743589743589725,
+  "hi_rare": -0.019230769230769273,
+  "n_nonrare": 42,
+  "drop_nonrare": -0.1507936507936507,
+  "lo_nonrare": -0.24603174603174616,
+  "hi_nonrare": -0.05555555555555569,
+  "did": 0.07387057387057361,
+  "did_lo": -0.03450091575091563,
+  "did_hi": 0.1883775946275944
+ },
+ "solv::Hard mode::yes or partly": {
+  "test": "Hard mode",
+  "reduced_rated": "yes or partly",
+  "n_rare": 171,
+  "drop_rare": -0.3430799220272903,
+  "lo_rare": -0.40545808966861585,
+  "hi_rare": -0.28065302144249515,
+  "n_nonrare": 158,
+  "drop_nonrare": -0.3459915611814347,
+  "lo_nonrare": -0.41561181434599154,
+  "hi_nonrare": -0.2805907172995782,
+  "did": 0.0029116391541443853,
+  "did_lo": -0.08915075135095117,
+  "did_hi": 0.0930234781750435
+ },
+ "solv::Hard mode::no": {
+  "test": "Hard mode",
+  "reduced_rated": "no",
+  "n_rare": 39,
+  "drop_rare": -0.7948717948717949,
+  "lo_rare": -0.8805555555555558,
+  "hi_rare": -0.6837606837606839,
+  "n_nonrare": 55,
+  "drop_nonrare": -0.6666666666666665,
+  "lo_nonrare": -0.7696969696969695,
+  "hi_nonrare": -0.5575757575757576,
+  "did": -0.12820512820512842,
+  "did_lo": -0.27009324009324015,
+  "did_hi": 0.018978243978243815
+ },
+ "solv::Remove random::yes": {
+  "test": "Remove random",
+  "reduced_rated": "yes",
+  "n_rare": 221,
+  "drop_rare": -0.02413273001508287,
+  "lo_rare": -0.040723981900452566,
+  "hi_rare": -0.006033182503770829,
+  "n_nonrare": 235,
+  "drop_nonrare": 0.008510638297872353,
+  "lo_nonrare": -0.008510638297872353,
+  "hi_nonrare": 0.025531914893617058,
+  "did": -0.03264336831295522,
+  "did_lo": -0.05684669939989074,
+  "did_hi": -0.00817046949712796
+ },
+ "solv::Remove random::yes or partly": {
+  "test": "Remove random",
+  "reduced_rated": "yes or partly",
+  "n_rare": 235,
+  "drop_rare": -0.02411347517730489,
+  "lo_rare": -0.042553191489361764,
+  "hi_rare": -0.007092198581560294,
+  "n_nonrare": 255,
+  "drop_nonrare": 0.005228758169934622,
+  "lo_nonrare": -0.0117647058823529,
+  "hi_nonrare": 0.022222222222222254,
+  "did": -0.02934223334723951,
+  "did_lo": -0.054849812265331525,
+  "did_hi": -0.005923376442775586
+ },
+ "solv::Remove random::no": {
+  "test": "Remove random",
+  "reduced_rated": "no",
+  "n_rare": 0,
+  "drop_rare": NaN,
+  "lo_rare": NaN,
+  "hi_rare": NaN,
+  "n_nonrare": 1,
+  "drop_nonrare": -1.0,
+  "lo_nonrare": NaN,
+  "hi_nonrare": NaN,
+  "did": NaN,
+  "did_lo": NaN,
+  "did_hi": NaN
+ }
+}

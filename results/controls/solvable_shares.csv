@@ -1,0 +1,9 @@
+variant,set,n,yes,partly,no
+original,rare,289,0.8131,0.1799,0.0069
+original,nonrare,289,0.8858,0.0969,0.0173
+random_removed,rare,289,0.8374,0.1557,0.0069
+random_removed,nonrare,289,0.8374,0.1488,0.0138
+decisive_removed,rare,289,0.3391,0.4810,0.1799
+decisive_removed,nonrare,289,0.3114,0.5052,0.1834
+hard_mode,rare,261,0.2069,0.5824,0.2107
+hard_mode,nonrare,246,0.1748,0.5407,0.2846

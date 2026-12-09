@@ -1,0 +1,19 @@
+variant,code,rare,nonrare,diff,lo,hi
+original,same_family,0.7200,0.6584,0.0616,-0.0773,0.1922
+original,common_lookalike,0.1733,0.2228,-0.0494,-0.1605,0.0658
+original,other_lookalike,0.1000,0.0693,0.0307,-0.0390,0.1059
+original,nonspecific,0.0000,0.0050,-0.0050,-0.0153,0.0000
+original,unrelated,0.0067,0.0446,-0.0379,-0.0781,-0.0033
+original,enough_info=no,0.0200,0.0644,-0.0444,-0.1053,0.0086
+decisive removed,same_family,0.3953,0.3933,0.0020,-0.0823,0.0887
+decisive removed,common_lookalike,0.3859,0.4644,-0.0786,-0.1687,0.0080
+decisive removed,other_lookalike,0.1976,0.1213,0.0763,0.0124,0.1419
+decisive removed,nonspecific,0.0024,0.0063,-0.0039,-0.0148,0.0049
+decisive removed,unrelated,0.0188,0.0146,0.0042,-0.0119,0.0214
+decisive removed,enough_info=no,0.3765,0.4268,-0.0503,-0.1434,0.0363
+hard mode,same_family,0.3490,0.3193,0.0297,-0.0529,0.1106
+hard mode,common_lookalike,0.4407,0.5168,-0.0761,-0.1601,0.0119
+hard mode,other_lookalike,0.1969,0.1471,0.0498,-0.0158,0.1166
+hard mode,nonspecific,0.0000,0.0042,-0.0042,-0.0129,0.0000
+hard mode,unrelated,0.0134,0.0126,0.0008,-0.0171,0.0212
+hard mode,enough_info=no,0.4139,0.4937,-0.0798,-0.1693,0.0089

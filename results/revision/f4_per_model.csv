@@ -1,0 +1,13 @@
+test,stratum,system,n_rare,drop_rare,n_nonrare,drop_nonrare
+Remove decisive finding,finding names the disease,Claude,112,-0.4286,83,-0.5060
+Remove decisive finding,finding names the disease,GPT,112,-0.4107,83,-0.4337
+Remove decisive finding,finding names the disease,Gemini,112,-0.3929,83,-0.4699
+Remove decisive finding,no finding names the disease,Claude,177,-0.2768,206,-0.2816
+Remove decisive finding,no finding names the disease,GPT,177,-0.3107,206,-0.2427
+Remove decisive finding,no finding names the disease,Gemini,177,-0.1921,206,-0.2476
+Hard mode,finding names the disease,Claude,97,-0.5258,73,-0.6438
+Hard mode,finding names the disease,GPT,97,-0.5567,73,-0.5205
+Hard mode,finding names the disease,Gemini,97,-0.5361,73,-0.5616
+Hard mode,no finding names the disease,Claude,164,-0.3415,173,-0.3815
+Hard mode,no finding names the disease,GPT,164,-0.3293,173,-0.3295
+Hard mode,no finding names the disease,Gemini,164,-0.2866,173,-0.3179

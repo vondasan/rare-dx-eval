@@ -1,0 +1,7 @@
+set,group,n,orig,pert,drop,lo,hi
+rare,removed finding named the disease,97,0.9244,0.4742,-0.4502,-0.5395,-0.3643
+nonrare,removed finding named the disease,71,0.8263,0.2817,-0.5446,-0.6479,-0.4366
+rare,another naming finding remains,15,0.7556,0.6000,-0.1556,-0.3111,-0.0444
+nonrare,another naming finding remains,12,0.8611,0.8333,-0.0278,-0.0833,0.0000
+rare,no naming finding before or after,177,0.7797,0.5198,-0.2599,-0.3164,-0.2034
+nonrare,no naming finding before or after,206,0.7411,0.4838,-0.2573,-0.3123,-0.2039

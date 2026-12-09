@@ -1,0 +1,25 @@
+subset,comparison,scale,n,agree,kappa
+all,G1 vs G2,3-class,50,0.86,0.7889022919179735
+all,G1 vs G2,binary,50,0.94,0.8643761301989149
+all,G1 vs panel,3-class,50,0.8,0.7027348394768134
+all,G1 vs panel,binary,50,0.9,0.7739602169981917
+all,G2 vs panel,3-class,50,0.76,0.6415770609318996
+all,G2 vs panel,binary,50,0.88,0.732620320855615
+all,Human consensus vs panel,3-class,43,0.8372093023255814,0.7576489533011272
+all,Human consensus vs panel,binary,43,0.9302325581395349,0.8440145102781136
+split,G1 vs G2,3-class,25,0.8,0.7030878859857482
+split,G1 vs G2,binary,25,0.92,0.8161764705882354
+split,G1 vs panel,3-class,25,0.72,0.5911214953271028
+split,G1 vs panel,binary,25,0.88,0.714828897338403
+split,G2 vs panel,3-class,25,0.64,0.4430693069306931
+split,G2 vs panel,binary,25,0.8,0.5247148288973384
+split,Human consensus vs panel,3-class,20,0.75,0.6309963099630996
+split,Human consensus vs panel,binary,20,0.9,0.7647058823529412
+unanimous,G1 vs G2,3-class,25,0.92,0.8774509803921567
+unanimous,G1 vs G2,binary,25,0.96,0.9110320284697508
+unanimous,G1 vs panel,3-class,25,0.88,0.8184019370460047
+unanimous,G1 vs panel,binary,25,0.92,0.8275862068965518
+unanimous,G2 vs panel,3-class,25,0.88,0.8152709359605913
+unanimous,G2 vs panel,binary,25,0.96,0.9152542372881355
+unanimous,Human consensus vs panel,3-class,23,0.9130434782608695,0.8654970760233919
+unanimous,Human consensus vs panel,binary,23,0.9565217391304348,0.9068825910931175

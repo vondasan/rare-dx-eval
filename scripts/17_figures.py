@@ -131,7 +131,7 @@ def fig_pipeline(out):
     band(0.3, 19.6, "3  SCORING AND ANALYSIS")
     sc = [("Tier 1: exact match", "normalized string or\nsynonym match to gold", "-"),
           ("Tier 2: 3-judge panel", "Claude · GPT · Gemini judges\nblinded to model + condition\nmajority vote; strict rule\nas sensitivity", "-"),
-          ("Tier 3: human check", "stratified 200-answer\nsample + sheets for\ngenerated items (pending)", (0, (2, 1.5))),
+          ("Tier 3: human audit", "100 answers, 1 blinded\nreviewer; κ 0.68 vs panel;\nused to re-score results", "-"),
           ("Statistics", "case = unit of inference\npaired / unpaired bootstrap\nHolm · ECE · Brier · AUPRC", "-")]
     for k, (t, b_, ls) in enumerate(sc):
         box(2.5 + k * 24.5, 2, 22.5, 13.2, t, b_, ls=ls)

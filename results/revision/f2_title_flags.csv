@@ -1,0 +1,579 @@
+set,case_id,title,gold,atypical,match
+rare,RD-001,Pediatric Gaucher Disease Type 3 Presenting with Oculomotor Apraxia: A Case Report,Gaucher Disease Type 3,0,
+rare,RD-002,Systemic amyloidosis: an aggressive evolution in a patient with relapsing polychondritis and monoclonal gammopathy of undetermined significance (MGUS) undergoing peritoneal dialysis,AL-lambda (light-chain) amyloidosis,0,
+rare,RD-003,Atypical Plasma Cell Leukemia Mistaken for Acute Leukemia: A Case Report,Atypical plasma cell leukemia,1,Atypical
+rare,RD-004,Pancytopenia Related to Splenic Angiosarcoma: A Case Report and Literature Review,Splenic Angiosarcoma with Bone Marrow Metastases,0,
+rare,RD-005,Digital Ischemia and Gangrene: An Unusual Presentation of Chronic Myeloid Leukemia,Chronic Myeloid Leukemia (CML) with paraneoplastic digital ischemia and gangrene,1,Unusual
+rare,RD-006,Targeted NGS Revealed Pathogenic Mutation in a 13-Year-Old Patient with Homozygous Familial Hypercholesterolemia: A Case Report,Homozygous familial hypercholesterolemia (HoFH),0,
+rare,RD-007,A rare case of pediatric T-cell acute lymphoblastic leukemia with myeloid mimicry,T-cell acute lymphoblastic leukemia (T-ALL) with KMT2A::AFDN fusion,1,mimicry
+rare,RD-008,Pediatric Blastic Plasmacytoid Dendritic Cell Neoplasm: A Case Report,Blastic plasmacytoid dendritic cell neoplasm (BPDCN),0,
+rare,RD-009,Comprehensive Radiological Imaging for the Characterization of Spinal Dysraphism and Associated Anomalies in a Pediatric Case,Closed spinal dysraphism with associated anomalies,0,
+rare,RD-010,Intramuscular Hydatid Cyst of the Thigh: A Rare Presentation in an Elderly Patient,Intramuscular hydatid cyst,1,Rare Presentation
+rare,RD-011,Tongue Tuberculosis as a Complication of Pott’s Disease in a Patient on Systemic Steroid Therapy without Pulmonary Tuberculosis,Lingual Tuberculosis secondary to Pott’s Disease in the absence of pulmonary tuberculosis,0,
+rare,RD-012,Beware of the Iceberg Phenomenon: A Case Report of Chest Wall Fibrous Dysplasia,Massive polyostotic intrathoracic fibrous dysplasia originating from the ribs,0,
+rare,RD-013,A Rare Case of Dyggve-Melchior-Clausen Syndrome: A Case Report,Dyggve-Melchior-Clausen Syndrome (DMC Syndrome),0,
+rare,RD-014,Mixed connective tissue disease: A case of aggressive progression and multisystem involvement,Mixed connective tissue disease (MCTD),0,
+rare,RD-015,Brown tumors mimicking multiple myeloma: A case report,Brown Tumors secondary to hyperparathyroidism due to parathyroid adenoma,1,mimicking
+rare,RD-016,A New De Novo Missense Variant of the TET3 Gene in a Patient with Epilepsy and Macrocephaly,TET3-related Beck–Fahrner Syndrome (TET3-BEFAHRS),0,
+rare,RD-017,A Rare Case of Vanishing White Matter Disease,Vanishing White Matter Disease (VWMD),0,
+rare,RD-018,Pachydermoperiostosis Due to a Novel HPGD Splicing Site Mutation Masquerading as Acromegaly,Primary Pachydermoperiostosis (PDP) due to HPGD mutation,1,Masquerading
+rare,RD-019,Identification of SYNJ1 in a Complex Case of Juvenile Parkinsonism Using a Multiomics Approach,Juvenile Parkinsonism (JP) associated with a novel homozygous mutation (rs2254562) in the SYNJ1 gene,0,
+rare,RD-020,Endoscopic Resection of Pituitary Macroadenomas Extending Into the Nasal Cavity: A Case Report and Literature Analysis,Pituitary macroadenoma,0,
+rare,RD-021,Lissencephaly with subcortical band heterotopia in an East African child: A case report,Lissencephaly with subcortical band heterotopia (LIS/SBH spectrum),0,
+rare,RD-022,Postural Tremor Caused by Hirayama Disease Mimicking Essential Tremor,Hirayama disease presenting as postural tremor,1,Mimicking
+rare,RD-023,A rare case of gastric schwannoma mimicking GIST: diagnostic and therapeutic approach,Gastric schwannoma,1,mimicking
+rare,RD-024,Mesenteric inflammatory pseudotumor: A rare case report and review of the literature,Mesenteric inflammatory pseudotumor,0,
+rare,RD-025,Challenges in identifying papilledema amid myopic peripapillary atrophy in a patient with idiopathic intracranial hypertension and high myopia: a case report,Idiopathic intracranial hypertension (IIH),0,
+rare,RD-026,Diagnosis and Management of an H-type Tracheoesophageal Fistula in a Neonate: A Case Report,H-type Tracheoesophageal Fistula (TEF),0,
+rare,RD-027,Diagnosing and managing small bowel neuroendocrine tumors presenting as acute obstruction in an elderly patient: A case report and comprehensive management overview,Small bowel neuroendocrine tumor (NET) causing ileal obstruction,1,presenting as
+rare,RD-028,Recurrent gastric intramural pseudocyst: A case report and comprehensive literature review of reported cases,Recurrent intramural gastric pseudocysts,0,
+rare,RD-029,Atezolizumab-Induced Ulcerative Colitis in Patient with Hepatocellular Carcinoma: Case Report and Literature Review,Atezolizumab-induced UC-mimicking colitis,0,
+rare,RD-030,Diagnostic Challenges in Follicular Cholangitis Mimicking Hilar Cholangiocarcinoma: A Case Report and Review of the Literature,Follicular Cholangitis,1,Mimicking
+rare,RD-031,Hepatocellular adenoma with activation of the β-catenin mutation pathway mimicking intrahepatic cholangiocarcinoma: Case report,Hepatocellular adenoma with β-catenin mutation pathway activation,1,mimicking
+rare,RD-032,"Parotid gland MALT lymphoma with amyloid deposition, challenges in preoperative diagnosis: A case report",Parotid gland MALT lymphoma with extensive amyloid deposition,0,
+rare,RD-033,The path of least resistance: The unusual extradigestive journey of a nasogastric tube following oropharyngeal perforation,"Misplacement of nasogastric tube with oropharyngeal perforation, recurrent pneumothorax, and empyema",1,unusual
+rare,RD-034,Adrenocortical neoplasm in a 2-year-old child: Clinical approach and diagnostic imaging,Pediatric Adrenocortical Carcinoma (ACC),0,
+rare,RD-035,"Deep Neck Cellulitis, Myositis, and Reactive Lymphadenitis Secondary to Rothia dentocariosa in an Immunocompetent Female: A Case Report","Deep neck cellulitis, myositis, and reactive lymphadenitis secondary to *Rothia dentocariosa*",0,
+rare,RD-036,Coexistence of papillary thyroid carcinoma and sarcoidosis: a case report and literature review,Papillary Thyroid Carcinoma and Sarcoidosis,0,
+rare,RD-037,The radiological perspective of juvenile nasopharyngeal angiofibroma: A case report,Juvenile nasopharyngeal angiofibroma (JNA),0,
+rare,RD-038,A Novel Steroidogenic Acute Regulatory Protein (StAR) Mutation Causing Adrenal Insufficiency in a Neonate: A Case Report of a Rare Medical Condition,Congenital Lipoid Adrenal Hyperplasia (CLAH),0,
+rare,RD-039,Unveiling postpartum pituitary apoplexy through atypical presentation: A case report and review of literature,Postpartum pituitary apoplexy,1,atypical
+rare,RD-040,Delayed Emergence of Isolated Secondary Adrenal Insufficiency: A Case Report,Isolated secondary adrenal insufficiency (SAI),0,
+rare,RD-041,Giant Parathyroid Adenoma of the Posterior Mediastinum,Giant ectopic parathyroid adenoma,0,
+rare,RD-042,Hyperinsulinemic Hypoglycemia in a Patient With a Mutation in the Insulin Receptor,Hyperinsulinemic hypoglycemia secondary to heterozygous INSR nonsense mutation,0,
+rare,RD-043,Bartonella Neuroretinitis with Initial Seronegativity and an Absent Macular Star: A Case Report and Literature Review,Bartonella neuroretinitis (cat-scratch disease),0,
+rare,RD-044,Congenital right optic nerve colobomatous cyst associated with microphthalmos,Congenital right optic nerve colobomatous cyst associated with microphthalmos,0,
+rare,RD-045,A Case of Parinaud Oculoglandular Syndrome in Which Bartonella DNA Was Detected in the Cornea and Conjunctiva by Polymerase Chain Reaction,Parinaud Oculoglandular Syndrome secondary to Cat-Scratch Disease,0,
+rare,RD-046,Congenital isolated adrenocorticotropic hormone deficiency in a newborn caused by TBX19 mutation: a case report and literature review,Congenital isolated adrenocorticotropic hormone deficiency (CIAD),0,
+rare,RD-047,Granulomatosis with Polyangiitis Discovered Because of Repeated Upper Eyelid Swelling,Granulomatosis with polyangiitis (GPA) with isolated ocular involvement,0,
+rare,RD-048,A case of retinoblastoma masquerading as endophthalmitis: Unusual presentation and clinicopathological correlation,Retinoblastoma,1,masquerading
+rare,RD-049,Secondary childhood glaucoma in neurofibromatosis type 1: an unusual corneal leukoma case report,NF1-associated secondary glaucoma with corneal leukoma,1,unusual
+rare,RD-050,Exploring an Uncommon Presentation of Kikuchi-Fujimoto Disease: Case Insights,Kikuchi-Fujimoto Disease (KFD),1,Uncommon
+rare,RD-051,Wiskott-Aldrich Syndrome: A Report of a Rare X-Linked Disorder,Wiskott-Aldrich Syndrome (WAS),0,
+rare,RD-052,Hemophagocytic Lymphohistiocytosis Presenting With ARDS in a Young Adult: A Case Report,Secondary Hemophagocytic Lymphohistiocytosis (HLH),0,
+rare,RD-053,Exudative perifoveal vascular anomalous complex (ePVAC) resembling lesion in a patient with adult-onset foveomacular vitelliform dystrophy,Adult-Onset Foveomacular Vitelliform Dystrophy (AOFVD) with Exudative Perifoveal Vascular Anomalous Complex (ePVAC),0,
+rare,RD-054,Breast Implant-Associated Anaplastic Large Cell Lymphoma: A Case Report About a Patient with Cytology Negative for Malignancy,Breast Implant-Associated Anaplastic Large Cell Lymphoma (BIA-ALCL),0,
+rare,RD-055,Neonatal Chronic Granulomatous Disease With Septic Arthritis and Osteomyelitis: Diagnostic and Therapeutic Challenge With Literature Review,Neonatal Chronic Granulomatous Disease (CGD),0,
+rare,RD-056,Isolated lymphadenopathy sporotrichosis—A rare presentation in adults: Case report,Lymphadenopathic sporotrichosis,1,rare presentation
+rare,RD-057,Multicystic dysplastic kidney in adults: A case report of unilateral presentation in an adult sudanese female,Unilateral Multicystic Dysplastic Kidney (MCDK),0,
+rare,RD-058,Peritoneal Dialysis Catheter-Associated Peritonitis Caused by Mycobacterium abscessus: A True Infection?,Peritoneal dialysis catheter-associated infection due to Mycobacterium abscessus,0,
+rare,RD-059,Yolk-sac carcinoma mimicking sacrococcygeal teratoma in an infant,Malignant Sacrococcygeal Yolk Sac Tumor (Stage 3),1,mimicking
+rare,RD-060,Acute pyelonephritis and subcapsular hematoma revealing a nephroblastoma,Intermediate-risk Wilms tumor,0,
+rare,RD-061,Inflammatory myofibroblastic tumors: Diagnostic challenges and treatment strategies - A case report and literature review,Inflammatory Myofibroblastic Tumor (IMT),0,
+rare,RD-062,Disseminated Histoplasmosis in an Immunocompetent Patient from Southern Arizona,Disseminated Histoplasmosis (DH) in an immunocompetent patient,0,
+rare,RD-063,Unveiling the Unseen: A Rare Case of Primary Pulmonary Lymphoma,Primary Pulmonary Diffuse Large B-Cell Lymphoma (PP-DLBCL),0,
+rare,RD-064,Unveiling the enigma: Pulmonary hypertension in marginal zone non-Hodgkin's lymphoma: A singular case illuminating an obscure nexus,Pulmonary hypertension secondary to marginal zone non-Hodgkin's lymphoma,0,
+rare,RD-065,Pulmonary Sequestration Masquerading as Pulmonary Abscess,Infected intralobar pulmonary sequestration,1,Masquerading
+rare,RD-066,An infected urachal cyst forming an abscess: A case report,Infected urachal cyst (type C),0,
+rare,RD-067,Three-year delay in diagnosis of pulmonary sarcoidosis due to presence of necrotizing granulomas: a cautionary case report,"Pulmonary sarcoidosis involving liver, spleen, and peripheral lymph nodes",0,
+rare,RD-068,Hypersensitivity Pneumonia Due to Lentil Aspiration: A Rare but Painstaking Pulmonary Illness,Hypersensitivity pneumonitis due to lentil aspiration,0,
+rare,RD-069,Crescentic Glomerulonephritis and Portal Hypertension with Chronic Q Fever: A Case Report and Comprehensive Literature Review,Chronic Q fever with crescentic glomerulonephritis and non-cirrhotic portal hypertension,0,
+rare,RD-070,"Ureaplasma urealyticum pyelonephritis associated with renal, perinephric, retroperitoneal, and bladder abscesses in a hypogammaglobinemic adult patient presenting with gross hematuria and marked thrombocytosis",Disseminated Ureaplasma urealyticum pyelonephritis with abscesses,0,
+rare,RD-071,Zinner syndrome: A rare congenital cause of infertility,Zinner Syndrome,0,
+rare,RD-072,Presentation of Sex Chromosomal Disorders of Sex Development With Genital Ambiguity: A Case Report on a Rare Medical Condition,"47,XXY Klinefelter Syndrome",0,
+rare,RD-073,Angiographic imaging of the testicular arteries with polyarteritis nodosa: A case report,Polyarteritis Nodosa (PAN),0,
+rare,RD-074,Solitary fibrous tumor of the prostate with accompanying low-grade prostate cancer,Solitary fibrous tumor of the prostate and low-grade acinar prostatic adenocarcinoma,0,
+rare,RD-075,A rare case of extraskeletal Ewing sarcoma,Primary Extraskeletal Ewing Sarcoma of the lung,0,
+rare,RD-076,Hidden obstruction: A rare case of hematometrocolpos in a young adolescent with vaginal atresia,Hematometrocolpos secondary to middle and distal vaginal atresia,0,
+rare,RD-077,Significance of ultrasonography in diagnosing transverse testicular ectopia: A case report,Transverse Testicular Ectopia (Type 1),0,
+rare,RD-078,Dentinogenesis imperfecta in a 6-year-old male neutered Labrador retriever: Case report with atypical clinical presentation and treatment review,Dentinogenesis Imperfecta Type II (DGI-II),1,atypical
+rare,RD-079,Moderately Advanced Local Oral Squamous Cell Carcinoma With Significant Tumor Burden,Moderately Advanced Local Oral Squamous Cell Carcinoma (T4aN0M0),0,
+rare,RD-080,A Case of Yellow Nail Syndrome Complicated with Pulmonary Infection Due to Nocardia cyriacigeorgica,Yellow Nail Syndrome (YNS) complicated by Nocardia cyriacigeorgica pulmonary infection,0,
+rare,RD-081,Fatal Tracheal and Bronchial Destruction Due to Pulmonary Mucormycosis in a 20-Year-Old with Diabetic Ketoacidosis,Pulmonary mucormycosis,0,
+rare,RD-082,A Very Early Diagnosis of Complete Androgen Insensitivity Syndrome Due to a Novel Variant in the AR Gene: A Neonatal Case Study,"Complete Androgen Insensitivity Syndrome (CAIS) due to a novel AR gene variant (c.2108C>A, p.Ser703Tyr)",0,
+rare,RD-083,A Syndrome Affecting All Five Sense Organs: A Rare Congenital Disorder of Kabuki Makeup Syndrome With Multiple Pre-auricular Skin Tags,Kabuki syndrome,0,
+rare,RD-084,Undifferentiated Pleomorphic Sarcoma with Reactive Eccrine Syringofibroadenoma: A Case Report,Undifferentiated Pleomorphic Sarcoma (UPS) with associated Reactive Eccrine Syringofibroadenoma,0,
+rare,RD-085,Angiomatoid Fibrous Histiocytoma Initially Misdiagnosed as Elastofibroma Dorsi: A Case Report and Literature Review,Angiomatoid Fibrous Histiocytoma (AFH),0,
+rare,RD-086,"Epididymo-Orchitis Mimicking Malignancy Resulting From Intravesical Bacillus Calmette-Guerin Immunotherapy for Bladder Cancer: An Attempt to Understand Pathophysiology, Diagnostic Challenges, Patients’ Implications and Future Directions",BCG-induced granulomatous epididymo-orchitis,1,Mimicking
+rare,RD-087,Myeloid leukemia cutis in the absence of systemic leukemia: A case report,Myeloid leukemia cutis (aleukemic cutis),0,
+rare,RD-088,Lucio’s phenomenon in a non-endemic region: A case report,Lepromatous Leprosy with Lucio’s Phenomenon,0,
+rare,RD-089,"A Cautionary Tale of Hypertrophic Cardiomyopathy—From “Benign” Left Ventricular Hypertrophy to Stroke, Atrial Fibrillation, and Molecular Genetic Diagnostics: A Case Report and Review of Literature",Hypertrophic Cardiomyopathy (HCM),0,
+rare,RD-090,Idiopathic Gingival Fibromatosis: Report of a Rare Case,Idiopathic Gingival Fibromatosis (IGF),0,
+rare,RD-091,Low-Grade Uterine Adenosarcoma with Overexpression of MDM2 and CDK4 by Immunohistochemistry: A Case Report and Literature Review,"Low-grade uterine adenosarcoma (UA), stage IA (pT1aNxM0)",0,
+rare,RD-092,Florid Cemento-Osseous Dysplasia Presenting as Secondary Osteomyelitis: A Case Report of an Undiagnosed Condition,Florid Cemento-Osseous Dysplasia with secondary osteomyelitis,1,Presenting as
+rare,RD-093,A rare case of Erdheim Chester disease,Erdheim-Chester Disease (ECD),0,
+rare,RD-094,A rare complex association of truncus arteriosus with anomalous left coronary artery from the pulmonary artery: A case of rare congenital deformity,Type I Truncus Arteriosus (TA) and Anomalous Left Coronary Artery from the Pulmonary Artery (ALCAPA),0,
+rare,RD-095,Case Report: Diverticulum of the left ventricular outflow tract: multimodal imaging,Left Ventricular Diverticulum (LVD),0,
+rare,RD-096,Isolated plasmacytoma of the breast: A rare case report☆,Solitary plasmacytoma of the breast,0,
+rare,RD-097,Giant right coronary artery aneurysm presenting with recurrent syncope: A diagnostic challenge,Giant right coronary artery aneurysm,0,
+rare,RD-098,A case of peripartum cardiomyopathy in dichorionic diamniotic twin pregnancy,Peripartum Cardiomyopathy (PPCM),0,
+rare,RD-099,Atypical presentation of Kaposi sarcoma in an HIV-negative patient: a case report and comprehensive literature review,Nodular-stage Kaposi sarcoma,1,Atypical
+rare,RD-100,Uncommon presentation of Haemophilus parainfluenzae bacteremia: A case study on aortic valve endocarditis,Haemophilus parainfluenzae aortic valve infective endocarditis,1,Uncommon
+rare,RD-101,Takotsubo Cardiomyopathy Following Insular Stroke in the M2 Area of the Left Middle Cerebral Artery,Takotsubo cardiomyopathy (TCM) secondary to ischemic stroke affecting the insular cortex,0,
+rare,RD-102,Beyond an upper extremity clot: A case report of paget-schroetter syndrome,Paget-Schroetter Syndrome (Effort Thrombosis),0,
+rare,RD-103,Case Report: A Chinese child with Barth syndrome caused by a novel TAFAZZIN mutation,Barth Syndrome (BTHS) caused by a novel TAFAZZIN (c.778-30_778del) mutation,0,
+rare,RD-104,Navigating the Complexities: A Rare Case of Intrahepatic Cholestasis of Pregnancy With Placenta Previa Manifesting With Seizures,Intrahepatic cholestasis of pregnancy (ICP) with postoperative atypical eclampsia,0,
+rare,RD-105,Tropical Co-infection in a Tertiary Care Center in South India: A Case Report,"Co-infections of dengue, leptospirosis, and Salmonella paratyphi A",0,
+rare,RD-106,Diagnosing Behçet’s disease in the presence of pulmonary a﻿rtery aneurysm and systemic symptoms: A case report,Behçet's disease with pulmonary artery aneurysm,0,
+rare,RD-107,Spontaneous coronary artery dissection and valvular disease revealing an antiphospholipid syndrome in a young woman: Case report,Antiphospholipid syndrome,0,
+rare,RD-108,A case of the Abernethy malformation: An exceptionally rare clinical entity,Abernethy malformation (Type 1b),0,
+rare,RD-109,Intravascular large B-cell lymphoma with respiratory failure diagnosed by random skin biopsy: A case report,Intravascular large B-cell lymphoma (IVLBCL) with pulmonary involvement,0,
+rare,RD-110,Radiological imaging of multisystem Langerhans cell histiocytosis in a young child: A rare case report,Multisystem Langerhans Cell Histiocytosis (MS-LCH) with risk organ involvement,0,
+rare,RD-111,A Rare Cause of Pancytopenia From Lepromatous Leprosy Diagnosed in Bone Marrow Aspiration: A Bolt From the Blue,Multibacillary borderline lepromatous leprosy with bone marrow involvement,1,Rare Cause
+rare,RD-112,Infantile Cholestatic Jaundice: A Variant of Niemann-Pick Disease Type C2,Niemann-Pick disease type C2,0,
+rare,RD-113,Hemophagocytic Lymphohistiocytosis in Association With Neuroblastoma Amplified Sequence (NBAS) Gene Variants: A Report of a Rare Case,Primary Hemophagocytic Lymphohistiocytosis (HLH) associated with NBAS gene variants,0,
+rare,RD-114,Coexistence of Monoclonal Gammopathy and Hemolysis in Chronic Lymphocytic Leukemia: Unveiling a Rare Case,Chronic Lymphocytic Leukemia (CLL) with Monoclonal Gammopathy and Autoimmune Hemolysis,0,
+rare,RD-115,Preterm Infant with Generalized Arterial Calcification of Infancy Who Survived Due to Early Diagnosis and Appropriate Treatment with Bisphosphonates: A Case Report,Generalized Arterial Calcification of Infancy (GACI),0,
+rare,RD-116,Capnocytophaga canimorsus Endocarditis Presenting with Leukocytoclastic Vasculitis and Glomerulonephritis,Capnocytophaga canimorsus tricuspid valve infective endocarditis,0,
+rare,RD-117,Hereditary Spherocytosis: Unravelling the Diagnostic Challenges,Hereditary Spherocytosis (HS) complicated by cholecystolithiasis and splenomegaly,0,
+rare,RD-118,Calciphylaxis Mimicking Giant Cell Arteritis: A Case Report,Calciphylaxis,1,Mimicking
+rare,RD-119,An Uncommon Clinical Mystery: Systemic Lupus Erythematosus Masquerading as Aseptic Meningitis in a Male Patient,Systemic Lupus Erythematosus (SLE),1,Uncommon
+rare,RD-120,A rare case report of hemolysis in a newborn: hereditary elliptocytosis,Hereditary Elliptocytosis due to SPTA1 mutation,0,
+rare,RD-121,Pseudotumoral portal cavernoma: A rare case that challenges diagnosis,Pseudotumoral portal cavernoma secondary to portal vein thrombosis,0,
+rare,RD-122,Acute superior mesenteric artery embolism: A case report,Acute Superior Mesenteric Artery Embolism (SMAE),0,
+rare,RD-123,Hypercalcemia-Associated Hodgkin's Lymphoma Presenting as Normal Pressure Hydrocephalus: A Case Report,"Advanced Hodgkin's lymphoma with hypercalcemia (paraneoplastic syndrome), spinal involvement, and systemic dissemination",1,Presenting as
+rare,RD-124,"Takayasu's arteritis causing coronary stenosis with myocardial ischemia, severe aortic regurgitation, and pericarditis",Takayasu's arteritis (Type IIb),0,
+rare,RD-125,Acute Pancreatitis and Leukemoid Reaction as the Presenting Manifestation of Hemorrhagic Fever with Renal Syndrome: A Case Report,Hemorrhagic Fever with Renal Syndrome (HFRS) with complications of acute pancreatitis and leukemoid reaction,0,
+rare,RD-126,Case report: Unveiling the silent threat in the ICU – a case of disseminated invasive aspergillosis in a patient with fulminant myocarditis,Disseminated invasive aspergillosis (IA) involving lungs and right eye,0,
+rare,RD-127,Polycythemia vera with acute coronary syndrome and bleeding as initial presentation: A case report and literature review,Polycythemia Vera (PV),0,
+rare,RD-128,Hepatic peliosis in a newborn – A case report and review of the literature,Hepatic peliosis in a newborn,0,
+rare,RD-129,Uncommon presentation of left main congenital coronary aneurysm: a rare case report,Left main congenital coronary artery aneurysm,1,Uncommon
+rare,RD-130,Severe Post-Viral Polymyositis after COVID-19 in Childhood: A Case Report and Literature Review,Post-COVID Polymyositis,0,
+rare,RD-131,Atraumatic hip fracture due to stiff person syndrome: Case report and literature review,Stiff Person Syndrome (SPS),0,
+rare,RD-132,A Comprehensive Case Report on Kienbock’s Disease: Diagnostic Hurdles and Surgical Outcomes With Proximal Row Carpectomy,Kienbock's disease (avascular necrosis of the lunate),0,
+rare,RD-133,An Unusual Presentation of Intramuscular Cysticercosis in a Vegetarian Patient: A Case Report,Intramuscular cysticercosis,1,Unusual
+rare,RD-134,A rare adult presentation of chronic recurrent multifocal osteomyelitis (CRMO) in 38-year female with exclusive spinal involvement,Chronic recurrent multifocal osteomyelitis (CRMO),0,
+rare,RD-135,Early-onset renal dysfunction in Jeune syndrome: A case report with atypical presentation,Jeune Syndrome,1,atypical
+rare,RD-136,Case Report of Concomitant Diagnosis of Locally Advanced Intrahepatic Cholangiocarcinoma and Solitary Plasmacytoma of T11 Vertebra: Impact on Diagnostic and Clinical Management,1. Locally advanced intrahepatic cholangiocarcinoma. 2. Solitary bone plasmacytoma of T11 vertebra,0,
+rare,RD-137,Osteochondroma versus Chondrosarcoma a Diagnostic Dilemma – a Case Report,Benign osteochondroma,0,
+rare,RD-138,Malignant epithelioid angiomyolipoma of the submandibular gland: A case report,Malignant perivascular epithelioid cell tumor (PEComa),0,
+rare,RD-139,Rare but characteristic MRI Shoulder findings of chlamydia trachomatis-associated reactive arthritis,Chlamydia trachomatis-associated reactive arthritis (ReA),0,
+rare,RD-140,Unraveling a Case of Uncommon Shoulder Septic Arthritis Attributed to Burkholderia pseudomallei: Investigating a Mysterious Organism,Burkholderia pseudomallei-induced shoulder septic arthritis (melioidosis),1,Uncommon
+rare,RD-141,Docetaxel induced myositis in the treatment of uterine Leiomyosarcoma: A case report and review of literature,Acute Docetaxel-Induced Myositis,0,
+rare,RD-142,Fibrillin-1 Gene Variant p.Gly1754Ser Associated With Weill-Marchesani Syndrome Type 2: A Case Report,Weill-Marchesani Syndrome Type 2 (WMS Type 2),0,
+rare,RD-143,Cervical Spinal Epidural Hematoma After Spinal Anesthesia for Cesarean Section in the Parturient Using Long-Term Low Dose Aspirin,Cervical spinal epidural hematoma (C3-T1),0,
+rare,RD-144,Black tendon—identifying a rare autosomal recessive disorder: Intraoperative diagnosis of alkaptonuria: A case report,Alkaptonuria presenting with bilateral spontaneous Achilles tendon ruptures,0,
+rare,RD-145,Rare case of thigh lipoblastoma in an infant: A case report,Lipoblastoma,0,
+rare,RD-146,Recurrent Post-viral Rhabdomyolysis: A Case Report,Recurrent post-viral rhabdomyolysis likely associated with variants in the SYNE2 gene,0,
+rare,RD-147,CT and MR imaging of a huge retroperitoneal synovial sarcoma: A case report,"Retroperitoneal synovial sarcoma, grade II",0,
+rare,RD-148,Atypical presentation of anti-small ubiquitin-like modifier 1 and melanoma differentiation-associated gene 5 antibody positive dermatomyositis presenting with significant inflammatory myopathy on biopsy and normal creatine kinase levels: A case report,Dermatomyositis,1,Atypical
+rare,RD-149,Segregation of the COL6A2 Variant (c.1817-3C>G) in a Consanguineous Saudi Family with Bethlem Myopathy,"Bethlem Myopathy (COL6A2 splice site variant c.1817-3C>G, autosomal recessive)",0,
+rare,RD-150,A Rare Case of Extraosseous Ewing’s Sarcoma/Primitive Neuroectodermal Tumor in Female,Extraosseous Ewing's Sarcoma/Primitive Neuroectodermal Tumor (EES/PNET),0,
+rare,RD-151,Identifying the unlikely suspect: A massive patellar metastasis from esophageal squamous cell carcinoma—A case report,Metastatic patellar lesion secondary to esophageal squamous cell carcinoma (ESCC),0,
+rare,RD-152,Dedifferentiated parosteal osteosarcoma with a novel low-grade leiomyosarcomatous and high-grade conventional osteosarcomatous differentiation: Case report and review of literature,Dedifferentiated parosteal osteosarcoma,0,
+rare,RD-153,Distal femur osteosarcoma in a seven-year-old: a case report on acute symptom presentation,Distal femur osteosarcoma,0,
+rare,RD-154,Enteropathic SAPHO Syndrome in Ulcerative Colitis Responsive to Bisphosphonates,SAPHO syndrome,0,
+rare,RD-155,Venolymphatic malformation (VLM) manifestation in the knee: An uncommon encounter,Venolymphatic malformation (VLM) of the right knee,1,uncommon
+rare,RD-156,A rare case of solitary intraosseous neurofibroma of the mandible with radiological insights,Solitary intraosseous neurofibroma of the mandible,0,
+rare,RD-157,A rare localization of Ewing's Sarcoma in the coracoid process: A case report and literature review on scapular Ewing's sarcomas,Ewing’s Sarcoma of the coracoid process with metastases,1,rare localization
+rare,RD-158,Intraperitoneal pelvic leiomyoma with atypical location in an old man: The role for MRI in the differential diagnosis,Primary intraperitoneal pelvic fibro-leiomyoma,1,atypical
+rare,RD-159,Rare malignant primary spinal chondrosarcoma: A case report,Chondrosarcoma grade I,0,
+rare,RD-160,Temporomandibular joint effusion: Diagnostic and therapeutic approaches: A case report,TMJ effusion secondary to anterior disc displacement without reduction (DDWoR) and osteoarthrosis,0,
+rare,RD-161,Statin-Induced Necrotizing Autoimmune Myopathy: Diagnosis and Treatment Approach,Statin-Induced Necrotizing Autoimmune Myopathy (SINAM),0,
+rare,RD-162,Unravelling the Silence: A Case Report on the Late Diagnosis of Language-Predominant Frontotemporal Dementia in a Rural Tertiary Hospital,Language-Predominant Frontotemporal Dementia,0,
+rare,RD-163,A 13-Year-Old Girl Affected by Melanocytic Tumors of the Central Nervous System—The Case,Atypical neurocutaneous melanocytosis with malignant melanoma transformation,0,
+rare,RD-164,Anti-N-Methyl-D-Aspartate (NMDA) Receptor Encephalitis Secondary to an Ovarian Dermoid Cyst,Anti-NMDAR encephalitis secondary to an ovarian dermoid cyst,0,
+rare,RD-165,COL4A1 Gene Mutation Masquerading as Cerebral Palsy: Report of a Rare Case,COL4A1-related disorder,1,Masquerading
+rare,RD-166,Case report on an extremely rare type of ependymoma arising from the thigh,Extra-neural grade III ependymoma of the right thigh,0,
+rare,RD-167,Analysis of a case report of meningitis caused by Listeria monocytogenes,Listeria monocytogenes meningitis,0,
+rare,RD-168,A nonsecreting suprasellar ectopic pituitary adenoma: A case report,Nonsecreting suprasellar ectopic pituitary adenoma,0,
+rare,RD-169,Paraneoplastic Motor Neuron Disease in a Patient With Sigmoid Colon Adenocarcinoma: A Case Report,Paraneoplastic motor neuron disease,0,
+rare,RD-170,"A High-Grade Glioma, Not Elsewhere Classified in an Older Adult with Discordant Genetic and Epigenetic Analyses","High-Grade Glioma, Not Elsewhere Classified (HGG NEC)",0,
+rare,RD-171,Obstructive hydrocephalus due to choroid plexus carcinoma of third ventricle in pediatric: A rare case report,Choroid plexus carcinoma of the third ventricle (WHO grade III) causing obstructive hydrocephalus,0,
+rare,RD-172,Spinal schwannoma: Limitations of CT imaging,D6-D7 intradural extramedullary spinal schwannoma,0,
+rare,RD-173,Prenatal diagnosis of the rarest conjoint twin “diprosopus tetrophthalmus” during anomaly scan: A case report,"Diprosopus tetrophthalmus with acrania, spinal bifida, and bilateral club foot",0,
+rare,RD-174,Spectrum of cryptococcal manifestations in a young male with human immunodeficiency virus,Cryptococcal meningitis with cryptococcal pneumonia,0,
+rare,RD-175,An extremely rare case of presacral ganglioneuroma in a young male with lower back pain: First case report from Iraq,Presacral ganglioneuroma,1,First case
+rare,RD-176,Post-Dengue Parsonage-Turner Syndrome: A Case Report,Post-Dengue Parsonage-Turner Syndrome (PTS),0,
+rare,RD-177,Movement disorders in dengue encephalitis: a case report and literature review,Dengue encephalitis with mixed movement disorders,0,
+rare,RD-178,Gestational choriocarcinoma presenting with hemorrhagic venous infarct and multiple lung metastases: A case report,Gestational choriocarcinoma with multiple lung metastases and cerebral venous thrombosis,0,
+rare,RD-179,Challenging Diagnosis of a Patient with Two Novel Variants in the SYNE1 Gene,SYNE1-associated autosomal recessive spinocerebellar ataxia (SCAR8),0,
+rare,RD-180,Low-dose fenfluramine as an effective treatment option for ‘atypical’ Dravet syndrome,Atypical Dravet Syndrome (DS),1,atypical
+rare,RD-181,Case report: An autopsy report of patient with metastatic brain tumor and carcinomatous meningitis mimicking paraneoplastic neurological syndrome,Metastatic brain tumors and carcinomatous meningitis secondary to lung large cell carcinoma,1,mimicking
+rare,RD-182,Complications of Long COVID: Unraveling a Case of Very-Late-Onset Myasthenia Gravis,Very-late-onset myasthenia gravis induced by post-COVID-19 condition,0,
+rare,RD-183,Uncommon occipital ganglioglioma in a child: The critical role of MRI in diagnosis and management,Grade I temporo-occipital ganglioglioma,1,Uncommon
+rare,RD-184,Acute necrotizing encephalopathy in an infant: A case report,Acute necrotizing encephalopathy (ANE),0,
+rare,RD-185,Marchiafava-Bignami disease with typical imaging findings: A case report,Acute and severe Marchiafava-Bignami Disease (Type A),0,
+rare,RD-186,Adult-Onset Neuronal Ceroid Lipofuscinosis: CLN5 Variant Presenting as Focal Dystonia,Adult-Onset Neuronal Ceroid Lipofuscinosis (NCL) due to a homozygous CLN5 variant,1,Presenting as
+rare,RD-187,Stroke in the young: infective endocarditis due to mitral valve prolapse leading to acute ischemic stroke and subsequent hemorrhagic transformation,Infective endocarditis due to mitral valve prolapse leading to acute ischemic stroke,0,
+rare,RD-188,Cerebral adrenoleukodystrophy presenting as status epilepticus: Unveiling the neurological maze,Cerebral Adrenoleukodystrophy (X-linked),1,presenting as
+rare,RD-189,Isolated Abducens Nerve Palsy Associated With Chikungunya: A Report of a Rare Case,Isolated Abducens Nerve Palsy secondary to Chikungunya Infection,0,
+rare,RD-190,Imaging findings of right-sided trigone intraventricular meningioma: A case report,Right-sided trigone intraventricular meningioma,0,
+rare,RD-191,Reversible cerebral vasoconstriction syndrome secondary to chronic cocaine abuse: Case report,Reversible cerebral vasoconstriction syndrome (RCVS) secondary to chronic cocaine use,0,
+rare,RD-192,Unmasking herpes encephalitis masquerading as acute psychosis via neuroimaging,Herpes Simplex Encephalitis,1,masquerading
+rare,RD-193,Neuro-Behçet leading to coma: A case report,Parenchymal neuro-Behçet's disease (definite form),0,
+rare,RD-194,"DNAJC12 Deficiency, an Emerging Condition Picked Up by Newborn Screening: A Case Illustration and a Novel Variant Identified",DNAJC12 Deficiency,0,
+rare,RD-195,"A Chromosomal Microarray Detects Microdeletion at Chromosome Locus 11p14.3-p12 Leading to Wilms Tumor, Aniridia, Genitourinary Anomalies, and Mental Retardation (WAGR) Syndrome","WAGR syndrome (Wilms tumor, Aniridia, Genitourinary anomalies, and Retardation syndrome)",0,
+rare,RD-196,Invasive Aspergillosis with Cavernous Sinus Thrombosis Following High-Dose Corticosteroid Therapy: A Challenging Case of Rhino-Orbital-Cerebral Mycosis,Invasive Rhino-Orbital-Cerebral Aspergillosis with Cavernous Sinus Thrombosis (CST),0,
+rare,RD-197,Prenatal ultrasound assisted diagnosis of de-novo terminal 7q deletion syndrome: A case report with literature review,Terminal 7q Deletion Syndrome,0,
+rare,RD-198,Sacral spinal canal lipoma induced tethered lower cord syndrome: A case report,Tethered cord syndrome induced by sacral spinal canal lipoma,0,
+rare,RD-199,MRI diagnosis of a juvenile leukoencephalopathy with vanishing white matter: A rare case report from Morocco and literature review,Leukoencephalopathy with Vanishing White Matter (VWM),0,
+rare,RD-200,Concomitant diagnosis of Trypanosoma cruzi and HIV in a patient with neurologic manifestations: A case report,Reactivation of chronic Chagas disease with meningoencephalitis and untreated HIV/AIDS,0,
+rare,RD-201,Diagnosis of acute Q fever using targeted next‑generation sequencing: A case report,Acute Q fever caused by *Coxiella burnetii*,0,
+rare,RD-202,Dysphagia due to Lyme Disease: A Case Report,Lyme neuroborreliosis,0,
+rare,RD-203,Tuberous Sclerosis Complex Presenting as Periungual Fibromas: A Rare Case Report and Literature Review,Tuberous Sclerosis Complex (TSC),1,Presenting as
+rare,RD-204,Case Report: Diffuse cerebral lymphomatosis with superimposed multifocal primary CNS lymphoma,Diffuse cerebral lymphomatosis with superimposed primary CNS lymphoma,0,
+rare,RD-205,Novel pathogenic ATM mutation with ataxia-telangiectasia in a Chinese family,Ataxia-Telangiectasia (A-T),0,
+rare,RD-206,Acrania with exencephaly and spinal Myeloschisis in a young pregnant woman from Rural Nepal: A curious case report,Acrania with exencephaly and spinal myeloschisis,0,
+rare,RD-207,Chronic vomiting revealing Joubert syndrome: A case report,Joubert Syndrome (pure form),0,
+rare,RD-208,Creutzfeldt–Jakob disease: A case report,Sporadic Creutzfeldt–Jakob Disease (sCJD),0,
+rare,RD-209,Diagnostic Complexity and Long-Term Management of Gastrointestinal Stromal Tumor Mimicking Ovarian Origin: A Case Report,Gastrointestinal Stromal Tumor (GIST),1,Mimicking
+rare,RD-210,Severe Liver Damage in an Obese Patient: Onset of Celiac Disease or Overlap Syndrome?,Seronegative Autoimmune Hepatitis with Cirrhotic Evolution associated with Celiac Disease (CeD) and Obesity,0,
+rare,RD-211,Silent but Significant: A Case Report of Appendiceal Mucocele,Benign appendiceal mucocele,0,
+rare,RD-212,Primary hepatic leiomyosarcoma with adrenal and hepatic metastasis: Case report and literature review,Primary hepatic leiomyosarcoma with hepatic and adrenal metastases,0,
+rare,RD-213,First reported case of primary small cell cancer of the pancreas with positive TTF-1 tumor marker,Primary small cell carcinoma of the pancreas (SCCP),1,First reported
+rare,RD-214,"Infantile Fructose-1,6-Bisphosphatase Deficiency Masquerading as Mitochondriopathy","Fructose-1,6-Bisphosphatase Deficiency (FBP1 deficiency)",1,Masquerading
+rare,RD-215,Abdominal pain and distension in a 4-years-old child revealing an hepatoblastoma,Hepatoblastoma with metastatic pulmonary involvement,0,
+rare,RD-216,Yolk sac tumor of the liver in an infant: A case report,Primary yolk sac tumor (YST) of the liver,0,
+rare,RD-217,Adenocarcinoma of the appendix presenting as chronic small bowel obstruction: A case report,Moderately differentiated adenocarcinoma of the appendix,1,presenting as
+rare,RD-218,Usefulness of the Leipzig Score in the Diagnosis of Wilson’s Disease - A Diagnostically Challenging Case Report,Wilson's Disease (WD),0,
+rare,RD-219,Delayed diagnosis and treatment of achalasia: a case report,Achalasia,0,
+rare,RD-220,Pancreatic Metastases of Esophageal Squamous Cell Carcinoma: A Case Report and Review of the Literature,Metachronous pancreatic metastasis of esophageal squamous cell carcinoma,0,
+rare,RD-221,Multifocal Infarction Along the Alimentary Canal in the Context of Ostensible Salmonellosis: A Case Report,Acute mesenteric ischemia due to mesenteric venous thrombosis compounded by a hypercoagulable state from metastatic neuroendocrine tumor and Salmonella-associated inflammation,0,
+rare,RD-222,Revealing an Exceptional Case of Budd-Chiari Syndrome,Secondary Budd-Chiari Syndrome (BCS) caused by a hepatic hydatid cyst,1,Exceptional
+rare,RD-223,The Unexpected Detection of Esophageal Varices Caused by Liver Cirrhosis in a 47-Year-Old Man Treated with a Growth Hormone in Childhood,Metabolic dysfunction-associated steatotic liver disease (MASLD) with cirrhosis,1,Unexpected
+rare,RD-224,Ascites as a Rare Manifestation of Malignant Peritoneal Mesothelioma: A Case Report,Malignant peritoneal mesothelioma (epithelioid subtype),1,Rare Manifestation
+rare,RD-225,Case report: Lichenoid esophagitis revealing an HIV infection,HIV infection (category C3) with lichenoid esophagitis,0,
+rare,RD-226,Echogenic bowel on the second-trimester ultrasound as an indicator of jejunal atresia: a case report,Jejunal Atresia,0,
+rare,RD-227,Complicated diverticulitis: Diagnostic precision and surgical solutions in a patient with chronic kidney disease,Complicated sigmoid diverticulitis with perforation and postoperative anastomotic leakage,0,
+rare,RD-228,An Unusual Cause of Pancreatitis: Eclampsia,Eclampsia-induced acute pancreatitis,1,Unusual
+rare,RD-229,"Rare triad of anomalous biliary anatomy (pancreaticobiliary maljunction), choledochal cyst and cholangiocarcinoma in a 45-year-old white male: A case report",Pancreaticobiliary maljunction with Type 1A choledochal cyst and extrahepatic cholangiocarcinoma,0,
+rare,RD-230,Eosinophilic Duodenitis Presenting As Severe Iron Deficiency Anemia: A Rare Presentation,Eosinophilic Duodenitis (EOD) causing Iron Deficiency Anemia (IDA),1,Presenting As
+rare,RD-231,A case of choledochal cyst type IV,Type IVA Choledochal Cyst,0,
+rare,RD-232,Adult-onset pancreatic neuroblastoma: A case report with a literature review,Adult-onset pancreatic neuroblastoma,0,
+rare,RD-233,Partial agenesis of the dorsal pancreas with features of chronic pancreatitis: A case report,Partial agenesis of the dorsal pancreas with features of chronic pancreatitis,0,
+rare,RD-234,Hepatic epithelioid Hemangioendothelioma presenting synchronously with hepatocellular carcinoma-a case report,Synchronous hepatocellular carcinoma (HCC) and hepatic epithelioid hemangioendothelioma (HEHE),0,
+rare,RD-235,Imaging findings of primary hepatic leiomyosarcoma: a case report and literature review,Primary hepatic leiomyosarcoma (PHLS),0,
+rare,RD-236,Mesenteric desmoid tumor in its cystic form: Case report of a very rare variant,Desmoid tumors (deep fibromatosis) with cystic and keloidal patterns,1,rare variant
+rare,RD-237,Isochromosome Mosaic Turner Syndrome With Concomitant Hypopituitarism and Multiple Meningiomas,Isochromosome Mosaic Turner Syndrome (IMTS) with Hypogonadotropic Hypogonadism and Multiple Meningiomas,0,
+rare,RD-238,Unilateral adrenal Castleman's disease: A case report,Unicentric hyaline vascular type Castleman disease,0,
+rare,RD-239,Acute Quadriparesis: A Rare Presenting Manifestation of an Adrenal Tumor,Acute quadriparesis due to severe hypokalemia caused by primary hyperaldosteronism (left adrenal tumor),0,
+rare,RD-240,A Long Way to Find a Small Tumor: The Hunt for an Insulinoma,Benign insulinoma,0,
+rare,RD-241,Leukemic occult infiltrative optic neuropathy presenting as optic neuritis: a case report,Isolated ocular relapse of leukemia with progression to leukemic infiltrative optic neuropathy,1,presenting as
+rare,RD-242,Optic Nerve Glioblastoma with Optic Chiasm Involvement: A Case Report and a Brief Literature Review,"Optic nerve glioblastoma, IDH-wildtype, WHO Grade 4",0,
+rare,RD-243,Case report of central serous chorioretinopathy with intraretinal fluid and normal fundus fluorescein and indocyanine green angiography,Chronic central serous chorioretinopathy (CSCR),0,
+rare,RD-244,Thymoma-Related Chest Pain and Dyspnea in a Middle-Aged Caucasian Female With Myasthenia Gravis and Good's Syndrome: A Case Report,Thymoma associated with myasthenia gravis and Good's syndrome,0,
+rare,RD-245,Diaphragmatic Castleman's disease: A rare lymphoproliferative disorder: Clinical and radiological perspectives,"Unicentric Castleman Disease (UCD), vascular hyaline type",0,
+rare,RD-246,A complex case of disseminated histoplasmosis triggering hemophagocytic lymphohistiocytosis in a patient with lupus,Disseminated histoplasmosis with secondary hemophagocytic lymphohistiocytosis (HLH),0,
+rare,RD-247,Focal necrotizing Histoplasma capsulatum cervical lymphadenitis without evidence of disseminated disease in an immunocompetent patient,Focal necrotizing Histoplasma capsulatum cervical lymphadenitis without evidence of disseminated disease,0,
+rare,RD-248,Case report: A novel JAK3 homozygous variant in a patient with severe combined immunodeficiency and persistent COVID-19,T-B+NK- Severe Combined Immunodeficiency (SCID) caused by a novel JAK3 homozygous missense variant (c.1202T>C; p.Leu401Pro),0,
+rare,RD-249,Tubulocystic renal cell carcinoma: A case report of rare tumor,Tubulocystic renal cell carcinoma (RCC),0,
+rare,RD-250,An Unusual Presentation of Failure to Thrive in a Toddler: Bartter Syndrome,Classic Bartter Syndrome Type III,1,Unusual
+rare,RD-251,"A Rare Case of Collecting Duct Carcinoma: A Comprehensive Analysis Using Ultrasound, Computed Tomography, and Histopathological Examination",Collecting duct renal cell carcinoma (cdRCC),0,
+rare,RD-252,Anti-GBM Nephritis in an 11-Year-Old Female Child: A Rare Case Report,Advanced anti-glomerular basement membrane (anti-GBM) nephritis with chronic kidney disease stage 5 (CKD5) and associated hypertension-induced posterior reversible encephalopathy syndrome (PRES),0,
+rare,RD-253,Adult nephroblastoma or Wilms' tumor: A rare entity - Case report,Adult nephroblastoma (Wilms' tumor),0,
+rare,RD-254,Case report: Nephrotic syndrome and portal hypertensive ascites after allogeneic hematopoietic stem cell transplantation: a rare manifestation of chronic graft-versus-host disease,"Chronic graft-versus-host disease (GVHD) with nephrotic syndrome (membranous nephropathy), renal thrombotic microangiopathy, and non-cirrhotic portal hypertensive ascites",1,rare manifestation
+rare,RD-255,Epispadic accessory urethra in an 8-month-old female with urethral duplication: a case report,Female urethral duplication with prepubic accessory urethra,0,
+rare,RD-256,A Paradigm Shift in Renal Cell Carcinoma: Recognizing Hypoglycaemia as a Significant Paraneoplastic Syndrome,Non-islet cell tumor hypoglycaemia (NICTH) secondary to renal cell carcinoma (RCC),0,
+rare,RD-257,Case report on ureteral amyloidosis that was incidentally diagnosed in a patient with malignant lymphoma,Localized ureteral amyloidosis,0,
+rare,RD-258,Refractory hypokalemia and metabolic acidosis induced by undifferentiated connective tissue disease secondary to immune checkpoint inhibitors: a case report and literature review,Undifferentiated connective tissue disease (UCTD) with secondary type I RTA induced by camrelizumab,0,
+rare,RD-259,Renal Cell Carcinoma Presenting As Isolated Malignant Pleural Effusion: A Case Report,Stage IV renal cell carcinoma (clear cell type),1,Presenting As
+rare,RD-260,Renal PEComa in a young male: A case report and insights from the literature,Malignant Renal PEComa,0,
+rare,RD-261,"Bacillus megaterium infection presenting as pulmonary alveolar proteinosis, a case report",Pulmonary Alveolar Proteinosis (PAP) secondary to Bacillus megaterium infection,1,presenting as
+rare,RD-262,First documented case of ichthyosis prematurity syndrome in Iraq: A case report with literature review,Ichthyosis Prematurity Syndrome (IPS),0,
+rare,RD-263,A Rare Case of Cystic Fibrosis Transmembrane Conductance Regulator (CFTR) Gene Mutation on Exon 8 in a Patient Presenting With Recurrent Infections and Failure to Thrive,Cystic Fibrosis (CF) due to c.1029del (p.Cys343Ter) mutation on Exon 8 of the CFTR gene,0,
+rare,RD-264,Autoimmune pulmonary alveolar proteinosis presenting as localized multifocal GGOs: A case report,Autoimmune Pulmonary Alveolar Proteinosis (PAP),1,presenting as
+rare,RD-265,Unusual location of metastatic lymph nodes of hepatocellular carcinoma in the mediastinum: Case report,Hepatocellular carcinoma (BCLC stage C) with mediastinal lymph node metastases,1,Unusual
+rare,RD-266,Eosinophilic Pneumonia Triggered by Toxocara canis in a Patient with Primary Ciliary Dyskinesia: A Clinical Case Report,Eosinophilic pneumonia caused by Toxocara canis (Löffler’s syndrome) in a patient with Kartagener syndrome,0,
+rare,RD-267,A case report of severe pneumonia caused by Aeromonas dhakensis infection complicated with severe atrial septal defect,"Severe pneumonia caused by Aeromonas dhakensis infection with complications of septic shock, ARDS, pre-existing severe atrial septal defect, and pulmonary hypertension",0,
+rare,RD-268,A Rare Case of Solitary Endobronchial Plasmacytoma Presented With Complete Airway Obstruction: A Case Report,Solitary endobronchial plasmacytoma,0,
+rare,RD-269,Rare cancer with primary pleural epithelioid hemangioendothelioma diagnosed by thoracoscopic biopsy achieving disease control after 16 months: case report and literature review,Pleural epithelioid hemangioendothelioma (pEHE) with SIADH,0,
+rare,RD-270,Classic biphasic pulmonary blastoma with endobronchial invasion in a 16-year-old male: A rare case report,Classic biphasic pulmonary blastoma (CBPB),0,
+rare,RD-271,Interstitial lung disease in a patient with anti-eIF2B antibodies-positive systemic sclerosis: A case report and literature review,ILD associated with anti-eIF2B antibodies-positive systemic sclerosis,0,
+rare,RD-272,Pleural Marginal Zone Lymphoma Masquerading as Metastatic Adenocarcinoma of the Lung,Pleural marginal zone lymphoma (PMZL) and poorly differentiated primary lung adenocarcinoma,1,Masquerading
+rare,RD-273,Testicular seminoma presenting as an acute strangulated hernia: An intraoperative diagnosis,Testicular seminoma (stage pT2),1,presenting as
+rare,RD-274,Aberrant oviduct pathway following vacuum aspiration: A case report and literature review,Intrauterine fallopian tube incarceration with Asherman syndrome and bilateral tubal pathology secondary to uterine perforation after vacuum aspiration,0,
+rare,RD-275,Diffuse B-cell lymphoma of the testis presenting as epididymo-orchitis,Diffuse large B-cell lymphoma of the testis,1,presenting as
+rare,RD-276,A rare case of prostatic malakoplakia with multidrug-resistant Escherichia coli: a case report,Prostatic malakoplakia with multidrug-resistant Escherichia coli sepsis,0,
+rare,RD-277,Pure yolk sac ovarian tumor in a young female—Case report with brief review of literature,"Pure yolk sac ovarian tumor (YST), stage Ia",0,
+rare,RD-278,Cryptococcoid Sweet syndrome: a case report,Cryptococcoid Sweet syndrome (cSS),0,
+rare,RD-279,Metastatic melanoma: an unexpected cause of acute liver failure,Acute liver failure secondary to metastatic melanoma,1,unexpected
+rare,RD-280,A Rare Case of Vulval Leiomyoma,Vulval Leiomyoma,0,
+rare,RD-281,Point-Of-Care Ultrasound to Diagnose Molar Pregnancy in the Emergency Department: A Case Report and Topic Review,Complete molar pregnancy,0,
+rare,RD-282,An Odd Presentation of Dysphagia Due to Pericardial Effusion,Pericardial effusion causing dysphagia and subsequent cardiac tamponade,0,
+rare,RD-283,Case Report: Multimodality imaging of a bronchogenic cyst in the interatrial septum,Bronchogenic cyst in the interatrial septum,0,
+rare,RD-284,Acute Heart Failure in a Young Patient Treated in ICU—Diagnostic Pitfalls,Myocarditis with cardiogenic shock secondary to HHV-6 and Chlamydia pneumoniae,0,
+rare,RD-285,Rheumatic Fever Unveiled in a 13-Year-Old Misdiagnosed With Appendicitis,Acute rheumatic fever with cardiac complications,0,
+rare,RD-286,Untreated ALCAPA diagnosed in gestational ultrasonography,ALCAPA (Anomalous Left Coronary Artery from the Pulmonary Artery),0,
+rare,RD-287,Papillary Muscle Rupture in the Setting of Streptococcus lutetiensis Endocarditis,Papillary muscle rupture with acute severe mitral regurgitation secondary to *Streptococcus lutetiensis* infective endocarditis,0,
+rare,RD-288,Asymptomatic pulmonary cusps aneurysm in newborn,Congenital pulmonary sinus aneurysm,0,
+rare,RD-289,Mycetoma Leading to Effusive Constrictive Pericarditis in an Immunocompetent Individual: A Rare Encounter,Effusive constrictive pericarditis due to *Nocardia beijingensis*,0,
+nonrare,NR-001,Unusual presentation of a splenic infarction,Hemorrhagic splenic infarction,1,Unusual
+nonrare,NR-002,Cardiac and mediastinum involvement in Burkholderia thailandensis infection: A case report and literature review,Burkholderia thailandensis infection (melioidosis) with cardiac and mediastinal involvement,0,
+nonrare,NR-003,Acute primary mesenteric venous thrombosis: A case report and literature review,Acute primary mesenteric venous thrombosis (MVT),0,
+nonrare,NR-004,Absence of Right Coronary Ostium with Single Coronary Artery: A Rare Anomaly,Single Coronary Artery (SCA) - Lipton-Yamanaka LI subtype,0,
+nonrare,NR-005,Cardiac Arrest Due to Perioperative Anaphylactic Shock Induced by Re-Exposure to Propofol: A Case Report,Propofol-induced perioperative anaphylactic shock,0,
+nonrare,NR-006,First Case Report of Mycotic Abdominal Aortic Aneurysm Caused by Campylobacter fetus in Serbia,Mycotic abdominal aortic aneurysm (AAA) caused by Campylobacter fetus,1,First Case
+nonrare,NR-007,"Think Vibrio, Think Rare: Non-O1-Non-O139- Vibrio cholerae Bacteremia in Advanced Lung Cancer—A Case Report",Non-O1/non-O139 Vibrio cholerae bacteremia,0,
+nonrare,NR-008,Pseudoaneurysm Formation in the Superior Gluteal Artery Following Short Femoral Nail Placement in an Intertrochanteric Femur Fracture: A Case Report,Pseudoaneurysm of the superior gluteal artery,0,
+nonrare,NR-009,"Carotid body tumor imaging: MRI, ultrasound, and elastography with surgical management","Carotid Body Tumor (Paraganglioma), Shamblin type II",0,
+nonrare,NR-010,Transposition of the inferior vena cava with hemiazygos continuation: A rare case report,Congenital left-sided IVC with hemiazygos continuation,0,
+nonrare,NR-011,Mycobacterium bovis: An unusual cause of aortic graft infection,Aortic graft infection due to Mycobacterium bovis,1,unusual
+nonrare,NR-012,Sudden abdominal pain in a patient with pneumonia reveals spontaneous splenic rupture in normal sized spleen,Spontaneous splenic rupture secondary to splenic hamartoma,0,
+nonrare,NR-013,Intraperitoneal chronic expanding hematoma mimicking an ovarian tumor: A case report,Intraperitoneal chronic expanding hematoma,1,mimicking
+nonrare,NR-014,Challenging diagnosis of primary hepatic epithelioid hemangioendothelioma in a patient with familial Mediterranean fever and hypothyroidism: A rare case report,Hepatic epithelioid hemangioendothelioma (HEHE),0,
+nonrare,NR-015,Hemolytic Disease of the Fetus and Newborn Caused by Maternal Alloanti-Fy(a),Hemolytic disease of the fetus and newborn (HDFN) caused by anti-Fya antibodies,0,
+nonrare,NR-016,A common femoral vein aneurysm diagnostic challenge: a case report and review of the literature,Left common femoral vein saccular aneurysm,0,
+nonrare,NR-017,Biermer’s disease unveiled: Bilateral macular hemorrhage as a rare manifestation—A case report,Biermer’s disease (pernicious anemia) with secondary megaloblastic anemia and bilateral macular hemorrhages,1,rare manifestation
+nonrare,NR-018,External Carotid Artery Entrapment by the Hyoid Bone Associated with an Atherosclerotic Stenosis of the Internal Carotid Artery,Symptomatic right ICA atherosclerotic stenosis (80%) and right ECA entrapment due to elongated GHHB,0,
+nonrare,NR-019,Febuxostat-induced agranulocytosis in a pediatric hematopoietic stem cell transplant recipient: Case Report and literature review,Febuxostat-induced agranulocytosis,0,
+nonrare,NR-020,Massive Fetomaternal Hemorrhage Caused by an Intraplacental Choriocarcinoma: Case Report and Review of the Literature,Intraplacental choriocarcinoma (IC) with associated massive fetomaternal hemorrhage (FMH),0,
+nonrare,NR-021,Three main portal veins: A very rare case of portal vein anomaly,1. Congenital portal vein anomaly (three main portal veins). 2. Chronic incomplete gastric volvulus,0,
+nonrare,NR-022,One artery to rule them all: A case of single coronary artery arising from the right sinus of Valsalva,Lipton Type RII-A single coronary artery anomaly,0,
+nonrare,NR-023,Ultrasound findings of ovarian intravenous leiomyomatosis: a case report,Intravenous Leiomyomatosis (IVL) involving the uterine wall and left ovarian vein,0,
+nonrare,NR-024,Optical coherence tomography-guided approach in diagnosing and managing spontaneously recanalized coronary thrombus,Spontaneously recanalized coronary thrombus (SRCT),0,
+nonrare,NR-025,Complex upper gastrointestinal bleeding: A case of combined peptic ulcer disease and ruptured gastroduodenal artery aneurysm in a pediatric patient,Combined peptic ulcer disease and ruptured gastroduodenal artery aneurysm,0,
+nonrare,NR-026,A novel nonsense RPS26 mutation in a patient with Diamond–Blackfan anemia: a case report,Diamond–Blackfan anemia,0,
+nonrare,NR-027,Endometrial cancer detected unusually after an ankle fracture secondary to severe anemia in an obese woman with heavy menstrual bleeding: A case report,"Stage 1B, Grade 2 Endometrioid Adenocarcinoma of the Endometrium",0,
+nonrare,NR-028,"It all started with a sore throat: Polymicrobial septicaemia, cavitating lung lesions and severe thrombocytopenia",Lemierre's syndrome,0,
+nonrare,NR-029,"Troponin Test, Not Only a Number: An Unusual Case of False Positive",False-positive troponin I due to heterophile antibody interference,1,Unusual
+nonrare,NR-030,Multimodal approach in distinguishing and managing uterine arteriovenous malformation: A case report,Acquired uterine arteriovenous malformation (AVM),0,
+nonrare,NR-031,COVID-19-Associated Immune Thrombocytopenic Purpura in a Hemodialysis Patient,Refractory immune thrombocytopenic purpura (ITP) triggered by SARS-CoV-2 infection,0,
+nonrare,NR-032,Arteriovenous malformation associated with trophoblastic retention post-cesarean section: A case report and review,Acquired uterine arteriovenous malformation (AVM) associated with trophoblastic retention,0,
+nonrare,NR-033,Symptomatic Anemia Due to Cameron Lesions: A Case Report,Symptomatic anemia due to Cameron lesions,0,
+nonrare,NR-034,Intraperitoneal hemorrhage due to accessory spleen torsion: Case report,Intraperitoneal hemorrhage due to torsion of an accessory spleen,0,
+nonrare,NR-035,Stanford Type A Aortic Dissection Masquerading as Acute Ischemic Stroke: A Case Report,Stanford Type A Aortic Dissection,1,Masquerading
+nonrare,NR-036,Mycotic aortic aneurysm secondary to spondylodiscitis: A case report and review,Mycotic aortic aneurysm secondary to spondylodiscitis,0,
+nonrare,NR-037,Disseminated Gonococcal Infection Presenting as Isolated Septic Arthritis: A Case Report and Review of Literature,Disseminated Gonococcal Infection (DGI),1,Presenting as
+nonrare,NR-038,Arthroscopic Excision of a Solitary Intra-articular Osteochondroma Manifesting as a Loose Body: A Presentation of an Extremely Rare Medical Condition,Intra-articular osteochondroma,0,
+nonrare,NR-039,Synchronous retroperitoneal liposarcoma and gastric adenocarcinoma: A rare case report,Synchronous retroperitoneal liposarcoma and gastric adenocarcinoma,0,
+nonrare,NR-040,Isolated proximal tibiofibular dislocation: Don't miss it,Isolated anterolateral proximal tibiofibular joint dislocation,0,
+nonrare,NR-041,Extensive Emphysematous Osteomyelitis Attributed to Escherichia coli Infection: Radiological Insights and Detailed Case Report of a Rare Entity,Extensive spinal emphysematous osteomyelitis caused by Escherichia coli,0,
+nonrare,NR-042,A rare case of extra-digital glomus tumor of the thigh,Extra-digital glomus tumor of the right thigh,0,
+nonrare,NR-043,Serratia Sacroiliitis Secondary to Intravenous Drug Use: A Case Report,Serratia marcescens-induced septic sacroiliitis,0,
+nonrare,NR-044,Carpal Boss: A Case Series of a Radiological Enigma in Dorsal Wrist Pathology,Carpal Boss,0,
+nonrare,NR-045,Brodie’s Abscess of the Humeral Paddle in a Child: A case Report,Brodie’s abscess of the humeral paddle,0,
+nonrare,NR-046,Synovial Hemangioma: An Overlooked Cause of Chronic Knee Pain in Children,Synovial hemangioma (cavernous type) of the left knee,0,
+nonrare,NR-047,Case Report: Medial Clavicle Physeal Injury Mimicking a Posterior Clavicular Dislocation in a Young Adult,Medial clavicular physeal separation,1,Mimicking
+nonrare,NR-048,Arthroscopic shoulder surgery for gouty long head of biceps tendinitis: a case report,Gouty long head of biceps tendinitis,0,
+nonrare,NR-049,Myositis ossificans circumscripta of the thigh: A pediatric case report,Myositis ossificans circumscripta,0,
+nonrare,NR-050,"Malignant STK11 adnexal tumor harboring a somatic mutation in a woman previously diagnosed with mesothelioma, a case report",STK11 adnexal tumor,0,
+nonrare,NR-051,Posterior Ring Apophyseal Fracture (PRAF) in a 13-Year-Old Adolescent Girl Treated With Unilateral Biportal Endoscopy: A Case Report,Posterior Ring Apophyseal Fracture (PRAF) associated with Lumbar Disc Herniation (LDH),0,
+nonrare,NR-052,Thyrotoxic Myopathy with Nonspecific Ophthalmopathy in a Two-Year-Old Child: Case Report and Literature Review,Thyrotoxic Myopathy and Graves’ Disease,0,
+nonrare,NR-053,Atypical presentation of long-standing hand neurofibroma: A case report,Solitary neurofibroma of the left hand,1,Atypical
+nonrare,NR-054,Primary intraosseous meningioma: a case of early symptomatic calvarial origin meningioma,"Primary Intraosseous Meningioma (PIOM), WHO Grade 1",0,
+nonrare,NR-055,Pseudotumor in total knee revision arthroplasty resembling heterotopic ossification: A case report,Pseudotumor,0,
+nonrare,NR-056,Subcutaneous anterior abdominal wall myositis ossificans,Subcutaneous anterior abdominal wall myositis ossificans,0,
+nonrare,NR-057,Perirectal angioleiomyoma preoperatively misdiagnosed as rectal cancer: a case report,Perirectal angioleiomyoma,0,
+nonrare,NR-058,Multifocal Epitheloid Hemangioma of the Bone – A Rare Entity,Multifocal Epithelioid Hemangioma of Bone,0,
+nonrare,NR-059,Trigger Finger: An Unusual Clue to Hashimoto’s Thyroiditis,Hashimoto's thyroiditis,1,Unusual
+nonrare,NR-060,Upper Extremity Pseudoparalysis: A Case Report of Bilateral Nursemaid’s Elbows,Bilateral radial head subluxation (RHS),0,
+nonrare,NR-061,Lithopedion – A rare complication of abdominal pregnancy: A case report,Lithopedion,1,rare complication
+nonrare,NR-062,Case report: A CLCN1 complex variant mutation in exon 15 in a mixed-breed dog with hereditary myotonia,Hereditary myotonia caused by CLCN1 gene mutation,0,
+nonrare,NR-063,Primary adenoid cystic carcinoma of the rib with metastases: A rare case report and literature review,Solid Grade III primary adenoid cystic carcinoma (ACC) of the right 4th rib,0,
+nonrare,NR-064,A Case of Cervical and Thoracic Epidural Abscess Presenting As Diabetic Ketoacidosis Amid Persistent Bacteremia and Alcohol Withdrawal,Spinal epidural abscess (SEA),1,Presenting As
+nonrare,NR-065,Bilateral C1/2 synovial cysts causing cervicogenic headache,Bilateral C1/2 synovial cysts causing cervicogenic headache,0,
+nonrare,NR-066,Tibial Insufficiency Fracture with Characteristics of an Atypical Fracture: A Rare Case and Literature Review,Atypical insufficiency fracture of the proximal right tibia,1,Atypical
+nonrare,NR-067,Tuberculous Spondylitis and Paravertebral Abscess Formation Following Vertebroplasty: A Case Report and Review of the Literature,Tuberculous spondylitis with paravertebral abscess formation,0,
+nonrare,NR-068,Hereditary exostosis: An unexpected malignant transformation in a pediatric patient,Malignant transformation of hereditary multiple exostoses (Chondrosarcoma),1,unexpected
+nonrare,NR-069,Knee Synovial Haemangioma: A Case Report and Imaging Perspective on Diagnosis,Intermediate-type synovial hemangioma of the right knee,0,
+nonrare,NR-070,Cavernous hemangioma of the rib mimicking malignant bone tumor: A case report,Cavernous hemangioma of the right 9th rib,1,mimicking
+nonrare,NR-071,Mycobacterial avium intracellulare (MAI) extensor tenosynovitis of wrist: An uncommon entity,Mycobacterium avium intracellulare (MAI) extensor tenosynovitis,1,uncommon
+nonrare,NR-072,Enchondroma Protuberans of the Hand: A Rare Cartilaginous Tumor,Enchondroma Protuberans (EP),0,
+nonrare,NR-073,Diagnostic Dilemma: Unusual Post-replacement Hip Pain Following Trauma Leading to Metallosis – A Case Report,Metallosis,1,Unusual
+nonrare,NR-074,Fibroadipose Vascular Anomaly [FAVA] – A Distinct Entity and Not Just a Malformation!,Fibroadipose vascular anomaly (FAVA),0,
+nonrare,NR-075,Tuberculous Tenosynovitis of the Wrist: A Rare Case Report,Tuberculous Tenosynovitis of the Wrist,0,
+nonrare,NR-076,Case report: A rare case of malignant solitary fibrous tumor within the joint cavity with review of the literature,Malignant solitary fibrous tumor (SFT) within the joint cavity of the left knee,0,
+nonrare,NR-077,A Rare Case of Peripheral Osteoma of the Alveolar Bone of the Maxilla in a 13-Year-Old Boy,Peripheral trabecular osteoma,0,
+nonrare,NR-078,Neisseria sicca Vertebral Osteomyelitis: A Case Report and Literature Review,Neisseria sicca vertebral osteomyelitis,0,
+nonrare,NR-079,Forearm mystery: rare flexor carpi radialis muscle cysticercosis,Muscle cysticercosis,0,
+nonrare,NR-080,Paraclostridium tenue Causing an Anaerobic Brain Abscess Identified by Whole-Metagenome Sequencing: A Case Report,Anaerobic brain abscess caused by *Paraclostridium tenue*,0,
+nonrare,NR-081,Isolated left foot drop post aortobifemoral bypass surgery: A case report,Lumbosacral plexopathy secondary to ischemic injury,0,
+nonrare,NR-082,Acute organic solvent toxic encephalopathy: A case report and literature review,Acute Organic Solvent Toxic Encephalopathy (AOSTE),0,
+nonrare,NR-083,Synchronized Brain and Pulmonary Lesions: A Diagnostic Challenge,Metastatic adenocarcinoma of the lung with cerebral metastases,0,
+nonrare,NR-084,Isolated choroid plexus infarction caused by multiple occlusive cerebrovascular lesions,Isolated right choroid plexus infarction,0,
+nonrare,NR-085,Bilateral Carotid-Cavernous Fistula Following Traumatic Fall: A Case Report,Bilateral traumatic carotid-cavernous fistulas (CCFs),0,
+nonrare,NR-086,Genetic Insights Into Early Pregnancy Loss: A Case Study of Trisomy 22 and an Enlarged Yolk Sac,Trisomy 22-associated missed abortion,0,
+nonrare,NR-087,Insight Into Uncommon Territory: Exploring Internuclear Ophthalmoplegia in Artery of Percheron Infarct,Artery of Percheron (AOP) infarction presenting with internuclear ophthalmoplegia (INO),1,Uncommon
+nonrare,NR-088,Dural arteriovenous fistula mimicking a stroke: A misdiagnosis of two months,Borden III dural arteriovenous fistula (dAVF),1,mimicking
+nonrare,NR-089,Cortical Laminar Necrosis as a Rare Complication of Streptococcus pneumoniae Meningitis: A Case Report,Cortical laminar necrosis (CLN) secondary to Streptococcus pneumoniae meningitis,1,Rare Complication
+nonrare,NR-090,The Rare Case Presentation of Adult-Onset Fulminant Subacute Sclerosing Panencephalitis in a 24-Year-Old Male,Adult-onset fulminant subacute sclerosing panencephalitis (SSPE),0,
+nonrare,NR-091,Lifestyle Effects on an Unusual Presentation of Syncope: A Case Report,"Recurrent syncope with multifactorial etiology including vagal-mediated sinus pauses, chronic marijuana use, and disrupted sleep patterns",1,Unusual
+nonrare,NR-092,Tumefactive dilated perivascular space with spontaneous regression,Tumefactive Dilated Perivascular Space (TPVS),0,
+nonrare,NR-093,"Malignant peripheral nerve sheath tumor mimicking carotid body tumor, a rare case report and review of literature",Malignant peripheral nerve sheath tumor (MPNST) with lung metastases,1,mimicking
+nonrare,NR-094,An Anterior Midline Skull Base Epidermoid Cyst Presenting With Spontaneous Intraparenchymal Rupture: A Case Report,Ruptured anterior midline skull base epidermoid cyst with subsequent chemical meningitis and MRSA wound infection,0,
+nonrare,NR-095,Metagenomic Next-Generation Sequencing Direct Diagnosis of Mixed Bacterial Meningitis in a Child: A Case Report,Mixed aerobic and anaerobic bacterial meningitis,0,
+nonrare,NR-096,A Rare Case of Capnocytophaga canimorsus Meningitis in an Immunocompetent Patient: A Successful Outcome with a Short Course of Antibiotics,Capnocytophaga canimorsus meningitis,0,
+nonrare,NR-097,Wernicke’s encephalopathy with pinpoint pupils and diplopia,Wernicke's encephalopathy,0,
+nonrare,NR-098,Tuberculous meningitis leading to stroke: a case report,"Tuberculous meningitis with secondary cerebral infarction and hemorrhagic transformation, complicated by vasculitis",0,
+nonrare,NR-099,A rare case of posterior reversible encephalopathy syndrome following posterior fossa ependymoma resection a surgical case report,Postoperative Posterior Reversible Encephalopathy Syndrome (PRES),0,
+nonrare,NR-100,Early-onset Fahr's disease with atypical presentation of hypoglycemia and headache and fatal outcome in a 16-year-old male: A case report,Early-onset Fahr's disease (Primary Familial Brain Calcification),1,atypical
+nonrare,NR-101,"Case report: Double mutations in a patient with early-onset Alzheimer’s disease in China, PSEN2 and IDE variants",Early-Onset Alzheimer’s Disease (EOAD),0,
+nonrare,NR-102,Atypical Sensory Loss Pattern in an Isolated Thalamic Stroke: A Case Report,Right thalamic infarct (acute ischemic stroke),1,Atypical
+nonrare,NR-103,"Abnormalities along the cortico-medullary junction on brain MRI caused by 1,2-dichloroethane-induced toxic encephalopathy","1,2-dichloroethane (DCE)-induced toxic encephalopathy",0,
+nonrare,NR-104,"Atypical Presentation of a Ruptured Anterior Communicating Artery Aneurysm With Subdural, Intraparenchymal, and Subarachnoid Hemorrhage","Ruptured anterior communicating artery (ACom) aneurysm with subarachnoid, subdural, and intraparenchymal hemorrhage",1,Atypical
+nonrare,NR-105,Rathke's cleft cyst apoplexy presented as pituitary apoplexy: A case report,Rathke's cleft cyst with apoplexy,1,presented as
+nonrare,NR-106,Tuberculous meningitis associated with the absence of pleocytosis in cerebrospinal fluid in an immunocompetent patient: A case report,Tuberculous meningitis with disseminated tuberculosis,0,
+nonrare,NR-107,Primary intracranial malignant melanoma in an adolescent girl with NRAS and TP53 mutations: case report and literature review,Primary Intracranial Malignant Melanoma (PIMM),0,
+nonrare,NR-108,Diffuse Glioneuronal Tumor With Oligodendroglioma-Like Features and Nuclear Clusters Relapse in a Seven-Year-Old Boy: An Unusual Case Exhibiting Near-Tetraploidy and Chromosome 14 Diploidy,Diffuse Glioneuronal Tumor with Oligodendroglioma-Like Features and Nuclear Clusters (DGONC),1,Unusual
+nonrare,NR-109,Early neurological deterioration with severe headache as the initial manifestation: A case report,Early neurological deterioration (END) secondary to severe stenosis of the right internal carotid artery,0,
+nonrare,NR-110,A unique case report revealing the elusive clinical phenomenon of meningitis retention syndrome,Meningitis Retention Syndrome (MRS),1,unique
+nonrare,NR-111,Brachial plexopathy and intradural cord compression caused by malignant peripheral nerve sheath tumor a case report and literature review,Malignant peripheral nerve sheath tumor (MPNST),0,
+nonrare,NR-112,Novel Use of Metagenomic Next-Generation Sequencing in Diagnosing Streptococcus intermedius Meningitis and Ventriculitis: A Case Report and Literature Review,Streptococcus intermedius meningitis and ventriculitis,0,
+nonrare,NR-113,WEBINO: A unique neuro-ophthalmological manifestation of the unilateral mid-brain cerebrovascular event,WEBINO (Wall Eye Bilateral Internuclear Ophthalmoplegia) due to left midbrain ischemic infarction,1,unique
+nonrare,NR-114,Adult ileo-ileal intussusception caused by inflammatory fibroid polyp leading to small bowel obstruction: a case report with comprehensive literature review,Adult ileo-ileal intussusception caused by an inflammatory fibroid polyp,0,
+nonrare,NR-115,Lemmel Syndrome: A Surgical Enigma,Lemmel Syndrome,0,
+nonrare,NR-116,Appendiceal intussusception due to endometriosis presenting as acute right lower quadrant pain,Appendiceal intussusception due to endometriosis with acute appendicitis,1,presenting as
+nonrare,NR-117,Appendico-ileal knot: A rare form of small bowel obstruction: A case report,Appendico-ileal knot causing small bowel obstruction,1,rare form
+nonrare,NR-118,A case of primary malignant melanoma of the esophagus,Primary malignant melanoma of the esophagus (PMME),0,
+nonrare,NR-119,Epigastric anterior abdominal wall hernia: An unusual cause of gastric outlet obstruction,Partial gastric outlet obstruction secondary to epigastric hernia,1,unusual
+nonrare,NR-120,A case report of a colouterine fistula due to sigmoid diverticulitis,Colouterine fistula due to sigmoid diverticulitis,0,
+nonrare,NR-121,Differentiating appendiceal neoplasm from perforated appendiceal diverticulum in chronic appendicitis: a case report,Ruptured appendiceal diverticulum,0,
+nonrare,NR-122,Textiloma mimicking retroperitoneal sarcomatoid carcinoma: A case study of diagnostic and therapeutic challenges.,Retroperitoneal textiloma,1,mimicking
+nonrare,NR-123,Spontaneous Bacterial Peritonitis: A Rare Incidence by Achromobacter xylosidans,Spontaneous Bacterial Peritonitis (SBP) caused by *Achromobacter xylosidans*,0,
+nonrare,NR-124,Unusual case of liver cirrhosis presenting as a mass compressing the inferior vena cava: A case report,Alcohol-related liver cirrhosis with porta hepatis compressive mass,1,Unusual
+nonrare,NR-125,A case of human diarrhea caused by Gallibacterium anatis: a case report,Gallibacterium anatis-induced diarrhea with intestinal infection and hypereosinophilia,0,
+nonrare,NR-126,Herpes Simplex Virus Esophagitis in an Immunocompetent Patient: A Case Report,Herpes Simplex Virus (HSV) Esophagitis,0,
+nonrare,NR-127,Solitary metastasis to the head of the pancreas from lung adenocarcinoma mimicking pancreatic ductal adenocarcinoma: A case report,Pancreatic metastasis from lung adenocarcinoma,1,mimicking
+nonrare,NR-128,Mediastinal extension of pancreatic pseudocyst through the esophagus hiatus: A case report,Mediastinal extension of pancreatic pseudocyst,0,
+nonrare,NR-129,Perforated appendicitis masquerading as a left-sided scrotal abscess: A case report and literature review,Perforated appendicitis with left-sided scrotal abscess and patent process vaginalis,1,masquerading
+nonrare,NR-130,Computed tomography features and surgical treatment of wandering spleen torsion: A case report,Wandering spleen with torsion and infarction,0,
+nonrare,NR-131,Intestinal Ligation Mimicking Ureteral Ligation After Ovariohysterectomy in an 11-Month-Old Chihuahua,Mechanical intestinal obstruction due to suture ligation during OVH,1,Mimicking
+nonrare,NR-132,Emphysematous hepatitis: A case report and review of literature,Emphysematous hepatitis (EH),0,
+nonrare,NR-133,Caroli disease incidentally discovered in a 23-years old male: A case report,Caroli disease,0,
+nonrare,NR-134,Rare finding of ectopic pancreas in a cholecystectomy specimen: case report and literature review,"Ectopic pancreatic tissue (EPT) in the gallbladder, associated with chronic cholecystitis and gallstones",0,
+nonrare,NR-135,Heterotopic pancreas — An expert in hide and seek,Heterotopic pancreas,0,
+nonrare,NR-136,Pediatric Crohn’s Disease With Avoidant and Restrictive Food Intake Disorder (ARFID) Resulting in Failure to Thrive: A Case Report,Ileocolonic Crohn’s disease with Avoidant and Restrictive Food Intake Disorder (ARFID) resulting in Failure to Thrive (FTT),0,
+nonrare,NR-137,Apixaban-Induced Esophagitis Dissecans Superficialis-Case Report and Literature Review,Apixaban-induced esophagitis dissecans superficialis (EDS),0,
+nonrare,NR-138,Unusual Presentation of Meckel's Diverticulitis Causing Small Bowel Obstruction Masquerading as Appendicitis,Gangrenous Meckel's Diverticulum with axial torsion and small bowel obstruction,1,Unusual
+nonrare,NR-139,Colorectal Carcinoma and Gluteal Abscesses in the Background of a Gait Disturbance Presentation,Invasive rectal adenocarcinoma,0,
+nonrare,NR-140,Appearances Can Be Deceiving: A Case Report of Asymptomatic Appendiceal Goblet Cell Adenocarcinoma Presenting as an Ovarian Tumor,Appendiceal goblet cell adenocarcinoma (GCA) with ovarian metastasis,1,Presenting as
+nonrare,NR-141,First case of fungal peritonitis caused by Neosartorya hiratsukae in China,Fungal peritonitis caused by Neosartorya hiratsukae,1,First case
+nonrare,NR-142,Gastric hamartomatous inverted polyps have high internal echoes: A case report,Gastric Hamartomatous Inverted Polyp (GHIP),0,
+nonrare,NR-143,"Imaging of duodenal lipoma, case report of a rare tumor of the gastro intestinal tract",Incidental duodenal lipoma,0,
+nonrare,NR-144,Band adhesions in a virgin abdomen: A case report,Congenital band adhesions causing small bowel obstruction,0,
+nonrare,NR-145,Jejunal diverticulosis: A rare diagnosis with serious complications,Jejunal diverticulitis,0,
+nonrare,NR-146,Diagnostic uncertainty and management of low-grade appendiceal mucinous neoplasm—a case report and review of the literature,Low-grade appendiceal mucinous neoplasm (LAMN) with perforation and acellular mucin,0,
+nonrare,NR-147,Mucinous adenocarcinoma of the appendix presenting as acute appendicitis: a case report,"Mucinous adenocarcinoma of the appendix (MAA), pT3N0M0",1,presenting as
+nonrare,NR-148,Strangulated left para-duodenal hernia: A case report and review of literature,Strangulated left paraduodenal hernia,0,
+nonrare,NR-149,A case of intraabdominal tuberculosis masquerading as inguinal hernia: a diagnostic challenge,Tuberculous spondylitis (Pott’s disease) with secondary iliopsoas abscess,1,masquerading
+nonrare,NR-150,Endoscopic Ultrasound-Guided Diagnosis of Gallbladder Mixed Neuroendocrine Non-Neuroendocrine Tumor With an Anomalous Pancreaticobiliary Junction,Gallbladder MiNEN with liver metastasis and CHD adenocarcinoma in the setting of APBJ,0,
+nonrare,NR-151,Classic yet challenging case of stump appendicitis: a case report,Stump appendicitis,0,
+nonrare,NR-152,Undifferentiated spindle cell sarcoma at the anastomosis after ileocecal resection for colon cancer: A case report,Undifferentiated spindle cell sarcoma,0,
+nonrare,NR-153,Case report on diagnosis and management of complicated De Garengeot's hernia,De Garengeot's hernia complicated by appendicitis,0,
+nonrare,NR-154,Laparoscopic treatment of a large simple hepatic cyst misinterpreted as hydatid,Simple hepatic cyst,0,
+nonrare,NR-155,Giant primary omental cyst: an unusual cause of pseudoascites and hydrocele in a child,Omental cystic lymphangioma,1,unusual
+nonrare,NR-156,Role of advanced imaging in primary hepatic neuroendocrine tumor with borderline raised AFP and negative chromogranin staining: A case report,"Primary Hepatic Neuroendocrine Tumor (PHNET), Grade II",0,
+nonrare,NR-157,Hepatic Angiomyolipoma: A Case Report and Literature Review,"Hepatic angiomyolipoma (HAML), myomatous subtype",0,
+nonrare,NR-158,Basal cell adenoma of the deep lobe of the parotid gland misdiagnosed as mucoepidermoid carcinoma - A case report,Basal Cell Adenoma,0,
+nonrare,NR-159,"Adult Epiglottitis as an Often Overlooked, Life-threatening Condition Requiring Special Airway Consideration; a Case Report",Acute Bacterial Epiglottitis,0,
+nonrare,NR-160,Uncommon encounter: Nasopharyngeal desmoid tumor: A case report,Nasopharyngeal desmoid tumor,1,Uncommon
+nonrare,NR-161,"Bilateral Recurrent Laryngeal Nerve Injury Following Botulinum Toxin Injection at the Cricopharyngeus Muscle: Diagnosis, Anatomic Considerations, and ICU Management",Bilateral recurrent laryngeal nerve paralysis,0,
+nonrare,NR-162,Ortner's syndrome: Hoarseness of voice revealing severe secondary pulmonary hypertension,Ortner's syndrome (cardiovocal syndrome) secondary to pulmonary hypertension caused by chronic obstructive pulmonary disease (COPD),0,
+nonrare,NR-163,Unmasking the rarity of mammary analogue secretory carcinoma of the minor salivary gland - A case report,Mammary analogue secretory carcinoma (MASC) of the minor salivary gland,0,
+nonrare,NR-164,A large thyroglossal duct cyst with atypical features in a 73-year-old male: A case report,Thyroglossal duct cyst (TGDC),1,atypical
+nonrare,NR-165,A Rare Presentation of Myoepithelioma of the Parotid Gland Manifesting as an Infra-Auricular Swelling,Myoepithelioma of the right parotid gland,1,Rare Presentation
+nonrare,NR-166,Peritonsillar abscess caused by hypervirulent Klebsiella pneumoniae: A case report and literature review,Peritonsillar abscess caused by hypervirulent *Klebsiella pneumoniae*,0,
+nonrare,NR-167,Metastatic Follicular Carcinoma of the Thyroid: A Case Report,Metastatic Follicular Thyroid Carcinoma,0,
+nonrare,NR-168,Adrenal Oncocytic Pheochromocytoma: Insights From a Challenging Diagnostic Journey,Cystic oncocytic pheochromocytoma,0,
+nonrare,NR-169,Laparoscopic excision of an incidental vascular tumor,Anastomosing hemangioma (AH),0,
+nonrare,NR-170,Subacute Thyroiditis Presenting as a Painful Thyroid Nodule and Subclinical Hyperthyroidism: A Case Report,Subacute Thyroiditis,1,Presenting as
+nonrare,NR-171,Utility of next generation sequencing to unequivocally establish clonality in synchronous vs metastatic endometrial and ovarian carcinomas,Stage IVB MMRd (MSI-H) endometrioid endometrial adenocarcinoma with ovarian metastasis,0,
+nonrare,NR-172,Papillary Thyroid Carcinoma with Fibromatosis/Fasciitis-Like/Desmoid-Type Stroma: Case Report of a Rare Subtype with Cytological and Molecular Study,Papillary thyroid carcinoma with fibromatosis/fasciitis-like/desmoid-type stroma (PTC-F/FL/DTS),0,
+nonrare,NR-173,Primary adrenal teratoma in an infant: A case report and literature review,Primary mature adrenal teratoma,0,
+nonrare,NR-174,Atypically presented dysphagia in a patient with primary hyperparathyroidism that resolved after parathyroidectomy: A case report,Functional dysphagia due to hypercalcemia from a parathyroid adenoma,0,
+nonrare,NR-175,Left lateral-aortic paraganglioma in an adolescent: A rare case report,Lateral-aortic functional paraganglioma,0,
+nonrare,NR-176,Lateral neck ectopic papillary thyroid carcinoma: A rare case report,Lateral neck ectopic papillary thyroid carcinoma,0,
+nonrare,NR-177,Acquired 11β-hydroxylase Deficiency by Inhaled Etomidate and its Analogues: A Mimic of Congenital Adrenal Hyperplasia,Acquired 11β-hydroxylase deficiency,1,Mimic
+nonrare,NR-178,Ectopic adrenocortical adenoma in the abdominal wall linked to the head of the pancreas: A case report,Ectopic adrenocortical adenoma,0,
+nonrare,NR-179,Case Report: A rare case of antenatally diagnosed mature adrenal teratoma in an infant: insights and literature review,Mature adrenal teratoma,0,
+nonrare,NR-180,Navigating diagnostic dilemmas: Localizing parathyroid adenoma in the presence of MIBI-avid thyroid nodules: A case report and literature review,"Primary Hyperparathyroidism due to left extrathyroid parathyroid adenoma, minimally invasive follicular thyroid carcinoma, and subsequent development of papillary thyroid carcinoma",0,
+nonrare,NR-181,Ocular Syphilis in an HIV-Positive Transgender Female: A Case Report,Bilateral syphilitic uveitis,0,
+nonrare,NR-182,Dystrophia Adiposa Corneae: An Out-of-the-Box Diagnosis,Dystrophia Adiposa Corneae,0,
+nonrare,NR-183,A Case Report on Acute Visual Loss With Ophthalmoplegia Following Spine Surgery,Ophthalmic artery occlusion,0,
+nonrare,NR-184,Necrotizing Scleritis Post Cataract Surgery: A Diagnostic Dilemma,Surgically-Induced Necrotizing Scleritis (SINS),0,
+nonrare,NR-185,A Glimpse Into Rarity: A Phenomenal Case of Autoimmune Retinopathy in a Young Woman,Non-paraneoplastic Autoimmune Retinopathy (npAIR),0,
+nonrare,NR-186,Conjunctival Phlyctenule and Nodular Scleritis in a Patient with Previous Herpes Simplex Virus-2 Exposure: Causative Agent or Innocent Bystander?,HSV-2-associated conjunctival phlyctenule and nodular scleritis,0,
+nonrare,NR-187,Orbital granular cell tumor involving the superior rectus muscle: a case report,Orbital granular cell tumor (GCT),0,
+nonrare,NR-188,Unexpected extraocular muscle hypoplasia during strabismus surgery: case series,Congenital medial rectus muscle hypoplasia/absence,1,Unexpected
+nonrare,NR-189,Case report: HLA-B35-associated optic neuritis,HLA-B35-Associated Optic Neuritis,0,
+nonrare,NR-190,"A case report of BIA-ALCL: Diagnostic, treatment, and mammary reconstruction","BIA-ALCL, Stage IA",0,
+nonrare,NR-191,Cystic lymphangioma of the omental bursa in adult: A rare case report,Cystic lymphangioma of the omental bursa,0,
+nonrare,NR-192,HHV8-Associated Multicentric Castleman Disease: A Case Report on a Rare Complication of HIV in a Low-Income Setting,HHV8-associated Multicentric Castleman Disease (MCD),1,Rare Complication
+nonrare,NR-193,Abdominal mouse: Floating intra-abdominal cystic lymphatic malformation – An exceedingly rare case report,Intra-abdominal cystic lymphatic malformations (CLM),0,
+nonrare,NR-194,Uncommon primary nasosinusal B-cell lymphoma in children: A case report,"Primary nasosinusal B-cell lymphoma, Stage IE",1,Uncommon
+nonrare,NR-195,Epithelioid angiomyolipoma with vascular invasion: An aggressive presentation of an unusual AML variant,Epithelioid angiomyolipoma (EAML) with vascular invasion,1,unusual
+nonrare,NR-196,Ovarian vein syndrome – Rare ovarian vein compression of the ureter,Ovarian Vein Syndrome (OVS),0,
+nonrare,NR-197,Fibronectin glomerulopathy in an elderly patient with FN1 gene mutation: a case report and literature review,Fibronectin Glomerulopathy (FNG),0,
+nonrare,NR-198,Retrocaval ureter presenting with hydronephrosis: A case report of rare entity in Nepal,Right retrocaval ureter (Type 1) with hydronephrosis,0,
+nonrare,NR-199,Fibromuscular dysplasia: An underrated cause of chronic kidney disease in developing countries: A rare case report,Severe bilateral renal artery fibromuscular dysplasia leading to chronic kidney disease,0,
+nonrare,NR-200,"Urachal carcinoma initially presenting only as a liver metastasis, a diagnostic and therapeutic challenge: first case in literature",Urachal adenocarcinoma with liver metastasis,1,first case
+nonrare,NR-201,Xanthogranulomatous Pyelonephritis Mimicking a Complex Renal Cyst: A Report of a Rare Case,Focal xanthogranulomatous pyelonephritis (XGPN),1,Mimicking
+nonrare,NR-202,Herniation of the Urinary Bladder Into the Scrotal Sac With Intrascrotal Perforation: A Report of a Rare Case,Bladder herniation into the scrotal sac (scrotal cystocele) with intrascrotal bladder perforation,0,
+nonrare,NR-203,Hepatitis C-Induced Immunoglobulin A (IgA) Nephropathy: An Uncommon Cause of Hematuria,IgA nephropathy secondary to chronic Hepatitis C virus (HCV) infection,1,Uncommon
+nonrare,NR-204,"Urethral obstruction in a ram with a periurethral abscess: clinical findings, diagnostic imaging and pathology",Periurethral abscess with urethral obstruction,0,
+nonrare,NR-205,Rare presentation of huge ectopic ureterocele in an adult female: a case report,Giant ectopic ureterocele,1,Rare presentation
+nonrare,NR-206,Renal jejunal fistula with worm infestation: A rare case report from a pediatric patient,Renal jejunal fistula with tuberculosis and parasitic infestation (Ascaris worm),0,
+nonrare,NR-207,Fibroepithelial polyp in the urethra: Diagnostic challenges and endoscopic treatment outcomes,Urethral obstruction caused by a fibroepithelial polyp (FEP),0,
+nonrare,NR-208,A Report of a Rare Case of Vagococcus fluvialis Isolated From Urine: Clinical Significance of Vagococcus Species With an Update of the Available Literature,Urinary tract infection due to Vagococcus fluvialis with obstructive nephropathy and grade III hydronephrosis secondary to urolithiasis,0,
+nonrare,NR-209,Case report: Bladder leiomyoma presenting as dysuria,Bladder Leiomyoma,1,presenting as
+nonrare,NR-210,Urothelial carcinoma of the renal pelvis with squamous and sarcomatoid differentiation complicated by hydronephrosis and pyelonephritis: a case report and literature review,High-grade invasive renal pelvic urothelial carcinoma with squamous and sarcomatoid differentiation,0,
+nonrare,NR-211,Urethral clear cell adenocarcinoma in an adult female: A rare case report,Urethral clear cell adenocarcinoma,0,
+nonrare,NR-212,Focal segmental glomerulosclerosis and neurogenic bladder in a Chinese patient with a novel de novo pathogenic variation in TRIM8 gene: A case report,Neuro-renal syndrome associated with TRIM8 mutation,0,
+nonrare,NR-213,A case report of usual presentation of unusual bladder mass-polypoid cystitis in a young Indian female,Polypoid cystitis,1,unusual
+nonrare,NR-214,Page kidney in a solid-organ transplant recipient with acute renal failure and arterial hypertension,Page kidney due to perinephric hematoma,0,
+nonrare,NR-215,Utilizing Plasma-Based Next-Generation Sequencing to Expedite the Diagnostic Process in Suspected Lung Cancer: A Case Report,Metastatic pulmonary adenocarcinoma with EGFR L858R mutation,0,
+nonrare,NR-216,A Rare Case of Breast Metastasis from a Primary Lung Tumor: Case Report,Primary pulmonary carcinoma with metastatic involvement of the breasts and adrenal gland,0,
+nonrare,NR-217,Uncovering the Presentation and Diagnosis of Human Bocavirus in a Patient at a Tertiary Care Center: A Case Report,Human Bocavirus (HBoV) infection,0,
+nonrare,NR-218,Spontaneous Pneumomediastinum in a Patient With Undiagnosed Ankylosing Spondylitis,Spontaneous pneumomediastinum (SPM) and ankylosing spondylitis (AS),0,
+nonrare,NR-219,A Rare Cause of Cauda Equina Syndrome: Neuroendocrine Carcinoma of the Lung,Cauda Equina Syndrome secondary to leptomeningeal metastasis of Stage IVB neuroendocrine carcinoma of the lung,1,Rare Cause
+nonrare,NR-220,Adenoid cystic carcinoma of trachea mimicking a thyroid follicular tumor: A case report and literature review,Adenoid Cystic Carcinoma (ACC) of the trachea invading the thyroid gland,1,mimicking
+nonrare,NR-221,Strange Saucer-Shaped Lung Collapse Successfully Salvaged in Spite of Delayed Intervention,Right lower lobe collapse secondary to phrenic nerve palsy from iatrogenic injury during mitral valve replacement surgery,0,
+nonrare,NR-222,Overdiagnosing giant bullous emphysema as metastatic adenocarcinoma: a case report,Giant bullous emphysema with reactive pneumocytes and lung adenocarcinoma,0,
+nonrare,NR-223,A delayed presentation of traumatic diaphragmatic hernia in a young male: a unusual case report and comprehensive review of literature,Delayed traumatic diaphragmatic hernia with bowel herniation,1,unusual
+nonrare,NR-224,Case report: A suspected case of chronic pulmonary sparganosis characterized by migrating cavities and tunnel sign,Pulmonary sparganosis,0,
+nonrare,NR-225,Malignant Mesothelioma: Overcoming Diagnostic Hurdles,Malignant Pleural Mesothelioma (high-grade epithelioid subtype),0,
+nonrare,NR-226,Duodenal metastasis from primary lung adenocarcinoma: A rare case report,Duodenal metastasis from primary lung adenocarcinoma,0,
+nonrare,NR-227,The retrotracheal left pulmonary artery: A rare vascular malformation,"Retrotracheal left pulmonary artery (left pulmonary artery sling), type IA",0,
+nonrare,NR-228,Cavitary pulmonary rheumatoid nodules in a patient on leflunomide: A case report,Cavitary pulmonary rheumatoid nodules induced by leflunomide,0,
+nonrare,NR-229,A Rare Case of Tracheal Schwannoma Successfully Treated With Endoscopic Resection and Cryoablation Under Rigid Bronchoscopy,Tracheal schwannoma,0,
+nonrare,NR-230,Silicone deposition and adverse pulmonary events secondary to breast implant rupture,Extracapsular silicone implant rupture with pulmonary and lymphatic silicone deposition,0,
+nonrare,NR-231,Intrapulmonary cavitating solitary fibrous tumor: A rare case report,Cavitating intrapulmonary solitary fibrous tumor (SFT),0,
+nonrare,NR-232,A case of acute eosinophilic pneumonia induced by the inhalation of acetylene,Acute eosinophilic pneumonia (AEP) induced by acetylene inhalation,0,
+nonrare,NR-233,Tracheobronchial Amyloidosis Causing Left Lung Collapse: A Case Report,Localized Tracheobronchial Amyloidosis,0,
+nonrare,NR-234,An Atypical Case of Pancreatic Cancer with Mesenchymal Differentiation in a Patient with Primary Lung Adenocarcinoma: Insights into Tumor Biology and Novel Therapeutic Pathways,Sarcomatoid carcinoma of the pancreas with epithelial–mesenchymal transition (EMT),1,Atypical
+nonrare,NR-235,FES avid pulmonary adenocarcinoma and confounding ER+ breast carcinoma,Recurrence of ER+ pulmonary adenocarcinoma,0,
+nonrare,NR-236,Exploring the multifaceted challenges of gastrointestinal metastases in lung adenocarcinoma: a case report highlighting diagnostic dilemmas and therapeutic innovations,Gastrointestinal metastases from NSCLC,0,
+nonrare,NR-237,Early and rapid diagnosis of Chlamydia psittaci pneumonia by tNGS in six patients: a case series,Chlamydia psittaci pneumonia,0,
+nonrare,NR-238,Adjunctive Diagnosis of Mycobacterium gordonae Pneumonia by Metagenomic Next-Generation Sequencing in an Immunocompetent Patient: A Case Report and Literature Review,Mycobacterium gordonae pulmonary disease,0,
+nonrare,NR-239,A rare presentation of hematosalpinx with torsion in a thirteen year-old virgin: a case report,Hematosalpinx with tubal torsion,1,rare presentation
+nonrare,NR-240,Spontaneous Heterotopic Pregnancy: A Case Report of a Potentially Life-Threatening Condition,Spontaneous heterotopic pregnancy,0,
+nonrare,NR-241,Tubular Ectasia of the Epididymis: A Case Report and Literature Review,Tubular ectasia of the epididymis,0,
+nonrare,NR-242,Exophthalmos as the initial presentation of metastatic prostate cancer,Metastatic prostate adenocarcinoma,0,
+nonrare,NR-243,A rare case of Sertoli cell tumor in an adult male with testicular preservation,Benign Sertoli cell tumor,0,
+nonrare,NR-244,CD-34 negative solitary fibrous tumor of the prostate: A case report,Prostatic solitary fibrous tumor (CD34-negative) and prostatic adenocarcinoma (Gleason 3+4 pT2N0R0),0,
+nonrare,NR-245,Smooth Muscle Surprise: Documenting a Primary Ovarian Leiomyosarcoma Case,Primary ovarian leiomyosarcoma (LMS),0,
+nonrare,NR-246,Scrotal cellular angiofibroma: A case report and review of the literature,Scrotal Cellular Angiofibroma (CAF),0,
+nonrare,NR-247,Complete Hydatidiform Mole with Twin Live Fetuses in a Triplet Pregnancy: A Case Report and Literature Review,Complete hydatidiform mole coexisting with twin live fetuses in a triplet pregnancy; postpartum invasive mole with lung metastases,0,
+nonrare,NR-248,Remote rupture of ovarian dermoid cyst: A curious case report,Iatrogenic remote rupture of a mature ovarian teratoma (dermoid cyst),0,
+nonrare,NR-249,Mature cystic teratoma mimicking a tailgut cyst in an adolescent female: a case report,Mature cystic teratoma,1,mimicking
+nonrare,NR-250,Benign paratesticular inflammatory pseudotumor: A rare case report,Benign paratesticular inflammatory pseudotumor,0,
+nonrare,NR-251,Severe Xanthogranulomatous prostatitis mimicking prostate cancer: a case report,Severe xanthogranulomatous prostatitis,1,mimicking
+nonrare,NR-252,Prostate puzzle: Unconventional prostatic STUMP findings in a middle-aged patient prompt closer examination,Stromal Tumors of Uncertain Malignant Potential (STUMP) of the prostate,0,
+nonrare,NR-253,Calcifying Odontogenic Cyst Associated with Complex Odontoma: Report of a Rare Case,Calcifying Odontogenic Cyst (COC) associated with Complex Odontoma,0,
+nonrare,NR-254,Decoding a Rare Case of Pleomorphic Adenoma: A Case Report and Review of the Literature,Pleomorphic adenoma,0,
+nonrare,NR-255,Histopathological spectrum of primordial odontogenic tumor with co-existing dentigerous cyst: 1st reported case of the world with a proposed ‘updated diagnostic criteria’,Primordial Odontogenic Tumor (POT) co-existing with a Dentigerous Cyst,0,
+nonrare,NR-256,Monkeypox Presenting as Periorbital Cellulitis: A Case Report,Monkeypox presenting as periorbital cellulitis,1,Presenting as
+nonrare,NR-257,Hair Shaft Fracture in a Young Athlete: A Rare Case Report of Acquired Trichorrhexis Nodosa,Diffuse distal acquired trichorrhexis nodosa (TN),0,
+nonrare,NR-258,Axillary skin lesion: A rare presentation of metastatic male breast cancer,Metastatic male breast cancer (HER2-positive),1,rare presentation
+nonrare,NR-259,Silicone granuloma with intact breast implants: A case report,Silicone granuloma formation,0,
+nonrare,NR-260,Pregnancy-related decidualization in post-cesarean section scar endometriosis: A case report,Decidualized scar endometriosis,0,
+nonrare,NR-261,The conundrum of the giant condyloma: is it carcinoma?,Perineal verrucous carcinoma (VC) associated with giant condyloma acuminata (GCA),0,
+nonrare,NR-262,Sister Mary Joseph's Nodule as a Cutaneous Expression of Metastatic Pancreatic Adenocarcinoma,Metastatic pancreatic adenocarcinoma presenting as Sister Mary Joseph's nodule,0,
+nonrare,NR-263,Malignant Melanoma in the Groin Masquerading as a Vascular Tumour: A Rare Cytodiagnosis,Metastatic malignant melanoma (spindle-cell variant),1,Masquerading
+nonrare,NR-264,IgG4 serologic elevation in a patient with severe hidradenitis suppurativa: a case report and review of the literature,Severe hidradenitis suppurativa (Hurley stage III) with secondary IgG4 elevation due to chronic inflammation,0,
+nonrare,NR-265,Severe Systemic Chromobacterium violaceum Infection: A Case Study of a German Long-Term Resident in French Guyana,Systemic Chromobacterium violaceum infection,0,
+nonrare,NR-266,The breast cancer that wasn't: Breast abscess mimicking malignancy,Breast abscess,1,mimicking
+nonrare,NR-267,Haemangioma of the breast: The added value of contrast enhanced ultra-sound (CEUS) in the vascularity assessment of a rare mesenchymal lesion,Benign breast hemangioma without atypia,0,
+nonrare,NR-268,A unique presentation of subcutaneous Cutaneotrichosporon debeurmannianum infection: A case report of a diagnostic challenge,Subcutaneous Cutaneotrichosporon debeurmannianum infection,1,unique
+nonrare,NR-269,Unilateral Virginal Breast Hypertrophy: A Report of a Rare Condition With an Unknown Etiology,Unilateral virginal breast hypertrophy,0,
+nonrare,NR-270,Breast epidermoid cyst: a case report,Left breast epidermoid cyst,0,
+nonrare,NR-271,Isolated eosinophilic mastitis mimicking carcinoma: A rare case report from Syria,Isolated eosinophilic mastitis,1,mimicking
+nonrare,NR-272,Late-Onset Eruptive Clear Cell Syringoma: A Case Report and Literature Review,Late-onset eruptive clear cell syringoma,0,
+nonrare,NR-273,"To Be, or Not to Be … Pectoral Angina? The Pain Is the Same, but the Etiology Is Different—A Case Report",1. Esophageal leiomyoma (first episode) 2. Coronary artery disease (second episode),0,
+nonrare,NR-274,Ventricular fibrillation arrest in aortic dissection presenting as myocardial injury,Acute Type A Aortic Dissection,1,presenting as
+nonrare,NR-275,A case report and literature review on ovarian lymphangioma,Bilateral ovarian lymphangioma,0,
+nonrare,NR-276,Cystic Angiomyofibroblastoma of the Uterus Mimicking Ovarian Cancer,Angiomyofibroblastoma (AMFB) of the uterine body,1,Mimicking
+nonrare,NR-277,Digging Deeper to Diagnose: Cardiac Tamponade Following Tunneled Dialysis Catheter Placement,Catheter-induced cardiac tamponade secondary to endovascular injury,0,
+nonrare,NR-278,Case Report: Efficacy of Multiparameter MRI in Diagnosis of Chronic Breast Inflammation Complicated with Invasive Ductal Carcinoma and Ductal Carcinoma in situ,Invasive ductal carcinoma with high-grade ductal carcinoma in situ and chronic breast inflammation,0,
+nonrare,NR-279,Incidental aortic valve papillary fibroelastoma diagnosed by transesophageal echocardiography in a patient undergoing coronary artery bypass surgery: a case report,Papillary fibroelastoma of the aortic valve,0,
+nonrare,NR-280,Uterine leiomyoma in a 16-year-old young adolescent from Northen Tanzania: A rare case report and review of current literature,Intramural uterine leiomyoma,0,
+nonrare,NR-281,Diagnosis of congenital oblique vaginal septum syndrome: A case report and literature review,Type I Oblique Vaginal Septum Syndrome (Imperforate Type),0,
+nonrare,NR-282,A rare case of a breast hamartoma containing a lesion with malignant presentation on radiologic evaluation and benign presentation on pathologic findings: A case report,Breast hamartoma,0,
+nonrare,NR-283,Fulminant myocarditis associated with human rhinovirus A66 infection: a case report,Fulminant myocarditis associated with human rhinovirus A66 infection,0,
+nonrare,NR-284,Survival case of cardiac strangulation from epicardial pacemaker leads in an adult: A case report,Cardiac strangulation from epicardial pacemaker lead,0,
+nonrare,NR-285,Double superior vena cava incidentally found during permanent catheter placement: A case report and literature review,Double Superior Vena Cava (DSVC),0,
+nonrare,NR-286,Fallopian tube carcinoma mimicking inguinal hernia: A case report with imaging and histological insights,High-grade serous carcinoma of the fallopian tube,1,mimicking
+nonrare,NR-287,Concurrent left ventricular pseudoaneurysm and ventricular septal rupture complicating an inferior myocardial infarction: A case report,Concurrent left ventricular pseudoaneurysm and ventricular septal rupture,0,
+nonrare,NR-288,Case report: Placental chorioadenoma in a primiparous pug dog,Placental chorioadenoma,0,
+nonrare,NR-289,A diagnostic challenge of a giant Para-ovarian cyst in an adolescent girl in a low resource setting- a case report,Benign Para-ovarian Cyst,0,

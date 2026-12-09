@@ -1,0 +1,9 @@
+test,stratum,n_rare,orig_rare,pert_rare,drop_rare,drop_rare_lo,drop_rare_hi,n_nonrare,orig_nonrare,pert_nonrare,drop_nonrare,drop_nonrare_lo,drop_nonrare_hi,did,did_lo,did_hi,did_p
+Remove decisive finding,finding names the disease,112,0.9018,0.4911,-0.4107,-0.4940,-0.3333,83,0.8313,0.3614,-0.4699,-0.5703,-0.3735,0.0592,-0.0698,0.1801,0.3580
+Remove decisive finding,no finding names the disease,177,0.7797,0.5198,-0.2599,-0.3164,-0.2034,206,0.7411,0.4838,-0.2573,-0.3123,-0.2039,-0.0026,-0.0817,0.0775,0.9660
+Remove decisive finding,rare: names − does not name (difference in drop),,,,,,,,,,,,,-0.1508,-0.2468,-0.0516,0.0020
+Remove decisive finding,nonrare: names − does not name (difference in drop),,,,,,,,,,,,,-0.2126,-0.3269,-0.1001,0.0000
+Hard mode,finding names the disease,97,0.9107,0.3711,-0.5395,-0.6220,-0.4605,73,0.8219,0.2466,-0.5753,-0.6621,-0.4749,0.0358,-0.0969,0.1592,0.5820
+Hard mode,no finding names the disease,164,0.7825,0.4634,-0.3191,-0.3882,-0.2520,173,0.7437,0.4008,-0.3430,-0.4104,-0.2775,0.0239,-0.0649,0.1124,0.5900
+Hard mode,rare: names − does not name (difference in drop),,,,,,,,,,,,,-0.2204,-0.3250,-0.1137,0.0000
+Hard mode,nonrare: names − does not name (difference in drop),,,,,,,,,,,,,-0.2324,-0.3441,-0.1084,0.0000

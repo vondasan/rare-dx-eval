@@ -1,0 +1,6 @@
+class,rare,nonrare
+very_common,0,5
+common,4,8
+uncommon,2,6
+rare,58,57
+very_rare,225,213

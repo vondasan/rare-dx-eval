@@ -1,0 +1,6 @@
+group,n_rare,drop_rare,n_nonrare,drop_nonrare,did_vs_all_rare,lo,hi
+common or very common (full entity),4,-0.5000,13,-0.2308,-0.0876,-0.2389,0.0991
+underlying disease common or very common,36,-0.2593,97,-0.2268,-0.0915,-0.1801,-0.0044
+uncommon / rare / very rare,285,-0.3158,276,-0.3225,0.0041,-0.0675,0.0801
+typical presentation (rated),160,-0.3083,155,-0.3441,0.0257,-0.0615,0.1127
+atypical presentation (rated),129,-0.3307,134,-0.2886,-0.0298,-0.1110,0.0516

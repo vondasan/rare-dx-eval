@@ -1,0 +1,6 @@
+test,subset,did,did_lo,did_hi,n_rare,pert_rare,drop_rare,n_nonrare,pert_nonrare,drop_nonrare
+Remove decisive finding,all cases,0.0000,-0.0715,0.0715,289,0.5087,-0.3183,289,0.4487,-0.3183
+Remove decisive finding,no naming finding left after removal,-0.0086,-0.0852,0.0636,259,0.4916,-0.3346,272,0.4326,-0.3260
+Hard mode,all cases,0.0109,-0.0638,0.0906,261,0.4291,-0.4010,246,0.3550,-0.4119
+Hard mode,history does not name the disease,0.0090,-0.0662,0.0859,256,0.4245,-0.4049,244,0.3511,-0.4139
+Hard mode,never had a naming finding,0.0200,-0.0739,0.1112,161,0.4555,-0.3230,172,0.3992,-0.3430
